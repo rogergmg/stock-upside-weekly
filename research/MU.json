@@ -1,219 +1,494 @@
 {
- "issuer_id": "Micron Technology, Inc.",
- "symbol": "MU",
- "researched_at": "2026-11-16",
- "research_close": {
-  "close": 778.31,
-  "close_date": "2026-11-13"
- },
- "currency": "USD",
- "earnings_at": "2026-09-30T16:00:00-04:00",
- "coverage": "partial",
- "events": [
-  {
-   "analyst": "Kevin Cassidy",
-   "firm": "Rosenblatt",
-   "field": "target",
-   "value": 1900,
-   "source_prior": 1500,
-   "issued_at": "2026-10-01",
-   "public_at": "2026-10-01T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.thestreet.com/investing/stocks/micron-stock-rosenblatt-price-target"
+  "issuer_id": "Micron Technology, Inc.",
+  "symbol": "MU",
+  "researched_at": "2026-11-28",
+  "research_close": {
+    "close": 646.95,
+    "close_date": "2026-11-27"
   },
-  {
-   "analyst": "Kevin Cassidy",
-   "firm": "Rosenblatt",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-10-01",
-   "public_at": "2026-10-01T23:59:59-04:00",
-   "source": "https://www.thestreet.com/investing/stocks/micron-stock-rosenblatt-price-target"
+  "currency": "USD",
+  "earnings_at": "2026-09-30T16:02:22-04:00",
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Timothy Arcuri",
+      "firm": "UBS",
+      "field": "target",
+      "value": 1100,
+      "source_prior": 1625,
+      "issued_at": "2026-11-25",
+      "public_at": "2026-11-25T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://www.tikr.com/blog/micron-cant-stop-sliding-ubs-cut-its-target-but-still-sees-83-upside"
+    },
+    {
+      "analyst": "Timothy Arcuri",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-25",
+      "public_at": "2026-11-25T23:59:59-05:00",
+      "source": "https://www.tikr.com/blog/micron-cant-stop-sliding-ubs-cut-its-target-but-still-sees-83-upside"
+    },
+    {
+      "analyst": "Karl Ackerman",
+      "firm": "BNP Paribas Exane",
+      "field": "target",
+      "value": 775,
+      "source_prior": 1700,
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T15:54:54-05:00",
+      "horizon_months": 12,
+      "source": "https://www.tradingview.com/news/coinpedia:94b6d8909094b:0-analyst-cuts-micron-stock-price-target-for-12-months-by-over-50/"
+    },
+    {
+      "analyst": "Karl Ackerman",
+      "firm": "BNP Paribas Exane",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T15:54:54-05:00",
+      "source": "https://www.tradingview.com/news/coinpedia:94b6d8909094b:0-analyst-cuts-micron-stock-price-target-for-12-months-by-over-50/"
+    },
+    {
+      "analyst": "Atif Malik",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 1300,
+      "source_prior": 1150,
+      "issued_at": "2026-09-23",
+      "public_at": "2026-09-23T23:59:59-04:00",
+      "horizon_months": 12,
+      "source": "https://247wallst.com/investing/2026/09/23/micron-price-target-raised-to-1300-by-citi-on-stronger-dram-pricing-undersupply/"
+    },
+    {
+      "analyst": "Atif Malik",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-09-23",
+      "public_at": "2026-09-23T23:59:59-04:00",
+      "source": "https://247wallst.com/investing/2026/09/23/micron-price-target-raised-to-1300-by-citi-on-stronger-dram-pricing-undersupply/"
+    },
+    {
+      "analyst": "Atif Malik",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 1300,
+      "source_prior": 1300,
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://www.tikr.com/blog/106-upside-for-micron-citi-thinks-so-and-heres-how"
+    },
+    {
+      "analyst": "Atif Malik",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T23:59:59-05:00",
+      "source": "https://www.tikr.com/blog/106-upside-for-micron-citi-thinks-so-and-heres-how"
+    },
+    {
+      "analyst": "Mark Li",
+      "firm": "Bernstein",
+      "field": "target",
+      "value": 1300,
+      "issued_at": "2026-10-27",
+      "public_at": "2026-10-28T07:37:01-04:00",
+      "horizon_months": 12,
+      "source": "https://finbold.com/analyst-sets-micron-mu-stock-price-target-for-the-next-12-months/"
+    },
+    {
+      "analyst": "Mark Li",
+      "firm": "Bernstein",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-27",
+      "public_at": "2026-10-28T07:37:01-04:00",
+      "source": "https://finbold.com/analyst-sets-micron-mu-stock-price-target-for-the-next-12-months/"
+    },
+    {
+      "analyst": "Mark Li",
+      "firm": "Bernstein",
+      "field": "target",
+      "value": 1300,
+      "source_prior": 1300,
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/stocks/mu/forecast/"
+    },
+    {
+      "analyst": "Mark Li",
+      "firm": "Bernstein",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/mu/forecast/"
+    },
+    {
+      "analyst": "Srini Pajjuri",
+      "firm": "RBC Capital Markets",
+      "field": "target",
+      "value": 1500,
+      "source_prior": 1500,
+      "issued_at": "2026-11-18",
+      "public_at": "2026-11-18T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://www.tikr.com/blog/micron-keeps-sliding-why-rbc-still-sees-114-upside"
+    },
+    {
+      "analyst": "Srini Pajjuri",
+      "firm": "RBC Capital Markets",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-18",
+      "public_at": "2026-11-18T23:59:59-05:00",
+      "source": "https://www.tikr.com/blog/micron-keeps-sliding-why-rbc-still-sees-114-upside"
+    },
+    {
+      "analyst": "James Schneider",
+      "firm": "Goldman Sachs",
+      "field": "target",
+      "value": 1250,
+      "source_prior": 1100,
+      "issued_at": "2026-10-01",
+      "public_at": "2026-10-01T11:32:37-04:00",
+      "horizon_months": null,
+      "source": "https://www.tradingview.com/news/gurufocus:f6bea17cf094b:0-goldman-sachs-raises-micron-stock-price-target-after-earnings/"
+    },
+    {
+      "analyst": "James Schneider",
+      "firm": "Goldman Sachs",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-10-01",
+      "public_at": "2026-10-01T11:32:37-04:00",
+      "source": "https://www.tradingview.com/news/gurufocus:f6bea17cf094b:0-goldman-sachs-raises-micron-stock-price-target-after-earnings/"
+    },
+    {
+      "analyst": "James Schneider",
+      "firm": "Goldman Sachs",
+      "field": "target",
+      "value": 1250,
+      "source_prior": 1250,
+      "issued_at": "2026-11-10",
+      "public_at": "2026-11-10T14:25:18-05:00",
+      "horizon_months": null,
+      "source": "https://finance.biggo.com/news/c7d52a33-eb88-43c8-8856-e81adf8dc122"
+    },
+    {
+      "analyst": "James Schneider",
+      "firm": "Goldman Sachs",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-11-10",
+      "public_at": "2026-11-10T14:25:18-05:00",
+      "source": "https://finance.biggo.com/news/c7d52a33-eb88-43c8-8856-e81adf8dc122"
+    },
+    {
+      "analyst": "Vivek Arya",
+      "firm": "BofA Securities",
+      "field": "target",
+      "value": 1550,
+      "source_prior": 1550,
+      "issued_at": "2026-10-26",
+      "public_at": "2026-10-26T08:25:27-04:00",
+      "horizon_months": 12,
+      "source": "https://finance.biggo.com/news/4a2ac36c-2731-4edf-8f0b-ea34228a4a78"
+    },
+    {
+      "analyst": "Vivek Arya",
+      "firm": "BofA Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-26",
+      "public_at": "2026-10-26T08:25:27-04:00",
+      "source": "https://finance.biggo.com/news/4a2ac36c-2731-4edf-8f0b-ea34228a4a78"
+    },
+    {
+      "analyst": "Vivek Arya",
+      "firm": "BofA Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-10",
+      "public_at": "2026-11-11T11:18:44-05:00",
+      "source": "https://www.tikr.com/blog/goldman-calls-micron-a-screaming-buy-bank-of-america-just-dropped-it-from-its-top-picks-whos-right"
+    },
+    {
+      "analyst": "Matt Bryson",
+      "firm": "Wedbush",
+      "field": "target",
+      "value": 1400,
+      "source_prior": 1400,
+      "issued_at": "2026-10-23",
+      "public_at": "2026-10-24T13:20:59-04:00",
+      "horizon_months": null,
+      "source": "https://finbold.com/wall-street-analyst-issues-new-bullish-micron-stock-price-target/"
+    },
+    {
+      "analyst": "Matt Bryson",
+      "firm": "Wedbush",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-10-23",
+      "public_at": "2026-10-24T13:20:59-04:00",
+      "source": "https://finbold.com/wall-street-analyst-issues-new-bullish-micron-stock-price-target/"
+    },
+    {
+      "analyst": "N. Quinn Bolton",
+      "firm": "Needham",
+      "field": "target",
+      "value": 1650,
+      "source_prior": 1650,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T11:28:30-04:00",
+      "horizon_months": null,
+      "source": "https://www.tikr.com/blog/micron-technology-has-lost-25-from-its-june-high-heres-why-needham-sees-81-upside"
+    },
+    {
+      "analyst": "N. Quinn Bolton",
+      "firm": "Needham",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T11:28:30-04:00",
+      "source": "https://www.tikr.com/blog/micron-technology-has-lost-25-from-its-june-high-heres-why-needham-sees-81-upside"
+    },
+    {
+      "analyst": "C.J. Muse",
+      "firm": "Cantor Fitzgerald",
+      "field": "target",
+      "value": 2000,
+      "source_prior": 2000,
+      "issued_at": "2026-10-20",
+      "public_at": "2026-10-21T06:43:18-04:00",
+      "horizon_months": 12,
+      "source": "https://finbold.com/wall-street-analyst-predicts-120-upside-for-micron-stock/"
+    },
+    {
+      "analyst": "C.J. Muse",
+      "firm": "Cantor Fitzgerald",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-10-20",
+      "public_at": "2026-10-21T06:43:18-04:00",
+      "source": "https://finbold.com/wall-street-analyst-predicts-120-upside-for-micron-stock/"
+    },
+    {
+      "analyst": "Gil Luria",
+      "firm": "D.A. Davidson",
+      "field": "target",
+      "value": 3000,
+      "source_prior": 2100,
+      "issued_at": "2026-10-07",
+      "public_at": "2026-10-07T09:31:20-04:00",
+      "horizon_months": null,
+      "source": "https://247wallst.com/investing/2026/10/07/this-wall-street-firm-just-put-a-3000-price-target-on-micron-stock/"
+    },
+    {
+      "analyst": "Gil Luria",
+      "firm": "D.A. Davidson",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-07",
+      "public_at": "2026-10-07T09:31:20-04:00",
+      "source": "https://247wallst.com/investing/2026/10/07/this-wall-street-firm-just-put-a-3000-price-target-on-micron-stock/"
+    },
+    {
+      "analyst": "Kevin Cassidy",
+      "firm": "Rosenblatt",
+      "field": "target",
+      "value": 1900,
+      "source_prior": 1500,
+      "issued_at": "2026-10-01",
+      "public_at": "2026-10-07T10:20:27-04:00",
+      "horizon_months": null,
+      "source": "https://www.tikr.com/blog/rosenblatt-lifts-microns-target-to-1900-the-cash-is-there-the-buybacks-arent-yet"
+    },
+    {
+      "analyst": "Kevin Cassidy",
+      "firm": "Rosenblatt",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-01",
+      "public_at": "2026-10-07T10:20:27-04:00",
+      "source": "https://www.tikr.com/blog/rosenblatt-lifts-microns-target-to-1900-the-cash-is-there-the-buybacks-arent-yet"
+    }
+  ],
+  "valuation": {
+    "method": "Cyclical forward non-GAAP diluted EPS x justified P/E at the 12-month target date (November 2027, when FY2027 has closed and investors price FY2028 ending August 2028). Per share of US common stock (NASDAQ: MU), USD. Verified SEC filing anchors (FY2026 Form 10-K ended Sept 3, 2026 and Q4 Form 8-K Ex. 99.1 filed Sept 30, 2026): FY2026 revenue $133.19B (DRAM $100.68B / 75.6%, NAND $31.79B / 23.9%, Other $0.72B; no customer >=10%), non-GAAP gross margin 81.1% ($108.03B), non-GAAP operating income $101.19B (76.0% margin), GAAP effective tax rate 14.8% (reflecting Pillar Two 15% global minimum tax in Singapore), non-GAAP diluted EPS $75.52 on 1,149M diluted shares (GAAP $74.33 on 1,143M shares), adjusted FCF $62.31B after $27.37B net CapEx ($30.71B gross less $3.32B government incentives). Q4 FY2026 revenue reached $54.23B at 87.0% non-GAAP gross margin and $33.42 non-GAAP EPS ($33.20B adjusted FCF). Q1 FY2027 guidance is $61.5B +/- $1.5B revenue, ~86.25% non-GAAP gross margin, ~$2.06B non-GAAP OpEx, and $38.15 +/- $1.00 non-GAAP EPS on ~1.15B diluted shares (S&P Global consensus: $275.31B / $175.08 FY27E, $316.40B / $204.99 FY28E). Balance sheet at Sept 3, 2026: $73.45B cash and marketable investments ($73.48B incl. restricted cash), $5.18B carrying debt ($5.20B principal: $2.81B notes, $2.39B finance leases), giving $68.27B net cash ($55.38B net of $12.90B noncurrent customer SCA deposits repayable 2029-2031); 1,131.4M shares outstanding on Oct 2, 2026. Remaining performance obligations from multi-year take-or-pay SCAs stand at ~$134B (~25% recognized over 12 months), and on Oct 8, 2026 the board raised repurchase authorization to $35.16B starting Dec 9, 2026 upon expiry of the 2-year CHIPS Act buyback cap. Multiples of 6.0x-8.0x (vs ~10x historical average) reflect still-elevated cyclical memory margins; net cash is embedded in the multiple rather than added separately. All FY2028 figures are independent model assumptions, using a 15% non-GAAP tax rate.",
+    "bear": 393.9,
+    "base": 881.99,
+    "bull": 1570.64,
+    "cases": {
+      "bear": {
+        "driver": "DRAM and NAND supply catches up by mid-2027 as hyperscaler capacity delays, lower HBM content per accelerator, weak PC/mobile units, and new industry wafer capacity pull pricing down; take-or-pay SCA floors cushion FY2028 revenue to $155B, non-GAAP gross margin drops to 60%, OpEx is $9.5B, net interest income is $3.0B, tax is 15%, and modest buybacks leave 1.12B diluted shares; 6.0x P/E reflects downcycle uncertainty partially buffered by net cash",
+        "assumption": "FY2028 non-GAAP EPS $65.65 x 6.0x = $393.90 (-39.1%)",
+        "target": 393.9
+      },
+      "base": {
+        "driver": "Memory pricing peaks in FY2027 and eases in FY2028 as industry CapEx adds supply, but $134B take-or-pay RPO and HBM4/4E mix cushion margins well above prior cycles; FY2028 revenue of $240B (24% below $316.4B Street consensus), 75% non-GAAP gross margin, $10.5B OpEx, $4.5B net interest income, 15% tax, and ~5% share reduction via the $35.16B buyback program to 1.09B diluted shares; 6.5x P/E discounts peak-cycle earnings risk",
+        "assumption": "FY2028 non-GAAP EPS $135.69 x 6.5x = $881.99 (+36.3%)",
+        "target": 881.99
+      },
+      "bull": {
+        "driver": "AI and agentic workloads keep HBM and server DRAM supply tight through FY2028, SCAs expand toward management's 50% revenue target, and cleanroom lead times delay meaningful new wafer supply past 2028; FY2028 revenue reaches $305B, non-GAAP gross margin holds at 83%, OpEx is $11.5B, net interest income is $5.5B, tax is 15%, and full $35.16B buyback deployment trims diluted shares to 1.07B; 8.0x P/E reflects partial re-rating toward historical ~10x as contract durability proves out",
+        "assumption": "FY2028 non-GAAP EPS $196.33 x 8.0x = $1,570.64 (+142.8%)",
+        "target": 1570.64
+      }
+    },
+    "implied_by_close": "At base FY2028 non-GAAP EPS of $135.69, the $646.95 close implies 4.8x (and 3.7x S&P Global FY2027E consensus EPS of $175.08, or 3.2x FY2028E consensus of $204.99). The 90-day recency-weighted 12-month target of $1,330.56 across 7 named analysts (+105.7%) implies 9.8x base FY2028 EPS or $204.70 EPS at 6.5x (+50.9% above base EPS, matching Street FY2028E consensus). The broader 45-to-49-analyst aggregate mean ($1,529.69, +136.4%) implies 11.3x base EPS or $235.34 EPS at 6.5x.",
+    "sensitivity": "One turn of P/E moves the base target by $135.69 (21.0 pp of the close); $10 of FY2028 non-GAAP EPS moves it by $65.00 (10.0 pp). Cutting the base multiple by 2.0 turns to 4.5x lowers the base target to $610.61 (-5.6%).",
+    "watch_metric": "Q1 FY2027 non-GAAP gross margin versus the 86.25% guide, Q2 FY2027 gross margin and DRAM/NAND ASP trajectory (a slide below 80% would threaten the base case), incremental SCA RPO bookings above $134B, and pace of share repurchases after the Dec 9, 2026 CHIPS Act unlock.",
+    "next_disclosure": "Q1 FY2027 financial results on Thursday, December 17, 2026 (conference call at 2:30 p.m. MT / 4:30 p.m. ET), followed by the Q1 FY2027 Form 10-Q."
   },
-  {
-   "analyst": "Gil Luria",
-   "firm": "D.A. Davidson",
-   "field": "target",
-   "value": 3000,
-   "source_prior": 2100,
-   "issued_at": "2026-10-07",
-   "public_at": "2026-10-07T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://247wallst.com/investing/2026/10/07/this-wall-street-firm-just-put-a-3000-price-target-on-micron-stock/"
-  },
-  {
-   "analyst": "Gil Luria",
-   "firm": "D.A. Davidson",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-10-07",
-   "public_at": "2026-10-07T23:59:59-04:00",
-   "source": "https://247wallst.com/investing/2026/10/07/this-wall-street-firm-just-put-a-3000-price-target-on-micron-stock/"
-  },
-  {
-   "analyst": "Atif Malik",
-   "firm": "Citi",
-   "field": "target",
-   "value": 1300,
-   "source_prior": 1150,
-   "issued_at": "2026-09-23",
-   "public_at": "2026-09-23T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://247wallst.com/investing/2026/09/23/micron-price-target-raised-to-1300-by-citi-on-stronger-dram-pricing-undersupply/"
-  },
-  {
-   "analyst": "Atif Malik",
-   "firm": "Citi",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-09-23",
-   "public_at": "2026-09-23T23:59:59-04:00",
-   "source": "https://247wallst.com/investing/2026/09/23/micron-price-target-raised-to-1300-by-citi-on-stronger-dram-pricing-undersupply/"
-  },
-  {
-   "analyst": "Atif Malik",
-   "firm": "Citi",
-   "field": "target",
-   "value": 1300,
-   "source_prior": 1300,
-   "issued_at": "2026-10-29",
-   "public_at": "2026-10-29T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://stockanalysis.com/stocks/mu/forecast/"
-  },
-  {
-   "analyst": "Atif Malik",
-   "firm": "Citi",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-10-29",
-   "public_at": "2026-10-29T23:59:59-04:00",
-   "source": "https://stockanalysis.com/stocks/mu/forecast/"
-  },
-  {
-   "analyst": "Mark Li",
-   "firm": "Bernstein",
-   "field": "target",
-   "value": 1300,
-   "issued_at": "2026-10-28",
-   "public_at": "2026-10-28T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://finbold.com/analyst-sets-micron-mu-stock-price-target-for-the-next-12-months/"
-  },
-  {
-   "analyst": "Mark Li",
-   "firm": "Bernstein",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-10-28",
-   "public_at": "2026-10-28T23:59:59-04:00",
-   "source": "https://finbold.com/analyst-sets-micron-mu-stock-price-target-for-the-next-12-months/"
-  },
-  {
-   "analyst": "Matt Bryson",
-   "firm": "Wedbush",
-   "field": "target",
-   "value": 1400,
-   "issued_at": "2026-10-23",
-   "public_at": "2026-10-23T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://stockanalysis.com/stocks/mu/forecast/"
-  },
-  {
-   "analyst": "Matt Bryson",
-   "firm": "Wedbush",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-10-23",
-   "public_at": "2026-10-23T23:59:59-04:00",
-   "source": "https://stockanalysis.com/stocks/mu/forecast/"
-  },
-  {
-   "analyst": "Vivek Arya",
-   "firm": "Bank of America",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-09",
-   "public_at": "2026-11-09T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/mu/forecast/"
-  }
- ],
- "valuation": {
-  "method": "Cyclical forward EPS x P/E. Earnings period priced at the Nov 2027 target date is FY2028 (year to Aug 2028), non-GAAP diluted EPS on about 1.15B diluted shares (company Q1 FY27 outlook basis), 15% tax rate (FY26 effective rate 14.8%). Anchors: FY26 non-GAAP EPS $75.52; Q4 FY26 EPS $33.42 at 87.0% gross margin; Q1 FY27 guide revenue $61.5B +/- $1.5B, gross margin ~86.25%, EPS $38.15 +/- $1.00. Base FY27 EPS is about $158 (four quarters near the Q1 guide) and FY28 normalises lower as DRAM pricing plateaus and supply (including CXMT and Micron's own $25B+ capex) grows. Multiples of 5.5-8.5x reflect peak-margin memory earnings, not a through-cycle P/E. Net cash $68.3B (about $59 per share) is not added separately; it is assumed to be embedded in the multiple. Model assumptions, not company guidance, beyond Q1 FY27.",
-  "bear": 412.5,
-  "base": 980.0,
-  "bull": 1785.0,
-  "cases": {
-   "bear": {
-    "driver": "DRAM/NAND price roll-over in 2027 as AI-capex digestion and new supply cut gross margin to about 60%",
-    "assumption": "FY28 EPS $75 at 5.5x",
-    "target": 412.5
-   },
-   "base": {
-    "driver": "Prices plateau after FY27; gross margin eases from about 86% toward 80%; revenue near FY27 level",
-    "assumption": "FY28 EPS $140 at 7.0x",
-    "target": 980.0
-   },
-   "bull": {
-    "driver": "Supply stays tight through 2028, HBM and server DRAM contracts hold margins above 85%, buybacks offset dilution",
-    "assumption": "FY28 EPS $210 at 8.5x",
-    "target": 1785.0
-   }
-  },
-  "implied_by_close": "At base FY28 EPS of $140 the close implies 5.6x; the analyst-weighted target (about $1,700 from five named targets, mostly set before the early-November sell-off) implies about 12x on $140, or EPS of about $243 at 7x. At the Q1 FY27 guide annualised (about $153), the close is 5.1x.",
-  "sensitivity": "One turn of P/E moves the base target by $140 (18.0 pp of the close); $10 of FY28 EPS moves it $70 (9.0 pp).",
-  "watch_metric": "Non-GAAP gross margin and DRAM contract pricing trend versus the 86.25% Q1 FY27 guide; a margin below about 80% would break the base case.",
-  "next_disclosure": "Fiscal Q1 2027 earnings (quarter ends late November 2026; report expected in December 2026, date not confirmed in sources found)."
- },
- "dividend_per_share": null,
- "analyst_notes": "Named targets were set Sep 23-Oct 29, before the roughly 30% slide from Oct 29 to Nov 5 (reported close $656.39 on Nov 5), so every sampled target is stale relative to the price move; only Citi, Wedbush and Bernstein reaffirmed after the Q4 print. D.A. Davidson's $3,000 (19x FY27 EPS of about $158) dominates the spread; the other four cluster at $1,300-1,900. The gap to the base case is mostly multiple: analysts' targets need 10-12x on EPS near $140-160 versus 7x here. Five targets from six firms is a partial panel; published aggregate is $1,562 mean from 45-49 analysts (Yahoo/StockAnalysis).",
- "sources": [
-  {
-   "label": "Micron Q4 FY2026 results press release (8-K Ex. 99.1)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-   "supports": "EPS, guidance, cash and debt (figures seen via search summary; page not opened)"
-  },
-  {
-   "label": "Micron Q4 FY26 prepared remarks",
-   "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf",
-   "supports": "gross margin, Q1 FY27 outlook (via search summary)"
-  },
-  {
-   "label": "Micron Q4 FY26 earnings summary",
-   "url": "https://quartr.com/events/micron-technology-mu-q4-2026_3Yxg2NZC",
-   "supports": "Q1 FY27 revenue and EPS guidance"
-  },
-  {
-   "label": "Rosenblatt target raise",
-   "url": "https://www.thestreet.com/investing/stocks/micron-stock-rosenblatt-price-target",
-   "supports": "Rosenblatt target and rating"
-  },
-  {
-   "label": "D.A. Davidson $3,000 target",
-   "url": "https://247wallst.com/investing/2026/10/07/this-wall-street-firm-just-put-a-3000-price-target-on-micron-stock/",
-   "supports": "D.A. Davidson target, 19x FY27 EPS"
-  },
-  {
-   "label": "Citi target raise",
-   "url": "https://247wallst.com/investing/2026/09/23/micron-price-target-raised-to-1300-by-citi-on-stronger-dram-pricing-undersupply/",
-   "supports": "Citi target and rating"
-  },
-  {
-   "label": "StockAnalysis MU forecast",
-   "url": "https://stockanalysis.com/stocks/mu/forecast/",
-   "supports": "Citi, Wedbush, BofA reaffirmations; aggregate consensus"
-  },
-  {
-   "label": "Finbold Bernstein target",
-   "url": "https://finbold.com/analyst-sets-micron-mu-stock-price-target-for-the-next-12-months/",
-   "supports": "Bernstein target"
-  }
- ]
+  "dividend_per_share": 0.6,
+  "analyst_notes": "All 12 named analysts updated views after the September 30 Q4 FY2026 print (10 Buy, 2 Hold, 0 Sell; 81.8% Buy and 18.2% Hold recency-weighted), but sentiment cracked sharply in late November as MU fell ~50% from its June peak. On Nov 24, BNP Paribas Exane downgraded MU to Neutral and cut its 12-month target from $1,700 to $775 (projecting CY2028 EPS 45% below consensus and CY2029 trough EPS of $86), and on Nov 25 UBS cut its target from $1,625 to $1,100 while keeping Buy; meanwhile Citi ($1,300, Nov 23), Bernstein ($1,300, Nov 23), and RBC ($1,500, Nov 18) reiterated Buy/Outperform, and BofA kept Buy on Nov 10 while removing MU from its US 1 list. Across the 7 named analysts with documented 12-month horizons (median age 4 days, range $775-$2,000, max weight 15.5%), the 90-day weighted target is $1,330.56 (+105.7%, equal-weight $1,360.71), sitting 69.4 pp above our $881.99 (+36.3%) base case—equivalent to 3.3 turns higher P/E (9.8x vs 6.5x) or $69.01 more FY2028 EPS at 6.5x. Five October-to-mid-November targets without verified 12-month horizon disclosures (Goldman Sachs Neutral at $1,250, Wedbush $1,400, Needham $1,650, Rosenblatt $1,900, and D.A. Davidson's $3,000 high) remain in the timeline with null horizon; the broader 45-to-49-analyst published mean ($1,529.69, median $1,540) still carries many unrevised pre-selloff targets.",
+  "sources": [
+    {
+      "label": "Micron FY2026 Form 10-K (ended Sept 3, 2026; filed Oct 9, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+      "supports": "1,131.4M shares outstanding (Oct 2, 2026); DRAM $100.68B / NAND $31.79B split; $134B RPO and $12.90B SCA deposits (Note 16); $5.20B debt principal / $5.18B carrying (Note 9); 14.8% effective tax rate (Pillar Two); $35.16B buyback authorization from Dec 9, 2026 and $0.15 quarterly dividend (Note 12); no 10% customer (Note 21)"
+    },
+    {
+      "label": "Micron Q4 and FY2026 Form 8-K Ex. 99.1 (filed Sept 30, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
+      "supports": "Q4 revenue $54.23B, 87.0% non-GAAP GM, $33.42 non-GAAP EPS, $33.20B adjusted FCF; FY26 $75.52 non-GAAP EPS on 1,149M shares, $62.31B adjusted FCF, $27.37B net CapEx; $73.45B cash and marketable investments; Q1 FY27 outlook ($61.5B rev, 86.25% GM, $38.15 EPS)"
+    },
+    {
+      "label": "Micron Q1 FY2027 earnings date announcement (Dec 17, 2026)",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-to-Report-Fiscal-First-Quarter-Results-on-December-17-2026/default.aspx",
+      "supports": "Confirmed Q1 FY2027 earnings release date (Dec 17, 2026, 2:30 p.m. MT / 4:30 p.m. ET; confirmed via search summary and TIKR coverage)"
+    },
+    {
+      "label": "StockAnalysis MU Analyst Forecast",
+      "url": "https://stockanalysis.com/stocks/mu/forecast/",
+      "supports": "1-year target horizon, Nov 23 Mark Li (Bernstein) Buy / $1,300 reaffirmation, S&P Global 49-analyst consensus ($1,530 mean, $1,540 median, $361-$3,000 range, FY27E $275.31B / $175.08 EPS, FY28E $316.40B / $204.99 EPS)"
+    },
+    {
+      "label": "UBS Equity Ratings System disclosure PDF",
+      "url": "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+      "supports": "UBS 12-month target horizon"
+    },
+    {
+      "label": "Citi Research Guide to Fundamental Research Investment Ratings PDF",
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/icpublic/rsch_pdf_30191908.pdf",
+      "supports": "Citigroup 12-month target horizon"
+    },
+    {
+      "label": "Bernstein Research Disclosures",
+      "url": "https://bernstein-autonomous.bluematrix.com/sellside/Disclosures.action",
+      "supports": "Bernstein 12-month target horizon"
+    },
+    {
+      "label": "RBC Capital Markets Equity Rating System",
+      "url": "https://www.rbccm.com/en/legal/research/rating-system",
+      "supports": "RBC Capital Markets 12-month target horizon"
+    },
+    {
+      "label": "BofA Global Research Equity Opinion Key & Disclosures",
+      "url": "https://research1.ml.com/C/?q=UEmMkCfdoE8&ps=true",
+      "supports": "BofA Securities 12-month target horizon"
+    },
+    {
+      "label": "TIKR: UBS cuts Micron target to $1,100 (Nov 26, 2026)",
+      "url": "https://www.tikr.com/blog/micron-cant-stop-sliding-ubs-cut-its-target-but-still-sees-83-upside",
+      "supports": "Timothy Arcuri (UBS) Nov 25 Buy, target cut $1,625 to $1,100"
+    },
+    {
+      "label": "TradingView / Coinpedia: BNP Paribas Exane cuts MU 12-month target to $775 (Nov 24, 2026)",
+      "url": "https://www.tradingview.com/news/coinpedia:94b6d8909094b:0-analyst-cuts-micron-stock-price-target-for-12-months-by-over-50/",
+      "supports": "Karl Ackerman (BNP Paribas Exane) Nov 24 downgrade to Neutral from Outperform, 12-month target cut $1,700 to $775"
+    },
+    {
+      "label": "TIKR: BNP Paribas Exane downgrade context (Nov 24, 2026)",
+      "url": "https://www.tikr.com/blog/micron-is-up-216-in-a-year-bnp-paribas-says-thats-enough",
+      "supports": "BNP CY2028 EPS 45% below consensus, CY2029 EPS trough $86, Dec 17 earnings date confirmation"
+    },
+    {
+      "label": "TIKR: Citi reiterates Buy and $1,300 on Micron (Nov 25, 2026)",
+      "url": "https://www.tikr.com/blog/106-upside-for-micron-citi-thinks-so-and-heres-how",
+      "supports": "Atif Malik (Citigroup) Nov 23 Buy reaffirmation at $1,300"
+    },
+    {
+      "label": "24/7 Wall St.: Citi raises Micron target to $1,300 (Sept 23, 2026)",
+      "url": "https://247wallst.com/investing/2026/09/23/micron-price-target-raised-to-1300-by-citi-on-stronger-dram-pricing-undersupply/",
+      "supports": "Atif Malik (Citigroup) Sept 23 Buy, target raised $1,150 to $1,300"
+    },
+    {
+      "label": "Finbold: Bernstein sets Micron 12-month price target (Oct 28, 2026)",
+      "url": "https://finbold.com/analyst-sets-micron-mu-stock-price-target-for-the-next-12-months/",
+      "supports": "Mark Li (Bernstein) Oct 27 Buy and $1,300 12-month price target"
+    },
+    {
+      "label": "TIKR: RBC Capital Markets reiterates Outperform and $1,500 (Nov 18, 2026)",
+      "url": "https://www.tikr.com/blog/micron-keeps-sliding-why-rbc-still-sees-114-upside",
+      "supports": "Srini Pajjuri (RBC Capital Markets) Nov 18 Outperform reaffirmation at $1,500"
+    },
+    {
+      "label": "BigGo Finance: Goldman Sachs reiterates $1,250 Neutral on Micron (Nov 10, 2026)",
+      "url": "https://finance.biggo.com/news/c7d52a33-eb88-43c8-8856-e81adf8dc122",
+      "supports": "James Schneider (Goldman Sachs) Nov 10 Neutral reaffirmation at $1,250"
+    },
+    {
+      "label": "TradingView / GuruFocus: Goldman Sachs raises MU target to $1,250 (Oct 1, 2026)",
+      "url": "https://www.tradingview.com/news/gurufocus:f6bea17cf094b:0-goldman-sachs-raises-micron-stock-price-target-after-earnings/",
+      "supports": "James Schneider (Goldman Sachs) Oct 1 Neutral, target raised $1,100 to $1,250"
+    },
+    {
+      "label": "BigGo Finance: BofA reaffirms Micron Buy and $1,550 target (Oct 26, 2026)",
+      "url": "https://finance.biggo.com/news/4a2ac36c-2731-4edf-8f0b-ea34228a4a78",
+      "supports": "Vivek Arya (BofA Securities) Oct 26 Buy and $1,550 target reaffirmation"
+    },
+    {
+      "label": "TIKR: Goldman Neutral and BofA US 1 List removal (Nov 11, 2026)",
+      "url": "https://www.tikr.com/blog/goldman-calls-micron-a-screaming-buy-bank-of-america-just-dropped-it-from-its-top-picks-whos-right",
+      "supports": "Vivek Arya (BofA Securities) Nov 10 Buy rating kept after US 1 list removal"
+    },
+    {
+      "label": "Finbold: Wedbush reiterates Outperform and $1,400 target (Oct 24, 2026)",
+      "url": "https://finbold.com/wall-street-analyst-issues-new-bullish-micron-stock-price-target/",
+      "supports": "Matt Bryson (Wedbush) Oct 23 Outperform and $1,400 target"
+    },
+    {
+      "label": "TIKR: Needham reiterates Buy and $1,650 target (Oct 22, 2026)",
+      "url": "https://www.tikr.com/blog/micron-technology-has-lost-25-from-its-june-high-heres-why-needham-sees-81-upside",
+      "supports": "N. Quinn Bolton (Needham) Oct 22 Buy and $1,650 target reaffirmation"
+    },
+    {
+      "label": "Finbold: Cantor Fitzgerald reiterates Overweight and $2,000 12-month target (Oct 21, 2026)",
+      "url": "https://finbold.com/wall-street-analyst-predicts-120-upside-for-micron-stock/",
+      "supports": "C.J. Muse (Cantor Fitzgerald) Oct 20 Overweight and $2,000 12-month target"
+    },
+    {
+      "label": "24/7 Wall St.: D.A. Davidson raises Micron target to $3,000 (Oct 7, 2026)",
+      "url": "https://247wallst.com/investing/2026/10/07/this-wall-street-firm-just-put-a-3000-price-target-on-micron-stock/",
+      "supports": "Gil Luria (D.A. Davidson) Oct 7 Buy, target raised $2,100 to $3,000"
+    },
+    {
+      "label": "TIKR: Rosenblatt lifts Micron target to $1,900 (Oct 7, 2026)",
+      "url": "https://www.tikr.com/blog/rosenblatt-lifts-microns-target-to-1900-the-cash-is-there-the-buybacks-arent-yet",
+      "supports": "Kevin Cassidy (Rosenblatt) Oct 1 Buy, target raised $1,500 to $1,900"
+    }
+  ]
 }

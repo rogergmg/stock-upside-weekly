@@ -1,44 +1,396 @@
 {
   "issuer_id": "Eli Lilly and Company",
   "symbol": "LLY",
-  "researched_at": "2026-11-16",
-  "research_close": {"close": 1443.5, "close_date": "2026-11-13"},
+  "researched_at": "2026-11-28",
+  "research_close": {
+    "close": 1392.38,
+    "close_date": "2026-11-27"
+  },
   "currency": "USD",
-  "earnings_at": "2026-10-29T06:30:00-04:00",
+  "earnings_at": "2026-10-29T07:03:30-04:00",
   "coverage": "partial",
   "events": [
-    {"analyst": "Louise Chen", "firm": "Scotiabank", "field": "target", "value": 1605, "source_prior": 1300,
-     "issued_at": "2026-10-30", "public_at": "2026-10-30T23:59:59-04:00", "horizon_months": null,
-     "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/10/62752512/eli-lilly-deserves-stock-upside-analyst"},
-    {"analyst": "Louise Chen", "firm": "Scotiabank", "field": "rating", "value": "Sector Outperform", "bucket": "Buy",
-     "issued_at": "2026-10-30", "public_at": "2026-10-30T23:59:59-04:00",
-     "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/10/62752512/eli-lilly-deserves-stock-upside-analyst"},
-    {"analyst": "Terence Flynn", "firm": "Morgan Stanley", "field": "target", "value": 1596, "source_prior": 1430,
-     "issued_at": "2026-10-30", "public_at": "2026-10-30T23:59:59-04:00", "horizon_months": null,
-     "source": "https://www.marketbeat.com/stocks/NYSE/LLY/forecast/"},
-    {"analyst": "Terence Flynn", "firm": "Morgan Stanley", "field": "rating", "value": "Overweight", "bucket": "Buy",
-     "issued_at": "2026-10-30", "public_at": "2026-10-30T23:59:59-04:00",
-     "source": "https://www.marketbeat.com/stocks/NYSE/LLY/forecast/"}
+    {
+      "analyst": "Geoff Meacham",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 1650,
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/analysts/geoff-meacham/"
+    },
+    {
+      "analyst": "Geoff Meacham",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "source": "https://stockanalysis.com/analysts/geoff-meacham/"
+    },
+    {
+      "analyst": "Jason Gerberry",
+      "firm": "Bank of America Securities",
+      "field": "target",
+      "value": 1600,
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/analysts/jason-gerberry/"
+    },
+    {
+      "analyst": "Jason Gerberry",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://stockanalysis.com/analysts/jason-gerberry/"
+    },
+    {
+      "analyst": "Mohit Bansal",
+      "firm": "Wells Fargo",
+      "field": "target",
+      "value": 1500,
+      "issued_at": "2026-11-18",
+      "public_at": "2026-11-18T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/analysts/mohit-bansal/"
+    },
+    {
+      "analyst": "Mohit Bansal",
+      "firm": "Wells Fargo",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-11-18",
+      "public_at": "2026-11-18T23:59:59-05:00",
+      "source": "https://stockanalysis.com/analysts/mohit-bansal/"
+    },
+    {
+      "analyst": "Evan Seigerman",
+      "firm": "BMO Capital",
+      "field": "target",
+      "value": 1650,
+      "issued_at": "2026-11-17",
+      "public_at": "2026-11-17T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/analysts/evan-seigerman/"
+    },
+    {
+      "analyst": "Evan Seigerman",
+      "firm": "BMO Capital",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-17",
+      "public_at": "2026-11-17T23:59:59-05:00",
+      "source": "https://stockanalysis.com/analysts/evan-seigerman/"
+    },
+    {
+      "analyst": "Trung Huynh",
+      "firm": "RBC Capital",
+      "field": "target",
+      "value": 1600,
+      "issued_at": "2026-11-17",
+      "public_at": "2026-11-17T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/analysts/trung-huynh/"
+    },
+    {
+      "analyst": "Trung Huynh",
+      "firm": "RBC Capital",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-17",
+      "public_at": "2026-11-17T23:59:59-05:00",
+      "source": "https://stockanalysis.com/analysts/trung-huynh/"
+    },
+    {
+      "analyst": "Emily Field",
+      "firm": "Barclays",
+      "field": "target",
+      "value": 1550,
+      "source_prior": 1400,
+      "issued_at": "2026-11-16",
+      "public_at": "2026-11-16T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/analysts/emily-field/"
+    },
+    {
+      "analyst": "Emily Field",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-11-16",
+      "public_at": "2026-11-16T23:59:59-05:00",
+      "source": "https://stockanalysis.com/analysts/emily-field/"
+    },
+    {
+      "analyst": "Akash Tewari",
+      "firm": "Jefferies",
+      "field": "target",
+      "value": 1700,
+      "source_prior": 1610,
+      "issued_at": "2026-11-09",
+      "public_at": "2026-11-09T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/analysts/akash-tewari/"
+    },
+    {
+      "analyst": "Akash Tewari",
+      "firm": "Jefferies",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-09",
+      "public_at": "2026-11-09T23:59:59-05:00",
+      "source": "https://stockanalysis.com/analysts/akash-tewari/"
+    },
+    {
+      "analyst": "Chris Schott",
+      "firm": "J.P. Morgan",
+      "field": "target",
+      "value": 1650,
+      "source_prior": 1500,
+      "issued_at": "2026-10-30",
+      "public_at": "2026-10-30T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/analysts/chris-schott/"
+    },
+    {
+      "analyst": "Chris Schott",
+      "firm": "J.P. Morgan",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-10-30",
+      "public_at": "2026-10-30T23:59:59-04:00",
+      "source": "https://stockanalysis.com/analysts/chris-schott/"
+    },
+    {
+      "analyst": "Michael Yee",
+      "firm": "UBS",
+      "field": "target",
+      "value": 1625,
+      "source_prior": 1425,
+      "issued_at": "2026-10-30",
+      "public_at": "2026-10-30T23:59:59-04:00",
+      "horizon_months": 12,
+      "source": "https://www.streetinsider.com/Analyst+Comments/Eli+Lilly+%28LLY%29+PT+Raised+to+%241%2C625+at+UBS/27261207.html"
+    },
+    {
+      "analyst": "Michael Yee",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-30",
+      "public_at": "2026-10-30T23:59:59-04:00",
+      "source": "https://www.streetinsider.com/Analyst+Comments/Eli+Lilly+%28LLY%29+PT+Raised+to+%241%2C625+at+UBS/27261207.html"
+    },
+    {
+      "analyst": "Asad Haider",
+      "firm": "Goldman Sachs",
+      "field": "target",
+      "value": 1573,
+      "source_prior": 1413,
+      "issued_at": "2026-10-30",
+      "public_at": "2026-10-30T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/analysts/asad-haider/"
+    },
+    {
+      "analyst": "Asad Haider",
+      "firm": "Goldman Sachs",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-30",
+      "public_at": "2026-10-30T23:59:59-04:00",
+      "source": "https://stockanalysis.com/analysts/asad-haider/"
+    },
+    {
+      "analyst": "Umer Raffat",
+      "firm": "Evercore ISI",
+      "field": "rating",
+      "value": "In Line",
+      "bucket": "Hold",
+      "issued_at": "2026-09-23",
+      "public_at": "2026-09-23T23:59:59-04:00",
+      "source": "https://stockanalysis.com/analysts/umer-raffat/"
+    },
+    {
+      "analyst": "Rajesh Kumar",
+      "firm": "HSBC",
+      "field": "target",
+      "value": 940,
+      "source_prior": 850,
+      "issued_at": "2026-09-10",
+      "public_at": "2026-09-10T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/analysts/rajesh-kumar/"
+    },
+    {
+      "analyst": "Rajesh Kumar",
+      "firm": "HSBC",
+      "field": "rating",
+      "value": "Reduce",
+      "bucket": "Sell",
+      "issued_at": "2026-09-10",
+      "public_at": "2026-09-10T23:59:59-04:00",
+      "source": "https://stockanalysis.com/analysts/rajesh-kumar/"
+    }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2027 non-GAAP diluted EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing, no ADR conversion. FY2026 anchor: revenue guidance $91-92B and non-GAAP EPS guidance $35.00-$36.00 (which absorbs about $4.57/share of Q3 acquired IPR&D, so underlying FY2026 EPS is roughly $40). FY2027 EPS is my own assumption (no IPR&D charge beyond a normal run-rate); consensus FY2027 EPS was not sourced.",
-    "bear": 1025.0, "base": 1488.0, "bull": 1836.0,
+    "method": "Forward non-GAAP diluted EPS x justified P/E at the 12-month target date (Nov 2027), when Q3 2027 has been reported and investors price FY2028E forward earnings. Built from FY2025 actuals (Feb 4, 2026 Form 8-K and FY2025 10-K: revenue $65,179M +45%, non-GAAP gross margin 83.8%, R&D $13,337M, SG&A $11,094M, acquired IPR&D $2,910M, GAAP EPS $22.95, non-GAAP EPS $24.21 on 899.3M diluted shares, OCF $16,813M, capex $7,841M, FCF $8,972M) and Q3/9M 2026 actuals (Oct 29, 2026 Form 8-K and Form 10-Q: Q3 revenue $24,397M +39% on +53% volume and -15% realized price, including ~$900M of one-time benefits from $410M final Jardiance milestones and rebate estimate adjustments; 9M revenue $67,170M +46%, led by Mounjaro $29,328M, Zepbound $14,440M, and newly launched oral GLP-1 Foundayo $281M, together 66% of revenue; 9M non-GAAP gross margin 84.5%, R&D $11,576M, SG&A $9,489M, performance margin 53.2%, acquired IPR&D $7,541M including $4,181M/$4.57 per share in Q3, net interest -$843M, 9M non-GAAP EPS $24.41 vs GAAP $23.42, Q3 diluted shares 893.4M after $4,334M YTD buybacks, 9M OCF $27,420M, capex $8,437M, FCF $18,983M, cash $4,885M plus $4,013M investments vs $49,503M total debt). Raised FY2026 guidance calls for $91.0B-$92.0B revenue, 52.0%-52.5% performance margin (non-GAAP gross margin less R&D and SG&A), 19%-20% tax rate, ~894M shares, and $35.00-$36.00 non-GAAP EPS (inclusive of 9M IPR&D; excludes post-Sep 30 deals such as Merida Biosciences and LoQus23). Unlike many Street models that leave unannounced future IPR&D at $0, all three cases carry an explicit annual acquired IPR&D charge ($2.0B-$3.5B, near FY2024-FY2025's $2.9B-$3.3B range) to match Lilly's actual non-GAAP reporting basis. Primary USD NYSE listing (940.75M shares outstanding as of Oct 26, 2026 less 50.0M Employee Benefit Trust shares = 890.75M economic shares); no FX or ADR conversion. Expected cash dividends use the current declared $1.73 quarterly rate ($6.92/year) before any undeclared Dec 2026 increase.",
+    "bear": 854.6,
+    "base": 1444.56,
+    "bull": 1887.03,
     "cases": {
-      "bear": {"driver": "Tirzepatide price erosion and slower volume as Medicare/Medicaid pricing and competition (oral and next-gen GLP-1s) cut growth; repeat IPR&D charges.", "assumption": "FY2027 EPS $41 at 25x", "target": 1025.0},
-      "base": {"driver": "Revenue grows about 25% in 2027 on Mounjaro/Zepbound volume with modest net price decline; operating leverage offsets IPR&D run-rate; tax 19-20% per guidance.", "assumption": "FY2027 EPS $48 at 31x", "target": 1488.0},
-      "bull": {"driver": "Revenue growth above 30% with orforglipron launch and wider obesity coverage, margin expansion.", "assumption": "FY2027 EPS $54 at 34x", "target": 1836.0}
+      "bear": {
+        "driver": "Realized GLP-1 net prices fall 15%+ annually under Medicare Bridge ($50 copay), U.S. government pricing agreements, China NRDL, and oral/injectable competition, while Foundayo uptake disappoints. Revenue slows to $99.0B (+8.2%) in FY2027E and $106.0B (+7.1%) in FY2028E; manufacturing depreciation and price erosion compress performance margin to 50.0% in FY2027E and 49.0% in FY2028E ($51.94B); repeat business development keeps acquired IPR&D at $3.5B/year, net interest stays at $1.20B, tax rate is 19.5%, diluted shares hold near 890M, and decelerating high-single-digit EPS growth compresses the multiple to 20.0x.",
+        "assumption": "FY2028E non-GAAP EPS $42.73 (FY2027E $40.39) at 20.0x",
+        "target": 854.6
+      },
+      "base": {
+        "driver": "Mounjaro and Zepbound volume growth of ~25%-30% offsets low-double-digit net price declines, Foundayo scales across U.S. obesity/T2D and international launches, and oncology/immunology/neuroscience key products (Jaypirca, Ebglyss, Kisunla, Omvoh, Inluriyo) keep compounding while lapping $410M of final Jardiance milestones. Revenue grows 16.9% to $107.0B in FY2027E and 13.1% to $121.0B in FY2028E; performance margin holds at 52.0% in FY2027E and reaches 52.5% in FY2028E ($63.53B); normalized acquired IPR&D is $2.5B/year, net interest eases from $1.10B to $0.90B on strong FCF, tax rate is 18.5%, and ~$5B-$6B annual buybacks trim diluted shares ~0.6%/year to 882M. Valued at 26.0x FY2028E EPS, down from LLY's 34x-53x hypergrowth multiples and slightly below today's 27.3x FY2027E consensus as revenue growth moderates to low-teens, while keeping an 8-10 turn premium over mature pharma peers for superior margins, mid-2030s tirzepatide patent life, and retatrutide.",
+        "assumption": "FY2028E non-GAAP EPS $55.56 (FY2027E $47.76, incl. $2.5B/yr IPR&D) at 26.0x",
+        "target": 1444.56
+      },
+      "bull": {
+        "driver": "Medicare Bridge and self-pay channels (LillyDirect, Hims & Hers) accelerate obesity penetration with modest net price erosion, Foundayo captures rapid global oral GLP-1 share, and retatrutide advances smoothly toward launch. Revenue reaches $113.0B (+23.5%) in FY2027E and $132.5B (+17.3%) in FY2028E; operating leverage lifts performance margin to 53.5% in FY2027E and 54.5% in FY2028E ($72.21B); acquired IPR&D moderates to $2.0B/year, net interest declines to $0.70B, tax rate is 18.0%, diluted shares fall to 876M, and durable high-teens earnings growth supports 29.0x.",
+        "assumption": "FY2028E non-GAAP EPS $65.07 (FY2027E $53.34) at 29.0x",
+        "target": 1887.03
+      }
     },
-    "implied_by_close": "At base EPS of $48 the $1,443.50 close implies 30.1x; the analyst target average of about $1,600 (Scotiabank, Morgan Stanley) implies 33.3x at $48, or about $51.6 EPS at 31x.",
-    "sensitivity": "One turn of P/E moves the base target by $48 (about 3.3 pp of the close).",
-    "watch_metric": "Combined Mounjaro and Zepbound quarterly revenue (Q3 2026: $10.7B and $5.35B) and net price per script, plus 2027 non-GAAP EPS guidance.",
-    "next_disclosure": "Q4 and FY2026 results with initial 2027 guidance, expected around early February 2027 (date not confirmed)."
+    "implied_by_close": "At $1,392.38, LLY trades at 57.5x FY2025 non-GAAP EPS ($24.21), 39.2x FY2026E guidance midpoint ($35.50, depressed by $7.54B 9M IPR&D), 29.2x base FY2027E EPS ($47.76; 27.3x S&P Global FY2027E consensus of $51.08), and 25.1x base FY2028E EPS ($55.56). The 4-broker 12-month weighted target of $1,606.32 (+15.4% upside vs +3.7% base, +11.6 pp gap) implies 28.9x base FY2028E EPS or $61.78 EPS (+11.2% above model) at 26.0x; the 29-analyst Yahoo Finance mean of $1,479.37 (+6.2%, +2.5 pp gap) implies 26.6x base FY2028E EPS or $56.90 EPS (+2.4% above model) at 26.0x.",
+    "sensitivity": "One turn of forward P/E moves the base target by $55.56 (4.0 pp of the $1,392.38 close); $1.00 of FY2028E non-GAAP EPS moves it by $26.00 (1.9 pp).",
+    "watch_metric": "Incretin volume versus realized net price (Q3 2026: +53% global volume, -15% realized price; U.S. -7%, OUS -29%), quarterly Foundayo (orforglipron) revenue trajectory ($184M in Q3 2026), and initial FY2027 revenue, performance margin, and non-GAAP EPS guidance alongside ongoing acquired IPR&D spending.",
+    "next_disclosure": "Q4 and full-year 2026 earnings release (with initial FY2027 guidance), expected around February 3, 2027 before market open (date not yet officially confirmed by Lilly)."
   },
-  "dividend_per_share": null,
-  "analyst_notes": "Only two named analysts (Scotiabank, Morgan Stanley) were sourced with dated calls, both raising targets on Oct 30 after the Q3 beat and guidance raise (Scotiabank $1,300 to $1,605, Morgan Stanley $1,430 to $1,596). Both sit about 11% above the close and about 7-8% above my base case, equivalent to about $51-52 of FY2027 EPS at 31x or roughly 33x on my $48. Jefferies ($1,610 to $1,700, Nov 9), Argus, Wells Fargo and UBS/BMO/Leerink moves were seen only in search snippets without named analysts, and a Barclays raise to $1,550 dated Nov 16 falls after the reference close, so all are excluded. Horizon is unknown for both targets, so they stay out of the weighted target.",
+  "dividend_per_share": 6.92,
+  "analyst_notes": "Ten of the 12 named analysts updated after Lilly's Oct 29 Q3 beat-and-raise, with five target raises (UBS $1,425 to $1,625, J.P. Morgan $1,500 to $1,650, Goldman Sachs $1,413 to $1,573, Jefferies $1,610 to $1,700, Barclays $1,400 to $1,550) and five reiterations, while the two non-Buy calls predate earnings (HSBC's Rajesh Kumar at Reduce/$940 from Sep 10 and Evercore ISI's Umer Raffat at In Line with no target from Sep 23). The 12-analyst rating mix (10 Buy, 1 Hold, 1 Sell; 88.5% weighted Buy) tracks S&P Global's 31-analyst breakdown (25 Buy/Strong Buy, 4 Hold, 2 Sell/Strong Sell), and the 11 named targets span the exact Street range of $940 to $1,700 (mean $1,548.91, median $1,600.00 vs Yahoo Finance 29-analyst mean $1,479.37 and median $1,573.00). Four brokers have verified published 12-month price-target disclosures (Citigroup $1,650, UBS $1,625, Bank of America Securities $1,600, Barclays $1,550; max weight 26.8%), giving a 90-day weighted target of $1,606.32 (+15.4%) that sits above broad consensus because all four are post-earnings Buy notes while HSBC's $940 target lacks a public 12-month disclosure and carries a null horizon. The +11.6 pp gap between the $1,606.32 weighted target and our $1,444.56 base case (+3.7%) translates to 2.9 turns of FY2028E P/E (28.9x vs 26.0x) or $6.22 (+11.2%) higher FY2028E EPS, roughly half of which reflects Street models excluding unannounced future acquired IPR&D (WallStreetZen FY2028E consensus $59.17 vs our $55.56 inclusive of $2.5B/year IPR&D).",
   "sources": [
-    {"label": "Lilly Q3 2026 results press release", "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-reports-third-quarter-2026-financial-results-raises-full", "supports": "Q3 EPS, FY2026 revenue and EPS guidance, IPR&D charge, tax rate"},
-    {"label": "Form 8-K Q3 2026 earnings", "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm", "supports": "Q3 2026 financials"},
-    {"label": "Benzinga Scotiabank note", "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/10/62752512/eli-lilly-deserves-stock-upside-analyst", "supports": "Scotiabank target and rating"},
-    {"label": "MarketBeat LLY forecast", "url": "https://www.marketbeat.com/stocks/NYSE/LLY/forecast/", "supports": "Morgan Stanley target and rating, consensus"}
+    {
+      "label": "Eli Lilly Q3 2026 Form 8-K Exhibit 99.1 (filed Oct 29, 2026 at 07:03:30 EDT)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000104/q326lillysalesandearningsp.htm",
+      "supports": "Q3 and 9M 2026 GAAP/non-GAAP revenue, product sales (Mounjaro, Zepbound, Foundayo, Key Products), margins, $4.57/sh Q3 acquired IPR&D, diluted shares, raised FY2026 guidance"
+    },
+    {
+      "label": "Eli Lilly Q3 2026 Form 10-Q (filed Oct 29, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000108/lly-20260930.htm",
+      "supports": "Balance sheet cash ($4,885M), investments ($4,013M), debt ($49,503M), 9M OCF ($27,420M), capex ($8,437M), $4,334M buybacks, $7,541M 9M IPR&D, 940.75M shares outstanding (Oct 26, 2026), product revenue table"
+    },
+    {
+      "label": "Eli Lilly Q4 and Full-Year 2025 Form 8-K Exhibit 99.1 (filed Feb 4, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000008/q425lillysalesandearningsp.htm",
+      "supports": "FY2025 revenue ($65,179M), non-GAAP gross margin (83.8%), R&D, SG&A, acquired IPR&D ($2,910M), GAAP EPS ($22.95), non-GAAP EPS ($24.21), diluted shares (899.3M)"
+    },
+    {
+      "label": "Eli Lilly FY2025 Form 10-K (filed Feb 12, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000059478/000005947826000013/lly-20251231.htm",
+      "supports": "FY2025 OCF ($16,813M), capex ($7,841M), FCF ($8,972M), Employee Benefit Trust share accounting, historical acquired IPR&D"
+    },
+    {
+      "label": "Eli Lilly Q4 2026 Dividend Press Release (Oct 26, 2026)",
+      "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-declares-fourth-quarter-2026-dividend",
+      "supports": "Declared $1.73 quarterly dividend ($6.92 annualized run-rate), Nov 13, 2026 record date, Dec 10, 2026 payment date"
+    },
+    {
+      "label": "StockAnalysis: Eli Lilly (LLY) Stock Forecast and Consensus Estimates",
+      "url": "https://stockanalysis.com/stocks/lly/forecast/",
+      "supports": "31-analyst S&P Global rating distribution, $1,479 mean/$1,573 median/$940-$1,700 target range, FY2026E ($35.48) and FY2027E ($51.08) consensus EPS, historical forward P/E"
+    },
+    {
+      "label": "WallStreetZen: Eli Lilly (LLY) Stock Forecast",
+      "url": "https://www.wallstreetzen.com/stocks/us/nyse/lly/stock-forecast",
+      "supports": "Multi-year consensus revenue and EPS forecasts (FY2027E $51.71, FY2028E $59.17)"
+    },
+    {
+      "label": "StockAnalysis: Geoff Meacham analyst coverage",
+      "url": "https://stockanalysis.com/analysts/geoff-meacham/",
+      "supports": "Citigroup Nov 24, 2026 Buy rating and $1,650 price target reiteration"
+    },
+    {
+      "label": "StockAnalysis: Jason Gerberry analyst coverage",
+      "url": "https://stockanalysis.com/analysts/jason-gerberry/",
+      "supports": "Bank of America Securities Nov 20, 2026 Buy rating and $1,600 price target reiteration"
+    },
+    {
+      "label": "StockAnalysis: Mohit Bansal analyst coverage",
+      "url": "https://stockanalysis.com/analysts/mohit-bansal/",
+      "supports": "Wells Fargo Nov 18, 2026 Overweight/Buy rating and $1,500 price target reiteration"
+    },
+    {
+      "label": "StockAnalysis: Evan Seigerman analyst coverage",
+      "url": "https://stockanalysis.com/analysts/evan-seigerman/",
+      "supports": "BMO Capital Nov 17, 2026 Outperform/Buy rating and $1,650 price target"
+    },
+    {
+      "label": "StockAnalysis: Trung Huynh analyst coverage",
+      "url": "https://stockanalysis.com/analysts/trung-huynh/",
+      "supports": "RBC Capital Nov 17, 2026 Outperform/Buy rating and $1,600 price target reiteration"
+    },
+    {
+      "label": "StockAnalysis: Emily Field analyst coverage",
+      "url": "https://stockanalysis.com/analysts/emily-field/",
+      "supports": "Barclays Nov 16, 2026 Overweight/Buy rating and target raise $1,400 to $1,550"
+    },
+    {
+      "label": "StockAnalysis: Akash Tewari analyst coverage",
+      "url": "https://stockanalysis.com/analysts/akash-tewari/",
+      "supports": "Jefferies Nov 9, 2026 Buy rating and target raise $1,610 to $1,700"
+    },
+    {
+      "label": "StockAnalysis: Chris Schott analyst coverage",
+      "url": "https://stockanalysis.com/analysts/chris-schott/",
+      "supports": "J.P. Morgan Oct 30, 2026 Overweight/Buy rating and target raise $1,500 to $1,650"
+    },
+    {
+      "label": "StreetInsider: Eli Lilly (LLY) PT Raised to $1,625 at UBS (Oct 30, 2026)",
+      "url": "https://www.streetinsider.com/Analyst+Comments/Eli+Lilly+%28LLY%29+PT+Raised+to+%241%2C625+at+UBS/27261207.html",
+      "supports": "UBS (Michael Yee) Oct 30, 2026 Buy rating and target raise $1,425 to $1,625"
+    },
+    {
+      "label": "StockAnalysis: Asad Haider analyst coverage",
+      "url": "https://stockanalysis.com/analysts/asad-haider/",
+      "supports": "Goldman Sachs Oct 30, 2026 Buy rating and target raise $1,413 to $1,573"
+    },
+    {
+      "label": "StockAnalysis: Umer Raffat analyst coverage",
+      "url": "https://stockanalysis.com/analysts/umer-raffat/",
+      "supports": "Evercore ISI Sep 23, 2026 In Line/Hold rating reiteration (no price target)"
+    },
+    {
+      "label": "StockAnalysis: Rajesh Kumar analyst coverage",
+      "url": "https://stockanalysis.com/analysts/rajesh-kumar/",
+      "supports": "HSBC Sep 10, 2026 Reduce/Sell rating and target raise $850 to $940"
+    },
+    {
+      "label": "Citi Research: Guide to Fundamental Research Investment Ratings (PDF)",
+      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/icpublic/rsch_pdf_30191908.pdf",
+      "supports": "Citigroup 12-month target horizon"
+    },
+    {
+      "label": "BofA Global Research: Investment Rating and Price Objective Disclosures (PDF)",
+      "url": "https://research1.ml.com/C/?q=UEmMkCfdoE8&ps=true",
+      "supports": "Bank of America Securities 12-month target horizon"
+    },
+    {
+      "label": "Barclays Research: Guide to the Barclays Research Price Target",
+      "url": "https://publicresearch.barclays.com/misc/priceTargetGuide.html",
+      "supports": "Barclays 12-month target horizon"
+    },
+    {
+      "label": "UBS Global Research: Equity Ratings System (PDF)",
+      "url": "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+      "supports": "UBS 12-month target horizon"
+    }
   ]
 }

@@ -1,221 +1,523 @@
 {
- "issuer_id": "Space Exploration Technologies Corp.",
- "symbol": "SPCX",
- "researched_at": "2026-11-16",
- "research_close": {
-  "close": 139.11,
-  "close_date": "2026-11-13"
- },
- "currency": "USD",
- "earnings_at": "2026-10-20T16:00:00-04:00",
- "coverage": "partial",
- "events": [
-  {
-   "analyst": "Adam Jonas",
-   "firm": "Morgan Stanley",
-   "field": "target",
-   "value": 300,
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+  "issuer_id": "Space Exploration Technologies Corp.",
+  "symbol": "SPCX",
+  "researched_at": "2026-11-28",
+  "research_close": {
+    "close": 133.59,
+    "close_date": "2026-11-27"
   },
-  {
-   "analyst": "Adam Jonas",
-   "firm": "Morgan Stanley",
-   "field": "rating",
-   "value": "Overweight",
-   "bucket": "Buy",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+  "currency": "USD",
+  "earnings_at": "2026-10-20T16:00:51-04:00",
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Adam Jonas",
+      "firm": "Morgan Stanley",
+      "field": "target",
+      "value": 300,
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Adam Jonas",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Adam Jonas",
+      "firm": "Morgan Stanley",
+      "field": "target",
+      "value": 300,
+      "source_prior": 300,
+      "issued_at": "2026-11-25",
+      "public_at": "2026-11-25T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "Adam Jonas",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-11-25",
+      "public_at": "2026-11-25T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "Ronald Epstein",
+      "firm": "Bank of America Securities",
+      "field": "target",
+      "value": 235,
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "horizon_months": 12,
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Ronald Epstein",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Ronald Epstein",
+      "firm": "Bank of America Securities",
+      "field": "target",
+      "value": 275,
+      "source_prior": 235,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T17:56:00-04:00",
+      "horizon_months": 12,
+      "source": "https://www.kucoin.com/news/flash/spacex-analyst-raises-price-target-to-275-sees-revenue-growth-to-33b-37b-in-2027"
+    },
+    {
+      "analyst": "Ronald Epstein",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T17:56:00-04:00",
+      "source": "https://www.kucoin.com/news/flash/spacex-analyst-raises-price-target-to-275-sees-revenue-growth-to-33b-37b-in-2027"
+    },
+    {
+      "analyst": "Ronald Epstein",
+      "firm": "Bank of America Securities",
+      "field": "target",
+      "value": 275,
+      "source_prior": 275,
+      "issued_at": "2026-11-25",
+      "public_at": "2026-11-25T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "Ronald Epstein",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-25",
+      "public_at": "2026-11-25T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "Kenneth Herbert",
+      "firm": "RBC Capital Markets",
+      "field": "target",
+      "value": 225,
+      "source_prior": 225,
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "Kenneth Herbert",
+      "firm": "RBC Capital Markets",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "source": "https://www.tradingview.com/news/tradingview:e82724dfd38b6:0-rbc-capital-maintains-spacex-at-outperform-keeps-price-target-at-225/"
+    },
+    {
+      "analyst": "Sheila Kahyaoglu",
+      "firm": "Jefferies",
+      "field": "target",
+      "value": 210,
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T10:40:00-05:00",
+      "horizon_months": null,
+      "source": "https://www.tradingview.com/news/gurufocus:de06d3ef7094b:0-spacex-stocks-climb-8-69-as-jefferies-starts-coverage-with-buy-and-210-target/"
+    },
+    {
+      "analyst": "Sheila Kahyaoglu",
+      "firm": "Jefferies",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T10:40:00-05:00",
+      "source": "https://www.tradingview.com/news/gurufocus:de06d3ef7094b:0-spacex-stocks-climb-8-69-as-jefferies-starts-coverage-with-buy-and-210-target/"
+    },
+    {
+      "analyst": "Brett Linzey",
+      "firm": "Mizuho Securities",
+      "field": "target",
+      "value": 205,
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-24T08:13:00-05:00",
+      "horizon_months": null,
+      "source": "https://cryptobriefing.com/mizuho-spacex-outperform-205-price-target/"
+    },
+    {
+      "analyst": "Brett Linzey",
+      "firm": "Mizuho Securities",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-24T08:13:00-05:00",
+      "source": "https://cryptobriefing.com/mizuho-spacex-outperform-205-price-target/"
+    },
+    {
+      "analyst": "Nicolas Cote-Colisson",
+      "firm": "HSBC",
+      "field": "target",
+      "value": 150,
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Nicolas Cote-Colisson",
+      "firm": "HSBC",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Nicolas Cote-Colisson",
+      "firm": "HSBC",
+      "field": "target",
+      "value": 150,
+      "source_prior": 150,
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "Nicolas Cote-Colisson",
+      "firm": "HSBC",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "Douglas Harned",
+      "firm": "Bernstein",
+      "field": "target",
+      "value": 248,
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Douglas Harned",
+      "firm": "Bernstein",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Douglas Harned",
+      "firm": "Bernstein",
+      "field": "target",
+      "value": 268,
+      "source_prior": 248,
+      "issued_at": "2026-10-26",
+      "public_at": "2026-10-26T23:59:59-04:00",
+      "horizon_months": 12,
+      "source": "https://finbold.com/bernstein-sets-spacex-stock-price-target-2/"
+    },
+    {
+      "analyst": "Douglas Harned",
+      "firm": "Bernstein",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-10-26",
+      "public_at": "2026-10-26T23:59:59-04:00",
+      "source": "https://finbold.com/bernstein-sets-spacex-stock-price-target-2/"
+    },
+    {
+      "analyst": "Douglas Harned",
+      "firm": "Bernstein",
+      "field": "target",
+      "value": 268,
+      "source_prior": 268,
+      "issued_at": "2026-11-19",
+      "public_at": "2026-11-19T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "Douglas Harned",
+      "firm": "Bernstein",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-19",
+      "public_at": "2026-11-19T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/spcx/ratings/"
+    },
+    {
+      "analyst": "John Godyn",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 240,
+      "source_prior": 200,
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "John Godyn",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "John Godyn",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 280,
+      "source_prior": 240,
+      "issued_at": "2026-11-16",
+      "public_at": "2026-11-16T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://finbold.com/wall-street-analyst-issues-new-spacex-stock-price-target-2/"
+    },
+    {
+      "analyst": "John Godyn",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-16",
+      "public_at": "2026-11-16T23:59:59-05:00",
+      "source": "https://finbold.com/wall-street-analyst-issues-new-spacex-stock-price-target-2/"
+    },
+    {
+      "analyst": "Anthony Valentini",
+      "firm": "Barclays",
+      "field": "target",
+      "value": 300,
+      "source_prior": 254,
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "horizon_months": 12,
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Anthony Valentini",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "John Hodulik",
+      "firm": "UBS",
+      "field": "target",
+      "value": 230,
+      "source_prior": 210,
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "horizon_months": 12,
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "John Hodulik",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Doug Anmuth",
+      "firm": "J.P. Morgan",
+      "field": "target",
+      "value": 500,
+      "source_prior": 240,
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Doug Anmuth",
+      "firm": "J.P. Morgan",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T07:27:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
+    },
+    {
+      "analyst": "Charles Minervino",
+      "firm": "Susquehanna",
+      "field": "target",
+      "value": 176,
+      "source_prior": 173,
+      "issued_at": "2026-10-24",
+      "public_at": "2026-10-24T22:55:00+02:00",
+      "horizon_months": null,
+      "source": "https://aktiencheck.de/exklusiv/Artikel-SpaceX_Aktie_Hinter_KI_Boom_lauert_gewaltiges_Risiko-20198003"
+    },
+    {
+      "analyst": "Charles Minervino",
+      "firm": "Susquehanna",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-10-24",
+      "public_at": "2026-10-24T22:55:00+02:00",
+      "source": "https://aktiencheck.de/exklusiv/Artikel-SpaceX_Aktie_Hinter_KI_Boom_lauert_gewaltiges_Risiko-20198003"
+    }
+  ],
+  "valuation": {
+    "method": "Forward GAAP diluted EPS x P/E on a standalone operating basis (no unannounced Tesla merger terms modeled), per share of the SPCX Class A listing in USD. At the 12-month target date (Nov 2027), an investor prices FY2028 GAAP diluted EPS built bottom-up from the Space, Connectivity, and Super Intelligence (SI) segments. SEC Q3 2026 Form 10-Q and Form 8-K anchors: Q3 2026 revenue $14,575M (+161% y/y: Space $1,767M, Connectivity $5,248M, SI $7,560M incl. $608M from Cursor since Aug 14), GAAP operating income $2,791M (19.1% margin: Space -$7M, Connectivity $2,367M, SI $431M), Adjusted EBITDA $8,809M, GAAP net income $4,404M ($0.35 diluted EPS on 12,475M weighted diluted shares, boosted by $1,025M other income incl. $561M unrealized Boring Co. gain, $873M interest income, and $390M tax benefit). 9M 2026 revenue $27,083M, operating income $705M, net loss -$413M, operating cash flow $13,097M vs. $48,069M capex (-$35.0B FCF), backlog $62,959M (67% within 1 year), and two customers at 51.1% of Q3 revenue (Customer B in SI at 34.5%; Customer A at 16.6%). Balance sheet at Sept 30, 2026: $89,855M cash and marketable securities ($85,675M net IPO proceeds) vs. $38,844M carrying debt and finance leases, before $35B-$40B Q4 capex guidance, an Oct 24 binding commitment for ~$40B Apollo GPU finance leases starting H1 2027, and up to $8.5B cash/debt payoff plus 261.8M shares for EchoStar spectrum. Ending common shares were 13.581B on Oct 15, 2026 (8.247B Class A + 5.335B Class B), with 533M Q3 dilutive equivalents, $23.376B unamortized Cursor post-acquisition equity awards (2.8-year vesting), and 1,333M unvested performance/market awards excluded as of Sept 30. Management guided Q1 2027 revenue to $33B-$37B and reiterated a $100B Dec-2026 ARR target; FY2028 revenue, margins, share counts, and multiples are independent model assumptions, not company guidance.",
+    "bear": 56.0,
+    "base": 138.7,
+    "bull": 283.5,
+    "cases": {
+      "bear": {
+        "driver": "AI compute pricing softens below $25/W or Customer B concentration (34.5% of Q3 revenue) slows SI ramp to $132B, Starship cadence stalls keeping Space unprofitable (-$0.5B), and rising depreciation from $85B+ FY2026 capex and $40B Apollo GPU leases plus ~$8B/yr Cursor SBC hold consolidated GAAP operating margin to 19.2% ($35.6B, anchored by $17.6B Connectivity profit) and net margin to 13.5% after $4.4B net interest/lease expense and 20% tax.",
+        "assumption": "FY2028 revenue $185B x 13.5% net margin = $25.0B net income / 14.3B diluted shares = $1.75 GAAP EPS at 32x",
+        "target": 56.0
+      },
+      "base": {
+        "driver": "Connectivity scales to $52B at 44% operating margin ($22.9B) as Starlink V3 and mobile spectrum roll out, Space reaches $12B at 10% margin ($1.2B), and SI reaches $216B (~6-7 GW average billed compute plus Cursor/Grok/ads, far below management's $500B-$1T exit-2027 ARR goal) at 22% GAAP operating margin ($47.5B) after heavy GPU depreciation and ~$12B/yr total SBC; $71.6B operating income less $5.0B net interest/lease expense and 20% tax yields $53.3B GAAP net income (19.0% net margin).",
+        "assumption": "FY2028 revenue $280B x 19.0% net margin = $53.3B net income / 14.6B diluted shares = $3.65 GAAP EPS at 38x",
+        "target": 138.7
+      },
+      "bull": {
+        "driver": "Rapid Starship full reusability accelerates Starlink V3 and direct-to-cell to $65B (48% operating margin, $31.2B) and lifts Space to $15B (20% margin, $3.0B), while SI scales past 10 GW billed compute with $35+/W pricing and Cursor/Grok software leverage to $320B at 28% GAAP operating margin ($89.6B); $123.8B operating income less $5.0B net interest/lease expense and 20% tax yields $94.5B GAAP net income across 15.0B diluted shares (including substantial vesting of the 1.33B performance awards).",
+        "assumption": "FY2028 revenue $400B x 23.6% net margin = $94.5B net income / 15.0B diluted shares = $6.30 GAAP EPS at 45x",
+        "target": 283.5
+      }
+    },
+    "implied_by_close": "At base FY2028 GAAP diluted EPS of $3.65, the $133.59 close implies 36.6x. The 90-day recency-weighted target of $271.08 across the five analysts with documented 12-month horizons (BofA $275, Bernstein $268, Citigroup $280, Barclays $300, UBS $230) implies 74.3x base EPS, or $7.13 EPS at 38x (95.4% above the base model); the 38-analyst Yahoo/S&P Global aggregate mean of $256.25 implies 70.2x base EPS or $6.74 EPS at 38x.",
+    "sensitivity": "One turn of P/E moves the base target by $3.65 (2.7 pp of the $133.59 close); $0.50 of FY2028 GAAP diluted EPS moves it by $19.00 (14.2 pp).",
+    "watch_metric": "Q4 2026 revenue and nameplate compute versus management's $100B December ARR and 2.5-3.0 GW targets, Q1 2027 revenue against the $33B-$37B guide, SI GAAP operating margin and Customer B concentration as GPU depreciation and Cursor SBC ramp, and Starship reuse cadence after Flight 15's upper-stage catch.",
+    "next_disclosure": "Q4/FY2026 earnings release and Form 10-K, expected in late January or February 2027 (date not yet confirmed), plus any formal Form 8-K update on the Apollo $40B lease closing (targeted before year-end 2026) or SpaceX-Tesla special committee talks."
   },
-  {
-   "analyst": "Doug Anmuth",
-   "firm": "JPMorgan",
-   "field": "target",
-   "value": 500,
-   "source_prior": 240,
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
-  },
-  {
-   "analyst": "Doug Anmuth",
-   "firm": "JPMorgan",
-   "field": "rating",
-   "value": "Overweight",
-   "bucket": "Buy",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
-  },
-  {
-   "analyst": "Anthony Valentini",
-   "firm": "Barclays",
-   "field": "target",
-   "value": 300,
-   "source_prior": 254,
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
-  },
-  {
-   "analyst": "Anthony Valentini",
-   "firm": "Barclays",
-   "field": "rating",
-   "value": "Overweight",
-   "bucket": "Buy",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
-  },
-  {
-   "analyst": "John Godyn",
-   "firm": "Citi",
-   "field": "target",
-   "value": 240,
-   "source_prior": 200,
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
-  },
-  {
-   "analyst": "John Godyn",
-   "firm": "Citi",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
-  },
-  {
-   "analyst": "Colin Canfield",
-   "firm": "Cantor Fitzgerald",
-   "field": "target",
-   "value": 345,
-   "source_prior": 246,
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
-  },
-  {
-   "analyst": "Colin Canfield",
-   "firm": "Cantor Fitzgerald",
-   "field": "rating",
-   "value": "Overweight",
-   "bucket": "Buy",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html"
-  },
-  {
-   "analyst": "Eric Sheridan",
-   "firm": "Goldman Sachs",
-   "field": "target",
-   "value": 245,
-   "source_prior": 230,
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.tipranks.com/news/spacex-stock-spcx-forecast-top-analysts-boost-price-targets-after-q3-beat"
-  },
-  {
-   "analyst": "Eric Sheridan",
-   "firm": "Goldman Sachs",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://www.tipranks.com/news/spacex-stock-spcx-forecast-top-analysts-boost-price-targets-after-q3-beat"
-  },
-  {
-   "analyst": "Kutgun Maral",
-   "firm": "Evercore ISI",
-   "field": "target",
-   "value": 275,
-   "source_prior": 230,
-   "issued_at": "2026-10-16",
-   "public_at": "2026-10-16T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.cnbc.com/2026/10/16/spacex-evercore-isi-price-target.html"
-  },
-  {
-   "analyst": "Kutgun Maral",
-   "firm": "Evercore ISI",
-   "field": "rating",
-   "value": "Outperform",
-   "bucket": "Buy",
-   "issued_at": "2026-10-16",
-   "public_at": "2026-10-16T23:59:59-04:00",
-   "source": "https://www.cnbc.com/2026/10/16/spacex-evercore-isi-price-target.html"
-  }
- ],
- "valuation": {
-  "method": "Loss-to-profit growth company: revenue x net margin = FY2028 diluted EPS (viewed at the Nov-2027 target date) x P/E. Per share of the SPCX listing in USD; ~13.9B diluted shares (13.58B outstanding per data feed; Q3 net income $4.4B / EPS $0.35 implies ~12.6B weighted diluted). Inputs from Q3 2026 results (revenue $14.6B, operating income $2.8B, net income $4.4B, Q1-27 revenue guide $33-37B, Q4 capex guide $35-40B); FY2028 revenue and margins are my own assumptions, not company guidance. Secondary-source figures were not verified against the 10-Q.",
-  "bear": 61.25,
-  "base": 144.0,
-  "bull": 300.0,
-  "cases": {
-   "bear": {
-    "driver": "Revenue reaches only ~$200B in FY2028 as AI compute and Starlink growth slow; heavy depreciation from $35-40B/quarter capex compresses net margin to 12%",
-    "assumption": "Revenue $200B x 12% = $24B net income / 13.9B shares = EPS $1.75 at 35x",
-    "target": 61.25
-   },
-   "base": {
-    "driver": "Revenue ~$280B in FY2028 (below the ~$180B FY2027 consensus compounding at ~55%, far below management ARR ambitions), net margin 18% vs Q3 2026 30% reported / 19% operating",
-    "assumption": "Revenue $280B x 18% = $50B net income / 13.9B shares = EPS $3.60 at 40x",
-    "target": 144.0
-   },
-   "bull": {
-    "driver": "Compute and Starlink ramps approach management targets: revenue $380B, net margin 22%",
-    "assumption": "Revenue $380B x 22% = $83.6B / 13.9B shares = EPS $6.00 at 50x",
-    "target": 300.0
-   }
-  },
-  "implied_by_close": "At base EPS $3.60 the $139.11 close implies 38.6x; the ~$250 published consensus target (Yahoo aggregate mean $255.63) implies about 71x at base EPS, or ~$6.25 EPS at 40x (about 74% above the model)",
-  "sensitivity": "One turn of P/E moves the base target by $3.60 (2.6 pp of return); $0.50 of FY2028 EPS moves it by $20 (14 pp)",
-  "watch_metric": "Q4 2026 revenue versus Musk's ~70% sequential growth remark (~$24.8B, not guidance) and ~$22.6-23.8B consensus, plus Q1 2027 revenue tracking to the $33-37B guide and operating margin holding near 19% as depreciation rises",
-  "next_disclosure": "Q4/FY2026 earnings release and 10-K, expected early 2027 (date not confirmed)"
- },
- "dividend_per_share": null,
- "analyst_notes": "Seven named analysts (all Buy-equivalent) raised or reaffirmed targets of $240-$500 around the Oct 20 Q3 report (Evercore on Oct 16), so every sampled target postdates or sits at earnings and none is stale; all horizons are undocumented so they are excluded from the weighted target. The gap to the base case is large: the sample sits near $300 versus a $144 base, equivalent to about 2x the model EPS at a constant 40x, or ~75x on base EPS; JPMorgan's $500 reportedly uses 20x a 2028 GAAP EPS of $24.41, almost 7x my FY2028 base. The sample is bullish and concentrated at the top versus Susquehanna Neutral ($173) and the published aggregate low of $70; Starship Flight 15 notes dated after Nov 13 (e.g. Citi, Bernstein, RBC) post-date the reference close and were excluded.",
- "sources": [
-  {
-   "label": "CNBC: SpaceX stock rises after Q3 earnings, analyst targets",
-   "url": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html",
-   "supports": "Oct 21 target changes for Morgan Stanley, JPMorgan, Barclays, Citi, Cantor"
-  },
-  {
-   "label": "CNBC: Evercore ISI SpaceX target",
-   "url": "https://www.cnbc.com/2026/10/16/spacex-evercore-isi-price-target.html",
-   "supports": "Evercore ISI target $275 from $230 (Kutgun Maral)"
-  },
-  {
-   "label": "TipRanks: top analysts boost targets after Q3 beat",
-   "url": "https://www.tipranks.com/news/spacex-stock-spcx-forecast-top-analysts-boost-price-targets-after-q3-beat",
-   "supports": "Goldman Sachs (Eric Sheridan) $245 from $230, Cantor (Colin Canfield) $345"
-  },
-  {
-   "label": "SpaceX Q3 2026 results release",
-   "url": "https://s21.q4cdn.com/184289198/files/content_files/SpaceX-Reports-Third-Quarter-2026-Results.pdf",
-   "supports": "revenue, income, EPS (read via search summaries only)"
-  },
-  {
-   "label": "SpaceX Form 10-Q Q3 2026",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm",
-   "supports": "segment results (read via search summaries only)"
-  },
-  {
-   "label": "Motley Fool Q3 2026 earnings call transcript",
-   "url": "https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/",
-   "supports": "Q1 2027 revenue guide, Q4 capex guide"
-  }
- ]
+  "dividend_per_share": null,
+  "analyst_notes": "All 12 named analysts (10 Buy, 2 Hold; 84.0% Buy / 16.0% Hold weighted, median age 7.5 days) updated after the Oct 20 Q3 release, with targets moving higher in late October and November on the $33B-$37B Q1 2027 revenue guide, Starship Flight 15's upper-stage tower catch, and exploratory SpaceX-Tesla merger talks: BofA raised to $275 from $235, Bernstein to $268 from $248, and Citigroup to $280 from $240, while Jefferies ($210 Buy) and Mizuho ($205 Outperform) initiated coverage and HSBC reiterated Hold at $150. The five documented 12-month targets yield a 90-day weighted average of $271.08 (+102.9% vs. close, equal-weight $270.60), sitting 99.1 pp above my standalone base case (+3.8%) — a gap equal to 36.3 P/E turns at base EPS or $3.48 of extra FY2028 EPS at 38x, reflecting far steeper Street compute assumptions such as Bernstein's $424B FY2028 revenue and Morgan Stanley's $9.45 2028 EPS. The 12-month subset skews bullish because both Hold calls (HSBC $150, Susquehanna $176) and five other targets (including Morgan Stanley's 12-18 month $300 and J.P. Morgan's $500) lack documented 12-month horizons and stay in the timeline only. Across all 12 active named targets the simple mean is $259.92 (median $249.00), close to the 38-target Yahoo/S&P Global aggregate ($256.25 mean, $247.50 median, $70-$800 range), while Cantor Fitzgerald ($345), Wells Fargo ($274), and Goldman Sachs ($245) also maintain Buy-equivalent ratings outside this panel.",
+  "sources": [
+    {
+      "label": "SpaceX Q3 2026 Form 10-Q (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066880/spcx-20260930.htm",
+      "supports": "Q3 and 9M 2026 statements, segment P&L, 13.581B shares on Oct 15, 1,333M excluded performance awards, $23.376B Cursor post-acquisition SBC, $62.959B backlog, 34.5% Customer B concentration, EchoStar spectrum shares/debt"
+    },
+    {
+      "label": "SpaceX Q3 2026 Form 8-K Exhibit 99.1 (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000162828026066482/spaceexplorationtechnologi.htm",
+      "supports": "Oct 20 16:00:51 EDT earnings release, Adjusted EBITDA ($8.809B), 1.7 GW nameplate compute, 13.6M Starlink consumer subs at $69 ARPU, 800 MHz spectrum deal"
+    },
+    {
+      "label": "SpaceX Form 8-K Oct 26, 2026 (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001181412/000110465926118614/tm2628247d1_8k.htm",
+      "supports": "Oct 24 binding commitment for ~$40B Apollo master finance lease on GPU pods commencing H1 2027"
+    },
+    {
+      "label": "Motley Fool Q3 2026 earnings call transcript",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/20/spacex-spcx-q3-2026-earnings-call-transcript/",
+      "supports": "Q1 2027 revenue guide ($33B-$37B), Q4 capex guide ($35B-$40B), $100B Dec-2026 ARR goal, 2.5-3.0 GW year-end compute path, Tesla special committee statement"
+    },
+    {
+      "label": "Barclays Research Price Target Guide",
+      "url": "https://publicresearch.barclays.com/misc/priceTargetGuide.html",
+      "supports": "Barclays 12-month target horizon"
+    },
+    {
+      "label": "UBS Equity Research Ratings System",
+      "url": "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+      "supports": "UBS 12-month target horizon"
+    },
+    {
+      "label": "BofA Global Research Equity Opinion Key & Disclosures",
+      "url": "https://research1.ml.com/C/?q=UEmMkCfdoE8&ps=true",
+      "supports": "Bank of America Securities 12-month target horizon"
+    },
+    {
+      "label": "Morgan Stanley General Research Disclosures",
+      "url": "https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch",
+      "supports": "Morgan Stanley 12-18 month target horizon (excluded from 12-month weighted target)"
+    },
+    {
+      "label": "CNBC post-Q3 2026 SpaceX analyst roundup",
+      "url": "https://www.cnbc.com/2026/10/21/spacex-stock-q3-earnings-analysts.html",
+      "supports": "Oct 21 calls from Barclays ($300), J.P. Morgan ($500), UBS ($230), Citigroup ($240), Morgan Stanley ($300, 2028 EPS $9.45), BofA ($235), Bernstein ($248), HSBC ($150), Wells Fargo ($274), Goldman Sachs ($245)"
+    },
+    {
+      "label": "StockAnalysis SPCX Analyst Ratings & Forecast",
+      "url": "https://stockanalysis.com/stocks/spcx/ratings/",
+      "supports": "Nov 17-25 updates from Morgan Stanley, BofA, RBC, Jefferies, Mizuho, HSBC, Bernstein, Cantor Fitzgerald; S&P Global 41-analyst consensus ($256.25 mean, $247.50 median, $70-$800 range, FY26E/FY27E consensus)"
+    },
+    {
+      "label": "Finbold: Citigroup raises SpaceX target to $280",
+      "url": "https://finbold.com/wall-street-analyst-issues-new-spacex-stock-price-target-2/",
+      "supports": "Citigroup (John Godyn) Nov 16 Buy reiteration, target raised to $280 from $240 after Starship Flight 15, documented 12-month target horizon"
+    },
+    {
+      "label": "Finbold: Bernstein raises SpaceX target to $268",
+      "url": "https://finbold.com/bernstein-sets-spacex-stock-price-target-2/",
+      "supports": "Bernstein (Douglas Harned) Oct 26 Outperform and target raise to $268 from $248, documented 12-month target horizon, $35B/GW capex and $424B FY2028 revenue model"
+    },
+    {
+      "label": "KuCoin (Benzinga): BofA raises SpaceX target to $275",
+      "url": "https://www.kucoin.com/news/flash/spacex-analyst-raises-price-target-to-275-sees-revenue-growth-to-33b-37b-in-2027",
+      "supports": "Bank of America Securities (Ronald Epstein) Oct 22 Buy and target raise to $275 from $235"
+    },
+    {
+      "label": "TradingView (GuruFocus): Jefferies starts SpaceX at Buy, $210",
+      "url": "https://www.tradingview.com/news/gurufocus:de06d3ef7094b:0-spacex-stocks-climb-8-69-as-jefferies-starts-coverage-with-buy-and-210-target/",
+      "supports": "Jefferies (Sheila Kahyaoglu) Nov 23 Buy initiation at $210"
+    },
+    {
+      "label": "Crypto Briefing: Mizuho starts SpaceX at Outperform, $205",
+      "url": "https://cryptobriefing.com/mizuho-spacex-outperform-205-price-target/",
+      "supports": "Mizuho Securities (Brett Linzey) Nov 23 Outperform initiation at $205"
+    },
+    {
+      "label": "TradingView: RBC maintains SpaceX at Outperform, $225",
+      "url": "https://www.tradingview.com/news/tradingview:e82724dfd38b6:0-rbc-capital-maintains-spacex-at-outperform-keeps-price-target-at-225/",
+      "supports": "RBC Capital Markets (Kenneth Herbert) Outperform rating and $225 target"
+    },
+    {
+      "label": "AktienCheck: Susquehanna raises SpaceX target to $176",
+      "url": "https://aktiencheck.de/exklusiv/Artikel-SpaceX_Aktie_Hinter_KI_Boom_lauert_gewaltiges_Risiko-20198003",
+      "supports": "Susquehanna (Charles Minervino) Oct 24 Neutral rating and target raise to $176 from $173"
+    }
+  ]
 }

@@ -1,60 +1,445 @@
 {
   "issuer_id": "Tesla, Inc.",
   "symbol": "TSLA",
-  "researched_at": "2026-11-16",
-  "research_close": {"close": 390.22, "close_date": "2026-11-13"},
+  "researched_at": "2026-11-28",
+  "research_close": {"close": 400.0, "close_date": "2026-11-27"},
   "currency": "USD",
-  "earnings_at": "2026-10-21T16:00:00-04:00",
+  "earnings_at": "2026-10-21T16:41:42-04:00",
   "coverage": "partial",
   "events": [
-    {"analyst": "Alexander Potter", "firm": "Piper Sandler", "field": "target", "value": 475, "source_prior": 450,
-     "issued_at": "2026-10-22", "public_at": "2026-10-22T23:59:59-04:00", "horizon_months": null,
-     "source": "https://www.investing.com/news/analyst-ratings/piper-sandler-raises-tesla-stock-price-target-to-475-on-q3-results-93CH-4964938"},
-    {"analyst": "Alexander Potter", "firm": "Piper Sandler", "field": "rating", "value": "Overweight", "bucket": "Buy",
-     "issued_at": "2026-10-22", "public_at": "2026-10-22T23:59:59-04:00",
-     "source": "https://www.investing.com/news/analyst-ratings/piper-sandler-raises-tesla-stock-price-target-to-475-on-q3-results-93CH-4964938"},
-    {"analyst": "Mark Delaney", "firm": "Goldman Sachs", "field": "target", "value": 360, "source_prior": 360,
-     "issued_at": "2026-10-22", "public_at": "2026-10-22T23:59:59-04:00", "horizon_months": null,
-     "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"},
-    {"analyst": "Mark Delaney", "firm": "Goldman Sachs", "field": "rating", "value": "Neutral", "bucket": "Hold",
-     "issued_at": "2026-10-22", "public_at": "2026-10-22T23:59:59-04:00",
-     "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"},
-    {"analyst": "Andrew Percoco", "firm": "Morgan Stanley", "field": "target", "value": 400,
-     "issued_at": "2026-10-16", "public_at": "2026-10-16T23:59:59-04:00", "horizon_months": null,
-     "source": "https://www.roic.ai/news/morgan-stanley-warms-up-to-tesla-ahead-of-q3-earnings-but-stays-on-the-sidelines-10-16-2026"},
-    {"analyst": "Andrew Percoco", "firm": "Morgan Stanley", "field": "rating", "value": "Equal-weight", "bucket": "Hold",
-     "issued_at": "2026-10-16", "public_at": "2026-10-16T23:59:59-04:00",
-     "source": "https://www.roic.ai/news/morgan-stanley-warms-up-to-tesla-ahead-of-q3-earnings-but-stays-on-the-sidelines-10-16-2026"},
-    {"analyst": "Gordon Johnson", "firm": "GLJ Research", "field": "target", "value": 24.86, "source_prior": 24.86,
-     "issued_at": "2026-11-05", "public_at": "2026-11-05T23:59:59-05:00", "horizon_months": null,
-     "source": "https://www.gurufocus.com/news/9176842/tsla-reiterated-by-glj-research-price-target-maintained-at-2486"},
-    {"analyst": "Gordon Johnson", "firm": "GLJ Research", "field": "rating", "value": "Sell", "bucket": "Sell",
-     "issued_at": "2026-11-05", "public_at": "2026-11-05T23:59:59-05:00",
-     "source": "https://www.gurufocus.com/news/9176842/tsla-reiterated-by-glj-research-price-target-maintained-at-2486"}
+    {
+      "analyst": "Dan Levy",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Equal Weight",
+      "bucket": "Hold",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "Dan Levy",
+      "firm": "Barclays",
+      "field": "target",
+      "value": 450,
+      "source_prior": 370,
+      "issued_at": "2026-10-26",
+      "public_at": "2026-10-26T08:59:29-04:00",
+      "horizon_months": 12,
+      "source": "https://www.tradingview.com/news/gurufocus:2593b9406094b:0-tesla-gets-450-target-as-barclays-calls-spacex-merger-key/"
+    },
+    {
+      "analyst": "Dan Levy",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-10-26",
+      "public_at": "2026-10-26T08:59:29-04:00",
+      "source": "https://www.tradingview.com/news/gurufocus:2593b9406094b:0-tesla-gets-450-target-as-barclays-calls-spacex-merger-key/"
+    },
+    {
+      "analyst": "Dan Levy",
+      "firm": "Barclays",
+      "field": "target",
+      "value": 450,
+      "source_prior": 450,
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/stocks/tsla/forecast/"
+    },
+    {
+      "analyst": "Dan Levy",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/tsla/forecast/"
+    },
+    {
+      "analyst": "Joseph Spak",
+      "firm": "UBS",
+      "field": "target",
+      "value": 430,
+      "source_prior": 425,
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/stocks/tsla/forecast/"
+    },
+    {
+      "analyst": "Joseph Spak",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/tsla/forecast/"
+    },
+    {
+      "analyst": "Rajat Gupta",
+      "firm": "J.P. Morgan",
+      "field": "target",
+      "value": 430,
+      "source_prior": 430,
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T19:11:16-05:00",
+      "horizon_months": 12,
+      "source": "https://www.tradingview.com/news/coinpedia:fae38eddb094b:0-j-p-morgan-analyst-sets-tesla-stock-price-target-for-2026-and-2027/"
+    },
+    {
+      "analyst": "Rajat Gupta",
+      "firm": "J.P. Morgan",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T19:11:16-05:00",
+      "source": "https://www.tradingview.com/news/coinpedia:fae38eddb094b:0-j-p-morgan-analyst-sets-tesla-stock-price-target-for-2026-and-2027/"
+    },
+    {
+      "analyst": "Ron Jewsikow",
+      "firm": "Seaport Global",
+      "field": "target",
+      "value": 475,
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-25T02:56:20-05:00",
+      "horizon_months": null,
+      "source": "https://finance.biggo.com/news/68f1f3df-0d05-4b35-ae03-93a1d3fb32e8"
+    },
+    {
+      "analyst": "Ron Jewsikow",
+      "firm": "Seaport Global",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-25T02:56:20-05:00",
+      "source": "https://finance.biggo.com/news/68f1f3df-0d05-4b35-ae03-93a1d3fb32e8"
+    },
+    {
+      "analyst": "Kenneth Herbert",
+      "firm": "RBC Capital Markets",
+      "field": "target",
+      "value": 480,
+      "source_prior": 480,
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T16:55:33-05:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/stocks/tsla/forecast/"
+    },
+    {
+      "analyst": "Kenneth Herbert",
+      "firm": "RBC Capital Markets",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T16:55:33-05:00",
+      "source": "https://www.tradingview.com/news/stocktwits:42553bcbb094b:0-rbc-expects-spacex-tesla-deal-announcement-by-early-2027-notes-tsla-shareholders-may-accept-combination-without-large-premium/"
+    },
+    {
+      "analyst": "Michael Tyndall",
+      "firm": "HSBC",
+      "field": "target",
+      "value": 157,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "Michael Tyndall",
+      "firm": "HSBC",
+      "field": "rating",
+      "value": "Reduce",
+      "bucket": "Sell",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "Michael Tyndall",
+      "firm": "HSBC",
+      "field": "target",
+      "value": 359,
+      "source_prior": 157,
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://www.el-fondo.com/en/news/hsbc-upgrades-tesla-to-hold-and-raises-target-to-359"
+    },
+    {
+      "analyst": "Michael Tyndall",
+      "firm": "HSBC",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://www.el-fondo.com/en/news/hsbc-upgrades-tesla-to-hold-and-raises-target-to-359"
+    },
+    {
+      "analyst": "Gordon Johnson",
+      "firm": "GLJ Research",
+      "field": "target",
+      "value": 24.86,
+      "source_prior": 24.86,
+      "issued_at": "2026-11-05",
+      "public_at": "2026-11-05T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://www.gurufocus.com/news/9176842/tsla-reiterated-by-glj-research-price-target-maintained-at-2486"
+    },
+    {
+      "analyst": "Gordon Johnson",
+      "firm": "GLJ Research",
+      "field": "rating",
+      "value": "Sell",
+      "bucket": "Sell",
+      "issued_at": "2026-11-05",
+      "public_at": "2026-11-05T23:59:59-05:00",
+      "source": "https://www.gurufocus.com/news/9176842/tsla-reiterated-by-glj-research-price-target-maintained-at-2486"
+    },
+    {
+      "analyst": "George Gianarikas",
+      "firm": "Canaccord Genuity",
+      "field": "target",
+      "value": 442,
+      "source_prior": 410,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "George Gianarikas",
+      "firm": "Canaccord Genuity",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "George Gianarikas",
+      "firm": "Canaccord Genuity",
+      "field": "target",
+      "value": 442,
+      "source_prior": 442,
+      "issued_at": "2026-10-26",
+      "public_at": "2026-10-26T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://teslanorth.com/2026/10/26/canaccord-tesla-442-price-target/"
+    },
+    {
+      "analyst": "Alexander Potter",
+      "firm": "Piper Sandler",
+      "field": "target",
+      "value": 475,
+      "source_prior": 450,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.investing.com/news/analyst-ratings/piper-sandler-raises-tesla-stock-price-target-to-475-on-q3-results-93CH-4964938"
+    },
+    {
+      "analyst": "Alexander Potter",
+      "firm": "Piper Sandler",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T23:59:59-04:00",
+      "source": "https://www.investing.com/news/analyst-ratings/piper-sandler-raises-tesla-stock-price-target-to-475-on-q3-results-93CH-4964938"
+    },
+    {
+      "analyst": "Andrew Percoco",
+      "firm": "Morgan Stanley",
+      "field": "target",
+      "value": 410,
+      "source_prior": 400,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "Andrew Percoco",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Equal-weight",
+      "bucket": "Hold",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "Mark Delaney",
+      "firm": "Goldman Sachs",
+      "field": "target",
+      "value": 360,
+      "source_prior": 360,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "Mark Delaney",
+      "firm": "Goldman Sachs",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "William Stein",
+      "firm": "Truist Securities",
+      "field": "target",
+      "value": 370,
+      "source_prior": 370,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "horizon_months": null,
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    },
+    {
+      "analyst": "William Stein",
+      "firm": "Truist Securities",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T07:38:00-04:00",
+      "source": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html"
+    }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E. At the 12-month target date (Nov 2027) an investor prices FY2028 non-GAAP diluted EPS (Tesla non-GAAP excludes stock comp, digital-asset and SpaceX-stake marks). Starting point: Q3 2026 non-GAAP EPS $0.48 (net income $1,697M on 3,541M weighted diluted shares), GAAP $0.22, revenue about $28.0B flat y/y, gross margin 19.6%, operating income $718M (-56%) as opex rose 39%, FCF about $1.5B, cash and investments $45.4B. Management cut 2026 capex guidance to about $20B and signalled tens of billions by 2028. EPS paths and multiples are my own model assumptions, not company guidance; the multiple is a justified premium for autonomy/robotics optionality, so the result is highly sensitive to it.",
-    "bear": 150.0, "base": 360.0, "bull": 687.5,
+    "method": "Forward non-GAAP diluted EPS x P/E on a standalone operating basis (no unannounced SpaceX merger premium modeled). At the 12-month target date (Nov 2027), an investor prices FY2028 non-GAAP diluted EPS (Tesla non-GAAP excludes stock-based compensation, digital-asset and SpaceX-investment fair-value marks, and discrete tax items). Filing anchors: FY2025 revenue $94.8B and non-GAAP EPS $1.66 (GAAP $1.08); 9M 2026 revenue $78.7B (+13% y/y), operating income $2.06B (2.6% margin as opex grew 41% y/y to $12.9B), non-GAAP net income $4.30B ($1.22 EPS across Q1 $0.41, Q2 $0.33, Q3 $0.48), FCF $1.88B; Q3 2026 revenue $28.05B (-0.2% y/y), GAAP gross margin 19.6% (auto ex-credits 18.1%), operating income $718M (-56% y/y), non-GAAP net income $1,697M ($0.48 EPS on 3,541M diluted shares; 3,953M issued shares as of Oct 15, 2026 include 423.7M unearned 2025 CEO Performance Award shares excluded from EPS until milestones are probable), cash and short-term investments $45.45B vs. $9.52B debt and finance leases plus $30B unused credit commitments; 2026 capex guided to ~$20B+ with higher 2027-2028 AI/fab spend. All EPS paths and multiples are independent model assumptions, not company guidance.",
+    "bear": 145.0,
+    "base": 368.0,
+    "bull": 650.0,
     "cases": {
-      "bear": {"driver": "Robotaxi/Optimus slip, auto volumes keep falling, capex and opex compress margins; FY2028 non-GAAP EPS stays below the 2025 level.", "assumption": "EPS $1.50 at 100x", "target": 150.0},
-      "base": {"driver": "Auto margin recovery on mix, services and energy growth, gradual Cybercab fleet ramp; opex growth slows; FY2028 EPS about 1.6x the Q3 annualized run rate ($1.92).", "assumption": "EPS $3.00 at 120x", "target": 360.0},
-      "bull": {"driver": "Unsupervised FSD and Cybercab scale in 2027, robotaxi and software revenue lift margins sharply.", "assumption": "EPS $5.50 at 125x", "target": 687.5}
+      "bear": {
+        "driver": "Auto pricing stays under pressure, NHTSA and EU regulatory friction stalls Cybercab and unsupervised FSD monetization past 2028, and elevated AI/fab opex and capex keep margins depressed (~$115B FY2028 revenue, ~5.5% non-GAAP operating margin, ~3.60B diluted shares).",
+        "assumption": "FY2028 non-GAAP EPS $1.45 at 100x",
+        "target": 145.0
+      },
+      "base": {
+        "driver": "Auto volumes recover modestly with Semi ramp, Megapack scales from Megafactory Texas at high data-center margins, paid FSD climbs past 3M subscribers, and Robotaxi/Cybercab adds $3B-$4B high-margin revenue while opex growth moderates (~$145B FY2028 revenue, ~9.5% non-GAAP operating margin, ~3.60B diluted shares).",
+        "assumption": "FY2028 non-GAAP EPS $3.20 at 115x",
+        "target": 368.0
+      },
+      "bull": {
+        "driver": "Unsupervised FSD wins broad US and EU approval in 2027, Cybercab and customer-owned Robotaxis scale rapidly toward $0.30/mile operating costs, Megapack approaches full 116 GWh capacity, and early commercial Optimus units ship (~$180B FY2028 revenue, ~13.2% non-GAAP operating margin, ~3.67B diluted shares including initial 2025 CEO award tranche dilution).",
+        "assumption": "FY2028 non-GAAP EPS $5.20 at 125x",
+        "target": 650.0
+      }
     },
-    "implied_by_close": "At base EPS $3.00 the $390.22 close implies 130x. The mean of the four non-GLJ named targets (about $424) implies 141x at base EPS, or EPS about $3.53 at 120x (18% above base EPS).",
-    "sensitivity": "One turn of P/E moves the base target by $3.00 (0.8 pp of the close); $0.25 of FY2028 EPS moves it by $30 (7.7 pp).",
-    "watch_metric": "Automotive gross margin ex-credits and operating margin, versus opex growth (39% y/y in Q3), plus Cybercab/robotaxi paid-mile volume and the 2027 capex level.",
-    "next_disclosure": "Q4 2026 results and shareholder update, expected late January 2027 (date not confirmed); Q4 deliveries report in early January 2027."
+    "implied_by_close": "At base FY2028 EPS of $3.20, the $400.00 close implies 125.0x. The 90-day recency-weighted target of $436.68 across the three analysts with documented 12-month horizons (Barclays $450, UBS $430, J.P. Morgan $430) implies 136.5x base EPS, or FY2028 EPS of $3.80 at 115x (18.7% above the base model).",
+    "sensitivity": "One turn of P/E moves the base target by $3.20 (0.8 pp of the $400.00 close); $0.25 of FY2028 non-GAAP EPS moves it by $28.75 (7.2 pp).",
+    "watch_metric": "Automotive gross margin ex-regulatory credits (18.1% in Q3 2026) and GAAP operating margin (2.6%) against opex growth (+39% y/y) and capex ($13.0B in 9M 2026), alongside unsupervised Robotaxi fleet/paid-mile scaling and EU/NHTSA FSD and Cybercab regulatory decisions.",
+    "next_disclosure": "Q4 2026 vehicle deliveries in early January 2027, EU FSD technical review scheduled for December 15, 2026, and Q4/FY2026 earnings release expected late January 2027 (date not yet confirmed)."
   },
   "dividend_per_share": null,
-  "analyst_notes": "Only named calls found: Piper Sandler raised to $475 from $450 after Q3 (Oct 22); Goldman kept $360 Neutral; Morgan Stanley Equal-weight $400 (Oct 16, pre-earnings, reported prior $415 conflicts in sources); GLJ Sell at $24.86 is an extreme outlier. All horizons are undocumented, so none enter the weighted target. The four non-GLJ targets (mean about $424) sit about 18% above base EPS or 141x versus 120x base multiple; the gap is a multiple/EPS difference whose analyst assumptions are unknown. JPMorgan reaffirmed Neutral $430 on 2026-11-16, after the reference close, and is excluded. Panel is small (4 analysts) versus about 40 in the Yahoo aggregate (mean $412.48).",
+  "analyst_notes": "All 12 named analysts updated after the Oct 21 Q3 release, with targets moving higher in November on Robotaxi scaling, FSD v15, and exploratory SpaceX-Tesla merger talks: Barclays upgraded to Overweight ($450 from $370), HSBC upgraded to Hold ($359 from $157, 50% weighted to a SpaceX deal), Seaport Global initiated Buy at $475, and UBS nudged its Neutral target to $430 from $425 while J.P. Morgan reiterated Neutral at $430 and RBC reiterated Outperform at $480. Only three targets (Barclays, UBS, J.P. Morgan) carry documented 12-month horizons and enter the weighted average ($436.68, +9.2% vs. close), sitting 17.2 pp above my standalone base case (-8.0%), a gap equal to 21.5 P/E turns at base EPS or $0.60 of extra FY2028 EPS at 115x; Morgan Stanley's disclosure specifies 12-18 months and HSBC uses 6-12 months, so those and seven other undocumented-horizon targets stay in the timeline only. Across all 11 non-GLJ named targets the simple mean is $425.55 (GLJ's $24.86 Sell is a deep outlier), close to the 41-analyst Yahoo aggregate ($419.05 mean, $442.00 median); Dan Ives (now at Yorkville Ives) also reiterated Outperform at $500 pre-earnings on Oct 9.",
   "sources": [
-    {"label": "Tesla Q3 2026 Update (IR)", "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf", "supports": "EPS, diluted shares, margins, cash"},
-    {"label": "Form 10-Q Q3 2026", "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm", "supports": "weighted diluted shares, opex"},
-    {"label": "Form 8-K Q3 2026 release", "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm", "supports": "reported results"},
-    {"label": "Q3 2026 earnings call recap", "url": "https://www.notateslaapp.com/news/4867/tesla-q3-2026-earnings-call-recap-everything-you-need-to-know", "supports": "capex about $20B, Cybercab, Optimus"},
-    {"label": "Piper Sandler target raise", "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-raises-tesla-stock-price-target-to-475-on-q3-results-93CH-4964938", "supports": "Piper Sandler call"},
-    {"label": "CNBC post-Q3 analyst roundup", "url": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html", "supports": "Goldman Sachs call"},
-    {"label": "Morgan Stanley pre-Q3 note", "url": "https://www.roic.ai/news/morgan-stanley-warms-up-to-tesla-ahead-of-q3-earnings-but-stays-on-the-sidelines-10-16-2026", "supports": "Morgan Stanley call"},
-    {"label": "GLJ Research reiteration", "url": "https://www.gurufocus.com/news/9176842/tsla-reiterated-by-glj-research-price-target-maintained-at-2486", "supports": "GLJ call"}
+    {
+      "label": "Tesla Q3 2026 Form 10-Q (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066775/tsla-20260930.htm",
+      "supports": "Q3 and 9M 2026 statements, 3,953M issued vs. 3,541M diluted shares, 2025 CEO award, $30B credit agreements, SpaceX investment"
+    },
+    {
+      "label": "Tesla Q3 2026 Form 8-K Exhibit 99.1 (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm",
+      "supports": "Q3 2026 non-GAAP EPS $0.48, auto gross margin ex-credits 18.1%, FSD subscribers 1.74M, FCF, Cybercab and Megafactory updates"
+    },
+    {
+      "label": "Tesla Q4/FY2025 Form 8-K Exhibit 99.1 (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026003837/exhibit991.htm",
+      "supports": "FY2021-FY2025 revenue, operating income, GAAP and non-GAAP diluted EPS, FCF"
+    },
+    {
+      "label": "Q3 2026 earnings call recap (Not a Tesla App)",
+      "url": "https://www.notateslaapp.com/news/4867/tesla-q3-2026-earnings-call-recap-everything-you-need-to-know",
+      "supports": "FSD ARR ~$1B, unsupervised FSD Q2 2027 target, $0.30/mile Robotaxi cost target, Cybercab rollout"
+    },
+    {
+      "label": "Barclays Price Target Guide",
+      "url": "https://publicresearch.barclays.com/misc/priceTargetGuide.html",
+      "supports": "Barclays 12-month target horizon"
+    },
+    {
+      "label": "UBS Equity Research Ratings System",
+      "url": "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+      "supports": "UBS 12-month target horizon"
+    },
+    {
+      "label": "Morgan Stanley General Research Disclosures",
+      "url": "https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch",
+      "supports": "Morgan Stanley 12-18 month target horizon (excluded from 12-month weighted target)"
+    },
+    {
+      "label": "CNBC post-Q3 2026 analyst roundup",
+      "url": "https://www.cnbc.com/2026/10/22/tesla-q3-2026-earnings-analysts.html",
+      "supports": "Oct 22 calls from Goldman Sachs, Morgan Stanley, Truist, Canaccord Genuity, HSBC, Barclays, capex guidance cut to ~$20B"
+    },
+    {
+      "label": "StockAnalysis TSLA Forecast",
+      "url": "https://stockanalysis.com/stocks/tsla/forecast/",
+      "supports": "Nov 23-24 updates from Barclays, UBS, Seaport Global, RBC Capital Markets, J.P. Morgan; S&P Global consensus"
+    },
+    {
+      "label": "TradingView (Coinpedia) J.P. Morgan TSLA note",
+      "url": "https://www.tradingview.com/news/coinpedia:fae38eddb094b:0-j-p-morgan-analyst-sets-tesla-stock-price-target-for-2026-and-2027/",
+      "supports": "J.P. Morgan (Rajat Gupta) Neutral rating, $430 target, documented 12-month target horizon, FSD v15"
+    },
+    {
+      "label": "TradingView (GuruFocus) Barclays TSLA upgrade",
+      "url": "https://www.tradingview.com/news/gurufocus:2593b9406094b:0-tesla-gets-450-target-as-barclays-calls-spacex-merger-key/",
+      "supports": "Barclays (Dan Levy) Oct 26 upgrade to Overweight and $450 target from $370"
+    },
+    {
+      "label": "BigGo Finance Seaport Global initiation",
+      "url": "https://finance.biggo.com/news/68f1f3df-0d05-4b35-ae03-93a1d3fb32e8",
+      "supports": "Seaport Global (Ron Jewsikow) Nov 24 Buy initiation at $475 and Robotaxi ARR estimate"
+    },
+    {
+      "label": "TradingView (Stocktwits) RBC Capital SpaceX-Tesla note",
+      "url": "https://www.tradingview.com/news/stocktwits:42553bcbb094b:0-rbc-expects-spacex-tesla-deal-announcement-by-early-2027-notes-tsla-shareholders-may-accept-combination-without-large-premium/",
+      "supports": "RBC Capital Markets (Kenneth Herbert) Nov 24 Outperform reiteration and SpaceX-Tesla committee details"
+    },
+    {
+      "label": "El Fondo HSBC upgrade to Hold",
+      "url": "https://www.el-fondo.com/en/news/hsbc-upgrades-tesla-to-hold-and-raises-target-to-359",
+      "supports": "HSBC (Michael Tyndall) Nov 20 upgrade to Hold and target raise to $359 from $157"
+    },
+    {
+      "label": "TeslaNorth Canaccord Genuity reiteration",
+      "url": "https://teslanorth.com/2026/10/26/canaccord-tesla-442-price-target/",
+      "supports": "Canaccord Genuity (George Gianarikas) Oct 26 $442 target reiteration"
+    },
+    {
+      "label": "Investing.com Piper Sandler target raise",
+      "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-raises-tesla-stock-price-target-to-475-on-q3-results-93CH-4964938",
+      "supports": "Piper Sandler (Alexander Potter) Oct 22 Overweight rating and $475 target from $450"
+    },
+    {
+      "label": "GuruFocus GLJ Research reiteration",
+      "url": "https://www.gurufocus.com/news/9176842/tsla-reiterated-by-glj-research-price-target-maintained-at-2486",
+      "supports": "GLJ Research (Gordon Johnson) Nov 5 Sell reiteration at $24.86"
+    },
+    {
+      "label": "BigGo Finance Yorkville Ives note",
+      "url": "https://finance.biggo.com/news/ea6204d1-2d9d-47a5-b0e8-94fdd5584d93",
+      "supports": "Dan Ives (Yorkville Ives) Oct 9 Outperform $500 pre-earnings call referenced in notes"
+    }
   ]
 }

@@ -1,46 +1,281 @@
 {
   "issuer_id": "Berkshire Hathaway Inc.",
   "symbol": "BRK/B",
-  "researched_at": "2026-11-16",
-  "research_close": {"close": 592.94, "close_date": "2026-11-13"},
+  "researched_at": "2026-11-28",
+  "research_close": {
+    "close": 580.79,
+    "close_date": "2026-11-27"
+  },
   "currency": "USD",
-  "earnings_at": "2026-11-07T16:00:00-05:00",
+  "earnings_at": "2026-11-07T08:00:00-05:00",
   "coverage": "partial",
   "events": [
-    {"analyst": "Brian Meredith", "firm": "UBS", "field": "target", "value": 628, "source_prior": 604,
-     "issued_at": "2026-10-22", "public_at": "2026-10-22T23:59:59-04:00", "horizon_months": null,
-     "source": "https://rallies.ai/news/berkshire-hathaway-ubs-raises-target-price-to-628-from-604-82fa257e88fa6098"},
-    {"analyst": "Brian Meredith", "firm": "UBS", "field": "rating", "value": "Buy", "bucket": "Buy",
-     "issued_at": "2026-10-22", "public_at": "2026-10-22T23:59:59-04:00",
-     "source": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ubs-raised-berkshire-hathaway-stock-target-from-usd-604-to-usd-628/70421895"},
-    {"analyst": "Manyi Lu", "firm": "DBS", "field": "target", "value": 540,
-     "issued_at": "2026-08-17", "public_at": "2026-08-17T23:59:59-04:00", "horizon_months": null,
-     "source": "https://beinsure.com/news/berkshire-hathaway-brk-b-stock-price-forecast-insurance-and-other-businesses-held-359-2-bn-in-cash/"},
-    {"analyst": "Manyi Lu", "firm": "DBS", "field": "rating", "value": "Hold", "bucket": "Hold",
-     "issued_at": "2026-08-17", "public_at": "2026-08-17T23:59:59-04:00",
-     "source": "https://beinsure.com/news/berkshire-hathaway-brk-b-stock-price-forecast-insurance-and-other-businesses-held-359-2-bn-in-cash/"}
+    {
+      "analyst": "Kevin Heal",
+      "firm": "Argus Research",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-06-04",
+      "public_at": "2026-06-04T23:59:59-04:00",
+      "source": "https://stockanalysis.com/analysts/kevin-heal/"
+    },
+    {
+      "analyst": "Kevin Heal",
+      "firm": "Argus Research",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T12:21:03-05:00",
+      "source": "https://stockanalysis.com/stocks/brk.b/forecast/"
+    },
+    {
+      "analyst": "Andrew Kligerman",
+      "firm": "TD Cowen",
+      "field": "target",
+      "value": 528,
+      "source_prior": 480.67,
+      "issued_at": "2026-08-14",
+      "public_at": "2026-08-14T23:59:59-04:00",
+      "horizon_months": 12,
+      "source": "https://beinsure.com/news/berkshire-hathaway-brk-b-stock-price-forecast-insurance-and-other-businesses-held-359-2-bn-in-cash/"
+    },
+    {
+      "analyst": "Andrew Kligerman",
+      "firm": "TD Cowen",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-08-14",
+      "public_at": "2026-08-14T23:59:59-04:00",
+      "source": "https://beinsure.com/news/berkshire-hathaway-brk-b-stock-price-forecast-insurance-and-other-businesses-held-359-2-bn-in-cash/"
+    },
+    {
+      "analyst": "Andrew Kligerman",
+      "firm": "TD Cowen",
+      "field": "target",
+      "value": 556,
+      "source_prior": 529,
+      "issued_at": "2026-11-13",
+      "public_at": "2026-11-13T23:59:59-05:00",
+      "horizon_months": 12,
+      "source": "https://news.futunn.com/en/post/1004481954/td-cowen-raises-berkshire-hathaway-s-target-price-to-556"
+    },
+    {
+      "analyst": "Andrew Kligerman",
+      "firm": "TD Cowen",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-13",
+      "public_at": "2026-11-13T23:59:59-05:00",
+      "source": "https://news.futunn.com/en/post/1004481954/td-cowen-raises-berkshire-hathaway-s-target-price-to-556"
+    },
+    {
+      "analyst": "Meyer Shields",
+      "firm": "KBW",
+      "field": "target",
+      "value": 490,
+      "source_prior": 463.33,
+      "issued_at": "2026-08-10",
+      "public_at": "2026-08-10T23:59:59-04:00",
+      "horizon_months": 12,
+      "source": "https://beinsure.com/news/berkshire-hathaway-brk-b-stock-price-forecast-insurance-and-other-businesses-held-359-2-bn-in-cash/"
+    },
+    {
+      "analyst": "Meyer Shields",
+      "firm": "KBW",
+      "field": "rating",
+      "value": "Underperform",
+      "bucket": "Sell",
+      "issued_at": "2026-08-10",
+      "public_at": "2026-08-10T23:59:59-04:00",
+      "source": "https://beinsure.com/news/berkshire-hathaway-brk-b-stock-price-forecast-insurance-and-other-businesses-held-359-2-bn-in-cash/"
+    },
+    {
+      "analyst": "Meyer Shields",
+      "firm": "KBW",
+      "field": "target",
+      "value": 510,
+      "source_prior": 490,
+      "issued_at": "2026-11-09",
+      "public_at": "2026-11-09T11:36:56-05:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/stocks/brk.a/forecast/"
+    },
+    {
+      "analyst": "Meyer Shields",
+      "firm": "KBW",
+      "field": "rating",
+      "value": "Underperform",
+      "bucket": "Sell",
+      "issued_at": "2026-11-09",
+      "public_at": "2026-11-09T11:36:56-05:00",
+      "source": "https://stockanalysis.com/stocks/brk.a/forecast/"
+    },
+    {
+      "analyst": "Brian Meredith",
+      "firm": "UBS",
+      "field": "target",
+      "value": 604,
+      "source_prior": 585,
+      "issued_at": "2026-08-10",
+      "public_at": "2026-08-10T23:59:59-04:00",
+      "horizon_months": 12,
+      "source": "https://www.moomoo.com/news/post/74428817/ubs-maintains-berkshire-hathaway-b-brkb-us-with-buy-rating"
+    },
+    {
+      "analyst": "Brian Meredith",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-08-10",
+      "public_at": "2026-08-10T23:59:59-04:00",
+      "source": "https://www.moomoo.com/news/post/74428817/ubs-maintains-berkshire-hathaway-b-brkb-us-with-buy-rating"
+    },
+    {
+      "analyst": "Brian Meredith",
+      "firm": "UBS",
+      "field": "target",
+      "value": 628,
+      "source_prior": 604,
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T12:55:50-04:00",
+      "horizon_months": 12,
+      "source": "https://stockanalysis.com/stocks/brk.b/forecast/"
+    },
+    {
+      "analyst": "Brian Meredith",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T12:55:50-04:00",
+      "source": "https://stockanalysis.com/stocks/brk.b/forecast/"
+    },
+    {
+      "analyst": "Manyi Lu",
+      "firm": "DBS",
+      "field": "target",
+      "value": 540,
+      "issued_at": "2026-08-17",
+      "public_at": "2026-08-17T08:25:23-04:00",
+      "horizon_months": null,
+      "source": "https://stockanalysis.com/stocks/brk.b/forecast/"
+    },
+    {
+      "analyst": "Manyi Lu",
+      "firm": "DBS",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-08-17",
+      "public_at": "2026-08-17T08:25:23-04:00",
+      "source": "https://stockanalysis.com/stocks/brk.b/forecast/"
+    }
   ],
   "valuation": {
-    "method": "Forward operating EPS x P/E, per Class B share (USD, no ADR conversion). EPS is FY2027 operating earnings (excl. investment gains/losses) divided by Class B-equivalent shares (Class A = 1,500 Class B), viewed at the Nov-2027 target date. Q3 2026 operating earnings $12.705bn on ~1,426,372 average equivalent Class A shares (~2.14bn B-equivalent) = ~$5.94 per B share (my arithmetic; Berkshire reports operating EPS per Class A, ~$8,907). Nine-month 2026 operating earnings ~$37bn (+8%), annualised ~$49bn = ~$23/B share. FY2027 operating earnings and share counts are my assumptions, not company guidance. Operating-earnings multiple is applied to the whole company; ~$377bn of cash/T-bills is embedded in the multiple rather than added separately.",
-    "bear": 455.7, "base": 594.2, "bull": 712.5,
+    "method": "Forward book value per Class B-equivalent share (Q3 2027E, reported in Nov 2027 at the 12-month target date) x justified P/B, cross-checked with forward operating EPS and a two-column sum-of-the-parts valuation. Primary USD NYSE listing (Class B = 1/1,500th of Class A economic rights; no FX or ADR conversion). Built from FY2025 10-K actuals (operating earnings $44,486M vs $47,437M in FY2024; Dec 31, 2025 Berkshire equity $717,419M on 1,438,223 Class A-eq / 2,157.33M Class B-eq shares = $332.55 BVPS) and Q3 2026 Form 10-Q and EX-99.1 actuals (9M 2026 operating earnings $37,034M, +8.0% y/y: insurance underwriting $4,800M vs $5,697M, insurance investment income $8,472M vs $9,441M, BNSF $4,664M +13.0%, BHE $3,617M +10.0%, manufacturing/service/retailing $11,711M +14.0% after the $9.4B OxyChem acquisition on Jan 2, 2026 and $6.8B Taylor Morrison acquisition on Jul 24, 2026, and Other $3,770M; Q3 operating earnings $12,705M, -5.8% y/y, with GEICO combined ratio up to 91.4% from 84.3% and zero major 9M catastrophe losses; TTM Q3 2026 operating earnings $47,234M or $22.19 per Q3-end B-eq share). As of Sep 30, 2026, Berkshire held $377,435M gross cash and T-bills ($356,946M net of $20,489M unsettled T-bill payables), $335,515M equity securities ($227,053M unrealized gains; top 5: Alphabet, AmEx, Apple, BofA, Coca-Cola), $20,650M carrying value ($22,515M fair value) in KHC/OXY/Berkadia, $17,082M fixed maturities, $130,783M total debt ($45,767M Insurance & Other, $85,016M BNSF/BHE), $178.5B insurance float, and $761,368M Berkshire equity on 1,418,900 Class A-eq / 2,128.35M B-eq shares ($357.73 BVPS). Share repurchases reached $9.6B in Q3 2026 (at $496-$507/B-share) and $14.4B in 9M 2026, with shares falling another 3.83M B-eq in October to 2,124.52M on Oct 28, 2026. All forward earnings, equity market returns, buyback paces, and multiples are model assumptions because Berkshire issues no financial guidance.",
+    "bear": 480.49,
+    "base": 580.52,
+    "bull": 655.53,
     "cases": {
-      "bear": {"driver": "Insurance underwriting stays weak (Q3 underwriting -43% y/y) with a catastrophe-heavy year, lower T-bill yields cut investment income, and BNSF/manufacturing flat.", "assumption": "FY2027 operating earnings $46.0bn / 2.12bn B-equivalent shares = EPS $21.70 at 21x", "target": 455.7},
-      "base": {"driver": "Underwriting normalises, BNSF and manufacturing grow mid-single digits, buybacks (~$14.4bn in 9M 2026) trim the share count about 2%, T-bill income softens modestly.", "assumption": "FY2027 operating earnings $52.0bn / 2.10bn B-equivalent shares = EPS $24.76 at 24x", "target": 594.2},
-      "bull": {"driver": "Underwriting rebounds to a strong combined ratio, higher investment income on the cash pile, deployment of cash into acquisitions or accelerated buybacks.", "assumption": "FY2027 operating earnings $57.0bn / 2.08bn B-equivalent shares = EPS $27.40 at 26x", "target": 712.5}
+      "bear": {
+        "driver": "A catastrophe-heavy insurance year and further GEICO loss-cost inflation push combined ratios higher, lower short-term Treasury yields cut insurance investment income by ~$3.5B, and industrial, rail, and homebuilding demand cools. Four-quarter operating earnings (Q4 2026-Q3 2027E) slip to $44.0B, a -10% equity market decline creates a -$26.5B after-tax mark-to-market hit on the $335.5B equity book, and Berkshire steps up buybacks to $16.0B at an average $490/share (retiring 32.7M B-eq shares). Ending Q3 2027E equity reaches $762.9B across 2,095.7M shares ($364.01 BVPS), and P/B de-rates to 1.32x near the bottom of its 5-year 1.30x-1.62x band (22.9x bear NTM operating EPS of $21.00).",
+        "assumption": "Q3 2027E BVPS $364.01 (4Q op. earnings $44.0B, -10% equity return, $16.0B buybacks) at 1.32x P/B",
+        "target": 480.49
+      },
+      "base": {
+        "driver": "GEICO stabilizes near a 90%-91% combined ratio with normalized catastrophe losses at BHRG and BH Primary, lower T-bill rates trim insurance investment income roughly 11%, and BNSF, BHE, and MSR (including full-year contributions from OxyChem and Taylor Morrison) lift four-quarter operating earnings +4.8% over TTM to $49.5B. Normalized +6% appreciation on the $335.5B equity portfolio adds $15.9B after tax, while buybacks moderate to $10.0B over four quarters at ~$560/share (17.9M B-eq shares, including October 2026 repurchases) given shares trade well above Q3 buyback prices ($496-$507). Ending Q3 2027E equity rises to $816.8B on 2,110.5M shares ($387.01 BVPS, +8.2% y/y). Valued at 1.50x P/B in line with Berkshire's 5-year ~1.48x-1.50x average (24.8x base NTM operating EPS of $23.45; consistent with a two-column SOTP of $555-$591/share using $638.6B net cash/investments after deferred taxes plus $38B ex-investment operating earnings at 14x-16x).",
+        "assumption": "Q3 2027E BVPS $387.01 (4Q op. earnings $49.5B, +6% equity return, $10.0B buybacks) at 1.50x P/B",
+        "target": 580.52
+      },
+      "bull": {
+        "driver": "A benign catastrophe year and disciplined pricing bring GEICO back under an 88% combined ratio, short-term Treasury yields stay firmer, and OxyChem, Taylor Morrison, and BNSF drive strong operating leverage. Four-quarter operating earnings expand to $54.5B, a +12% equity portfolio rally adds $31.8B after tax, and higher share prices keep buybacks disciplined at $6.0B (~$610/share, 9.8M shares) while CEO Greg Abel deploys excess cash into acquisitions. Ending Q3 2027E equity climbs to $841.7B on 2,118.5M shares ($397.29 BVPS, +11.1% y/y), and defensive rotation holds P/B at 1.65x just above the current 1.62x multiple (25.5x bull NTM operating EPS of $25.73).",
+        "assumption": "Q3 2027E BVPS $397.29 (4Q op. earnings $54.5B, +12% equity return, $6.0B buybacks) at 1.65x P/B",
+        "target": 655.53
+      }
     },
-    "implied_by_close": "At base EPS $24.76 the $592.94 close implies 23.9x; the only 12-month-labelled-style call found (UBS $628) implies 25.4x base EPS, or EPS $26.17 at the base 24x. The weighted analyst target is not computed because no target has a documented 12-month horizon.",
-    "sensitivity": "One turn of P/E moves the base target by $24.76 (4.2 pp of the close).",
-    "watch_metric": "Quarterly insurance underwriting pre-tax earnings (Q3 2026: $1.35bn vs $2.37bn a year earlier) and the buyback pace.",
-    "next_disclosure": "Q4 2026 results and 2026 annual report/10-K, expected around late February 2027 (date not confirmed)."
+    "implied_by_close": "At $580.79, BRK/B trades at 1.62x Q3 2026 BVPS ($357.73), 1.50x base Q3 2027E BVPS ($387.01), 26.2x TTM Q3 2026 operating EPS ($22.19), and 24.8x base NTM operating EPS ($23.45). The 3-analyst 90-day recency-weighted 12-month target of $561.75 (-3.3% vs -0.05% base, -3.2 pp gap) implies 1.45x base Q3 2027E BVPS (or $374.50 BVPS at 1.50x) and 24.0x base NTM operating EPS; the 3-analyst equal-weight and Yahoo Finance S&P Global consensus of $564.67 (-2.8%, -2.7 pp gap) implies 1.46x base Q3 2027E BVPS.",
+    "sensitivity": "Each 0.05x change in P/B moves the base target by $19.35 (3.3 pp of the $580.79 close), and 0.10x moves it by $38.70 (6.7 pp). A 10% move in the $335.5B equity portfolio shifts Q3 2027E BVPS by $12.56 ($18.84 or 3.2 pp at 1.50x P/B), while $5.0B of operating earnings moves it by $3.55 (0.6 pp).",
+    "watch_metric": "GEICO quarterly underwriting combined ratio (rose to 91.4% in Q3 2026 from 84.3% a year earlier), insurance investment income yield sensitivity on the $356.9B net cash/T-bill hoard, and Q4 2026 share repurchase pace and price discipline after shares moved above 1.6x book.",
+    "next_disclosure": "Q4 2026 results and FY2026 Form 10-K / annual report, expected in late February 2027 (historically a Saturday at ~8:00 a.m. ET, projected around 2027-02-27; date not yet confirmed)."
   },
   "dividend_per_share": null,
-  "analyst_notes": "Only two named analysts with dated calls were found, both before the Nov 7 earnings release, so none reflects Q3 results. UBS (Meredith, Buy) raised to $628 from $604 on Oct 22; DBS (Manyi Lu, Hold) had $540 in August. UBS $628 equals about 25.4x base EPS, about 1.4 turns or 5.7% above the base target; the multiple versus EPS split is not known. DA Davidson ($592, Buy, Aug 11) was reported by an aggregator without a named analyst and is excluded. No target horizon is documented, so none enters the weighted target.",
+  "analyst_notes": "Sell-side coverage of Berkshire Hathaway is unusually thin; five named analysts with dated 2026 calls were located, three of whom updated after the Nov 7 Q3 earnings release. Post-earnings actions were cautious on valuation even as targets edged up: KBW's Meyer Shields kept Underperform (Sell) while lifting his Class A target to $765,000 from $735,000 ($510 from $490 per B-eq share) on Nov 9, TD Cowen's Andrew Kligerman kept Hold while raising BRK/B to $556 from $529 ($834,000 from $792,000 Class A, vs $528 B-eq in August) on Nov 13, and Argus Research's Kevin Heal downgraded to Hold from Buy on Nov 20 (dropping the prior $550 target) after shares rallied above 1.60x book and ~25x Argus's 2027 operating EPS estimate. Pre-earnings calls include UBS's Brian Meredith (Buy, raised to $628 from $604 on Oct 22) and DBS's Manyi Lu (Hold, $540 on Aug 17; horizon_months left null without an open DBS 12-month disclosure page). The three documented 12-month targets (KBW $510, TD Cowen $556, UBS $628; max weight 35.5%) match S&P Global's 3-target $564.67 equal-weight mean to the cent and yield a 90-day recency-weighted target of $561.75 (-3.3%, -3.2 pp below our $580.52 base case), reflecting 0.05x lower forward P/B (1.45x vs 1.50x) and a slightly lower Street FY27E operating EPS view ($22.10 consensus vs our $23.45 NTM model). Undated or non-12-month views excluded from the events table include CFRA's Cathy Seifert (Hold), Edward Jones's James Shanahan (Buy from Sep 2025), Morningstar's Greggory Warren ($510 Fair Value Estimate), and an unattributed D.A. Davidson $592 Buy note from August.",
   "sources": [
-    {"label": "Berkshire Q3 2026 news release (Business Wire via Morningstar)", "url": "https://www.morningstar.com/news/business-wire/20261107409212/berkshire-hathaway-inc-news-release", "supports": "Operating earnings, net earnings per B share, buybacks, release date"},
-    {"label": "AP: Berkshire buys back $9.6bn of stock, profit declines", "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/07/berkshire-hathaway-buys-back-96-billion-of-its-own-stock-but-its-profits-declined", "supports": "Operating EPS per Class A, cash $377.4bn, buybacks"},
-    {"label": "StockAnalysis: Q3 operating earnings fall, buybacks", "url": "https://stockanalysis.com/news/berkshire-q3-operating-earnings-fall-buybacks/", "supports": "Q3 operating earnings and segment results"},
-    {"label": "Rallies.ai: UBS raises target to $628 from $604", "url": "https://rallies.ai/news/berkshire-hathaway-ubs-raises-target-price-to-628-from-604-82fa257e88fa6098", "supports": "UBS target and prior"},
-    {"label": "Ad-hoc-news: UBS raised BRK target 604 to 628, Buy", "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/ubs-raised-berkshire-hathaway-stock-target-from-usd-604-to-usd-628/70421895", "supports": "UBS Buy rating Oct 22"},
-    {"label": "Beinsure: BRK.B price forecast, DBS Hold $540", "url": "https://beinsure.com/news/berkshire-hathaway-brk-b-stock-price-forecast-insurance-and-other-businesses-held-359-2-bn-in-cash/", "supports": "DBS Manyi Lu Hold, $540, Aug 17"}
+    {
+      "label": "Berkshire Hathaway Q3 2026 Form 10-Q (filed Nov 9, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452412/brka-20260930.htm",
+      "supports": "Q3 and 9M 2026 balance sheet ($761,368M equity, $377,435M gross / $356,946M net cash & T-bills, $335,515M equities, $130,783M debt), Note 2 acquisitions (OxyChem $9.4B, Taylor Morrison $6.8B), Note 4 & 5 investments, Note 18 & cover share counts, GEICO/BH Primary/BHRG/BNSF/BHE/MSR MD&A, and Part II Item 2 monthly Q3 buybacks"
+    },
+    {
+      "label": "Berkshire Hathaway Q3 2026 Earnings Release Form 8-K Exhibit 99.1 (Nov 7, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526452530/brka-ex99_1.htm",
+      "supports": "Q3 and 9M 2026 operating earnings ($12,705M / $37,034M), GAAP net earnings, average equivalent Class A and Class B share counts, $9.6B Q3 / $14.4B 9M buybacks, and $178.5B insurance float"
+    },
+    {
+      "label": "Berkshire Hathaway Release Timing Notice (Nov 4, 2026 PDF)",
+      "url": "https://www.berkshirehathaway.com/news/nov0426.pdf",
+      "supports": "Exact Q3 2026 earnings release timestamp: Saturday, Nov 7, 2026 at ~7:00 a.m. CT (8:00 a.m. ET)"
+    },
+    {
+      "label": "Berkshire Hathaway FY2025 Form 10-K (filed Mar 2, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526083899/brka-20251231.htm",
+      "supports": "FY2025 and FY2024 full-year operating earnings by segment ($44,486M / $47,437M), Q4 2025 implied operating earnings ($10,200M), and Dec 31, 2025 shareholders' equity ($717,419M)"
+    },
+    {
+      "label": "StockAnalysis: Berkshire Hathaway (BRK.B) Stock Forecast & Analyst Ratings",
+      "url": "https://stockanalysis.com/stocks/brk.b/forecast/",
+      "supports": "Named BRK/B actions for Kevin Heal (Argus Nov 20 downgrade to Hold), Brian Meredith (UBS Oct 22 Buy $604->$628), Manyi Lu (DBS Aug 17 Hold $540), and S&P Global 3-target consensus ($564.67 mean, $556 median, $510-$628 range, FY26E/FY27E EPS)"
+    },
+    {
+      "label": "StockAnalysis: Berkshire Hathaway (BRK.A) Stock Forecast & Analyst Ratings",
+      "url": "https://stockanalysis.com/stocks/brk.a/forecast/",
+      "supports": "Meyer Shields (KBW Nov 9 Underperform/Sell, Class A target $735,000->$765,000 = $490->$510 per B-eq share) and Brian Meredith (UBS Oct 22 Class A $906,011->$942,405)"
+    },
+    {
+      "label": "StockAnalysis: Kevin Heal Analyst Coverage History",
+      "url": "https://stockanalysis.com/analysts/kevin-heal/",
+      "supports": "Argus Research Kevin Heal Jun 4, 2026 Buy reiteration and Nov 20, 2026 downgrade to Hold"
+    },
+    {
+      "label": "TradingView / Binance News: Argus Downgrades Berkshire Hathaway to Hold (Nov 20, 2026)",
+      "url": "https://es.tradingview.com/news/binance_news:f5889a417094b:0-argus-berkshire-hathaway-downgraded-to-hold-as-anti-ai-rally-pushes-shares-past-550-target/",
+      "supports": "Argus Research Kevin Heal & Shutaro Yasuda Nov 20, 2026 Hold downgrade rationale (surpassed $550 target, ~25x 2027E operating EPS, 1.60x P/B, 1.50x re-entry threshold)"
+    },
+    {
+      "label": "Futunn News: TD Cowen Raises Berkshire Hathaway Target Price to $556 (Nov 13, 2026)",
+      "url": "https://news.futunn.com/en/post/1004481954/td-cowen-raises-berkshire-hathaway-s-target-price-to-556",
+      "supports": "TD Cowen Andrew Kligerman Nov 13, 2026 Hold rating and BRK/B target raise from $529 to $556 ($834,000 Class A)"
+    },
+    {
+      "label": "Moomoo News: UBS Maintains Berkshire Hathaway B with Buy Rating (Aug 10, 2026)",
+      "url": "https://www.moomoo.com/news/post/74428817/ubs-maintains-berkshire-hathaway-b-brkb-us-with-buy-rating",
+      "supports": "UBS Brian Meredith Aug 10, 2026 Buy rating and BRK/B target raise from $585 to $604"
+    },
+    {
+      "label": "Beinsure: Berkshire Hathaway (BRK.B) Stock Price Forecast (Oct 29, 2026)",
+      "url": "https://beinsure.com/news/berkshire-hathaway-brk-b-stock-price-forecast-insurance-and-other-businesses-held-359-2-bn-in-cash/",
+      "supports": "Prior August 2026 calls for TD Cowen (Aug 14 Hold $721,000->$792,000 Class A / ~$528 B-eq), KBW Meyer Shields (Aug 10 Underperform $695,000->$735,000 Class A / $490 B-eq), and DBS Manyi Lu (Aug 17 Hold $540)"
+    },
+    {
+      "label": "UBS Global Research: Equity Research Ratings System (Nov 16, 2026 PDF)",
+      "url": "https://research.ibb.ubs.com/openaccess/compliance/Equity_Ratings_System.pdf",
+      "supports": "UBS 12-month target horizon"
+    },
+    {
+      "label": "KBW / Stifel: KBW Research Important Disclosures (PDF)",
+      "url": "https://www.stifel.com/newsletters/AdGraphics/InSight/Webinar/Banking/Disclosure/KBW-Research-Important-Disclosures.pdf",
+      "supports": "KBW 12-month target horizon and FINRA Underperform-to-Sell mapping"
+    },
+    {
+      "label": "TD Cowen Equity Research Disclosures (Monthly Performance Tracker PDF)",
+      "url": "https://cdn-ceo-ca.s3.amazonaws.com/1jpnvar-Monthly_Performance_Tracker_-_Cowen_and_Company.pdf",
+      "supports": "TD Cowen 12-month target horizon"
+    }
   ]
 }

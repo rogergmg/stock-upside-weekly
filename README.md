@@ -21,7 +21,7 @@ Most stock screeners blend analyst consensus, momentum, and opaque scores into a
 
 ## How the Pipeline Works
 
-Every week after Friday's close, the pipeline refreshes market data, rotates a batch of issuers through deep research, validates every research file against strict schema and math rules, and builds a static, zero-dependency dashboard:
+Closing prices refresh after each US trading day. Each Friday night a job checks every eligible issuer for new analyst ratings and price targets, and each Saturday a second job revalues 50 issuers (unvalued first, then the oldest research), so every valuation is refreshed about every six weeks. Each run validates every research file against strict schema and math rules and builds a static, zero-dependency dashboard:
 
 ```text
 Nasdaq Screener ──▶ universe.py   ──▶ data/universe.json
@@ -34,7 +34,7 @@ Diff + Build    ──▶ changes.py + build.py ──▶ data/weekly/<date>.jso
 
 1. **`pipeline/universe.py`** — Pulls the US-listed universe from the Nasdaq screener and consolidates multiple share classes per issuer.
 2. **`pipeline/refresh.py`** — Fetches reference close prices, share counts, and aggregate analyst targets via `yfinance`.
-3. **`pipeline/rotate.py`** — Selects the next batch of issuers to research or refresh.
+3. **`pipeline/rotate.py`** — Selects the Saturday batch (`-n 50`): issuers without a valuation first, then the oldest research.
 4. **Deep research (`research/<SYMBOL>.json`)** — Structured JSON per issuer containing bear/base/bull scenarios, sensitivities, watch metrics, dated named-analyst events, and primary source URLs (see [`RESEARCH.md`](RESEARCH.md)).
 5. **`pipeline/validate.py`** — Enforces target ordering (`bear <= base <= bull`), timestamp cutoffs, horizon rules, and source requirements.
 6. **`pipeline/build.py`** — Runs the valuation/consensus/ranking engine (`engine/`), computes week-over-week changes (`pipeline/changes.py`), writes the weekly snapshot (`data/weekly/<date>.json`), and inlines it into `site/template.html` to produce `site/index.html`.

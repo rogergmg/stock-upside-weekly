@@ -26,13 +26,11 @@ The page shows two estimates of upside.
 Named-analyst targets are weighted by recency with a 90-day half-life, and only calls with a documented 12-month horizon count. Every number traces to a dated source.
 
 ## Operating Context
-- **Weekly pipeline:** a cloud routine runs every Saturday at 15:00 UTC on Haiku, in the `stock-upside-weekly` environment. It:
-  1. refreshes all issuers;
-  2. has Sonnet subagents research about 15 more names;
-  3. validates the files;
-  4. builds the page;
-  5. commits to the `rogergmg/stock-upside-weekly` repo;
-  6. republishes the claude.ai Artifact (https://claude.ai/artifact/BVzpV1DvRwdpRDqhhVa8wW).
+- **Update schedule** (Europe/Madrid times; full steps in `Weekly automation instructions.md`):
+  - After each US trading day, a price job refreshes closes and rebuilds the page.
+  - Friday at 23:30, the analyst job checks every eligible ticker for new ratings and target changes. New tickers without a valuation get their calls stored in `data/pending-analysts/` until Saturday.
+  - Saturday at 16:00, the valuation job runs `rotate.py -n 50` and redoes bear, base and bull targets for 50 companies, unvalued ones first and then the oldest research. With about 300 eligible names, each valuation is refreshed roughly every six weeks.
+  - Both weekly jobs validate, build, push to `main` and deploy the page to https://rogergm.com/StockUpside.
 - **Data:** universe from the Nasdaq screener; closes, shares and aggregate targets from Yahoo Finance via yfinance; deep research files in `research/`.
 - **Page build:** `pipeline/build.py` inlines the week's snapshot into `site/template.html` to produce `site/index.html`.
 - **Read on:** desktop and phone.
@@ -41,7 +39,7 @@ Named-analyst targets are weighted by recency with a 90-day half-life, and only 
 Binding rules:
 - **Scope:** US-listed issuers whose verified market cap is strictly above $50B. That is a stricter filter than the skill's $20B floor. Each issuer gets one row; extra share classes fold into it. Names whose cap interval straddles $50B are shown as unverified, never guessed.
 - **Rankings:** one list of every eligible issuer, ranked by default by unrounded forecast 12-month price return. Provider aggregate upside sits in its own labelled column and can be sorted on its own. The two are never combined into one number or one unlabelled sort, and the rank column always shows the forecast rank. Negative returns stay visible, and unresearched names stay listed as pending.
-- **Refresh:** weekly, on Saturday after Friday's close. There is one information cutoff per run (the reference session), and research dates are shown.
+- **Refresh:** prices daily, analyst calls for all names every Friday, valuations for 50 names every Saturday. There is one information cutoff per run (the reference session), and research dates are shown.
 - **Disclaimer:** the page always says it is research output, not investment advice.
 - **Sources:** source links sit next to the numbers they support.
 

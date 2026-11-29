@@ -491,6 +491,8 @@ details.inline .kv { margin-top: 10px; }
         <p>We rank stocks by the percentage gain or loss from the closing price to our forecast target, before dividends.</p>
         <p class="method-equation">Upside (%) = (forecast target − closing price) ÷ closing price × 100</p>
         <p id="upside-calculation" hidden></p>
+        <h3>How often it updates</h3>
+        <p id="update-cadence"></p>
       </div>
       <details class="method-more"><summary>How do analyst targets compare?</summary>
         <p>Our base target comes from company research. The two analyst price targets below are comparisons. Only Buy, Hold and Sell ratings enter our forecast.</p>
@@ -946,6 +948,8 @@ details.inline .kv { margin-top: 10px; }
     [C.rank_valued, "Valued in depth", "Independent 3-case models"],
     [C.rank_with_named_targets, "With analyst targets", "Verified 12-month calls"]
   ];
+  const batchN = 50, cycleWeeks = Math.max(1, Math.round((C.eligible || 0) / batchN));
+  $("#update-cadence").textContent = `Closing prices refresh after each US trading day. Every Friday night we check all ${C.eligible} stocks for new analyst ratings and price-target changes, so new ratings can move a forecast that week. Every Saturday we redo the valuation for ${batchN} stocks, starting with any that have none and then those with the oldest research. Each stock is revalued about every ${cycleWeeks} weeks, so its base case can be a few weeks older than its price. Open a stock to see when it was last researched. A newly eligible stock shows as research pending until its first valuation.`;
   $("#entry-rule").textContent = `We include US-listed companies worth more than $${cutB} billion and count each company once. We check closing price × shares outstanding against the screener. If the ±2% range crosses the cutoff, we mark the company as unverified.`;
   $("#funnel-note").textContent = `${day(D.reference_session)} close`;
   $("#funnel").innerHTML = steps.map(([n, l, sub], i) => `<li><span class="f-step">Step ${i + 1}</span><b>${n == null ? "n/a" : n}</b><span class="f-lbl">${l}</span><span class="f-sub">${sub}</span></li>`).join("");

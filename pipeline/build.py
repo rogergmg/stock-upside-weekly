@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Rank researched names with the skill engine, merge the aggregate tier, write the weekly snapshot and page."""
 import json
+import sys
 from datetime import datetime, timezone
 
 from common import DATA, RESEARCH, SITE, UNIVERSE_NAME, latest, read, write  # sets engine path
@@ -8,6 +9,7 @@ import consensus
 import rank
 from snapshot import engine_input, problems, split_adjust
 import changes
+import shadow
 
 
 def main():
@@ -52,7 +54,7 @@ def main():
         universe=UNIVERSE_NAME, reference_session=ref, cutoff_usd=agg["cutoff_usd"],
         built_at=datetime.now(timezone.utc).isoformat(), fetched_at=agg["fetched_at"],
         universe_source=agg["universe_source"], counts=counts,
-        forecast_method=rank.FORECAST_METHOD, ranked=ranked["ranked"], omitted=ranked["omitted"],
+        forecast_method=rank.FORECAST_METHOD, rating_baseline=ranked["rating_baseline"], ranked=ranked["ranked"], omitted=ranked["omitted"],
         issuers=[brief(r) for r in agg["issuers"]], details=details,
         failures=agg["failures"], rejected=read(DATA / "validation.json")["rejected"]
         if (DATA / "validation.json").exists() else [])
@@ -62,6 +64,11 @@ def main():
     template = (SITE / "template.html").read_text()
     payload = json.dumps(snapshot, allow_nan=False, default=str, separators=(",", ":")).replace("</", "<\\/")
     (SITE / "index.html").write_text(template.replace("__DATA__", payload))
+    try:  # shadow-only: a failure here must not block the published page
+        shadow_path = shadow.write_log(batch, ranked, snapshot["built_at"])
+        print(f"shadow forecasts -> {shadow_path.relative_to(DATA.parent)}")
+    except Exception as exc:  # noqa: BLE001
+        print(f"WARNING shadow log not written: {exc}", file=sys.stderr)
     print(f"{ref}: {counts['eligible']} eligible, {len(details)} researched, {len(ranked['ranked'])} ranked "
           f"-> site/index.html ({(SITE / 'index.html').stat().st_size // 1024} KB)")
 

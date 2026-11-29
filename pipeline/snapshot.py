@@ -55,7 +55,8 @@ def engine_input(row, research=None):
     if research:
         research = split_adjust(research, row)
         snap.update(coverage=research["coverage"], events=research["events"],
-                    earnings_at=research.get("earnings_at"))
+                    earnings_at=research.get("earnings_at"), researched_at=research["researched_at"],
+                    valued_on=(research.get("research_close") or {}).get("close_date") or research["researched_at"][:10])
         v = research["valuation"]
         snap["valuation"] = {k: v[k] for k in ("bear", "base", "bull")}
         if research.get("dividend_per_share") is not None:

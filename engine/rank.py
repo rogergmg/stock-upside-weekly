@@ -13,15 +13,19 @@ from zoneinfo import ZoneInfo
 from consensus import amount, analyze, timestamp
 
 
-FORECAST_METHOD = "named-ratings-v1"
+FORECAST_METHOD = "named-ratings-v2"
 MAX_SCENARIO_SHIFT = 0.25
 NEUTRAL_WEIGHT = 4
+# Largest move away from the base case, as a share of the close.
+MAX_ADJUSTMENT = Decimal("0.05")
 # Historical files sometimes identify only a brokerage or a research desk.
 UNNAMED = re.compile(r"\b(analyst|research|team|desk|unnamed|not named|unknown|undisclosed|anonymous|unattributed)\b", re.I)
 
 
-def rating_forecast(targets, close, result):
-    """Move the independent base toward one scenario using active, dated personal ratings."""
+def rating_net(result):
+    """Age-weighted (Buy - Sell) / (NEUTRAL_WEIGHT + total) over active, dated personal ratings.
+
+    Returns (net, counts); net is None when no named analyst has an active mapped rating."""
     votes = {"Buy": [], "Hold": [], "Sell": []}
     for row in result["ratings"]["contributors"]:
         name = row["analyst"].strip()
@@ -29,13 +33,31 @@ def rating_forecast(targets, close, result):
             continue
         votes[row["bucket"]].append(2 ** (-row["age_days"] / result["half_life_days"]))
     weights = {bucket: math.fsum(group) for bucket, group in votes.items()}
+    counts = {bucket: len(group) for bucket, group in votes.items()}
+    if not any(counts.values()):
+        return None, counts
     net = (weights["Buy"] - weights["Sell"]) / (NEUTRAL_WEIGHT + math.fsum(weights.values()))
+    return net, counts
+
+
+def rating_baseline(nets):
+    """The universe's typical net rating. Sell-side coverage leans Buy, so a stock moves only when its
+    analysts are more or less positive than analysts are about the other stocks in the same screen."""
+    rated = [n for n in nets if n is not None]
+    return math.fsum(rated) / len(rated) if rated else 0.0
+
+
+def rating_forecast(targets, close, net, counts, baseline):
+    """Move the independent base toward one scenario by the stock's net rating relative to the baseline."""
     bear, base, bull = targets
-    shift = Decimal(str(MAX_SCENARIO_SHIFT * abs(net)))
-    target = base + shift * ((bull if net > 0 else bear) - base)
-    return dict(target=float(target), upside_pct=float(100 * (target - close) / close),
-                adjustment_pp=float(100 * (target - base) / close),
-                counts={bucket: len(group) for bucket, group in votes.items()})
+    relative = 0.0 if net is None else net - baseline
+    shift = Decimal(str(MAX_SCENARIO_SHIFT * abs(relative)))
+    target = base + shift * ((bull if relative > 0 else bear) - base)
+    limit = MAX_ADJUSTMENT * close
+    capped = min(max(target, base - limit), base + limit)
+    return dict(target=float(capped), upside_pct=float(100 * (capped - close) / close),
+                adjustment_pp=float(100 * (capped - base) / close), counts=counts,
+                net=net, relative_net=None if net is None else relative, capped=capped != target)
 
 
 def compare(batch, order="base", limit=None, minimum_base=None):
@@ -45,6 +67,7 @@ def compare(batch, order="base", limit=None, minimum_base=None):
     counts = Counter(dict(checked=0, eligible=0, excluded=0, unverified=0, valued=0,
                           with_named_targets=0, matched=0))
     rows, omitted, seen = [], [], set()
+    nets, pending = [], []
     for case in batch["companies"]:
         issuer = case["issuer_id"].strip()
         if not issuer or issuer in seen:
@@ -68,7 +91,6 @@ def compare(batch, order="base", limit=None, minimum_base=None):
         counts["with_named_targets"] += int(analyst is not None)
         valuation = case.get("valuation")
         scenarios = {}
-        forecast = None
         base_exact = None
         close = amount(case["close"], "close")
         if valuation is not None:
@@ -78,7 +100,9 @@ def compare(batch, order="base", limit=None, minimum_base=None):
             for k, target in zip(("bear", "base", "bull"), targets_by_case):
                 scenarios[k] = float(100 * (target - close) / close)
             base_exact = 100 * (targets_by_case[1] - close) / close
-            forecast = rating_forecast(targets_by_case, close, result)
+            net, rating_counts = rating_net(result)
+            nets.append(net)
+            pending.append((targets_by_case, close, net, rating_counts))
             counts["valued"] += 1
         base = scenarios.get("base")
         if order in ("forecast", "base") and base is None:
@@ -98,16 +122,21 @@ def compare(batch, order="base", limit=None, minimum_base=None):
             total_base = base + 100 * dividends / result["close"]
         rows.append(dict(symbol=symbol, issuer_id=issuer, close=result["close"], close_date=str(close_day),
                          currency=result["currency"], market_cap_usd=result["market_cap_usd"],
-                         forecast=forecast, scenarios_pct=scenarios, base_total_return_pct=total_base,
+                         forecast=pending[-1] if valuation is not None else None, scenarios_pct=scenarios, base_total_return_pct=total_base,
                          analyst_upside_pct=analyst, target_count=targets["count"], coverage=result["coverage"],
                          analyst_minus_base_pp=analyst-base if base is not None and analyst is not None else None))
+    baseline = batch.get("rating_baseline")
+    baseline = rating_baseline(nets) if baseline is None else float(baseline)
+    for row in rows:
+        if row["forecast"] is not None:
+            row["forecast"] = rating_forecast(*row["forecast"], baseline)
     metric = {"forecast": lambda r: r["forecast"]["upside_pct"],
               "base": lambda r: r["scenarios_pct"]["base"],
               "analyst": lambda r: r["analyst_upside_pct"]}[order]
     rows.sort(key=lambda r: (-metric(r), r["symbol"]))
     counts["matched"] = len(rows)
     return dict(universe=batch["universe"], date=batch["date"], order=order, counts=counts,
-                ranked=rows[:limit], omitted=omitted)
+                rating_baseline=baseline, ranked=rows[:limit], omitted=omitted)
 
 
 if __name__ == "__main__":

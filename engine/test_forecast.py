@@ -17,8 +17,8 @@ def company(symbol, events):
                 valuation={"bear": 80, "base": 108, "bull": 136.5})
 
 
-def rows(*companies, order="forecast"):
-    batch = dict(universe="Test", date="2026-11-27", companies=companies)
+def rows(*companies, order="forecast", baseline=0):
+    batch = dict(universe="Test", date="2026-11-27", companies=companies, rating_baseline=baseline)
     return compare(batch, order=order)["ranked"]
 
 
@@ -57,6 +57,33 @@ class ForecastTest(unittest.TestCase):
         new_row, old_row = rows(old, fresh)
         self.assertEqual(new_row["symbol"], fresh["symbol"])
         self.assertAlmostEqual(old_row["forecast"]["target"], 108 + 28.5 * 0.25 * 0.5 / 4.5)
+
+    def test_baseline_removes_the_universe_buy_tilt(self):
+        buys = [rating(name, "Buy") for name in ("Ada Lane", "Jane Doe", "Kim Fox", "Lee Park")]
+        typical, unrated = company("T", buys), company("U", [])
+        mixed = company("M", [rating("Ada Lane", "Buy"), rating("Jan Lee", "Sell")])
+        batch = dict(universe="Test", date="2026-11-27", companies=[typical, unrated, mixed])
+        result = compare(batch, order="forecast")
+        self.assertAlmostEqual(result["rating_baseline"], (0.5 + 0.0) / 2)
+        by = {r["symbol"]: r["forecast"] for r in result["ranked"]}
+        self.assertAlmostEqual(by["T"]["target"], 108 + 0.25 * 0.25 * 28.5)
+        self.assertAlmostEqual(by["M"]["target"], 108 - 0.25 * 0.25 * 28)
+        self.assertEqual((by["U"]["target"], by["U"]["net"], by["U"]["adjustment_pp"]), (108, None, 0))
+
+    def test_stock_at_the_baseline_keeps_its_base_case(self):
+        buys = [rating(name, "Buy") for name in ("Ada Lane", "Jane Doe", "Kim Fox", "Lee Park")]
+        f = rows(company("A", buys), baseline=0.5)[0]["forecast"]
+        self.assertEqual((f["target"], f["adjustment_pp"], f["relative_net"]), (108, 0, 0))
+
+    def test_adjustment_is_capped_at_five_percent_of_close(self):
+        wide = dict(company("W", [rating(f"Ana{n} Smith", "Buy") for n in "ABCDEFGHIJKL"]),
+                    valuation={"bear": 50, "base": 108, "bull": 300})
+        f = rows(wide)[0]["forecast"]
+        self.assertEqual((f["target"], f["adjustment_pp"], f["capped"]), (113, 5, True))
+        cut = dict(company("S", [rating(f"Ana{n} Smith", "Sell") for n in "ABCDEFGHIJKL"]),
+                   valuation={"bear": 20, "base": 108, "bull": 120})
+        f = rows(cut)[0]["forecast"]
+        self.assertEqual((f["target"], f["adjustment_pp"], f["capped"]), (103, -5, True))
 
 
 if __name__ == "__main__":

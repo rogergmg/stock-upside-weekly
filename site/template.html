@@ -484,9 +484,9 @@ details.inline .kv { margin-top: 10px; }
         </table>
         <p>Each stock shows its own formula and assumptions. For example, a bank may be valued using its tangible book value per share.</p>
         <h3>How ratings change the forecast</h3>
-        <p>Each named analyst's latest active Buy pulls the base toward the bull case. A Sell pulls it toward the bear case. Holds are neutral. A rating loses half its weight every 90 days.</p>
-        <p>We subtract the Sell weight from the Buy weight, then divide by the total weight of all ratings plus four. The extra four gives small samples less influence. We multiply the result by 25% to get the share of the distance toward the bull or bear case. With no qualifying ratings, we use the base case.</p>
-        <p>In the example above, four fresh Buys and no other ratings move the forecast 12.5% of the way from $108 to $136.50, giving a target of <strong>$111.56</strong>. The cap and weighting are model choices. Their predictive accuracy has yet to be tested.</p>
+        <p>Each named analyst's latest active Buy counts toward the bull case and each Sell toward the bear case. Holds are neutral. A rating loses half its weight every 90 days.</p>
+        <p>We subtract the Sell weight from the Buy weight, then divide by the total weight of all ratings plus four. The extra four gives small samples less influence. Most analyst ratings are Buys, so we then subtract the average score across all rated stocks this week<span id="rating-baseline"></span>. A stock moves only when its analysts are more or less positive than analysts usually are. We multiply the difference by 25% to get the share of the distance toward the bull or bear case, and limit the move to 5% of the closing price. With no qualifying ratings, we use the base case.</p>
+        <p>In the example above, four fresh Buys and no other ratings give a score of 4 ÷ 8 = 0.5. If the average is 0.36, the difference is 0.14, so the forecast moves 3.5% of the way from $108 to $136.50, giving a target of <strong>$109.00</strong>. The average, the cap and the weighting are model choices. Their predictive accuracy has yet to be tested.</p>
         <h3>How we get the upside</h3>
         <p>We rank stocks by the percentage gain or loss from the closing price to our forecast target, before dividends.</p>
         <p class="method-equation">Upside (%) = (forecast target − closing price) ÷ closing price × 100</p>
@@ -620,6 +620,7 @@ details.inline .kv { margin-top: 10px; }
   $("#asof").dateTime = D.reference_session;
   $("#asof").innerHTML = `<span class="asof-k">Prices at the </span>${day(D.reference_session)} close`;
   const upCount = D.ranked.filter(r => r.forecast.upside_pct >= 0).length, negCount = D.ranked.length - upCount;
+  if (D.rating_baseline != null) $("#rating-baseline").textContent = ` (${D.rating_baseline.toFixed(2)} in this edition)`;
   $("#lede").innerHTML = `Our 12-month forecasts use company valuations and analyst ratings for the ${elig.length} US stocks over $${cutB}B, measured from the ${day(D.reference_session)} close. Research output, not investment advice.`;
 
 

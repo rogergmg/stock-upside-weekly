@@ -49,6 +49,8 @@ ordinary-share values with the ADR ratio and a dated FX rate, and state both in 
 Rules (from the skill, enforced by pipeline/validate.py):
 - Targets ordered bear <= base <= bull, all > 0, 12-month horizon, built from filings and stated operating assumptions. Don't anchor to the analyst targets.
 - Analyst events: aim for 6-12 named analysts with dated calls from the last 12 months, one row per explicitly issued or reaffirmed field.
+  - Record each analyst's current target even when it hasn't changed recently, with its original issue date. Later target changes are measured against this list, so an analyst missing here can't be matched later.
+  - When a source gives the prior target, put it in `source_prior`.
   - `public_at` must not be after the reference close. Use end of day in the publisher's time zone for date-only sources.
   - Use `bucket` only when Buy/Hold/Sell mapping is clear; otherwise set it to null.
   - Use `horizon_months: 12` only when the 12-month horizon is documented: either in the source, or in the broker's published research-disclosure page saying its price targets are 12-month. Add that disclosure page to `sources` with `supports: "<Firm> 12-month target horizon"`. Otherwise use null. A null horizon keeps the call in the timeline but out of the weighted target.

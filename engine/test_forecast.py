@@ -64,16 +64,22 @@ class ForecastTest(unittest.TestCase):
         mixed = company("M", [rating("Ada Lane", "Buy"), rating("Jan Lee", "Sell")])
         batch = dict(universe="Test", date="2026-11-27", companies=[typical, unrated, mixed])
         result = compare(batch, order="forecast")
-        self.assertAlmostEqual(result["rating_baseline"], (0.5 + 0.0) / 2)
+        self.assertAlmostEqual(result["rating_baseline"], 4 / 6)
         by = {r["symbol"]: r["forecast"] for r in result["ranked"]}
-        self.assertAlmostEqual(by["T"]["target"], 108 + 0.25 * 0.25 * 28.5)
-        self.assertAlmostEqual(by["M"]["target"], 108 - 0.25 * 0.25 * 28)
+        self.assertAlmostEqual(by["T"]["target"], 108 + 0.25 * (4 - 4 * 4 / 6) / 8 * 28.5)
+        self.assertAlmostEqual(by["M"]["target"], 108 - 0.25 * (2 * 4 / 6) / 6 * 28)
         self.assertEqual((by["U"]["target"], by["U"]["net"], by["U"]["adjustment_pp"]), (108, None, 0))
 
-    def test_stock_at_the_baseline_keeps_its_base_case(self):
-        buys = [rating(name, "Buy") for name in ("Ada Lane", "Jane Doe", "Kim Fox", "Lee Park")]
-        f = rows(company("A", buys), baseline=0.5)[0]["forecast"]
-        self.assertEqual((f["target"], f["adjustment_pp"], f["relative_net"]), (108, 0, 0))
+    def test_ratings_at_the_baseline_rate_keep_the_base_at_any_coverage(self):
+        for names in (["Ada Lane"], ["Ada Lane", "Jane Doe", "Kim Fox", "Lee Park"]):
+            with self.subTest(n=len(names)):
+                f = rows(company("A", [rating(n, "Buy") for n in names]), baseline=1)[0]["forecast"]
+                self.assertEqual((f["target"], f["adjustment_pp"], f["relative_net"]), (108, 0, 0))
+
+    def test_thin_all_buy_coverage_is_not_pushed_down(self):
+        f = rows(company("A", [rating("Ada Lane", "Buy")]), baseline=0.69)[0]["forecast"]
+        self.assertGreater(f["adjustment_pp"], 0)
+        self.assertAlmostEqual(f["target"], 108 + 0.25 * 0.31 / 5 * 28.5)
 
     def test_adjustment_is_capped_at_five_percent_of_close(self):
         wide = dict(company("W", [rating(f"Ana{n} Smith", "Buy") for n in "ABCDEFGHIJKL"]),

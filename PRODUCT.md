@@ -20,7 +20,7 @@ The visit succeeds when Roger can see those changes quickly and open the reasoni
 
 ## Positioning
 The page shows two estimates of upside.
-- **Our 12-month forecast.** We start with the filing-based base case. Recent Buy, Hold and Sell ratings from named analysts can move the forecast up to 25% of the distance toward the bull or bear case. Each stock shows the base and the ratings adjustment.
+- **Our 12-month forecast.** We start with the filing-based base case. Recent Buy, Hold and Sell ratings from named analysts move the forecast toward the bull or bear case when they are more or less positive than the week's typical rating mix. The move is capped at 5% of the close. Each stock shows the base and the ratings adjustment.
 - **Street consensus (a reference):** the provider's aggregate analyst target, shown as published, quietly and after ours.
 
 Named-analyst targets are weighted by recency with a 90-day half-life, and only calls with a documented 12-month horizon count. Every number traces to a dated source.

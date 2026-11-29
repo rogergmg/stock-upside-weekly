@@ -485,8 +485,8 @@ details.inline .kv { margin-top: 10px; }
         <p>Each stock shows its own formula and assumptions. For example, a bank may be valued using its tangible book value per share.</p>
         <h3>How ratings change the forecast</h3>
         <p>Each named analyst's latest active Buy counts toward the bull case and each Sell toward the bear case. Holds are neutral. A rating loses half its weight every 90 days.</p>
-        <p>We subtract the Sell weight from the Buy weight, then divide by the total weight of all ratings plus four. The extra four gives small samples less influence. Most analyst ratings are Buys, so we then subtract the average score across all rated stocks this week<span id="rating-baseline"></span>. A stock moves only when its analysts are more or less positive than analysts usually are. We multiply the difference by 25% to get the share of the distance toward the bull or bear case, and limit the move to 5% of the closing price. With no qualifying ratings, we use the base case.</p>
-        <p>In the example above, four fresh Buys and no other ratings give a score of 4 ÷ 8 = 0.5. If the average is 0.36, the difference is 0.14, so the forecast moves 3.5% of the way from $108 to $136.50, giving a target of <strong>$109.00</strong>. The average, the cap and the weighting are model choices. Their predictive accuracy has yet to be tested.</p>
+        <p>Most analyst ratings are Buys, so we compare each stock with the typical mix. Across all rated stocks this week, the Buy weight minus the Sell weight comes to a fixed share of the total rating weight<span id="rating-baseline"></span>. For each stock we take its Buy weight minus its Sell weight and subtract that share of its own total weight. We divide the result by the stock's total rating weight plus four, so thinly covered stocks move less. We multiply by 25% to get the share of the distance toward the bull or bear case, and limit the move to 5% of the closing price. With no qualifying ratings, we use the base case.</p>
+        <p>In the example above, take four fresh Buys and no other ratings, with a typical share of 0.66. The stock scores 4 − 0.66 × 4 = 1.36, and 1.36 ÷ 8 = 0.17. The forecast moves 25% × 0.17 = 4.25% of the way from $108 to $136.50, giving a target of <strong>$109.21</strong>. The comparison, the cap and the weighting are model choices. Their predictive accuracy has yet to be tested.</p>
         <h3>How we get the upside</h3>
         <p>We rank stocks by the percentage gain or loss from the closing price to our forecast target, before dividends.</p>
         <p class="method-equation">Upside (%) = (forecast target − closing price) ÷ closing price × 100</p>
@@ -671,7 +671,7 @@ details.inline .kv { margin-top: 10px; }
       "No material change in forecast upside.", { hint: "Change in forecast upside since the previous edition." });
     else if (!first) add("Base-case moves", X.base_moves, m => `<button type="button" class="crow" ${go(m.symbol)}><span class="crow-sym">${logo(m.symbol, "sm")}<b>${esc(m.symbol)}</b></span>
       <span class="d">${sgn(m.prev_base)} → <strong>${sgn(m.base)}</strong> · ${m.re_researched ? "re-researched" : m.price_change_pct != null ? "price " + sgn(m.price_change_pct) : "price move"}</span><span class="v">${pts(m.delta_pp)}</span></button>`,
-      "No base case moved.", { hint: "Change in filing-based upside. The previous edition predates the ratings adjustment." });
+      "No base case moved.", { hint: "Change in filing-based upside. The previous edition used a different forecast formula, so only base-case moves are compared." });
     add("Analyst calls", X.analyst_calls, call, "No named-analyst actions on researched names this week.", { hint: "Named analysts on researched names." });
     if (!first) add(`Crossed $${cutB}B`, X.crossings, m => `<button type="button" class="crow" ${go(m.symbol)} title="${esc(m.name || "")}"><span class="crow-sym">${logo(m.symbol, "sm")}<b>${esc(m.symbol)}</b></span>
       <span class="d">${st(m.prev_status)} → <strong>${st(m.status)}</strong></span><span class="v num">${cap(m.market_cap_usd)}</span></button>`, "No name entered or left the list.");
@@ -798,7 +798,7 @@ details.inline .kv { margin-top: 10px; }
         <div class="case-v"><b>${money(v[key], cur)}</b>${pct(k.scenarios_pct[key])}</div>${c.driver ? `<p>${researchText(c.driver)}</p>` : ""}${c.assumption ? `<p class="m">${researchText(c.assumption)}</p>` : ""}</div>`; };
     const f = k.forecast, counts = f.counts;
     const ratingEffect = counts.Buy + counts.Hold + counts.Sell
-      ? `${counts.Buy} Buy · ${counts.Hold} Hold · ${counts.Sell} Sell. After weighting by age, the adjustment to base-case upside is ${pts(f.adjustment_pp)}.`
+      ? `${counts.Buy} Buy · ${counts.Hold} Hold · ${counts.Sell} Sell. Compared with this week's typical rating mix and after weighting by age, the adjustment to base-case upside is ${pts(f.adjustment_pp)}.`
       : "No active rating from a named analyst qualifies, so the forecast uses the independent base case.";
     const valuation = kv([
       r.sector && ["Sector", esc(r.sector) + (r.industry ? ` · ${esc(r.industry)}` : "")],

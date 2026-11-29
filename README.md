@@ -85,7 +85,7 @@ cd pipeline
 To select a batch of issuers for new or refreshed deep research:
 
 ```bash
-../.venv/bin/python rotate.py -n 15
+../.venv/bin/python rotate.py -n 50
 ```
 
 See [`ROUTINE.md`](ROUTINE.md) for the full weekly operating runbook and [`RESEARCH.md`](RESEARCH.md) for the research JSON specification.

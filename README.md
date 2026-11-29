@@ -11,10 +11,10 @@ Weekly 12-month upside estimates for every US-listed company with a verified mar
 
 Most stock screeners blend analyst consensus, momentum, and opaque scores into a single number. **Stock Upside** separates independent valuation from Wall Street consensus and traces every figure back to a dated source:
 
-- **Independent valuation leads** — Bear, base, and bull 12-month targets are built from SEC filings and stated operating assumptions, ranked by unrounded base-case 12-month price return.
+- **Our forecast** starts from the filing-based base case. Active, dated Buy and Sell ratings from named analysts move it toward the bull or bear case. Holds are neutral. Each rating has a 90-day half-life. We divide the weighted Buy minus Sell count by the total rating weight plus four, then multiply by 25% of the relevant scenario gap. With no qualifying ratings the forecast equals the base. The dashboard ranks the unrounded forecast price return.
 - **Street consensus stays separate** — Provider aggregate targets are displayed quietly in their own column and never blended with the base-case model.
 - **Recency-weighted named analysts** — Individual analyst calls are tracked with dated sources and weighted using a 90-day half-life; only calls with a documented 12-month horizon count toward the weighted target.
-- **Week-over-week diff** — Each weekly snapshot highlights what actually changed: newly researched names, base-case return moves, rating and target changes by named analysts, Street target shifts, and companies crossing the $50B threshold.
+- **Week-over-week diff** — Each weekly snapshot highlights what actually changed: newly researched names, forecast return moves, rating and target changes by named analysts, Street target shifts, and companies crossing the $50B threshold.
 - **Nothing hidden** — Negative upside, stale research, missing coverage, and issuers straddling the $50B boundary are surfaced plainly rather than filtered out or guessed.
 
 ---

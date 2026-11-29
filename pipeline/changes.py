@@ -41,6 +41,7 @@ def compute(snap, prev):
     ref = snap["reference_session"]
     since = prev["reference_session"] if prev else (date.fromisoformat(ref) - timedelta(days=7)).isoformat()
     out = dict(previous_session=prev["reference_session"] if prev else None, window_start=since)
+    out["forecast_moves"] = None
 
     pdet = prev["details"] if prev else {}
     out["research"] = sorted(
@@ -55,6 +56,15 @@ def compute(snap, prev):
         return out
 
     now, before = _base(snap["ranked"]), _base(prev["ranked"])
+    if snap.get("forecast_method") and snap["forecast_method"] == prev.get("forecast_method"):
+        forecast_moves = []
+        for symbol in now.keys() & before.keys():
+            current = now[symbol]["forecast"]["upside_pct"]
+            previous = before[symbol]["forecast"]["upside_pct"]
+            if abs(current - previous) >= BASE_MOVE_PP:
+                forecast_moves.append(dict(symbol=symbol, upside=current, prev_upside=previous,
+                                           delta_pp=current - previous))
+        out["forecast_moves"] = sorted(forecast_moves, key=lambda m: (-abs(m["delta_pp"]), m["symbol"]))
     moves = []
     for s, r in now.items():
         if s not in before:

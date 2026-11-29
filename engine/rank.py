@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Rank a researched universe by independent base-case or named-analyst upside."""
+"""Rank a researched universe by forecast, independent base case or analyst targets."""
 import argparse
 import json
+import math
+import re
 from collections import Counter
 from datetime import date
 from decimal import Decimal
@@ -9,6 +11,31 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from consensus import amount, analyze, timestamp
+
+
+FORECAST_METHOD = "named-ratings-v1"
+MAX_SCENARIO_SHIFT = 0.25
+NEUTRAL_WEIGHT = 4
+# Historical files sometimes identify only a brokerage or a research desk.
+UNNAMED = re.compile(r"\b(analyst|research|team|desk|unnamed|not named|unknown|undisclosed|anonymous|unattributed)\b", re.I)
+
+
+def rating_forecast(targets, close, result):
+    """Move the independent base toward one scenario using active, dated personal ratings."""
+    votes = {"Buy": [], "Hold": [], "Sell": []}
+    for row in result["ratings"]["contributors"]:
+        name = row["analyst"].strip()
+        if name.casefold() == row["firm"].strip().casefold() or UNNAMED.search(name):
+            continue
+        votes[row["bucket"]].append(2 ** (-row["age_days"] / result["half_life_days"]))
+    weights = {bucket: math.fsum(group) for bucket, group in votes.items()}
+    net = (weights["Buy"] - weights["Sell"]) / (NEUTRAL_WEIGHT + math.fsum(weights.values()))
+    bear, base, bull = targets
+    shift = Decimal(str(MAX_SCENARIO_SHIFT * abs(net)))
+    target = base + shift * ((bull if net > 0 else bear) - base)
+    return dict(target=float(target), upside_pct=float(100 * (target - close) / close),
+                adjustment_pp=float(100 * (target - base) / close),
+                counts={bucket: len(group) for bucket, group in votes.items()})
 
 
 def compare(batch, order="base", limit=None, minimum_base=None):
@@ -41,6 +68,7 @@ def compare(batch, order="base", limit=None, minimum_base=None):
         counts["with_named_targets"] += int(analyst is not None)
         valuation = case.get("valuation")
         scenarios = {}
+        forecast = None
         base_exact = None
         close = amount(case["close"], "close")
         if valuation is not None:
@@ -50,9 +78,10 @@ def compare(batch, order="base", limit=None, minimum_base=None):
             for k, target in zip(("bear", "base", "bull"), targets_by_case):
                 scenarios[k] = float(100 * (target - close) / close)
             base_exact = 100 * (targets_by_case[1] - close) / close
+            forecast = rating_forecast(targets_by_case, close, result)
             counts["valued"] += 1
         base = scenarios.get("base")
-        if order == "base" and base is None:
+        if order in ("forecast", "base") and base is None:
             reason = "independent valuation unavailable"
         elif order == "analyst" and analyst is None:
             reason = "named-analyst targets unavailable"
@@ -69,10 +98,12 @@ def compare(batch, order="base", limit=None, minimum_base=None):
             total_base = base + 100 * dividends / result["close"]
         rows.append(dict(symbol=symbol, issuer_id=issuer, close=result["close"], close_date=str(close_day),
                          currency=result["currency"], market_cap_usd=result["market_cap_usd"],
-                         scenarios_pct=scenarios, base_total_return_pct=total_base,
+                         forecast=forecast, scenarios_pct=scenarios, base_total_return_pct=total_base,
                          analyst_upside_pct=analyst, target_count=targets["count"], coverage=result["coverage"],
                          analyst_minus_base_pp=analyst-base if base is not None and analyst is not None else None))
-    metric = (lambda r: r["scenarios_pct"]["base"]) if order == "base" else (lambda r: r["analyst_upside_pct"])
+    metric = {"forecast": lambda r: r["forecast"]["upside_pct"],
+              "base": lambda r: r["scenarios_pct"]["base"],
+              "analyst": lambda r: r["analyst_upside_pct"]}[order]
     rows.sort(key=lambda r: (-metric(r), r["symbol"]))
     counts["matched"] = len(rows)
     return dict(universe=batch["universe"], date=batch["date"], order=order, counts=counts,
@@ -82,7 +113,7 @@ def compare(batch, order="base", limit=None, minimum_base=None):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("universe", type=Path)
-    parser.add_argument("--order", choices=["base", "analyst"], default="base")
+    parser.add_argument("--order", choices=["forecast", "base", "analyst"], default="base")
     parser.add_argument("--min-base-pct", type=Decimal)
     parser.add_argument("--limit", type=int)
     args = parser.parse_args()

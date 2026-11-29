@@ -12,15 +12,15 @@ Roger, for his own investing. He opens the page once a week, after the Saturday 
 ## Product Purpose
 Stock Upside estimates the 12-month price upside of every US-listed stock with a whole-company market cap above US$50B, using the `stock-upside-analysis` skill's method. Each weekly visit should show **what changed this week**:
 - names newly researched;
-- moves in base-case returns;
+- moves in forecast upside;
 - rating and target changes by named analysts;
 - names that crossed the $50B line.
 
 The visit succeeds when Roger can see those changes quickly and open the reasoning behind any number.
 
 ## Positioning
-Two separate views of upside that are never blended:
-- **Independent valuation (the headline):** bear, base and bull targets built from filings and stated assumptions. The page leads with the close, our 12-month target and the upside between them.
+The page shows two estimates of upside.
+- **Our 12-month forecast.** We start with the filing-based base case. Recent Buy, Hold and Sell ratings from named analysts can move the forecast up to 25% of the distance toward the bull or bear case. Each stock shows the base and the ratings adjustment.
 - **Street consensus (a reference):** the provider's aggregate analyst target, shown as published, quietly and after ours.
 
 Named-analyst targets are weighted by recency with a 90-day half-life, and only calls with a documented 12-month horizon count. Every number traces to a dated source.
@@ -40,13 +40,13 @@ Named-analyst targets are weighted by recency with a 90-day half-life, and only 
 ## Capabilities and Constraints
 Binding rules:
 - **Scope:** US-listed issuers whose verified market cap is strictly above $50B. That is a stricter filter than the skill's $20B floor. Each issuer gets one row; extra share classes fold into it. Names whose cap interval straddles $50B are shown as unverified, never guessed.
-- **Rankings:** one list of every eligible issuer, ranked by default by unrounded base-case 12-month price return. Provider aggregate upside sits in its own labelled column and can be sorted on its own. The two are never combined into one number or one unlabelled sort, and the rank column always shows the base-case rank. Negative returns stay visible, and unresearched names stay listed as pending.
+- **Rankings:** one list of every eligible issuer, ranked by default by unrounded forecast 12-month price return. Provider aggregate upside sits in its own labelled column and can be sorted on its own. The two are never combined into one number or one unlabelled sort, and the rank column always shows the forecast rank. Negative returns stay visible, and unresearched names stay listed as pending.
 - **Refresh:** weekly, on Saturday after Friday's close. There is one information cutoff per run (the reference session), and research dates are shown.
 - **Disclaimer:** the page always says it is research output, not investment advice.
 - **Sources:** source links sit next to the numbers they support.
 
 Known gaps:
-- **Week-over-week view.** `pipeline/changes.py` compares each snapshot with the previous one in `data/weekly/`. The page shows a "This week" panel beside the list: base-case moves, named-analyst calls, Street target changes, $50B crossings and research added. On a first snapshot, only analyst calls and research are shown.
+- **Week-over-week view.** `pipeline/changes.py` compares each snapshot with the previous one in `data/weekly/`. The page shows a "This week" panel beside the list: forecast moves across editions using the same method, named-analyst calls, Street target changes, $50B crossings and research added. On a first snapshot, only analyst calls and research are shown.
 - **Thin named-analyst coverage.** Few calls have a documented 12-month horizon, so the analyst-weighted column is mostly empty.
 
 ## Evidence on Hand

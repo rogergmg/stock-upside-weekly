@@ -14,7 +14,7 @@
   --shadow-lift: 0 2px 4px rgba(15, 23, 42, .05), 0 14px 28px -10px rgba(15, 23, 42, .18);
   --font: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
   --bar-h: 60px; --top: calc(env(safe-area-inset-top, 0px) + var(--bar-h));
-  color-scheme: light;
+  background: var(--bg); color: var(--fg); color-scheme: light;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #0b0e14; --card: #12161f; --sunk: #0f131b; --hover: #181e29;
@@ -458,7 +458,7 @@ details.inline .kv { margin-top: 10px; }
             <kbd aria-hidden="true">/</kbd>
           </label>
           <select id="sector" aria-label="Filter by sector"><option value="">All sectors</option></select>
-          <select id="sortsel" class="m-only" aria-label="Sort stocks"><option value="base">By our upside</option><option value="street">By Wall St. avg</option><option value="co">By company</option></select>
+          <select id="sortsel" class="m-only" aria-label="Sort stocks"><option value="forecast">By our upside</option><option value="street">By Wall St. avg</option><option value="co">By company</option></select>
         </div>
       </div>
       <div class="list-meta" id="list-meta"></div>
@@ -468,7 +468,7 @@ details.inline .kv { margin-top: 10px; }
   </div>
 
   <section class="panel" id="method" aria-labelledby="method-title">
-    <div class="panel-head"><div><h2 id="method-title">Methodology and data</h2><p class="sub">Our suggested price is the base case, what we estimate one share could be worth in 12 months.</p></div></div>
+    <div class="panel-head"><div><h2 id="method-title">Methodology and data</h2><p class="sub">Our 12-month forecast starts with a filing-based valuation and adjusts for recent Buy, Hold and Sell ratings.</p></div></div>
     <div class="method-body">
       <div class="mblock method-example">
         <h3>How we get the price</h3>
@@ -478,18 +478,22 @@ details.inline .kv { margin-top: 10px; }
           <thead><tr><th scope="col">Case</th><th scope="col">Earnings × multiple</th><th scope="col">Target</th></tr></thead>
           <tbody>
             <tr><th scope="row">Bear <small>Weaker outlook</small></th><td>$5 × 16</td><td>$80</td></tr>
-            <tr><th scope="row">Base <small>Our estimate</small></th><td>$6 × 18</td><td><strong>$108</strong></td></tr>
+            <tr><th scope="row">Base <small>Before ratings</small></th><td>$6 × 18</td><td><strong>$108</strong></td></tr>
             <tr><th scope="row">Bull <small>Stronger outlook</small></th><td>$6.50 × 21</td><td>$136.50</td></tr>
           </tbody>
         </table>
         <p>Each stock shows its own formula and assumptions. For example, a bank may be valued using its tangible book value per share.</p>
+        <h3>How ratings change the forecast</h3>
+        <p>Each named analyst's latest active Buy pulls the base toward the bull case. A Sell pulls it toward the bear case. Holds are neutral. A rating loses half its weight every 90 days.</p>
+        <p>We subtract the Sell weight from the Buy weight, then divide by the total weight of all ratings plus four. The extra four gives small samples less influence. We multiply the result by 25% to get the share of the distance toward the bull or bear case. With no qualifying ratings, we use the base case.</p>
+        <p>In the example above, four fresh Buys and no other ratings move the forecast 12.5% of the way from $108 to $136.50, giving a target of <strong>$111.56</strong>. The cap and weighting are model choices. Their predictive accuracy has yet to be tested.</p>
         <h3>How we get the upside</h3>
-        <p>We rank stocks by the percentage gain or loss from the closing price to our base-case target, before dividends.</p>
-        <p class="method-equation">Upside (%) = (base target − closing price) ÷ closing price × 100</p>
+        <p>We rank stocks by the percentage gain or loss from the closing price to our forecast target, before dividends.</p>
+        <p class="method-equation">Upside (%) = (forecast target − closing price) ÷ closing price × 100</p>
         <p id="upside-calculation" hidden></p>
       </div>
       <details class="method-more"><summary>How do analyst targets compare?</summary>
-        <p>Our base target comes from company research. The analyst figures show how that estimate compares with Wall Street.</p>
+        <p>Our base target comes from company research. The two analyst price targets below are comparisons. Only Buy, Hold and Sell ratings enter our forecast.</p>
         <p><b>Named analysts.</b> We average each analyst's latest eligible 12-month target. A target issued 90 days earlier gets half the weight. You can see individual ratings and target changes in the stock's history.</p>
         <p><b>Wall St. average.</b> Yahoo Finance supplies this separate consensus figure.</p>
       </details>
@@ -551,8 +555,8 @@ details.inline .kv { margin-top: 10px; }
     .sort((a, b) => (a.status === "unverified" ? 0 : 1) - (b.status === "unverified" ? 0 : 1) || (b.market_cap_usd?.high || 0) - (a.market_cap_usd?.high || 0));
   const C = D.counts, cutB = D.cutoff_usd / 1e9;
   const X = D.changes || null;
-  const prevBase = {};
-  ((X && X.base_moves) || []).forEach(m => { prevBase[m.symbol] = m.prev_base; });
+  const prevForecast = {};
+  ((X && X.forecast_moves) || []).forEach(m => { prevForecast[m.symbol] = m.prev_upside; });
   const newThisWeek = new Set(((X && X.previous_session && X.research) || []).filter(r => r.kind === "new").map(r => r.symbol));
   try { localStorage.removeItem("view"); } catch (e) {}
 
@@ -590,14 +594,14 @@ details.inline .kv { margin-top: 10px; }
   const bears = D.ranked.map(r => r.scenarios_pct.bear), bulls = D.ranked.map(r => r.scenarios_pct.bull);
   const LO = bears.length ? Math.max(-80, Math.floor(Math.min(0, ...bears) / 20) * 20) : -60;
   const HI = bulls.length ? Math.min(240, Math.ceil(Math.max(40, ...bulls) / 20) * 20) : 100;
-  function rangeBar(s, prev) {
+  function rangeBar(s, upside, prev) {
     const W = 200, H = 20, P = 6, y = H / 2, x = v => (P + (Math.max(LO, Math.min(HI, v)) - LO) / (HI - LO) * (W - 2 * P)).toFixed(1);
-    const ghost = prev != null && Math.abs(prev - s.base) >= 0.5 ? `<circle class="ghost" cx="${x(prev)}" cy="${y}" r="4"/>` : "";
-    const label = `Bear ${sgn(s.bear, 0)}, base ${sgn(s.base, 0)}, bull ${sgn(s.bull, 0)}${prev != null ? `; last week's base ${sgn(prev, 0)}` : ""}`;
+    const ghost = prev != null && Math.abs(prev - upside) >= 0.5 ? `<circle class="ghost" cx="${x(prev)}" cy="${y}" r="4"/>` : "";
+    const label = `Bear ${sgn(s.bear, 0)}, forecast ${sgn(upside, 0)}, bull ${sgn(s.bull, 0)}${prev != null ? `; previous forecast ${sgn(prev, 0)}` : ""}`;
     return `<svg class="rbar" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">
       <line class="track" x1="${P}" x2="${W - P}" y1="${y}" y2="${y}"/><line class="zero" x1="${x(0)}" x2="${x(0)}" y1="1" y2="${H - 1}"/>
       <line class="band" x1="${x(s.bear)}" x2="${x(s.bull)}" y1="${y}" y2="${y}"/>${ghost}
-      <circle class="dot ${s.base >= 0 ? "pos" : "neg"}" cx="${x(s.base)}" cy="${y}" r="5"/></svg>`;
+      <circle class="dot ${upside >= 0 ? "pos" : "neg"}" cx="${x(upside)}" cy="${y}" r="5"/></svg>`;
   }
 
   // Analyst target strip: low to high, the average, and the latest close.
@@ -615,8 +619,8 @@ details.inline .kv { margin-top: 10px; }
   // Header
   $("#asof").dateTime = D.reference_session;
   $("#asof").innerHTML = `<span class="asof-k">Prices at the </span>${day(D.reference_session)} close`;
-  const upCount = D.ranked.filter(r => r.scenarios_pct.base >= 0).length, negCount = D.ranked.length - upCount;
-  $("#lede").innerHTML = `Our 12-month price targets for the ${elig.length} US stocks over $${cutB}B, measured from the ${day(D.reference_session)} close. Research output, not investment advice.`;
+  const upCount = D.ranked.filter(r => r.forecast.upside_pct >= 0).length, negCount = D.ranked.length - upCount;
+  $("#lede").innerHTML = `Our 12-month forecasts use company valuations and analyst ratings for the ${elig.length} US stocks over $${cutB}B, measured from the ${day(D.reference_session)} close. Research output, not investment advice.`;
 
 
   // Top upside cards
@@ -624,16 +628,16 @@ details.inline .kv { margin-top: 10px; }
     const top = D.ranked.slice(0, 5);
     if (!top.length) { $("#cards").innerHTML = '<p class="empty">No names have deep research yet. The first batch arrives with the next weekly run.</p>'; return; }
     $("#cards").innerHTML = top.map(r => {
-      const s = r.scenarios_pct, i = iss[r.symbol] || {}, prev = prevBase[r.symbol];
-      const was = prev != null ? `${s.base >= prev ? "Up" : "Down"} from ${sgn(prev)} last week` : newThisWeek.has(r.symbol) ? "New research this week" : "";
-      const cl = money(r.close, i.currency), tg = money(baseTarget(r.symbol), i.currency);
-      return `<button type="button" class="card" data-sym="${esc(r.symbol)}" aria-label="${esc(r.symbol)}, ${esc(i.name)}. Our 12-month estimate ${sgn(s.base)}: from the ${closeDay} close of ${cl} to a ${tg} target. Show details">
+      const s = r.scenarios_pct, upside = r.forecast.upside_pct, i = iss[r.symbol] || {}, prev = prevForecast[r.symbol];
+      const was = prev != null ? `${upside >= prev ? "Up" : "Down"} from ${sgn(prev)} at the previous close` : newThisWeek.has(r.symbol) ? "New research this week" : "";
+      const cl = money(r.close, i.currency), tg = money(r.forecast.target, i.currency);
+      return `<button type="button" class="card" data-sym="${esc(r.symbol)}" aria-label="${esc(r.symbol)}, ${esc(i.name)}. Our 12-month estimate ${sgn(upside)}: from the ${closeDay} close of ${cl} to a ${tg} target. Show details">
         <span class="card-top"><span class="card-id">${logo(r.symbol, "lg", true)}<span class="card-id-t"><span class="tk">${esc(r.symbol)}</span><span class="card-name">${esc(i.name)}</span></span></span><span class="rank">#${rk[r.symbol].rank}</span></span>
         <span class="card-k">Our 12-month upside</span>
-        <span class="card-v ${s.base >= 0 ? "pos" : "neg"}">${sgn(s.base)}</span>
+        <span class="card-v ${upside >= 0 ? "pos" : "neg"}">${sgn(upside)}</span>
         <span class="card-px"><span class="px"><small>Close · ${closeDay}</small><b class="px-c">${cl}</b></span>${ICON.arrow}<span class="px"><small>Our target</small><b>${tg}</b></span></span>
         <span class="was">${was}</span>
-        ${rangeBar(s, prev)}
+        ${rangeBar(s, upside, prev)}
         <span class="card-rng"><span>Bear ${sgn(s.bear, 0)}</span><span>Bull ${sgn(s.bull, 0)}</span></span></button>`;
     }).join("");
   }
@@ -661,9 +665,12 @@ details.inline .kv { margin-top: 10px; }
       const tip = `${c.firm} · ${c.analyst} · ${day(c.issued_at)}${c.horizon_months === 12 ? " · 12-month horizon, counts in the weighted target" : " · horizon not documented, excluded from the weighted target"}`;
       return `<button type="button" class="crow" ${go(c.symbol)} title="${esc(tip)}"><span class="crow-sym">${logo(c.symbol, "sm")}<b>${esc(c.symbol)}</b></span><span class="d">${esc(c.firm)}: ${parts.join(", ")}</span><span class="v">${v}</span></button>`;
     };
-    if (!first) add("Estimate moves", X.base_moves, m => `<button type="button" class="crow" ${go(m.symbol)}><span class="crow-sym">${logo(m.symbol, "sm")}<b>${esc(m.symbol)}</b></span>
+    if (X.forecast_moves != null) add("Forecast moves", X.forecast_moves, m => `<button type="button" class="crow" ${go(m.symbol)}><span class="crow-sym">${logo(m.symbol, "sm")}<b>${esc(m.symbol)}</b></span>
+      <span class="d">${sgn(m.prev_upside)} → <strong>${sgn(m.upside)}</strong></span><span class="v">${pts(m.delta_pp)}</span></button>`,
+      "No material change in forecast upside.", { hint: "Change in forecast upside since the previous edition." });
+    else if (!first) add("Base-case moves", X.base_moves, m => `<button type="button" class="crow" ${go(m.symbol)}><span class="crow-sym">${logo(m.symbol, "sm")}<b>${esc(m.symbol)}</b></span>
       <span class="d">${sgn(m.prev_base)} → <strong>${sgn(m.base)}</strong> · ${m.re_researched ? "re-researched" : m.price_change_pct != null ? "price " + sgn(m.price_change_pct) : "price move"}</span><span class="v">${pts(m.delta_pp)}</span></button>`,
-      "No base case moved.", { hint: "Change in our base case, largest first." });
+      "No base case moved.", { hint: "Change in filing-based upside. The previous edition predates the ratings adjustment." });
     add("Analyst calls", X.analyst_calls, call, "No named-analyst actions on researched names this week.", { hint: "Named analysts on researched names." });
     if (!first) add(`Crossed $${cutB}B`, X.crossings, m => `<button type="button" class="crow" ${go(m.symbol)} title="${esc(m.name || "")}"><span class="crow-sym">${logo(m.symbol, "sm")}<b>${esc(m.symbol)}</b></span>
       <span class="d">${st(m.prev_status)} → <strong>${st(m.status)}</strong></span><span class="v num">${cap(m.market_cap_usd)}</span></button>`, "No name entered or left the list.");
@@ -689,9 +696,9 @@ details.inline .kv { margin-top: 10px; }
   // All stocks
   const sectors = [...new Set(elig.map(r => r.sector).filter(Boolean))].sort();
   $("#sector").insertAdjacentHTML("beforeend", sectors.map(s => `<option>${esc(s)}</option>`).join(""));
-  const sort = { key: "base", dir: -1 };
-  const SORT_LABEL = { co: "company", base: "our upside", street: "the Wall St. average" };
-  const GET = { co: r => r.symbol, base: r => rk[r.symbol] ? rk[r.symbol].scenarios_pct.base : null, street: r => (r.aggregate || {}).upside_pct };
+  const sort = { key: "forecast", dir: -1 };
+  const SORT_LABEL = { co: "company", forecast: "our upside", street: "the Wall St. average" };
+  const GET = { co: r => r.symbol, forecast: r => rk[r.symbol]?.forecast.upside_pct, street: r => (r.aggregate || {}).upside_pct };
   const byRank = (p, q) => ((rk[p.symbol] || {}).rank || 1e9) - ((rk[q.symbol] || {}).rank || 1e9) || p.symbol.localeCompare(q.symbol);
   function ordered(rows) {
     const f = GET[sort.key];
@@ -707,9 +714,6 @@ details.inline .kv { margin-top: 10px; }
   const th = (key, label, cls, tip) => { const on = sort.key === key;
     return `<th scope="col" class="${cls || ""}"${on ? ` aria-sort="${sort.dir < 0 ? "descending" : "ascending"}"` : ""}><button type="button" class="sortbtn${on ? " on" : ""}" data-key="${key}"${tip ? ` title="${esc(tip)}"` : ""}>${label}${on ? (sort.dir < 0 ? ICON.sortDown : ICON.sortUp) : ""}</button></th>`; };
   const stale = s => s && (new Date(D.reference_session) - new Date(s)) / 864e5 > 120;
-  // Our base-case price target (split-adjusted in the build), falling back to close × (1 + base return).
-  const baseTarget = sym => { const v = ((D.details[sym] || {}).valuation || {}).base, k = rk[sym];
-    return v != null && v !== "" && isFinite(+v) ? +v : k ? k.close * (1 + k.scenarios_pct.base / 100) : null; };
   const street = (a, cur) => a.mean != null || a.upside_pct != null ? `<span class="ws-cell">${a.mean != null ? money(a.mean, cur) : ""}<span>${a.upside_pct != null ? sgn(a.upside_pct) : "n/a"}</span></span>` : '<span class="na">n/a</span>';
   function nameCell(sym, d) {
     const r = iss[sym] || {}, extra = r.other_classes && r.other_classes.length ? ` · also ${r.other_classes.join(", ")}` : "";
@@ -721,10 +725,10 @@ details.inline .kv { margin-top: 10px; }
     const rows = ordered(elig.filter(matches)), filtered = rows.length !== elig.length;
     $("#stocks-sub").textContent = filtered ? `${rows.length} of ${elig.length} match` : `${elig.length} stocks · ${upCount} with upside, ${negCount} negative${elig.length > D.ranked.length ? ` · ${elig.length - D.ranked.length} awaiting research` : ""}`;
     const empty = elig.length ? "No stocks match. Clear the search or pick another sector." : "No stocks in the list yet.";
-    let h = sort.key !== "base" ? `<p class="sortnote">Sorted by ${SORT_LABEL[sort.key]}. The # column keeps our rank by base case.</p>` : "";
-    h += `<div class="tablewrap"><table class="grid"><thead><tr><th scope="col" class="rk" title="Our rank by base-case 12-month return">#</th>${th("co", "Company", "l")}<th scope="col" title="Closing price on ${day(D.reference_session)}">Close</th>`
-      + `<th scope="col" title="Our base-case price 12 months out">Our target</th>${th("base", "Upside", "", "Our base-case 12-month price return from the close. The default ranking.")}`
-      + `<th scope="col" class="l" title="Our bear and bull cases on one shared scale. The dot is the base case; a hollow ring is last week's base case.">Bear to bull</th>`
+    let h = sort.key !== "forecast" ? `<p class="sortnote">Sorted by ${SORT_LABEL[sort.key]}. The # column keeps our rank by forecast upside.</p>` : "";
+    h += `<div class="tablewrap"><table class="grid"><thead><tr><th scope="col" class="rk" title="Our rank by forecast 12-month price return">#</th>${th("co", "Company", "l")}<th scope="col" title="Closing price on ${day(D.reference_session)}">Close</th>`
+      + `<th scope="col" title="Our 12-month price forecast after the analyst rating adjustment">Our target</th>${th("forecast", "Upside", "", "Our forecast 12-month price return from the close. The default ranking.")}`
+      + `<th scope="col" class="l" title="Our bear and bull cases on one shared scale. The dot is our forecast. A ring marks the forecast in the previous edition.">Bear to bull</th>`
       + `${th("street", "Wall St. avg", "", "Yahoo Finance average analyst target and its return from the close. A reference only, never blended into ours.")}<th scope="col" class="chev"><span class="sr">Details</span></th></tr></thead><tbody>`;
     if (!rows.length) h += `<tr><td colspan="8" class="empty">${empty}</td></tr>`;
     rows.forEach(r => {
@@ -732,8 +736,8 @@ details.inline .kv { margin-top: 10px; }
       if (!k) { h += `<tr class="pending" data-sym="${esc(r.symbol)}" tabindex="-1"><td class="rk">–</td><td class="l">${nameCell(r.symbol)}</td><td>${money(r.close, r.currency)}</td><td><span class="na">—</span></td><td><span class="chip">Research pending</span></td><td class="l"></td><td>${street(a, r.currency)}</td><td class="chev"></td></tr>`; return; }
       const s = k.scenarios_pct, isOpen = open === r.symbol;
       h += `<tr class="row${isOpen ? " open" : ""}" data-sym="${esc(r.symbol)}" tabindex="-1" aria-expanded="${isOpen}">
-        <td class="rk">${k.rank}</td><td class="l">${nameCell(r.symbol, d)}</td><td>${money(k.close, r.currency)}</td><td class="tp">${money(baseTarget(r.symbol), r.currency)}</td><td>${pill(s.base)}</td>
-        <td class="l"><span class="rcell">${rangeBar(s, prevBase[r.symbol])}<span class="rtxt">${sgn(s.bear, 0)} to ${sgn(s.bull, 0)}</span></span></td><td>${street(a, r.currency)}</td><td class="chev">${ICON.chev}</td></tr>`;
+        <td class="rk">${k.rank}</td><td class="l">${nameCell(r.symbol, d)}</td><td>${money(k.close, r.currency)}</td><td class="tp">${money(k.forecast.target, r.currency)}</td><td>${pill(k.forecast.upside_pct)}</td>
+        <td class="l"><span class="rcell">${rangeBar(s, k.forecast.upside_pct, prevForecast[r.symbol])}<span class="rtxt">${sgn(s.bear, 0)} to ${sgn(s.bull, 0)}</span></span></td><td>${street(a, r.currency)}</td><td class="chev">${ICON.chev}</td></tr>`;
       if (isOpen) h += `<tr class="detail"><td colspan="8">${detail(k, d || {}, r)}</td></tr>`;
     });
     h += `</tbody></table></div><ol class="mlist">`;
@@ -741,8 +745,8 @@ details.inline .kv { margin-top: 10px; }
       const k = rk[r.symbol], a = r.aggregate || {}, d = D.details[r.symbol];
       if (!k) return `<li><div class="mrow pending" data-sym="${esc(r.symbol)}" tabindex="-1"><span class="rk">–</span>${nameCell(r.symbol)}<span class="chip">Pending</span><span class="msub"><span>Research pending</span><span>Close ${money(r.close, r.currency)}</span></span></div></li>`;
       const s = k.scenarios_pct, isOpen = open === r.symbol;
-      return `<li><button type="button" class="mrow" data-sym="${esc(r.symbol)}" tabindex="-1" aria-expanded="${isOpen}"><span class="rk">${k.rank}</span>${nameCell(r.symbol, d)}<span class="mright">${pill(s.base)}<small>${money(k.close, r.currency)} → <b>${money(baseTarget(r.symbol), r.currency)}</b></small></span>
-        <span class="msub">${rangeBar(s, prevBase[r.symbol])}<span>Bear ${sgn(s.bear, 0)} · Bull ${sgn(s.bull, 0)}</span></span></button>${isOpen ? `<div class="mdetail">${detail(k, d || {}, r)}</div>` : ""}</li>`;
+      return `<li><button type="button" class="mrow" data-sym="${esc(r.symbol)}" tabindex="-1" aria-expanded="${isOpen}"><span class="rk">${k.rank}</span>${nameCell(r.symbol, d)}<span class="mright">${pill(k.forecast.upside_pct)}<small>${money(k.close, r.currency)} → <b>${money(k.forecast.target, r.currency)}</b></small></span>
+        <span class="msub">${rangeBar(s, k.forecast.upside_pct, prevForecast[r.symbol])}<span>Bear ${sgn(s.bear, 0)} · Bull ${sgn(s.bull, 0)}</span></span></button>${isOpen ? `<div class="mdetail">${detail(k, d || {}, r)}</div>` : ""}</li>`;
     }).join("") || `<li class="empty">${empty}</li>`;
     $("#rows").innerHTML = h + "</ol>";
     $("#sortsel").value = sort.key;
@@ -787,10 +791,14 @@ details.inline .kv { margin-top: 10px; }
   function detail(k, d, r) {
     const v = d.valuation || {}, cs = v.cases || {}, t = d.targets || {}, rt = d.ratings || {}, se = d.sensitivity || {}, a = r.aggregate || {}, cur = r.currency;
     const kv = rows => `<dl class="kv">${rows.filter(Boolean).map(([dt, dd]) => `<dt>${dt}</dt><dd>${dd}</dd>`).join("")}</dl>`;
-    const CASE = { bear: "Bear case", base: "Base case", bull: "Bull case" };
+    const CASE = { bear: "Bear case", base: "Independent base case", bull: "Bull case" };
     const caseCard = key => { const c = cs[key] || {};
-      return `<div class="case ${key}"><div class="case-h"><span>${CASE[key]}</span>${key === "base" ? '<span class="chip acc">Our estimate</span>' : ""}</div>
+      return `<div class="case ${key}"><div class="case-h"><span>${CASE[key]}</span></div>
         <div class="case-v"><b>${money(v[key], cur)}</b>${pct(k.scenarios_pct[key])}</div>${c.driver ? `<p>${researchText(c.driver)}</p>` : ""}${c.assumption ? `<p class="m">${researchText(c.assumption)}</p>` : ""}</div>`; };
+    const f = k.forecast, counts = f.counts;
+    const ratingEffect = counts.Buy + counts.Hold + counts.Sell
+      ? `${counts.Buy} Buy · ${counts.Hold} Hold · ${counts.Sell} Sell. After weighting by age, the adjustment to base-case upside is ${pts(f.adjustment_pp)}.`
+      : "No active rating from a named analyst qualifies, so the forecast uses the independent base case.";
     const valuation = kv([
       r.sector && ["Sector", esc(r.sector) + (r.industry ? ` · ${esc(r.industry)}` : "")],
       v.method && ["Method", esc(v.method)],
@@ -825,13 +833,16 @@ details.inline .kv { margin-top: 10px; }
     // Only real changes are tallied: upgrades, downgrades, target raises and cuts.
     const CHG = [["Upgrade", "upgrade", "upgrades", "pos"], ["Downgrade", "downgrade", "downgrades", "neg"], ["Target raised", "target raised", "targets raised", "pos"], ["Target cut", "target cut", "targets cut", "neg"]];
     const chg = CHG.filter(([k]) => tl.tally[k]).map(([k, one, many, c]) => `<span class="${c}"><b>${tl.tally[k]}</b> ${tl.tally[k] > 1 ? many : one}</span>`).join("");
-    const ratings = `<section class="dsec"><h3>Analyst ratings <span class="src">Named analysts we could find and date, newest first</span></h3>
-      ${!tl.n && !mix ? '<p class="muted">No named analyst ratings or target changes found for this stock.</p>' : `<div class="rsum"><div class="rsum-c"><h4>Current ratings</h4>${mix || '<p class="muted">No mapped ratings.</p>'}</div>
+    const ratings = `<section class="dsec"><h3>Analyst ratings <span class="src">Dated calls, newest first</span></h3>
+      ${!tl.n && !mix ? '<p class="muted">No analyst ratings or target changes recorded for this stock.</p>' : `<div class="rsum"><div class="rsum-c"><h4>All recorded active ratings</h4>${mix || '<p class="muted">No mapped ratings.</p>'}</div>
       <div class="rsum-c"><h4>Changes recorded</h4>${chg ? `<p class="chg">${chg}</p>` : '<p class="muted">No upgrades, downgrades or target changes recorded.</p>'}${tl.n ? `<p class="note">${tl.n} analyst action${tl.n > 1 ? "s" : ""} below, including reiterations.</p>` : ""}</div></div>
       <div class="hist">${tl.html}</div>`}</section>`;
     const srcs = (d.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label || s.url)}</a>${s.supports ? `<span class="note">· ${esc(s.supports)}</span>` : ""}</li>`).join("");
     return `<div class="dgrid">
       ${d.split_adjusted ? `<p class="splitnote"><span class="chip warn">Split-adjusted</span>${esc(String(d.split_adjusted.note).replace("valuation text above is", "the case and valuation text is"))}</p>` : ""}
+      <section class="dsec"><h3>Our 12-month forecast</h3>
+        <p><b>${money(f.target, cur)}</b> · ${pct(f.upside_pct)} from the close. The independent base case is ${money(v.base, cur)}.</p>
+        <p>${ratingEffect}</p></section>
       <div class="cases">${caseCard("bear")}${caseCard("base")}${caseCard("bull")}</div>
       <div class="dcols"><section class="dsec"><h3>Valuation</h3>${valuation}</section><section class="dsec"><h3>Analysts</h3>${street}${named}</section></div>
       ${d.analyst_notes ? `<section class="dsec"><h3>Analyst notes</h3><p class="prose">${researchText(d.analyst_notes)}</p></section>` : ""}
@@ -919,12 +930,12 @@ details.inline .kv { margin-top: 10px; }
   });
 
   // Methodology and data
-  const example = D.ranked.find(row => D.details[row.symbol]?.valuation?.base > 0 && row.close > 0);
+  const example = D.ranked.find(row => row.forecast?.target > 0 && row.close > 0);
   if (example) {
-    const target = money(D.details[example.symbol].valuation.base, example.currency);
+    const target = money(example.forecast.target, example.currency);
     const close = money(example.close, example.currency);
     const line = $("#upside-calculation");
-    line.textContent = `${example.symbol} at the ${day(example.close_date)} close: (${target} − ${close}) ÷ ${close} × 100 ≈ ${sgn(example.scenarios_pct.base)}.`;
+    line.textContent = `${example.symbol} at the ${day(example.close_date)} close: (${target} − ${close}) ÷ ${close} × 100 ≈ ${sgn(example.forecast.upside_pct)}.`;
     line.hidden = false;
   }
   const steps = [
@@ -957,11 +968,11 @@ details.inline .kv { margin-top: 10px; }
       || '<tr><td colspan="5" class="empty">Every screened issuer is in the list.</td></tr>'}</tbody></table></div>`;
   $("#foot").innerHTML = `<p class="disc">Research output, not investment advice. Figures come from public sources and model assumptions that can be wrong.</p><p>Stock Upside · ${day(D.reference_session)} edition</p>`;
 
-  $("#list-meta").innerHTML = `<p class="legend"><span><i class="lg-band"></i>Bear to bull range</span><span><i class="lg-dot"></i>Base case</span><span><i class="lg-ghost"></i>Last week's base case</span></p>
+  $("#list-meta").innerHTML = `<p class="legend"><span><i class="lg-band"></i>Bear to bull range</span><span><i class="lg-dot"></i>Our forecast</span>${X?.forecast_moves != null ? '<span><i class="lg-ghost"></i>Previous forecast</span>' : ""}</p>
     <span class="keys"><kbd>↑</kbd><kbd>↓</kbd> move <kbd>Enter</kbd> open <kbd>Esc</kbd> close</span>`;
   if (X) {
     const n = k => (X[k] || []).length, bits = X.previous_session
-      ? [[n("base_moves"), "estimate moves"], [n("analyst_calls"), "analyst calls"], [n("crossings"), `crossed $${cutB}B`]]
+      ? [X.forecast_moves != null ? [n("forecast_moves"), "forecast moves"] : [n("base_moves"), "base-case moves"], [n("analyst_calls"), "analyst calls"], [n("crossings"), `crossed $${cutB}B`]]
       : [[n("analyst_calls"), "analyst calls"], [n("research"), "researched"]];
     const jump = $("#week-jump");
     jump.innerHTML = `<span>This week: ${bits.map(([v, l], i) => `<span class="nw"><b>${v}</b> ${l}${i < bits.length - 1 ? " ·" : ""}</span>`).join(" ")}</span><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 2.5v9M3.5 8 7 11.5 10.5 8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;

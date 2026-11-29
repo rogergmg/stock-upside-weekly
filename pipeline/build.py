@@ -39,7 +39,7 @@ def main():
 
     batch = dict(universe=UNIVERSE_NAME, date=ref, horizon_months=12, companies=companies)
     write(DATA / "weekly" / f"{ref}.input.json", batch)
-    ranked = rank.compare(json.loads(json.dumps(batch), parse_float=str), order="base")
+    ranked = rank.compare(json.loads(json.dumps(batch), parse_float=str), order="forecast")
 
     def brief(r):
         return {k: r.get(k) for k in ("symbol", "issuer_id", "name", "sector", "industry", "country", "currency",
@@ -52,7 +52,7 @@ def main():
         universe=UNIVERSE_NAME, reference_session=ref, cutoff_usd=agg["cutoff_usd"],
         built_at=datetime.now(timezone.utc).isoformat(), fetched_at=agg["fetched_at"],
         universe_source=agg["universe_source"], counts=counts,
-        ranked=ranked["ranked"], omitted=ranked["omitted"],
+        forecast_method=rank.FORECAST_METHOD, ranked=ranked["ranked"], omitted=ranked["omitted"],
         issuers=[brief(r) for r in agg["issuers"]], details=details,
         failures=agg["failures"], rejected=read(DATA / "validation.json")["rejected"]
         if (DATA / "validation.json").exists() else [])

@@ -303,7 +303,7 @@ A slate-and-paper neutral system with a single blue accent and three tinted stat
 **Character:** One neutral face carried at four weights (400, 500, 600, 700 loaded; 400 to 600 used), with semibold headings and tight negative tracking that grows as size grows. Hierarchy comes from size, weight and the ink/body/muted steps, never from a second family or from all-caps.
 
 ### Hierarchy
-- **Display** (600, 28px, 1.15, -0.025em, tabular): the base-case return on each top-upside card, coloured as gain or loss.
+- **Display** (600, 28px, 1.15, -0.025em, tabular): the forecast return on each top-upside card, coloured as gain or loss.
 - **Headline** (600, 24px, 1.25, -0.022em; 21px on phones): the page's one h1, "Top upside".
 - **Figure** (600, 20px, -0.015em, tabular): case-card price targets. The funnel counts use the same treatment at 18px.
 - **Ticker** (600, 17px, -0.012em): the ticker on each top-upside card.
@@ -346,7 +346,7 @@ A hybrid: tonal layering (canvas, panel, sunk) does most of the work, and soft t
 ### Shadow Vocabulary
 - **Rest** (`box-shadow: 0 1px 2px rgba(15, 23, 42, .04), 0 2px 6px -2px rgba(15, 23, 42, .06)`; dark `0 1px 2px rgba(0, 0, 0, .35)`): every panel and top-upside card.
 - **Lift** (`box-shadow: 0 2px 4px rgba(15, 23, 42, .05), 0 14px 28px -10px rgba(15, 23, 42, .18)`; dark `0 2px 4px rgba(0, 0, 0, .4), 0 14px 28px -10px rgba(0, 0, 0, .7)`): top-upside card hover, paired with a 2px rise.
-- **Base-case ring** (`box-shadow: inset 0 0 0 1px` action line): doubles the base-case card's border so it reads as the selected estimate without a fill.
+- **Base-case ring** (`box-shadow: inset 0 0 0 1px` action line): doubles the base-case card's border to identify the starting valuation.
 
 ### Named Rules
 **The Lift Means Open Rule.** Only elements that open something rise on hover. Static panels never move.
@@ -355,10 +355,10 @@ A hybrid: tonal layering (canvas, panel, sunk) does most of the work, and soft t
 
 Gently rounded rectangles in four nested steps: 12px for panels and top-upside cards, 10px for cards inside a panel (case cards, funnel steps, the timeline and "Not in the list" frames), 8px for controls (inputs, select, icon buttons), and fully round pills and chips. Small fixed badges (rank, timeline action icons) use 6px, kbd keys 5px. Borders are always 1px hairlines; the one exception is the kbd key's 2px bottom edge, which reads as a keycap.
 
-Data marks are round: 4px stroke caps on range bars, a 5px base-case dot with a panel-coloured halo, a hollow 4px ghost ring for last week, 6px rating segments with 2px corners.
+Data marks are round: 4px stroke caps on range bars, a 5px forecast dot with a panel-coloured halo, a hollow 4px ghost ring for last week, 6px rating segments with 2px corners.
 
 ### Named Rules
-**The Shared Scale Rule.** Every range bar on the page uses one scale, computed from the whole ranked list, with a dashed zero tick. A hollow ghost ring marks last week's base case whenever it moved by half a point or more.
+**The Shared Scale Rule.** Every range bar on the page uses one scale, computed from the whole ranked list, with a dashed zero tick. A hollow ghost ring marks the previous comparable forecast whenever it moved by half a point or more.
 
 ## Components
 
@@ -366,10 +366,10 @@ Data marks are round: 4px stroke caps on range bars, a 5px base-case dot with a 
 Quiet, always present. Panel-white with a hairline bottom border, sticky under the safe area. The brand mark is a 24px geometric "U" monogram whose left descending stem in red (`#dc2626` light / `#f05252` dark) reverses at the base into an intense green rising arrow (`#16a34a` light / `#22c55e` dark). Nav links are 13.5px medium muted text in 6px by 10px pills; hover fills with the hover tone, and the current section (scrollspy) turns blue on the action wash.
 
 ### Top-upside cards
-The first thing read. Five equal cards, each a button that opens its stock in the list. Top line: ticker and a `#rank` badge. Then the company name (ellipsised), the "Our 12-month upside" label, the display-size base-case return in gain or loss colour, and the price pair: "Close · Nov 20" over the closing price, an arrow, then "Our target" over our base-case price (target in semibold ink, close in body tone). A "from X last week" line follows, then a full-width range bar with bear and bull end labels. Wall St. does not appear on the cards. Hover lifts 2px with the lift shadow and a stronger border (0.2s, standard ease, motion-gated).
+The first thing read. Five equal cards, each a button that opens its stock in the list. Top line: ticker and a `#rank` badge. Then the company name (ellipsised), the "Our 12-month upside" label, the display-size forecast return in gain or loss colour, and the price pair: "Close · Nov 20" over the closing price, an arrow, then "Our target" over our forecast price (target in semibold ink, close in body tone). A "from X last week" line follows, then a full-width range bar with bear and bull end labels. Wall St. does not appear on the cards. Hover lifts 2px with the lift shadow and a stronger border (0.2s, standard ease, motion-gated).
 
 ### Stocks table
-The reference list. A panel head with title, count line, search (with a `/` kbd hint inside the field) and a sector select. Under it, a meta strip carries the legend (range band, base-case dot, ghost ring) on the left and the kbd row (↑ ↓ move, Enter open, Esc close) on the right. Columns: `#`, Company (ticker, optional stale chip, muted name), Close, Our target (semibold ink), Upside (return pill, the default sort), Bear to bull (range bar plus range text), Wall St. avg (13px muted grey price and return, last, a quiet reference), and a chevron. Headers are 12px muted on the sunk tone and stick under the top bar; sortable headers are buttons that turn blue and semibold with an arrow when active. Rows hover to the hover tone; the open row takes the action wash and its chevron rotates 90 degrees and turns blue. Pending rows are muted with a "Research pending" chip.
+The reference list. A panel head with title, count line, search (with a `/` kbd hint inside the field) and a sector select. Under it, a meta strip carries the legend (range band, forecast dot, ghost ring) on the left and the kbd row (↑ ↓ move, Enter open, Esc close) on the right. Columns: `#`, Company (ticker, optional stale chip, muted name), Close, Our target (semibold ink), Upside (return pill, the default sort), Bear to bull (range bar plus range text), Wall St. avg (13px muted grey price and return, last, a quiet reference), and a chevron. Headers are 12px muted on the sunk tone and stick under the top bar; sortable headers are buttons that turn blue and semibold with an arrow when active. Rows hover to the hover tone; the open row takes the action wash and its chevron rotates 90 degrees and turns blue. Pending rows are muted with a "Research pending" chip.
 
 ### Phone list rows
 Each row is a full-width button: rank, ticker and name, and on the right the upside pill over "$close → **$target**". A second line holds the range bar and "Bear X% · Bull Y%". Wall St. lives in the row detail on phones. The open row takes the action wash and its detail opens beneath on the sunk tone.
@@ -377,7 +377,7 @@ Each row is a full-width button: rank, ticker and name, and on the right the ups
 ### Row detail
 Opens in a sunk well under the row with a 0.24s fade-and-drop reveal (motion-gated).
 - **Split note:** an amber "Split-adjusted" chip with a one-line explanation, above the cases.
-- **Case cards:** three 10px cards (bear, base, bull) with the price target in figure type, the return beside it, the driver in body text and the assumption in muted caption. The base case carries the "Our estimate" accent chip and a doubled blue hairline.
+- **Case cards:** three 10px cards (bear, base, bull) with the price target in figure type, the return beside it, the driver in body text and the assumption in muted caption. The independent base case has a doubled blue hairline. The forecast above it shows the effect of analyst ratings.
 - **Valuation:** a key-value list with a 150px muted key column (method, what the close implies, sensitivity, what to watch, next report, dividends, researched, market cap). Market cap comes last.
 - **Analysts:** stacked blocks split by hairlines. The Wall St. average block names its source and fetch date and draws the target strip (red low, green high, blue-ringed average, ink tick for the close). The Named analysts block shows the recency-weighted target with its own strip and an optional "Weighting checks" disclosure.
 - **Analyst ratings:** a full-width section that is always open, never behind a disclosure (Roger, 2026-11-23: ratings and their changes must be visible on every stock, as on the old page). Two columns on top: "Current ratings" (Sell, Hold, Buy counts over a row of 6px segments, plus the recency-weighted split) and "Changes recorded" (only non-zero counts of upgrades, downgrades, targets raised and targets cut, in gain or loss colour; reiterations and first sightings are not counted as changes). Below them is every analyst action, newest first, in a compact table inside a 10px frame: action, rating (prior → new), analyst and firm, target (prior → new), change, date and source. Action icons sit in 20px tinted tiles (green for a raise or upgrade, red for a cut or downgrade, neutral otherwise), with a sunk divider row at the last earnings release. On phones each action stacks into a small card: action and date, analyst and source, then rating with target and change. With no data, a single muted line replaces the section body.
@@ -404,8 +404,8 @@ A funnel of 10px sunk steps (big tabular count over a muted caption), two prose 
 
 ### Do:
 - **Do** keep our estimate and the Wall St. average in separate, labelled columns with separate sorts, and keep `#` as our rank.
-- **Do** put our base-case price target ahead of market cap wherever both appear; market cap is supporting detail.
-- **Do** draw every range bar on the one shared scale, with the ghost ring for last week's base case.
+- **Do** put our forecast price target ahead of market cap wherever both appear; market cap is supporting detail.
+- **Do** draw every range bar on the one shared scale, with the ghost ring for the previous comparable forecast.
 - **Do** use tabular figures for every number and Inter for every word.
 - **Do** keep panels at 12px corners, inner cards at 10px, controls at 8px and pills at 999px, with 1px hairlines and the rest shadow.
 - **Do** show the disclaimer ("Research output, not investment advice") in both the lede and the footer.

@@ -11,6 +11,90 @@
  "coverage": "partial",
  "events": [
   {
+   "analyst": "Connor Cerniglia",
+   "firm": "Bernstein",
+   "field": "target",
+   "value": 270,
+   "source_prior": null,
+   "issued_at": "2026-11-25",
+   "public_at": "2026-11-25T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/wm/forecast/"
+  },
+  {
+   "analyst": "Connor Cerniglia",
+   "firm": "Bernstein",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-25",
+   "public_at": "2026-11-25T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/wm/forecast/"
+  },
+  {
+   "analyst": "James Schumm",
+   "firm": "TD Cowen",
+   "field": "target",
+   "value": 275,
+   "source_prior": null,
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/wm/forecast/"
+  },
+  {
+   "analyst": "James Schumm",
+   "firm": "TD Cowen",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/wm/forecast/"
+  },
+  {
+   "analyst": "Toni Kaplan",
+   "firm": "Morgan Stanley",
+   "field": "target",
+   "value": 220,
+   "source_prior": null,
+   "issued_at": "2026-11-12",
+   "public_at": "2026-11-12T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/wm/forecast/"
+  },
+  {
+   "analyst": "Toni Kaplan",
+   "firm": "Morgan Stanley",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-12",
+   "public_at": "2026-11-12T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/wm/forecast/"
+  },
+  {
+   "analyst": "Sabahat Khan",
+   "firm": "RBC Capital",
+   "field": "target",
+   "value": 247,
+   "source_prior": null,
+   "issued_at": "2026-11-11",
+   "public_at": "2026-11-11T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/wm/forecast/"
+  },
+  {
+   "analyst": "Sabahat Khan",
+   "firm": "RBC Capital",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-11",
+   "public_at": "2026-11-11T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/wm/forecast/"
+  },
+  {
    "analyst": "Not named in source",
    "firm": "JPMorgan Chase",
    "field": "target",
@@ -165,6 +249,11 @@
    "label": "Newsquawk Q3 2026",
    "url": "https://www.newsquawk.com/headlines/waste-management-inc-wm-q3-2026-usd-adj-eps-215-exp-218-revenue-685bln-exp-681bln-adj-ebitda-212bln-exp-216bln",
    "supports": "EPS vs consensus"
+  },
+  {
+   "label": "StockAnalysis WM forecast",
+   "url": "https://stockanalysis.com/stocks/wm/forecast/",
+   "supports": "November 2026 analyst reiterations and price targets"
   }
  ]
 }

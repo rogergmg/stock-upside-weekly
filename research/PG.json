@@ -154,6 +154,76 @@
    "issued_at": "2026-11-04",
    "public_at": "2026-11-04T23:59:59-05:00",
    "source": "https://stockanalysis.com/stocks/pg/ratings/"
+  },
+  {
+   "analyst": "Robert Ottenstein",
+   "firm": "Evercore ISI",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/pg/ratings/"
+  },
+  {
+   "analyst": "Christopher Carey",
+   "firm": "Wells Fargo",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-18",
+   "public_at": "2026-11-18T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/pg/ratings/"
+  },
+  {
+   "analyst": "Robert Moskow",
+   "firm": "TD Cowen",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-20",
+   "public_at": "2026-11-20T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/pg/ratings/"
+  },
+  {
+   "analyst": "Filippo Falorni",
+   "firm": "Citi",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-23",
+   "public_at": "2026-11-23T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/pg/ratings/"
+  },
+  {
+   "analyst": "Peter Galbo",
+   "firm": "Bank of America Securities",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-23",
+   "public_at": "2026-11-23T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/pg/ratings/"
+  },
+  {
+   "analyst": "Dara Mohsenian",
+   "firm": "Morgan Stanley",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-23",
+   "public_at": "2026-11-23T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/pg/ratings/"
+  },
+  {
+   "analyst": "Lauren Lieberman",
+   "firm": "Barclays",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/pg/ratings/"
   }
  ],
  "valuation": {
@@ -184,7 +254,7 @@
   "next_disclosure": "Q2 FY2027 results, expected late January 2027 (date not confirmed)."
  },
  "dividend_per_share": 4.35,
- "analyst_notes": "Seven named analysts (four Buy-equivalent, three Hold) from two secondary sources; all targets are $166-$180 after post-earnings raises (TD Cowen 150 to 166, Piper 145 to 167, Freedom 164 to 176), so the Street sits about 0-6% above the close versus my base of about +2%. Gap to base is roughly one turn of P/E or about $0.15 of FY2028 EPS. Horizons are undocumented, so none enter the weighted target. Later calls (Wells Fargo, UBS, Barclays, Evercore) fall after the reference close and are excluded; Morgan Stanley and Wells Fargo post-Q1 raises were undated.",
+ "analyst_notes": "Eleven named analysts are on file from secondary sources: seven Buy-equivalent, four Hold at their latest rating call. Seven rating calls were added from the StockAnalysis (TipRanks) table for Nov 17-24: Evercore ISI (Ottenstein), Wells Fargo (Carey), TD Cowen (Moskow), Citi (Falorni), Bank of America (Galbo), Morgan Stanley (Mohsenian) and Barclays (Lieberman). That table labels every call Buy or Hold; MarketBeat quotes Morgan Stanley as \"overweight\" and Bank of America as \"buy\" for the Nov 23 notes, and Barclays as \"equal weight\" for its Oct 26 note, but those articles name no analyst. Citi is Nov 23 on StockAnalysis while MarketBeat says \"Friday\" (Nov 20). Bernstein shows Cristian Rios on Nov 20 against Zhihan Ma on Nov 4 with no handover found, so Rios is excluded. The StockAnalysis page was last updated Nov 24, so Nov 25-27 calls are unchecked. Target events are unchanged from the Nov 13 research: targets are $166-$180, horizons are undocumented, and none enter the weighted target. Later target moves (e.g. Morgan Stanley $192, Bank of America $190, Wells Fargo $188) are not added.",
  "sources": [
   {
    "label": "P&G Q1 FY2027 release",
@@ -205,6 +275,16 @@
    "label": "Stocktwits Q1 price-target hikes",
    "url": "https://stocktwits.com/news-articles/markets/equity/p-and-g-s-q1-results-draw-price-target-hikes-as-analysts-cite-stronger-underlying-performance/cZxySipRBxo",
    "supports": "Evercore, Citi, RBC calls"
+  },
+  {
+   "label": "MarketBeat: Morgan Stanley PG note (Nov 23)",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-procter-gamble-nyse-pg-stock-price-expected-to-rise-morgan-stanley-analyst-says-2026-11-23/",
+   "supports": "Firm rating wording \"overweight\" (no analyst named)"
+  },
+  {
+   "label": "MarketBeat: Bank of America PG note (Nov 23)",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-procter-gamble-nyse-pg-stock-price-expected-to-rise-bank-of-america-analyst-says-2026-11-23/",
+   "supports": "Firm rating wording \"buy\" (no analyst named)"
   }
  ]
 }

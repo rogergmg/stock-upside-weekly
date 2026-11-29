@@ -140,6 +140,66 @@
    "public_at": "2026-10-21T23:59:59-04:00",
    "bucket": "Hold",
    "source": "https://stockanalysis.com/stocks/jnj/ratings/"
+  },
+  {
+   "analyst": "Lee Hambright",
+   "firm": "Bernstein",
+   "field": "rating",
+   "value": "Hold",
+   "issued_at": "2026-10-14",
+   "public_at": "2026-10-14T23:59:59-04:00",
+   "bucket": "Hold",
+   "source": "https://www.tipranks.com/stocks/jnj/forecast"
+  },
+  {
+   "analyst": "Larry Biegelsen",
+   "firm": "Wells Fargo",
+   "field": "rating",
+   "value": "Buy",
+   "issued_at": "2026-10-15",
+   "public_at": "2026-10-15T23:59:59-04:00",
+   "bucket": "Buy",
+   "source": "https://www.tipranks.com/stocks/jnj/forecast"
+  },
+  {
+   "analyst": "David Risinger",
+   "firm": "Leerink Partners",
+   "field": "rating",
+   "value": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "bucket": "Buy",
+   "source": "https://www.tipranks.com/experts/analysts/david-risinger"
+  },
+  {
+   "analyst": "Jason Gerberry",
+   "firm": "Bank of America Securities",
+   "field": "rating",
+   "value": "Neutral",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T20:45:19-05:00",
+   "bucket": "Hold",
+   "source": "https://www.tipranks.com/news/the-fly/johnson-johnson-price-target-raised-to-292-from-275-at-bofa-thefly-news"
+  },
+  {
+   "analyst": "Chris Schott",
+   "firm": "J.P. Morgan",
+   "field": "rating",
+   "value": "Neutral",
+   "issued_at": "2026-11-20",
+   "public_at": "2026-11-20T12:48:48-05:00",
+   "bucket": "Hold",
+   "source": "https://www.marketbeat.com/instant-alerts/analyst-jpmorgan-chase-co-issues-positive-forecast-for-johnson-johnson-nyse-jnj-stock-price-2026-11-20/"
+  },
+  {
+   "analyst": "Hans Engel",
+   "firm": "Erste Group",
+   "field": "rating",
+   "value": "Buy",
+   "issued_at": "2026-11-27",
+   "public_at": "2026-11-27T10:06:33-05:00",
+   "bucket": "Buy",
+   "source": "https://www.marketbeat.com/instant-alerts/analyst-johnson-johnson-nyse-jnj-stock-rated-buy-in-new-coverage-at-erste-group-bank-2026-11-27/"
   }
  ],
  "valuation": {
@@ -170,7 +230,7 @@
   "next_disclosure": "Q4 and FY2026 results with initial 2027 guidance, expected mid-January 2027 (date not confirmed)."
  },
  "dividend_per_share": null,
- "analyst_notes": "Seven named calls sourced from a single aggregator table: six Buys (Morgan Stanley, UBS, Goldman Sachs, RBC, TD Cowen, Scotiabank) with targets of $280-$320, and an Erste Group downgrade to Hold on Oct 21 with no target. Morgan Stanley trimmed $294 to $292 the day after earnings; the other prior values were not sourced. The targets average about $296, roughly 3-4% above my base case, equal to about $0.50 of FY2027 EPS at 25x or about one turn of multiple. Leerink (Nov 17) and Bank of America (Nov 18) calls fall after the reference close and are excluded; a TD Cowen Underweight snippet conflicts with the Buy and was disregarded. Horizons are not documented, so no target enters the weighted average.",
+ "analyst_notes": "Target events are as of the Nov 13 research close and were not updated; rating events run to the Nov 27 close. Six Buys (Morgan Stanley, UBS, Goldman Sachs, RBC, TD Cowen, Scotiabank) carry targets of $280-$320 from a single aggregator table. Ratings added through Nov 27: Wells Fargo (Biegelsen) Buy and Bernstein (Hambright) Hold from TipRanks, Leerink (Risinger) Buy reiterated Nov 17, Bank of America (Gerberry) Neutral and J.P. Morgan (Schott) Neutral from dated wire stories, and Erste Group (Engel) Buy on Nov 27, which replaces the Oct 21 Hold. Morgan Stanley trimmed $294 to $292 the day after earnings; the other prior values were not sourced. The targets average about $296, roughly 3-4% above my base case, equal to about $0.50 of FY2027 EPS at 25x or about one turn of multiple. The Nov 17-20 target moves (Bank of America $275 to $292, J.P. Morgan $285 to $300) are not in events. The BofA and J.P. Morgan stories do not name the analyst; Schott and Gerberry come from StockAnalysis pages matching firm, date and target move. Erste Nov 27 is described as new coverage (MarketBeat), resumed (Investing.com) and reiterated (StockAnalysis), so it is recorded as a Buy that supersedes the Oct 21 Hold. StockAnalysis and TipRanks name Michael Nedelcovych on the TD Cowen Nov 9 $300 Buy; the existing Chris LoBianco row is kept as the same seat. A TD Cowen Underweight snippet conflicts with the Buy and was disregarded. Horizons are not documented, so no target enters the weighted average.",
  "sources": [
   {
    "label": "J&J Q3 2026 results press release",
@@ -191,6 +251,46 @@
    "label": "24/7 Wall St. post-earnings note",
    "url": "https://247wallst.com/investing/2026/10/14/jj-beat-and-raised-the-stock-fell-anyway-heres-what-the-target-says/",
    "supports": "Reaction to Q3 and M&A dilution"
+  },
+  {
+   "label": "TipRanks JNJ forecast table",
+   "url": "https://www.tipranks.com/stocks/jnj/forecast",
+   "supports": "Named rating rows: Biegelsen (Wells Fargo, Oct 15), Hambright (Bernstein, Oct 14), Schott, Gerberry, Risinger, Engel; labels are provider wording"
+  },
+  {
+   "label": "TipRanks David Risinger page",
+   "url": "https://www.tipranks.com/experts/analysts/david-risinger",
+   "supports": "Leerink Buy reiterated Nov 17 2026 at $272"
+  },
+  {
+   "label": "TheFly via TipRanks: BofA JNJ target $292",
+   "url": "https://www.tipranks.com/news/the-fly/johnson-johnson-price-target-raised-to-292-from-275-at-bofa-thefly-news",
+   "supports": "BofA keeps Neutral, $275 to $292; published 2026-11-18T01:45:19Z; analyst name not in text"
+  },
+  {
+   "label": "StockAnalysis Jason Gerberry page",
+   "url": "https://stockanalysis.com/analysts/jason-gerberry/",
+   "supports": "Names Gerberry on the BofA Nov 17 JNJ call ($275 to $292)"
+  },
+  {
+   "label": "MarketBeat: JPMorgan JNJ target $300",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-jpmorgan-chase-co-issues-positive-forecast-for-johnson-johnson-nyse-jnj-stock-price-2026-11-20/",
+   "supports": "JPMorgan neutral, $285 to $300, note issued Nov 20; published 2026-11-20T17:48:48Z; analyst name not in text"
+  },
+  {
+   "label": "StockAnalysis Chris Schott page",
+   "url": "https://stockanalysis.com/analysts/chris-schott/",
+   "supports": "Names Schott on the J.P. Morgan Nov 20 JNJ call ($285 to $300)"
+  },
+  {
+   "label": "MarketBeat: Erste Group JNJ Buy",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-johnson-johnson-nyse-jnj-stock-rated-buy-in-new-coverage-at-erste-group-bank-2026-11-27/",
+   "supports": "Erste Group Buy, Nov 27; published 2026-11-27T15:06:33Z; MarketBeat says initiated coverage"
+  },
+  {
+   "label": "Investing.com: Erste Group resumes JNJ at Buy",
+   "url": "https://www.investing.com/news/analyst-ratings/erste-group-resumes-johnson--johnson-stock-rating-with-buy-on-growth-outlook-93CH-5053279",
+   "supports": "Names Hans Engel; says Erste resumed coverage at Buy on Nov 27"
   }
  ]
 }

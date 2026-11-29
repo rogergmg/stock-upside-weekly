@@ -1,356 +1,401 @@
 {
-  "issuer_id": "Visa Inc.",
-  "symbol": "V",
-  "researched_at": "2026-11-28",
-  "research_close": {
-    "close": 429.56,
-    "close_date": "2026-11-27"
+ "issuer_id": "Visa Inc.",
+ "symbol": "V",
+ "researched_at": "2026-11-28",
+ "research_close": {
+  "close": 429.56,
+  "close_date": "2026-11-27"
+ },
+ "currency": "USD",
+ "earnings_at": "2026-10-27T16:05:22-04:00",
+ "coverage": "partial",
+ "events": [
+  {
+   "analyst": "Moshe Katri",
+   "firm": "Wedbush",
+   "field": "target",
+   "value": 487,
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/v/forecast/"
   },
-  "currency": "USD",
-  "earnings_at": "2026-10-27T16:05:22-04:00",
-  "coverage": "partial",
-  "events": [
-    {
-      "analyst": "Moshe Katri",
-      "firm": "Wedbush",
-      "field": "target",
-      "value": 487,
-      "issued_at": "2026-11-24",
-      "public_at": "2026-11-24T23:59:59-05:00",
-      "horizon_months": null,
-      "source": "https://stockanalysis.com/stocks/v/forecast/"
-    },
-    {
-      "analyst": "Moshe Katri",
-      "firm": "Wedbush",
-      "field": "rating",
-      "value": "Outperform",
-      "bucket": "Buy",
-      "issued_at": "2026-11-24",
-      "public_at": "2026-11-24T23:59:59-05:00",
-      "source": "https://www.tipranks.com/news/the-fly/visa-initiated-with-an-outperform-at-wedbush-thefly-news"
-    },
-    {
-      "analyst": "Harshita Rawat",
-      "firm": "Bernstein",
-      "field": "target",
-      "value": 486,
-      "source_prior": 475,
-      "issued_at": "2026-11-11",
-      "public_at": "2026-11-11T23:59:59-05:00",
-      "horizon_months": null,
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Harshita Rawat",
-      "firm": "Bernstein",
-      "field": "rating",
-      "value": "Outperform",
-      "bucket": "Buy",
-      "issued_at": "2026-11-11",
-      "public_at": "2026-11-11T23:59:59-05:00",
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Bryan Keane",
-      "firm": "Citigroup",
-      "field": "target",
-      "value": 490,
-      "source_prior": 440,
-      "issued_at": "2026-11-10",
-      "public_at": "2026-11-10T23:59:59-05:00",
-      "horizon_months": 12,
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Bryan Keane",
-      "firm": "Citigroup",
-      "field": "rating",
-      "value": "Buy",
-      "bucket": "Buy",
-      "issued_at": "2026-11-10",
-      "public_at": "2026-11-10T23:59:59-05:00",
-      "source": "https://stockanalysis.com/stocks/v/forecast/"
-    },
-    {
-      "analyst": "Mikhail Paramonov",
-      "firm": "Freedom Capital Markets",
-      "field": "target",
-      "value": 427,
-      "source_prior": 410,
-      "issued_at": "2026-11-04",
-      "public_at": "2026-11-04T23:59:59-05:00",
-      "horizon_months": null,
-      "source": "https://www.tikr.com/blog/visa-downgraded-to-hold-freedom-capital-427-target"
-    },
-    {
-      "analyst": "Mikhail Paramonov",
-      "firm": "Freedom Capital Markets",
-      "field": "rating",
-      "value": "Hold",
-      "bucket": "Hold",
-      "issued_at": "2026-11-04",
-      "public_at": "2026-11-04T23:59:59-05:00",
-      "source": "https://www.tikr.com/blog/visa-downgraded-to-hold-freedom-capital-427-target"
-    },
-    {
-      "analyst": "Ramsey El-Assal",
-      "firm": "Cantor Fitzgerald",
-      "field": "target",
-      "value": 500,
-      "source_prior": 445,
-      "issued_at": "2026-10-30",
-      "public_at": "2026-10-30T23:59:59-04:00",
-      "horizon_months": null,
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Ramsey El-Assal",
-      "firm": "Cantor Fitzgerald",
-      "field": "rating",
-      "value": "Overweight",
-      "bucket": "Buy",
-      "issued_at": "2026-10-30",
-      "public_at": "2026-10-30T23:59:59-04:00",
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Jason Kupferberg",
-      "firm": "Wells Fargo",
-      "field": "target",
-      "value": 463,
-      "source_prior": 432,
-      "issued_at": "2026-10-29",
-      "public_at": "2026-10-29T23:59:59-04:00",
-      "horizon_months": null,
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Jason Kupferberg",
-      "firm": "Wells Fargo",
-      "field": "rating",
-      "value": "Overweight",
-      "bucket": "Buy",
-      "issued_at": "2026-10-29",
-      "public_at": "2026-10-29T23:59:59-04:00",
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "James Faucette",
-      "firm": "Morgan Stanley",
-      "field": "target",
-      "value": 471,
-      "source_prior": 416,
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "horizon_months": null,
-      "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings"
-    },
-    {
-      "analyst": "James Faucette",
-      "firm": "Morgan Stanley",
-      "field": "rating",
-      "value": "Overweight",
-      "bucket": "Buy",
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings"
-    },
-    {
-      "analyst": "Bill Carcache",
-      "firm": "Piper Sandler",
-      "field": "target",
-      "value": 479,
-      "source_prior": 430,
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "horizon_months": null,
-      "source": "https://stockanalysis.com/analysts/bill-carcache/"
-    },
-    {
-      "analyst": "Bill Carcache",
-      "firm": "Piper Sandler",
-      "field": "rating",
-      "value": "Overweight",
-      "bucket": "Buy",
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Tien-Tsin Huang",
-      "firm": "J.P. Morgan",
-      "field": "target",
-      "value": 455,
-      "source_prior": 450,
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "horizon_months": null,
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Tien-Tsin Huang",
-      "firm": "J.P. Morgan",
-      "field": "rating",
-      "value": "Overweight",
-      "bucket": "Buy",
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Bryan Bergin",
-      "firm": "TD Cowen",
-      "field": "target",
-      "value": 450,
-      "source_prior": 420,
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "horizon_months": null,
-      "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings"
-    },
-    {
-      "analyst": "Bryan Bergin",
-      "firm": "TD Cowen",
-      "field": "rating",
-      "value": "Buy",
-      "bucket": "Buy",
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings"
-    },
-    {
-      "analyst": "Nik Cremo",
-      "firm": "Barclays",
-      "field": "target",
-      "value": 440,
-      "source_prior": 420,
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "horizon_months": 12,
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Nik Cremo",
-      "firm": "Barclays",
-      "field": "rating",
-      "value": "Overweight",
-      "bucket": "Buy",
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    },
-    {
-      "analyst": "Adam Frisch",
-      "firm": "Evercore ISI",
-      "field": "target",
-      "value": 405,
-      "source_prior": 370,
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "horizon_months": null,
-      "source": "https://stockanalysis.com/analysts/adam-frisch/"
-    },
-    {
-      "analyst": "Adam Frisch",
-      "firm": "Evercore ISI",
-      "field": "rating",
-      "value": "In-Line",
-      "bucket": "Hold",
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T23:59:59-04:00",
-      "source": "https://www.benzinga.com/quote/V/price-targets"
-    }
-  ],
-  "valuation": {
-    "method": "Forward non-GAAP diluted Class A EPS x justified P/E at the 12-month target date (Nov 2027), when FY2027 (ending Sep 30, 2027) is reported and investors price FY2028 EPS. Starting from FY2026 actuals in the Oct 27, 2026 Form 8-K and Nov 5, 2026 Form 10-K: net revenue $45,903M (+15% reported, +14% constant-dollar; value-added services $14.2B, +31%), non-GAAP operating expenses $14,919M (non-GAAP operating income $30,984M, 67.5% margin), non-GAAP non-operating expense $(141)M, non-GAAP tax rate 17.9%, non-GAAP net income $25,314M, diluted shares 1,907M (Q4 run-rate 1,882M after $20.5B FY2026 buybacks), non-GAAP diluted EPS $13.27 (GAAP $12.32), and free cash flow $22,057M ($23,728M operating cash flow less $1,671M capex). Management's FY2027 outlook calls for low-double-digit adjusted constant-dollar net revenue growth, low-double-digit opex growth modestly below revenue, $250M-$300M non-operating expense, ~19% tax rate, and low-double-digit to low-teens adjusted EPS growth, with ~25% of payments volume up for renewal (up from 20% in FY2026). Primary USD NYSE listing; no FX or ADR conversion.",
-    "bear": 318.36,
-    "base": 440.44,
-    "bull": 516.42,
-    "cases": {
-      "bear": {
-        "driver": "Consumer spending and cross-border travel cool, the 25% FY2027 contract renewal cycle pushes client incentives above trend, and debit/interchange regulatory or litigation pressure weighs on pricing. Net revenue grows 7.5% in FY2027 and 7.0% in FY2028, non-GAAP operating margin eases to 66.0% by FY2028, tax rate is 19.5%, non-op expense is $300M, diluted shares fall to 1,835M, and the multiple de-rates below Visa's 5-year ~22x trough.",
-        "assumption": "FY2028E non-GAAP EPS $15.16 (FY2027E $14.03) at 21.0x",
-        "target": 318.36
-      },
-      "base": {
-        "driver": "Net revenue grows 11.0% in FY2027 ($50.95B) and 10.5% in FY2028 ($56.30B) as value-added services compounds in the low-20s percent and offsets heavier FY2027 renewal incentives. Non-GAAP operating margin rises 20 bps/year to 67.9% in FY2028, non-op expense is $275M, tax rate steps up to 19.0% per guidance, and ~$20B/year in buybacks brings diluted shares to 1,855M in FY2027 and 1,815M in FY2028 (EPS +12.6% in FY2027, +13.4% in FY2028). Rated at 26.0x, slightly above the ~24.9x 5-year average forward P/E for rising VAS mix.",
-        "assumption": "FY2028E non-GAAP EPS $16.94 (FY2027E $14.94) at 26.0x",
-        "target": 440.44
-      },
-      "bull": {
-        "driver": "Global consumption and cross-border volumes stay strong while VAS sustains ~25% growth with tokenization and agentic-commerce monetization and renewals clear with minimal incentive drag. Net revenue grows 13.0% in FY2027 and 12.5% in FY2028, non-GAAP operating margin expands to 68.8%, tax rate is 18.5%, non-op expense is $250M, diluted shares drop to 1,795M, and P/E holds near the top of Visa's 5-year range.",
-        "assumption": "FY2028E non-GAAP EPS $18.12 (FY2027E $15.52) at 28.5x",
-        "target": 516.42
-      }
-    },
-    "implied_by_close": "At $429.56, V trades at 32.4x FY2026 non-GAAP EPS ($13.27), 28.8x base FY2027E EPS ($14.94), and 25.4x base FY2028E EPS ($16.94). The 2-analyst 12-month weighted target of $466.25 (+8.5% upside vs +2.5% base) implies 27.5x base FY2028E EPS, or $17.93 EPS (+5.9% above model) at 26.0x; the 38-analyst Yahoo Finance mean of $454.10 (+5.7%) implies 26.8x base FY2028E EPS or $17.47 EPS (+3.1%) at 26.0x.",
-    "sensitivity": "One turn of forward P/E moves the base target by $16.94 (3.9 pp of the $429.56 close); $1.00 of FY2028E EPS moves it by $26.00 (6.1 pp).",
-    "watch_metric": "Constant-dollar net revenue growth and client incentives as a share of gross revenue (29.7% in Q4 FY2026) during the 25%-of-volume FY2027 renewal wave, alongside VAS growth against the low-to-mid-20s outlook and cross-border volume ex-intra-Europe (14% in Q4).",
-    "next_disclosure": "Fiscal Q1 2027 earnings release, expected late January 2027 (market trackers estimate Jan 27-28, 2027; unconfirmed by Visa)."
+  {
+   "analyst": "Moshe Katri",
+   "firm": "Wedbush",
+   "field": "rating",
+   "value": "Outperform",
+   "bucket": "Buy",
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "source": "https://www.tipranks.com/news/the-fly/visa-initiated-with-an-outperform-at-wedbush-thefly-news"
   },
-  "dividend_per_share": 3.12,
-  "analyst_notes": "All 12 sampled analysts updated after the Oct 27 Q4 FY2026 report, with 11 target raises and one initiation (Wedbush's Moshe Katri at $487 Outperform on Nov 24); 10 are Buy-equivalent and 2 are Hold-equivalent, including Freedom Capital's Mikhail Paramonov downgrading to Hold on Nov 4 despite lifting his target from $410 to $427 on FY2027 renewal and growth-moderation concerns. Named targets span $405 (Evercore ISI's Adam Frisch) to $500 (Cantor Fitzgerald's Ramsey El-Assal) with a $467.00 median ($462.75 mean), slightly above the 38-analyst Yahoo Finance aggregate mean of $454.10 (median $462.50, range $330-$500). Only two firms in the sample have verified published 12-month target-horizon disclosures (Citigroup at $490 and Barclays at $440), so the 90-day weighted 12-month target of $466.25 is concentrated (52.5% weight on Citi); Morgan Stanley (12-18m), Truist (12-18m, omitted from events), Wedbush (6-12m), and brokers without open 12-month target-horizon disclosures carry null horizons. The +6.0 pp gap between the $466.25 weighted target (+8.5%) and the $440.44 base case (+2.5%) equates to 1.5 turns of FY2028E P/E (27.5x vs 26.0x) or $0.99 (+5.9%) higher FY2028E EPS, consistent with Street consensus FY2028E EPS of $17.13 sitting 1.1% above our $16.94 base model.",
-  "sources": [
-    {
-      "label": "Visa Q4 and Full-Year FY2026 Form 8-K Exhibit 99.1 (filed Oct 27, 2026 at 16:05:22 EDT)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000126/q42026earningsrelease.htm",
-      "supports": "FY2026 net revenue $45,903M, GAAP/non-GAAP EPS ($12.32/$13.27), operating expenses, OCF $23,728M, capex $1,671M, buybacks $20.5B, diluted shares 1,907M/1,882M, $0.780 quarterly dividend"
-    },
-    {
-      "label": "Visa FY2026 Form 10-K (period ended Sep 30, 2026; filed Nov 5, 2026)",
-      "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
-      "supports": "FY2026 value-added services revenue $14.2B (+31% y/y), Oct 29, 2026 Class A/B/C share counts"
-    },
-    {
-      "label": "TradingKey: Visa Q4 FY2026 earnings call transcript summary",
-      "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
-      "supports": "FY2027 guidance (low-double-digit revenue, low-double-digit to low-teens EPS, ~25% volume renewal cycle, VAS low-to-mid-20s growth, $250M-$300M non-op expense, ~19% tax rate)"
-    },
-    {
-      "label": "StockAnalysis: Visa (V) stock forecast and analyst ratings",
-      "url": "https://stockanalysis.com/stocks/v/forecast/",
-      "supports": "Named analyst calls (Katri, Rawat, Keane, Paramonov), S&P Global FY2027E/FY2028E consensus EPS ($15.03/$17.13), historical forward P/E, 41-analyst rating mix"
-    },
-    {
-      "label": "TIKR: Visa downgraded to Hold at $427 by Freedom Capital Markets",
-      "url": "https://www.tikr.com/blog/visa-downgraded-to-hold-freedom-capital-427-target",
-      "supports": "Mikhail Paramonov Nov 4, 2026 downgrade to Hold, target $410 to $427, renewal/incentive rationale"
-    },
-    {
-      "label": "TipRanks / The Fly: Visa initiated with an Outperform at Wedbush",
-      "url": "https://www.tipranks.com/news/the-fly/visa-initiated-with-an-outperform-at-wedbush-thefly-news",
-      "supports": "Moshe Katri Nov 24, 2026 Outperform initiation, $487 target"
-    },
-    {
-      "label": "Benzinga: Visa analysts increase forecasts following Q4 results",
-      "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings",
-      "supports": "Oct 28, 2026 calls by Morgan Stanley (Faucette $416 to $471) and TD Cowen (Bergin $420 to $450)"
-    },
-    {
-      "label": "Benzinga: Visa (V) analyst price targets log",
-      "url": "https://www.benzinga.com/quote/V/price-targets",
-      "supports": "Oct-Nov 2026 dated targets and priors for Bernstein (Rawat), Citi (Keane), Cantor Fitzgerald (El-Assal), Wells Fargo (Kupferberg), Piper Sandler (Carcache), J.P. Morgan (Huang), Barclays (Cremo), Evercore ISI (Frisch)"
-    },
-    {
-      "label": "StockAnalysis: Bill Carcache analyst coverage page",
-      "url": "https://stockanalysis.com/analysts/bill-carcache/",
-      "supports": "Piper Sandler Oct 28, 2026 target raise $430 to $479 corroboration"
-    },
-    {
-      "label": "StockAnalysis: Adam Frisch analyst coverage page",
-      "url": "https://stockanalysis.com/analysts/adam-frisch/",
-      "supports": "Evercore ISI Oct 28, 2026 Hold/In-Line target raise $370 to $405 corroboration"
-    },
-    {
-      "label": "Citi Research: Guide to Fundamental Research Investment Ratings (PDF)",
-      "url": "https://www.citigroup.com/rcs/citigpa/storage/public/icpublic/rsch_pdf_30191908.pdf",
-      "supports": "Citigroup 12-month target horizon"
-    },
-    {
-      "label": "Barclays Research: Guide to the Barclays Research Price Target",
-      "url": "https://publicresearch.barclays.com/misc/priceTargetGuide.html",
-      "supports": "Barclays 12-month target horizon"
-    }
-  ]
+  {
+   "analyst": "Harshita Rawat",
+   "firm": "Bernstein",
+   "field": "target",
+   "value": 486,
+   "source_prior": 475,
+   "issued_at": "2026-11-11",
+   "public_at": "2026-11-11T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Harshita Rawat",
+   "firm": "Bernstein",
+   "field": "rating",
+   "value": "Outperform",
+   "bucket": "Buy",
+   "issued_at": "2026-11-11",
+   "public_at": "2026-11-11T23:59:59-05:00",
+   "source": "https://www.boerse-global.de/visa-aktie-stablecoin-signal/842192"
+  },
+  {
+   "analyst": "Bryan Keane",
+   "firm": "Citigroup",
+   "field": "target",
+   "value": 490,
+   "source_prior": 440,
+   "issued_at": "2026-11-10",
+   "public_at": "2026-11-10T23:59:59-05:00",
+   "horizon_months": 12,
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Bryan Keane",
+   "firm": "Citigroup",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-10",
+   "public_at": "2026-11-10T23:59:59-05:00",
+   "source": "https://goldesel.de/aktien/news/visa-aktie-citigroup-hebt-kursziel-auf-490-us-dollar-und-bestatigt-kaufempfehlung"
+  },
+  {
+   "analyst": "Mikhail Paramonov",
+   "firm": "Freedom Capital Markets",
+   "field": "target",
+   "value": 427,
+   "source_prior": 410,
+   "issued_at": "2026-11-04",
+   "public_at": "2026-11-04T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://www.tikr.com/blog/visa-downgraded-to-hold-freedom-capital-427-target"
+  },
+  {
+   "analyst": "Mikhail Paramonov",
+   "firm": "Freedom Capital Markets",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-04",
+   "public_at": "2026-11-04T23:59:59-05:00",
+   "source": "https://www.tikr.com/blog/visa-downgraded-to-hold-freedom-capital-427-target"
+  },
+  {
+   "analyst": "Ramsey El-Assal",
+   "firm": "Cantor Fitzgerald",
+   "field": "target",
+   "value": 500,
+   "source_prior": 445,
+   "issued_at": "2026-10-30",
+   "public_at": "2026-10-30T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Ramsey El-Assal",
+   "firm": "Cantor Fitzgerald",
+   "field": "rating",
+   "value": "Overweight",
+   "bucket": "Buy",
+   "issued_at": "2026-10-30",
+   "public_at": "2026-10-30T23:59:59-04:00",
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Jason Kupferberg",
+   "firm": "Wells Fargo",
+   "field": "target",
+   "value": 463,
+   "source_prior": 432,
+   "issued_at": "2026-10-29",
+   "public_at": "2026-10-29T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Jason Kupferberg",
+   "firm": "Wells Fargo",
+   "field": "rating",
+   "value": "Overweight",
+   "bucket": "Buy",
+   "issued_at": "2026-10-29",
+   "public_at": "2026-10-29T23:59:59-04:00",
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Dan Dolev",
+   "firm": "Mizuho",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-10-29",
+   "public_at": "2026-10-29T23:59:59-04:00",
+   "source": "https://stockanalysis.com/stocks/v/ratings/"
+  },
+  {
+   "analyst": "James Faucette",
+   "firm": "Morgan Stanley",
+   "field": "target",
+   "value": 471,
+   "source_prior": 416,
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings"
+  },
+  {
+   "analyst": "James Faucette",
+   "firm": "Morgan Stanley",
+   "field": "rating",
+   "value": "Overweight",
+   "bucket": "Buy",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings"
+  },
+  {
+   "analyst": "Bill Carcache",
+   "firm": "Piper Sandler",
+   "field": "target",
+   "value": 479,
+   "source_prior": 430,
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/analysts/bill-carcache/"
+  },
+  {
+   "analyst": "Bill Carcache",
+   "firm": "Piper Sandler",
+   "field": "rating",
+   "value": "Overweight",
+   "bucket": "Buy",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Tien-Tsin Huang",
+   "firm": "J.P. Morgan",
+   "field": "target",
+   "value": 455,
+   "source_prior": 450,
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Tien-Tsin Huang",
+   "firm": "J.P. Morgan",
+   "field": "rating",
+   "value": "Overweight",
+   "bucket": "Buy",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Bryan Bergin",
+   "firm": "TD Cowen",
+   "field": "target",
+   "value": 450,
+   "source_prior": 420,
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings"
+  },
+  {
+   "analyst": "Bryan Bergin",
+   "firm": "TD Cowen",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings"
+  },
+  {
+   "analyst": "Nik Cremo",
+   "firm": "Barclays",
+   "field": "target",
+   "value": 440,
+   "source_prior": 420,
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "horizon_months": 12,
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Nik Cremo",
+   "firm": "Barclays",
+   "field": "rating",
+   "value": "Overweight",
+   "bucket": "Buy",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Adam Frisch",
+   "firm": "Evercore ISI",
+   "field": "target",
+   "value": 405,
+   "source_prior": 370,
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/analysts/adam-frisch/"
+  },
+  {
+   "analyst": "Adam Frisch",
+   "firm": "Evercore ISI",
+   "field": "rating",
+   "value": "In-Line",
+   "bucket": "Hold",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Harshita Rawat",
+   "firm": "Bernstein",
+   "field": "rating",
+   "value": "Outperform",
+   "bucket": "Buy",
+   "issued_at": "2026-11-11",
+   "public_at": "2026-11-11T23:59:59-05:00",
+   "source": "https://www.benzinga.com/quote/V/price-targets"
+  },
+  {
+   "analyst": "Bryan Keane",
+   "firm": "Citigroup",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-10",
+   "public_at": "2026-11-10T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/v/forecast/"
+  }
+ ],
+ "valuation": {
+  "method": "Forward non-GAAP diluted Class A EPS x justified P/E at the 12-month target date (Nov 2027), when FY2027 (ending Sep 30, 2027) is reported and investors price FY2028 EPS. Starting from FY2026 actuals in the Oct 27, 2026 Form 8-K and Nov 5, 2026 Form 10-K: net revenue $45,903M (+15% reported, +14% constant-dollar; value-added services $14.2B, +31%), non-GAAP operating expenses $14,919M (non-GAAP operating income $30,984M, 67.5% margin), non-GAAP non-operating expense $(141)M, non-GAAP tax rate 17.9%, non-GAAP net income $25,314M, diluted shares 1,907M (Q4 run-rate 1,882M after $20.5B FY2026 buybacks), non-GAAP diluted EPS $13.27 (GAAP $12.32), and free cash flow $22,057M ($23,728M operating cash flow less $1,671M capex). Management's FY2027 outlook calls for low-double-digit adjusted constant-dollar net revenue growth, low-double-digit opex growth modestly below revenue, $250M-$300M non-operating expense, ~19% tax rate, and low-double-digit to low-teens adjusted EPS growth, with ~25% of payments volume up for renewal (up from 20% in FY2026). Primary USD NYSE listing; no FX or ADR conversion.",
+  "bear": 318.36,
+  "base": 440.44,
+  "bull": 516.42,
+  "cases": {
+   "bear": {
+    "driver": "Consumer spending and cross-border travel cool, the 25% FY2027 contract renewal cycle pushes client incentives above trend, and debit/interchange regulatory or litigation pressure weighs on pricing. Net revenue grows 7.5% in FY2027 and 7.0% in FY2028, non-GAAP operating margin eases to 66.0% by FY2028, tax rate is 19.5%, non-op expense is $300M, diluted shares fall to 1,835M, and the multiple de-rates below Visa's 5-year ~22x trough.",
+    "assumption": "FY2028E non-GAAP EPS $15.16 (FY2027E $14.03) at 21.0x",
+    "target": 318.36
+   },
+   "base": {
+    "driver": "Net revenue grows 11.0% in FY2027 ($50.95B) and 10.5% in FY2028 ($56.30B) as value-added services compounds in the low-20s percent and offsets heavier FY2027 renewal incentives. Non-GAAP operating margin rises 20 bps/year to 67.9% in FY2028, non-op expense is $275M, tax rate steps up to 19.0% per guidance, and ~$20B/year in buybacks brings diluted shares to 1,855M in FY2027 and 1,815M in FY2028 (EPS +12.6% in FY2027, +13.4% in FY2028). Rated at 26.0x, slightly above the ~24.9x 5-year average forward P/E for rising VAS mix.",
+    "assumption": "FY2028E non-GAAP EPS $16.94 (FY2027E $14.94) at 26.0x",
+    "target": 440.44
+   },
+   "bull": {
+    "driver": "Global consumption and cross-border volumes stay strong while VAS sustains ~25% growth with tokenization and agentic-commerce monetization and renewals clear with minimal incentive drag. Net revenue grows 13.0% in FY2027 and 12.5% in FY2028, non-GAAP operating margin expands to 68.8%, tax rate is 18.5%, non-op expense is $250M, diluted shares drop to 1,795M, and P/E holds near the top of Visa's 5-year range.",
+    "assumption": "FY2028E non-GAAP EPS $18.12 (FY2027E $15.52) at 28.5x",
+    "target": 516.42
+   }
+  },
+  "implied_by_close": "At $429.56, V trades at 32.4x FY2026 non-GAAP EPS ($13.27), 28.8x base FY2027E EPS ($14.94), and 25.4x base FY2028E EPS ($16.94). The 2-analyst 12-month weighted target of $466.25 (+8.5% upside vs +2.5% base) implies 27.5x base FY2028E EPS, or $17.93 EPS (+5.9% above model) at 26.0x; the 38-analyst Yahoo Finance mean of $454.10 (+5.7%) implies 26.8x base FY2028E EPS or $17.47 EPS (+3.1%) at 26.0x.",
+  "sensitivity": "One turn of forward P/E moves the base target by $16.94 (3.9 pp of the $429.56 close); $1.00 of FY2028E EPS moves it by $26.00 (6.1 pp).",
+  "watch_metric": "Constant-dollar net revenue growth and client incentives as a share of gross revenue (29.7% in Q4 FY2026) during the 25%-of-volume FY2027 renewal wave, alongside VAS growth against the low-to-mid-20s outlook and cross-border volume ex-intra-Europe (14% in Q4).",
+  "next_disclosure": "Fiscal Q1 2027 earnings release, expected late January 2027 (market trackers estimate Jan 27-28, 2027; unconfirmed by Visa)."
+ },
+ "dividend_per_share": 3.12,
+ "analyst_notes": "All 12 sampled analysts updated after the Oct 27 Q4 FY2026 report, with 11 target raises and one initiation (Wedbush's Moshe Katri at $487 Outperform on Nov 24); 10 are Buy-equivalent and 2 are Hold-equivalent among those with targets (a thirteenth rating, Mizuho's Dan Dolev at Buy on Oct 29, has no recorded target), including Freedom Capital's Mikhail Paramonov downgrading to Hold on Nov 4 despite lifting his target from $410 to $427 on FY2027 renewal and growth-moderation concerns. Named targets span $405 (Evercore ISI's Adam Frisch) to $500 (Cantor Fitzgerald's Ramsey El-Assal) with a $467.00 median ($462.75 mean), slightly above the 38-analyst Yahoo Finance aggregate mean of $454.10 (median $462.50, range $330-$500). Only two firms in the sample have verified published 12-month target-horizon disclosures (Citigroup at $490 and Barclays at $440), so the 90-day weighted 12-month target of $466.25 is concentrated (52.5% weight on Citi); Morgan Stanley (12-18m), Truist (12-18m, omitted from events), Wedbush (6-12m), and brokers without open 12-month target-horizon disclosures carry null horizons. The +6.0 pp gap between the $466.25 weighted target (+8.5%) and the $440.44 base case (+2.5%) equates to 1.5 turns of FY2028E P/E (27.5x vs 26.0x) or $0.99 (+5.9%) higher FY2028E EPS, consistent with Street consensus FY2028E EPS of $17.13 sitting 1.1% above our $16.94 base model.",
+ "sources": [
+  {
+   "label": "Visa Q4 and Full-Year FY2026 Form 8-K Exhibit 99.1 (filed Oct 27, 2026 at 16:05:22 EDT)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001403161/000140316126000126/q42026earningsrelease.htm",
+   "supports": "FY2026 net revenue $45,903M, GAAP/non-GAAP EPS ($12.32/$13.27), operating expenses, OCF $23,728M, capex $1,671M, buybacks $20.5B, diluted shares 1,907M/1,882M, $0.780 quarterly dividend"
+  },
+  {
+   "label": "Visa FY2026 Form 10-K (period ended Sep 30, 2026; filed Nov 5, 2026)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm",
+   "supports": "FY2026 value-added services revenue $14.2B (+31% y/y), Oct 29, 2026 Class A/B/C share counts"
+  },
+  {
+   "label": "TradingKey: Visa Q4 FY2026 earnings call transcript summary",
+   "url": "https://www.tradingkey.com/news/transcripts/262244217-tradingkey",
+   "supports": "FY2027 guidance (low-double-digit revenue, low-double-digit to low-teens EPS, ~25% volume renewal cycle, VAS low-to-mid-20s growth, $250M-$300M non-op expense, ~19% tax rate)"
+  },
+  {
+   "label": "StockAnalysis: Visa (V) stock forecast and analyst ratings",
+   "url": "https://stockanalysis.com/stocks/v/forecast/",
+   "supports": "Named analyst calls (Katri, Rawat, Keane, Paramonov), S&P Global FY2027E/FY2028E consensus EPS ($15.03/$17.13), historical forward P/E, 41-analyst rating mix"
+  },
+  {
+   "label": "TIKR: Visa downgraded to Hold at $427 by Freedom Capital Markets",
+   "url": "https://www.tikr.com/blog/visa-downgraded-to-hold-freedom-capital-427-target",
+   "supports": "Mikhail Paramonov Nov 4, 2026 downgrade to Hold, target $410 to $427, renewal/incentive rationale"
+  },
+  {
+   "label": "TipRanks / The Fly: Visa initiated with an Outperform at Wedbush",
+   "url": "https://www.tipranks.com/news/the-fly/visa-initiated-with-an-outperform-at-wedbush-thefly-news",
+   "supports": "Moshe Katri Nov 24, 2026 Outperform initiation, $487 target"
+  },
+  {
+   "label": "Benzinga: Visa analysts increase forecasts following Q4 results",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/10/62652659/visa-analysts-increase-their-forecasts-following-upbeat-q3-earnings",
+   "supports": "Oct 28, 2026 calls by Morgan Stanley (Faucette $416 to $471) and TD Cowen (Bergin $420 to $450)"
+  },
+  {
+   "label": "Benzinga: Visa (V) analyst price targets log",
+   "url": "https://www.benzinga.com/quote/V/price-targets",
+   "supports": "Oct-Nov 2026 dated targets and priors for Bernstein (Rawat), Citi (Keane), Cantor Fitzgerald (El-Assal), Wells Fargo (Kupferberg), Piper Sandler (Carcache), J.P. Morgan (Huang), Barclays (Cremo), Evercore ISI (Frisch)"
+  },
+  {
+   "label": "StockAnalysis: Bill Carcache analyst coverage page",
+   "url": "https://stockanalysis.com/analysts/bill-carcache/",
+   "supports": "Piper Sandler Oct 28, 2026 target raise $430 to $479 corroboration"
+  },
+  {
+   "label": "StockAnalysis: Adam Frisch analyst coverage page",
+   "url": "https://stockanalysis.com/analysts/adam-frisch/",
+   "supports": "Evercore ISI Oct 28, 2026 Hold/In-Line target raise $370 to $405 corroboration"
+  },
+  {
+   "label": "StockAnalysis: Visa (V) analyst ratings table",
+   "url": "https://stockanalysis.com/stocks/v/ratings/",
+   "supports": "Mizuho (Dan Dolev) Oct 29, 2026 rating shown as Buy (Maintains), target $425 to $440 (target not recorded)"
+  },
+  {
+   "label": "Goldesel: Citigroup raises Visa target to $490, keeps Buy",
+   "url": "https://goldesel.de/aktien/news/visa-aktie-citigroup-hebt-kursziel-auf-490-us-dollar-und-bestatigt-kaufempfehlung",
+   "supports": "Citigroup Nov 10, 2026 rating wording Buy"
+  },
+  {
+   "label": "Boerse Global: Bernstein confirms Outperform on Visa (Nov 13, 2026)",
+   "url": "https://www.boerse-global.de/visa-aktie-stablecoin-signal/842192",
+   "supports": "Bernstein rating wording Outperform on the 'Wednesday' target raise from $475 to $486 (Nov 11 inferred from page date)"
+  },
+  {
+   "label": "Citi Research: Guide to Fundamental Research Investment Ratings (PDF)",
+   "url": "https://www.citigroup.com/rcs/citigpa/storage/public/icpublic/rsch_pdf_30191908.pdf",
+   "supports": "Citigroup 12-month target horizon"
+  },
+  {
+   "label": "Barclays Research: Guide to the Barclays Research Price Target",
+   "url": "https://publicresearch.barclays.com/misc/priceTargetGuide.html",
+   "supports": "Barclays 12-month target horizon"
+  }
+ ]
 }

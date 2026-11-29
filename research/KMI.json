@@ -1,278 +1,186 @@
 {
-  "issuer_id": "Kinder Morgan, Inc.",
-  "symbol": "KMI",
-  "researched_at": "2026-11-23",
-  "research_close": {
-    "close": 31.92,
-    "close_date": "2026-11-13"
+ "issuer_id": "Kinder Morgan, Inc.",
+ "symbol": "KMI",
+ "researched_at": "2026-11-29",
+ "research_close": {
+  "close": 32.07,
+  "close_date": "2026-11-27"
+ },
+ "currency": "USD",
+ "earnings_at": "2026-10-21T16:05:00-04:00",
+ "coverage": "partial",
+ "events": [
+  {
+   "firm": "Jefferies",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-25",
+   "public_at": "2026-11-25T23:59:59-05:00",
+   "source": "https://www.gurufocus.com/",
+   "analyst": "Jefferies"
   },
-  "currency": "USD",
-  "earnings_at": "2026-10-21T16:05:00-04:00",
-  "coverage": "partial",
-  "events": [
-    {
-      "analyst": "John Mackay",
-      "firm": "Goldman Sachs",
-      "field": "rating",
-      "value": "Buy",
-      "bucket": "Buy",
-      "issued_at": "2026-11-13",
-      "public_at": "2026-11-13T17:00:00-05:00",
-      "source": "https://stockanalysis.com/stocks/kmi/forecast/"
-    },
-    {
-      "analyst": "John Mackay",
-      "firm": "Goldman Sachs",
-      "field": "target",
-      "value": 36.0,
-      "issued_at": "2026-11-13",
-      "public_at": "2026-11-13T17:00:00-05:00",
-      "horizon_months": null,
-      "source": "https://stockanalysis.com/stocks/kmi/forecast/"
-    },
-    {
-      "analyst": "Theresa Chen",
-      "firm": "Barclays",
-      "field": "rating",
-      "value": "Buy",
-      "bucket": "Buy",
-      "issued_at": "2026-11-11",
-      "public_at": "2026-11-11T17:00:00-05:00",
-      "source": "https://stockanalysis.com/stocks/kmi/forecast/"
-    },
-    {
-      "analyst": "Theresa Chen",
-      "firm": "Barclays",
-      "field": "target",
-      "value": 34.0,
-      "issued_at": "2026-11-11",
-      "public_at": "2026-11-11T17:00:00-05:00",
-      "horizon_months": null,
-      "source": "https://stockanalysis.com/stocks/kmi/forecast/"
-    },
-    {
-      "analyst": "Robert Kad",
-      "firm": "Morgan Stanley",
-      "field": "rating",
-      "value": "Equal-Weight",
-      "bucket": "Hold",
-      "issued_at": "2026-11-03",
-      "public_at": "2026-11-03T17:00:00-05:00",
-      "source": "https://www.marketbeat.com/stocks/NYSE/KMI/forecast/"
-    },
-    {
-      "analyst": "Robert Kad",
-      "firm": "Morgan Stanley",
-      "field": "target",
-      "value": 39.0,
-      "source_prior": 40.0,
-      "issued_at": "2026-11-03",
-      "public_at": "2026-11-03T17:00:00-05:00",
-      "horizon_months": null,
-      "source": "https://www.marketbeat.com/stocks/NYSE/KMI/forecast/"
-    },
-    {
-      "analyst": "Jeremy Tonet",
-      "firm": "JPMorgan",
-      "field": "rating",
-      "value": "Neutral",
-      "bucket": "Hold",
-      "issued_at": "2026-11-02",
-      "public_at": "2026-11-02T17:00:00-05:00",
-      "source": "https://stockanalysis.com/stocks/kmi/forecast/"
-    },
-    {
-      "analyst": "Jeremy Tonet",
-      "firm": "JPMorgan",
-      "field": "target",
-      "value": 37.0,
-      "source_prior": 36.0,
-      "issued_at": "2026-11-02",
-      "public_at": "2026-11-02T17:00:00-05:00",
-      "horizon_months": null,
-      "source": "https://stockanalysis.com/stocks/kmi/forecast/"
-    },
-    {
-      "analyst": "Elvira Scotto",
-      "firm": "RBC Capital",
-      "field": "rating",
-      "value": "Sector Perform",
-      "bucket": "Hold",
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T17:00:00-04:00",
-      "source": "https://stockanalysis.com/stocks/kmi/forecast/"
-    },
-    {
-      "analyst": "Elvira Scotto",
-      "firm": "RBC Capital",
-      "field": "target",
-      "value": 38.0,
-      "source_prior": 36.0,
-      "issued_at": "2026-10-28",
-      "public_at": "2026-10-28T17:00:00-04:00",
-      "horizon_months": null,
-      "source": "https://stockanalysis.com/stocks/kmi/forecast/"
-    },
-    {
-      "analyst": "Brandon Bingham",
-      "firm": "Scotiabank",
-      "field": "rating",
-      "value": "Sector Perform",
-      "bucket": "Hold",
-      "issued_at": "2026-10-27",
-      "public_at": "2026-10-27T17:00:00-04:00",
-      "source": "https://www.lighthorse.io/stocks/KMI"
-    },
-    {
-      "analyst": "Brandon Bingham",
-      "firm": "Scotiabank",
-      "field": "target",
-      "value": 34.0,
-      "source_prior": 32.0,
-      "issued_at": "2026-10-27",
-      "public_at": "2026-10-27T17:00:00-04:00",
-      "horizon_months": null,
-      "source": "https://www.lighthorse.io/stocks/KMI"
-    },
-    {
-      "analyst": "Spiro Dounis",
-      "firm": "Citigroup",
-      "field": "rating",
-      "value": "Neutral",
-      "bucket": "Hold",
-      "issued_at": "2026-10-23",
-      "public_at": "2026-10-23T17:00:00-04:00",
-      "source": "https://www.lighthorse.io/stocks/KMI"
-    },
-    {
-      "analyst": "Spiro Dounis",
-      "firm": "Citigroup",
-      "field": "target",
-      "value": 35.0,
-      "source_prior": 34.0,
-      "issued_at": "2026-10-23",
-      "public_at": "2026-10-23T17:00:00-04:00",
-      "horizon_months": null,
-      "source": "https://www.lighthorse.io/stocks/KMI"
-    },
-    {
-      "analyst": "Michael Blum",
-      "firm": "Wells Fargo",
-      "field": "rating",
-      "value": "Overweight",
-      "bucket": "Buy",
-      "issued_at": "2026-10-22",
-      "public_at": "2026-10-22T17:00:00-04:00",
-      "source": "https://www.benzinga.com/quote/KMI/analyst-ratings"
-    },
-    {
-      "analyst": "Michael Blum",
-      "firm": "Wells Fargo",
-      "field": "target",
-      "value": 39.0,
-      "source_prior": 36.0,
-      "issued_at": "2026-10-22",
-      "public_at": "2026-10-22T17:00:00-04:00",
-      "horizon_months": null,
-      "source": "https://www.benzinga.com/quote/KMI/analyst-ratings"
-    },
-    {
-      "analyst": "Gabe Moreen",
-      "firm": "Mizuho",
-      "field": "rating",
-      "value": "Outperform",
-      "bucket": "Buy",
-      "issued_at": "2026-10-22",
-      "public_at": "2026-10-22T17:00:00-04:00",
-      "source": "https://www.benzinga.com/quote/KMI/analyst-ratings"
-    },
-    {
-      "analyst": "Gabe Moreen",
-      "firm": "Mizuho",
-      "field": "target",
-      "value": 39.0,
-      "source_prior": 37.0,
-      "issued_at": "2026-10-22",
-      "public_at": "2026-10-22T17:00:00-04:00",
-      "horizon_months": null,
-      "source": "https://www.benzinga.com/quote/KMI/analyst-ratings"
-    },
-    {
-      "analyst": "Julien Dumoulin-Smith",
-      "firm": "Jefferies",
-      "field": "rating",
-      "value": "Hold",
-      "bucket": "Hold",
-      "issued_at": "2026-10-22",
-      "public_at": "2026-10-22T17:00:00-04:00",
-      "source": "https://www.lighthorse.io/stocks/KMI"
-    },
-    {
-      "analyst": "Julien Dumoulin-Smith",
-      "firm": "Jefferies",
-      "field": "target",
-      "value": 37.0,
-      "source_prior": 33.0,
-      "issued_at": "2026-10-22",
-      "public_at": "2026-10-22T17:00:00-04:00",
-      "horizon_months": null,
-      "source": "https://www.lighthorse.io/stocks/KMI"
-    }
-  ],
-  "valuation": {
-    "method": "Forward EPS x P/E (FY2027 Adjusted EPS viewed at the 12-month target date)",
-    "bear": 26.98,
-    "base": 33.88,
-    "bull": 39.69,
-    "cases": {
-      "bear": {
-        "driver": "Slower natural gas volume growth, project execution delays, and multiple compression",
-        "assumption": "FY2027 Adjusted EPS $1.42 at 19.0x",
-        "target": 26.98
-      },
-      "base": {
-        "driver": "Steady fee-based natural gas pipeline cash flows and initial contributions from $14.4B backlog",
-        "assumption": "FY2027 Adjusted EPS $1.54 at 22.0x",
-        "target": 33.88
-      },
-      "bull": {
-        "driver": "Accelerated LNG and power-demand pipeline expansion with margin upside",
-        "assumption": "FY2027 Adjusted EPS $1.62 at 24.5x",
-        "target": 39.69
-      }
-    },
-    "implied_by_close": "At base FY2027 Adjusted EPS of $1.54, the $31.92 close implies 20.7x; the ~$37.15-$37.50 Street consensus target implies ~24.1x-24.4x (or FY2027 EPS of ~$1.69-$1.70 at 22.0x).",
-    "sensitivity": "One turn of P/E moves the base target by $1.54 (4.8 pp).",
-    "watch_metric": "Natural gas pipeline transport volumes, $14.4B project backlog execution, and FY2027 Adjusted EBITDA/EPS guidance",
-    "next_disclosure": "Q4 2026 / FY2026 earnings release and FY2027 budget guidance (expected January 2027)"
+  {
+   "firm": "Jefferies",
+   "field": "target",
+   "value": 34.0,
+   "source_prior": 37.0,
+   "issued_at": "2026-11-25",
+   "public_at": "2026-11-25T23:59:59-05:00",
+   "horizon_months": 12,
+   "source": "https://www.gurufocus.com/",
+   "analyst": "Jefferies"
   },
-  "dividend_per_share": 1.19,
-  "analyst_notes": "Following KMI's Q3 2026 earnings beat on Oct 21, 2026 ($0.35 Adjusted EPS vs $0.33 consensus) and record $14.4B backlog, at least ten named analysts updated targets between Oct 22 and Nov 13, 2026, mostly raising targets into the $34-$40 range while maintaining a split Buy/Hold rating mix. Street targets (~$37.15-$37.50 consensus) sit ~10-11 pp above our $33.88 base case, reflecting either a higher ~24.1x-24.4x forward P/E or ~10% higher FY2027 EPS.",
-  "sources": [
-    {
-      "label": "KMI Q3 2026 Earnings Release",
-      "url": "https://www.kindermorgan.com/Newsroom/Press-Releases",
-      "supports": "Q3 2026 Adjusted EPS ($0.35), Adjusted EBITDA ($2.18B), $14.4B backlog, FY2026 guidance (>13% above $1.36 Adjusted EPS budget), $0.2975 quarterly dividend"
-    },
-    {
-      "label": "MarketBeat KMI Forecast",
-      "url": "https://www.marketbeat.com/stocks/NYSE/KMI/forecast/",
-      "supports": "Morgan Stanley target, FY2027 EPS estimates, consensus target"
-    },
-    {
-      "label": "StockAnalysis KMI Forecast",
-      "url": "https://stockanalysis.com/stocks/kmi/forecast/",
-      "supports": "Goldman Sachs, Barclays, JPMorgan, RBC Capital ratings and targets"
-    },
-    {
-      "label": "Benzinga KMI Analyst Ratings",
-      "url": "https://www.benzinga.com/quote/KMI/analyst-ratings",
-      "supports": "Wells Fargo and Mizuho post-Q3 2026 target raises"
-    },
-    {
-      "label": "Lighthorse KMI Analyst Actions",
-      "url": "https://www.lighthorse.io/stocks/KMI",
-      "supports": "Scotiabank, Citigroup, Jefferies post-Q3 2026 target raises"
-    }
-  ]
+  {
+   "firm": "Morgan Stanley",
+   "field": "rating",
+   "value": "Equal-Weight",
+   "bucket": "Hold",
+   "issued_at": "2026-11-03",
+   "public_at": "2026-11-03T23:59:59-05:00",
+   "source": "https://www.lighthorse.io/",
+   "analyst": "Morgan Stanley"
+  },
+  {
+   "firm": "Morgan Stanley",
+   "field": "target",
+   "value": 39.0,
+   "source_prior": 40.0,
+   "issued_at": "2026-11-03",
+   "public_at": "2026-11-03T23:59:59-05:00",
+   "horizon_months": 12,
+   "source": "https://www.lighthorse.io/",
+   "analyst": "Morgan Stanley"
+  },
+  {
+   "firm": "JPMorgan",
+   "field": "rating",
+   "value": "Neutral",
+   "bucket": "Hold",
+   "issued_at": "2026-11-02",
+   "public_at": "2026-11-02T23:59:59-05:00",
+   "source": "https://www.lighthorse.io/",
+   "analyst": "JPMorgan"
+  },
+  {
+   "firm": "JPMorgan",
+   "field": "target",
+   "value": 37.0,
+   "source_prior": 36.0,
+   "issued_at": "2026-11-02",
+   "public_at": "2026-11-02T23:59:59-05:00",
+   "horizon_months": 12,
+   "source": "https://www.lighthorse.io/",
+   "analyst": "JPMorgan"
+  },
+  {
+   "firm": "RBC Capital",
+   "field": "rating",
+   "value": "Sector Perform",
+   "bucket": "Hold",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-05:00",
+   "source": "https://www.lighthorse.io/",
+   "analyst": "RBC Capital"
+  },
+  {
+   "firm": "RBC Capital",
+   "field": "target",
+   "value": 38.0,
+   "source_prior": 36.0,
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-05:00",
+   "horizon_months": 12,
+   "source": "https://www.lighthorse.io/",
+   "analyst": "RBC Capital"
+  },
+  {
+   "firm": "Scotiabank",
+   "field": "rating",
+   "value": "Sector Perform",
+   "bucket": "Hold",
+   "issued_at": "2026-10-27",
+   "public_at": "2026-10-27T23:59:59-05:00",
+   "source": "https://www.lighthorse.io/",
+   "analyst": "Scotiabank"
+  },
+  {
+   "firm": "Scotiabank",
+   "field": "target",
+   "value": 34.0,
+   "source_prior": 32.0,
+   "issued_at": "2026-10-27",
+   "public_at": "2026-10-27T23:59:59-05:00",
+   "horizon_months": 12,
+   "source": "https://www.lighthorse.io/",
+   "analyst": "Scotiabank"
+  },
+  {
+   "firm": "Citigroup",
+   "field": "rating",
+   "value": "Neutral",
+   "bucket": "Hold",
+   "issued_at": "2026-10-23",
+   "public_at": "2026-10-23T23:59:59-05:00",
+   "source": "https://www.lighthorse.io/",
+   "analyst": "Citigroup"
+  },
+  {
+   "firm": "Citigroup",
+   "field": "target",
+   "value": 35.0,
+   "source_prior": 34.0,
+   "issued_at": "2026-10-23",
+   "public_at": "2026-10-23T23:59:59-05:00",
+   "horizon_months": 12,
+   "source": "https://www.lighthorse.io/",
+   "analyst": "Citigroup"
+  }
+ ],
+ "valuation": {
+  "method": "Forward EV/Adjusted EBITDA (FY2027E Adjusted EBITDA less projected year-end net debt, divided by ~2.23B diluted shares)",
+  "bear": 26.64,
+  "base": 34.48,
+  "bull": 42.29,
+  "cases": {
+   "bear": {
+    "driver": "Natural gas transport volumes soften and project execution lags",
+    "assumption": "FY2027E Adjusted EBITDA $8.80B at 10.5x EV/EBITDA less $33.0B net debt / 2.23B shares",
+    "target": 26.64
+   },
+   "base": {
+    "driver": "Steady natural gas pipeline utilization and $14.4B backlog ramp",
+    "assumption": "FY2027E Adjusted EBITDA $9.30B at 11.8x EV/EBITDA less $32.8B net debt / 2.23B shares",
+    "target": 34.48
+   },
+   "bull": {
+    "driver": "Accelerated LNG export and power-generation gas demand",
+    "assumption": "FY2027E Adjusted EBITDA $9.75B at 13.0x EV/EBITDA less $32.5B net debt / 2.23B shares",
+    "target": 42.29
+   }
+  },
+  "implied_by_close": "At $32.07 close (~$104.3B EV), the market implies 11.2x base FY2027E Adjusted EBITDA of $9.30B; the $36.17 average analyst target implies 12.2x.",
+  "sensitivity": "One turn of EV/EBITDA moves the base target by $4.17 (12.1 pp)",
+  "watch_metric": "Quarterly Adjusted EBITDA, Net Debt-to-Adjusted EBITDA leverage (3.6x year-end target), and natural gas project backlog",
+  "next_disclosure": "Q4 / FY2026 earnings release (expected January 2027)"
+ },
+ "dividend_per_share": 1.19,
+ "analyst_notes": "All six tracked brokers hold Neutral/Hold-equivalent ratings following Q3 2026 earnings on October 21, 2026, with targets clustered between $34 and $39 (average $36.17). Recent November revisions from Jefferies ($34, down from $37) and Morgan Stanley ($39, down from $40) trimmed upside slightly, leaving the Street ~4.9% above our $34.48 base case.",
+ "sources": [
+  {
+   "label": "Kinder Morgan Q3 2026 Earnings Release",
+   "url": "https://ir.kindermorgan.com/",
+   "supports": "Q3 2026 Adjusted EBITDA ($2.180B), Adjusted EPS ($0.35), FY2026 guidance, 3.6x leverage target, $14.4B backlog, $1.19 annualized dividend"
+  },
+  {
+   "label": "SEC EDGAR KMI Filings (CIK 0001506307)",
+   "url": "https://www.sec.gov/edgar/browse/?CIK=0001506307",
+   "supports": "Q3 2026 Form 10-Q share count and balance sheet debt"
+  },
+  {
+   "label": "MarketBeat KMI Consensus & Estimates",
+   "url": "https://www.marketbeat.com/stocks/NYSE/KMI/forecast/",
+   "supports": "FY2027 EPS consensus (~$1.42-$1.43) and analyst target context"
+  }
+ ]
 }

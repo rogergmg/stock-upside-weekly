@@ -16,6 +16,66 @@
    "field": "rating",
    "value": "Buy",
    "bucket": "Buy",
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ko/ratings/"
+  },
+  {
+   "analyst": "Dara Mohsenian",
+   "firm": "Morgan Stanley",
+   "field": "rating",
+   "value": "Overweight",
+   "bucket": "Buy",
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "source": "https://longbridge.com/en/news/306593146"
+  },
+  {
+   "analyst": "Nik Modi",
+   "firm": "RBC Capital",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ko/ratings/"
+  },
+  {
+   "analyst": "Robert Ottenstein",
+   "firm": "Evercore ISI",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-18",
+   "public_at": "2026-11-18T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ko/ratings/"
+  },
+  {
+   "analyst": "Margaret-May Binshtok",
+   "firm": "Wolfe Research",
+   "field": "rating",
+   "value": "Outperform",
+   "bucket": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-18T23:59:59-05:00",
+   "source": "https://www.tradingview.com/news/seekingalpha:76457b23b094b:0-beverage-breakdown-coca-cola-keurig-dr-pepper-and-celsius-are-top-picks-at-wolfe-research-/"
+  },
+  {
+   "analyst": "Robert Moskow",
+   "firm": "TD Cowen",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "source": "https://www.tikr.com/blog/td-cowen-raises-its-coca-cola-target-to-112-is-it-still-too-low"
+  },
+  {
+   "analyst": "Peter Galbo",
+   "firm": "Bank of America Securities",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
    "issued_at": "2026-11-13",
    "public_at": "2026-11-13T23:59:59-05:00",
    "source": "https://stockanalysis.com/stocks/ko/ratings/"
@@ -122,6 +182,16 @@
    "issued_at": "2026-10-28",
    "public_at": "2026-10-28T23:59:59-04:00",
    "source": "https://stockanalysis.com/stocks/ko/ratings/"
+  },
+  {
+   "analyst": "Dara Mohsenian",
+   "firm": "Morgan Stanley",
+   "field": "rating",
+   "value": "Overweight",
+   "bucket": "Buy",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "source": "https://www.investing.com/news/analyst-ratings/morgan-stanley-raises-cocacola-stock-price-target-on-pricing-power-93CH-4978640"
   }
  ],
  "valuation": {
@@ -152,7 +222,7 @@
   "next_disclosure": "Q4 and FY2026 results with initial 2027 guidance, expected mid-February 2027 (date not confirmed)."
  },
  "dividend_per_share": null,
- "analyst_notes": "Six named analysts through the Nov 13 close, all from one aggregator table: four Buys (BofA, DBS, Evercore ISI, UBS) and two Holds (Bernstein, Freedom Capital Markets). Five targets range from $89 to $106 (equal-weight average $98.8) with the close at $99.25, so the named group implies roughly flat price returns, close to my base case; the gap is about 0 pp, equal to 28x on $3.5 EPS. All calls came after the Oct 27 earnings release except the BofA rating, and four of five targets were raised or set after it; none has a documented 12-month horizon. Wolfe Research (initiation, Buy) and TD Cowen ($104 to $112) on Nov 17 are after the reference close and excluded.",
+ "analyst_notes": "Ten named analysts have a rating on file through Nov 24: eight in the Buy bucket (Bank of America, DBS, Evercore ISI, UBS, TD Cowen, Morgan Stanley, Wolfe Research, RBC) and two Holds (Bernstein, Freedom Capital Markets). Targets were not refreshed in this pass, so the five named targets still run from $89 to $106 (equal-weight average $98.8) against a $97.40 close on Nov 27, and none has a documented 12-month horizon. TD Cowen's $112 target (from $104, Robert Moskow, Nov 17) is the highest published figure but is not entered as a target row; the stockanalysis table also shows Morgan Stanley $103, Bank of America $100 and RBC $96 on Nov 24. Rating labels are the wording on the page cited for each row: Morgan Stanley and Wolfe use the source's \"Overweight\" and \"Outperform\", while the Nov 18 Evercore ISI, Nov 24 Bank of America and Nov 24 RBC rows carry stockanalysis's \"Buy\" (data from TipRanks, no broker wording seen), and the earlier Bernstein row says \"Hold\" although TIKR reports \"Market Perform\" for Bernstein on Nov 3. Gaps: stockanalysis names Cristian Rios on the Nov 13 Bernstein call, the file names Alexia Burland Howard, and this is unresolved; Wolfe is dated Nov 17 by stockanalysis but described as a Wednesday (Nov 18) initiation, so public_at uses Nov 18; the Morgan Stanley Nov 24 row takes its wording from Longbridge and the analyst name from stockanalysis; the provider table was last updated Nov 24, so Nov 25-27 is unchecked; Wells Fargo ($100), Piper Sandler ($102 from $95, Oct 26) and RBC (Oct 26) calls have no opened page naming the analyst and date and are not added.",
  "sources": [
   {
    "label": "Q3 2026 earnings release",
@@ -162,7 +232,7 @@
   {
    "label": "Stockanalysis KO analyst ratings",
    "url": "https://stockanalysis.com/stocks/ko/ratings/",
-   "supports": "Named analyst ratings and targets"
+   "supports": "Named analyst ratings and targets; Nov 17-24 rows (TipRanks data, provider-normalized labels)"
   },
   {
    "label": "Q4 2025 earnings release",
@@ -173,6 +243,31 @@
    "label": "Coca-Cola raises FY2026 outlook (press)",
    "url": "https://stocktwits.com/news-articles/markets/equity/coca-cola-raises-fy-2026-outlook-ceo-cites-sustained-momentum-after-q3-earnings-beat/cZUeJfIRBCO",
    "supports": "Raised EPS growth outlook"
+  },
+  {
+   "label": "TIKR: TD Cowen raises KO target to $112",
+   "url": "https://www.tikr.com/blog/td-cowen-raises-its-coca-cola-target-to-112-is-it-still-too-low",
+   "supports": "Moskow, TD Cowen Buy, Nov 17"
+  },
+  {
+   "label": "MarketBeat: TD Cowen KO target bump",
+   "url": "https://www.marketbeat.com/instant-alerts/analyst-coca-cola-nyse-ko-stock-gets-price-target-bump-from-td-cowen-2026-11-17/",
+   "supports": "TD Cowen buy rating, $104 to $112, Nov 17; other firms' original rating wording"
+  },
+  {
+   "label": "Investing.com: Morgan Stanley raises KO target",
+   "url": "https://www.investing.com/news/analyst-ratings/morgan-stanley-raises-cocacola-stock-price-target-on-pricing-power-93CH-4978640",
+   "supports": "Mohsenian, Morgan Stanley Overweight, Oct 28"
+  },
+  {
+   "label": "Longbridge: Morgan Stanley maintains KO Overweight",
+   "url": "https://longbridge.com/en/news/306593146",
+   "supports": "Morgan Stanley Overweight, $103, Nov 24"
+  },
+  {
+   "label": "TradingView/Seeking Alpha: Wolfe beverage coverage",
+   "url": "https://www.tradingview.com/news/seekingalpha:76457b23b094b:0-beverage-breakdown-coca-cola-keurig-dr-pepper-and-celsius-are-top-picks-at-wolfe-research-/",
+   "supports": "Binshtok, Wolfe Outperform initiation"
   }
  ]
 }

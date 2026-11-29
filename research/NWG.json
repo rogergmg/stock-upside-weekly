@@ -91,13 +91,33 @@
       "issued_at": "2026-06-24",
       "public_at": "2026-06-24T23:59:59+01:00",
       "source": "https://www.investing.com/equities/natwest-group-plc-consensus-estimates"
+    },
+    {
+      "analyst": "Perlie Mong",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-05",
+      "public_at": "2026-11-05T23:59:59-05:00",
+      "source": "https://www.tipranks.com/stocks/nwg/forecast"
+    },
+    {
+      "analyst": "Guy Stebbings",
+      "firm": "Exane BNP Paribas",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-05-11",
+      "public_at": "2026-05-11T23:59:59-04:00",
+      "source": "https://www.tipranks.com/stocks/nwg/forecast"
     }
   ],
   "valuation": {
     "method": "Forward Tangible Net Asset Value (TNAV) per ADR x P/TBV (12-month horizon). Q3 2026 TNAV of 359p per ordinary share converted at 1 ADR = 2 ordinary shares and GBP/USD 1.3212 (2026-11-13 close) equals $9.49 per ADR.",
     "bear": 13.26,
     "base": 18.55,
-    "bull": 21.80,
+    "bull": 21.8,
     "cases": {
       "bear": {
         "driver": "NIM compression from deposit competition and loan impairment rate rising above 25 bps",
@@ -112,7 +132,7 @@
       "bull": {
         "driver": "Resilient >20% RoTE into 2027 with continued share buybacks and Evelyn Partners accretion",
         "assumption": "Forward TNAV $10.90 at 2.00x P/TBV",
-        "target": 21.80
+        "target": 21.8
       }
     },
     "implied_by_close": "At Q3 2026 TNAV of $9.49 per ADR, the $15.83 close implies 1.67x trailing P/TBV (1.49x base forward TNAV of $10.60). The $21.15 USD consensus target implies 2.00x base forward TNAV.",
@@ -121,7 +141,7 @@
     "next_disclosure": "FY2026 Annual Results on 2027-02-12"
   },
   "dividend_per_share": null,
-  "analyst_notes": "All four named analysts hold Buy/Overweight ratings with targets ranging from $19.42 to $22.72 (735p-860p converted at 2x ordinary shares and 1.3212 GBP/USD). Post-Q3 2026 updates (such as Barclays trimming from 850p to 800p) reflect slight adjustments for 2027 NIM expectations and UK bank surcharge discussions, though targets remain above our $18.55 base case.",
+  "analyst_notes": "The November 27 review added 2 dated ratings. Earlier research notes (2026-11-23). All four named analysts hold Buy/Overweight ratings with targets ranging from $19.42 to $22.72 (735p-860p converted at 2x ordinary shares and 1.3212 GBP/USD). Post-Q3 2026 updates (such as Barclays trimming from 850p to 800p) reflect slight adjustments for 2027 NIM expectations and UK bank surcharge discussions, though targets remain above our $18.55 base case.",
   "sources": [
     {
       "label": "NatWest Group Q3 2026 Results",
@@ -147,6 +167,11 @@
       "label": "StockAnalysis NWG Forecast",
       "url": "https://stockanalysis.com/stocks/nwg/forecast/",
       "supports": "Barclays (Aman Rakkar) November 2026 target revision and USD ADR consensus"
+    },
+    {
+      "label": "NWG analyst rating history",
+      "url": "https://www.tipranks.com/stocks/nwg/forecast",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

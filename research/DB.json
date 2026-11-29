@@ -112,6 +112,36 @@
    "issued_at": "2026-10-30",
    "public_at": "2026-10-30T23:59:59+01:00",
    "source": "https://www.aktiencheck.de/"
+  },
+  {
+   "analyst": "Namita Samtani",
+   "firm": "Barclays",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-20",
+   "public_at": "2026-11-20T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/db/ratings/"
+  },
+  {
+   "analyst": "Kian Abouhossein",
+   "firm": "JPMorgan",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/db/ratings/"
+  },
+  {
+   "analyst": "Anke Reingen",
+   "firm": "RBC Capital",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/db/ratings/"
   }
  ],
  "valuation": {
@@ -142,7 +172,7 @@
   "next_disclosure": "FY 2026 preliminary/annual results (expected late January / early February 2027)"
  },
  "dividend_per_share": 1.1,
- "analyst_notes": "Following Q3 2026 results on Oct 28, 2026 (10.6% post-tax RoTE, EUR 31.87 TBV/share, 14.0% CET1), Goldman Sachs, UBS, and Morgan Stanley raised their EUR targets (converted at 1.1023 EUR/USD) on stronger operating leverage and capital return visibility, while JPMorgan maintained Overweight and Citigroup stayed at Hold. Most named targets cluster in the $41.89-$45.19 range, closely aligned with our $41.83 base case (+14.2%), though Goldman Sachs sits higher at $52.63 (implying ~1.38x base forward TBV/share). Note: EUR targets were converted at the 2026-11-13 FX rate of 1.1023, and horizon_months is left null where the broker's 12-month horizon was not directly verified.",
+ "analyst_notes": "The November 27 review added 3 dated ratings. Earlier research notes (2026-11-23). Following Q3 2026 results on Oct 28, 2026 (10.6% post-tax RoTE, EUR 31.87 TBV/share, 14.0% CET1), Goldman Sachs, UBS, and Morgan Stanley raised their EUR targets (converted at 1.1023 EUR/USD) on stronger operating leverage and capital return visibility, while JPMorgan maintained Overweight and Citigroup stayed at Hold. Most named targets cluster in the $41.89-$45.19 range, closely aligned with our $41.83 base case (+14.2%), though Goldman Sachs sits higher at $52.63 (implying ~1.38x base forward TBV/share). Note: EUR targets were converted at the 2026-11-13 FX rate of 1.1023, and horizon_months is left null where the broker's 12-month horizon was not directly verified.",
  "sources": [
   {
    "label": "Deutsche Bank Q3 2026 Results",
@@ -163,6 +193,11 @@
    "label": "IMF / Market FX Rate (2026-11-13)",
    "url": "https://www.imf.org/",
    "supports": "EUR/USD exchange rate (~1.1023-1.1052) on 2026-11-13"
+  },
+  {
+   "label": "DB analyst rating history",
+   "url": "https://stockanalysis.com/stocks/db/ratings/",
+   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
   }
  ]
 }

@@ -8,8 +8,89 @@
  },
  "currency": "USD",
  "earnings_at": null,
- "coverage": "aggregate_only",
- "events": [],
+ "coverage": "partial",
+ "events": [
+  {
+   "field": "rating",
+   "analyst": "David Arcaro",
+   "firm": "Morgan Stanley",
+   "bucket": "Buy",
+   "value": "Buy",
+   "issued_at": "2026-11-23",
+   "public_at": "2026-11-23T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  },
+  {
+   "field": "rating",
+   "analyst": "Carly Davenport",
+   "firm": "Goldman Sachs",
+   "bucket": "Hold",
+   "value": "Hold",
+   "issued_at": "2026-11-20",
+   "public_at": "2026-11-20T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  },
+  {
+   "field": "rating",
+   "analyst": "Nicholas Campanella",
+   "firm": "Barclays",
+   "bucket": "Buy",
+   "value": "Buy",
+   "issued_at": "2026-11-19",
+   "public_at": "2026-11-19T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  },
+  {
+   "field": "rating",
+   "analyst": "Sunaina Ocalan",
+   "firm": "Bernstein",
+   "bucket": "Buy",
+   "value": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  },
+  {
+   "field": "rating",
+   "analyst": "Rinny Singh",
+   "firm": "Bank of America Securities",
+   "bucket": "Buy",
+   "value": "Buy",
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  },
+  {
+   "field": "rating",
+   "analyst": "James Thalacker",
+   "firm": "BMO Capital",
+   "bucket": "Buy",
+   "value": "Buy",
+   "issued_at": "2026-11-16",
+   "public_at": "2026-11-16T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  },
+  {
+   "field": "rating",
+   "analyst": "Mark Jarvi",
+   "firm": "CIBC",
+   "bucket": "Buy",
+   "value": "Buy",
+   "issued_at": "2026-11-10",
+   "public_at": "2026-11-10T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  },
+  {
+   "field": "rating",
+   "analyst": "Nicholas Amicucci",
+   "firm": "Evercore ISI",
+   "bucket": "Buy",
+   "value": "Buy",
+   "issued_at": "2026-11-10",
+   "public_at": "2026-11-10T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  }
+ ],
  "valuation": {
   "method": "Forward adjusted operating EPS x P/E. Each case uses FY2027 adjusted operating EPS (the year priced at the 2027-11-18 target date). Anchors: Q3 2026 adjusted operating EPS $5.06; 2026 guidance narrowed to $12.50-12.80 (midpoint $12.65); company will refresh 2027-2028 guidance with year-end results. FY2027 EPS values are our assumptions off the 2026 midpoint; multiples are judgement against merchant-nuclear/IPP ranges, not broker targets. US common share in USD, so no ADR or FX conversion applies.",
   "bear": 204.8,
@@ -38,7 +119,7 @@
   "next_disclosure": "Q4 and full-year 2026 results with refreshed 2027-2028 guidance, expected around February 2027 (date not announced)."
  },
  "dividend_per_share": null,
- "analyst_notes": "Consensus Buy/Overweight across covering analysts, with average 12-month price targets around $340-$348 (range $258-$462). Recent named updates include Barclays ($371, Overweight, Nov 2026), Morgan Stanley ($393, Overweight, Nov 2026), BMO Capital Markets ($335, Outperform, Nov 2026), and Wells Fargo ($352, Overweight, Oct 2026).",
+ "analyst_notes": "Eight named analysts issued ratings from November 10 to 23. Seven were Buy and one was Hold on the provider scale.",
  "sources": [
   {
    "label": "Constellation Q3 2026 results",
@@ -54,40 +135,11 @@
    "label": "Raises 2026 earnings outlook after Q3 beat",
    "url": "https://stocktwits.com/news-articles/markets/equity/constellation-energy-raises-2026-earnings-outlook-after-q3-beat-ceo-highlights-growing-demand-for-reliable-power/cNGrQIqR9ew",
    "supports": "guidance raise"
-  }
- ],
- "analyst_ratings": [
-  {
-   "firm": "Barclays",
-   "analyst": "Nicholas Campanella",
-   "rating": "Overweight",
-   "target": 371.0,
-   "date": "2026-11-19",
-   "note": "Maintained Overweight; raised target from $345 to $371."
   },
   {
-   "firm": "Morgan Stanley",
-   "analyst": "David Arcaro",
-   "rating": "Overweight",
-   "target": 393.0,
-   "date": "2026-11",
-   "note": "Maintained Overweight; raised target from $391 to $393."
-  },
-  {
-   "firm": "BMO Capital Markets",
-   "analyst": "James Thalacker",
-   "rating": "Outperform",
-   "target": 335.0,
-   "date": "2026-11",
-   "note": "Maintained Outperform; raised target from $316 to $335."
-  },
-  {
-   "firm": "Wells Fargo",
-   "analyst": "Shahriar Pourreza",
-   "rating": "Overweight",
-   "target": 352.0,
-   "date": "2026-10",
-   "note": "Maintained Overweight; adjusted target from $362 to $352."
+   "label": "CEG dated analyst ratings",
+   "url": "https://stockanalysis.com/stocks/ceg/ratings/",
+   "supports": "Named analysts, firms, issue dates and provider rating labels."
   }
  ]
 }

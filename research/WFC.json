@@ -30,6 +30,26 @@
    "issued_at": "2026-04-01",
    "public_at": "2026-04-01T23:59:59-04:00",
    "source": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-company-wfc-rating-182041752.html"
+  },
+  {
+   "analyst": "Ebrahim Poonawala",
+   "firm": "Bank of America Securities",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-19",
+   "public_at": "2026-11-19T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/wfc/ratings/"
+  },
+  {
+   "analyst": "Gerard Cassidy",
+   "firm": "RBC Capital",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-19",
+   "public_at": "2026-11-19T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/wfc/ratings/"
   }
  ],
  "valuation": {
@@ -60,7 +80,7 @@
   "next_disclosure": "Q4 2026 earnings (date not confirmed in the sources; the aggregate's next-earnings timestamp is 2027-01-14, which should be checked against the IR calendar)."
  },
  "dividend_per_share": 2.0,
- "analyst_notes": "Only one named 2026 call could be sourced with a date before the close: Betsy Graseck (Morgan Stanley) at $102 on 2026-06-29, undated horizon, so it sits outside the weighted target. Named post-Q3 actions (Citi cut to $88 from $90 on Oct 15, 2026; RBC to $92; Keefe Bruyette to $90 from $94; Morgan Stanley to $101) were reported in search snippets but the analyst names, dates or prior targets could not be verified, and the broker pages returned HTTP 403, so they are omitted. The Yahoo-aggregated mean of $97.38 (24 analysts) sits about 6% above the $92 base case, which implies roughly 12.2x base EPS versus our 11.5x; the gap is a multiple gap, not an earnings gap, unless analysts assume EPS near $8.45. Coverage is partial and the named panel is too thin to weight.",
+ "analyst_notes": "The November 27 review added 2 dated ratings. Earlier research notes (2026-11-18). Only one named 2026 call could be sourced with a date before the close: Betsy Graseck (Morgan Stanley) at $102 on 2026-06-29, undated horizon, so it sits outside the weighted target. Named post-Q3 actions (Citi cut to $88 from $90 on Oct 15, 2026; RBC to $92; Keefe Bruyette to $90 from $94; Morgan Stanley to $101) were reported in search snippets but the analyst names, dates or prior targets could not be verified, and the broker pages returned HTTP 403, so they are omitted. The Yahoo-aggregated mean of $97.38 (24 analysts) sits about 6% above the $92 base case, which implies roughly 12.2x base EPS versus our 11.5x; the gap is a multiple gap, not an earnings gap, unless analysts assume EPS near $8.45. Coverage is partial and the named panel is too thin to weight.",
  "sources": [
   {
    "label": "VestedFinance: Wells Fargo Q3 2026 results",
@@ -86,6 +106,11 @@
    "label": "Yahoo Finance via yfinance aggregate (this week's listing data)",
    "url": "https://finance.yahoo.com/quote/WFC",
    "supports": "24-analyst mean $97.38, range $88-$108, dividend rate $2.00, shares used 3.00B"
+  },
+  {
+   "label": "WFC analyst rating history",
+   "url": "https://stockanalysis.com/stocks/wfc/ratings/",
+   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
   }
  ]
 }

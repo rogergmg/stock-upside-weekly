@@ -8,8 +8,19 @@
   },
   "currency": "USD",
   "earnings_at": "2026-10-29T15:00:00+08:00",
-  "coverage": "unavailable",
-  "events": [],
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Haas Liu",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-10-12",
+      "public_at": "2026-10-12T23:59:59-04:00",
+      "source": "https://www.tipranks.com/stocks/asx/forecast"
+    }
+  ],
   "valuation": {
     "method": "Forward EPS x P/E (FY2027 diluted EPS per ADS viewed at the 12-month target date; 1 ADS = 2 ordinary shares; USD/TWD 32.838 on 2026-11-13)",
     "bear": 28.8,
@@ -38,7 +49,7 @@
     "next_disclosure": "Q4 2026 earnings release (estimated early February 2027)"
   },
   "dividend_per_share": 0.42,
-  "analyst_notes": "Individual named analyst calls with exact issue dates could not be verified, so named-analyst coverage is marked unavailable. Published Street consensus rates ASX a Strong Buy with an average target around $54.94-$55.00 (range $51.88-$58.00, including Bank of America Securities raising its target to $58.00 from $51.00 in October 2026), which sits ~24 percentage points above our $44.40 base case and implies ~24.8x base FY2027 EPS.",
+  "analyst_notes": "The November 27 review added 1 dated rating. Earlier research notes (2026-11-23). Individual named analyst calls with exact issue dates could not be verified, so named-analyst coverage is marked unavailable. Published Street consensus rates ASX a Strong Buy with an average target around $54.94-$55.00 (range $51.88-$58.00, including Bank of America Securities raising its target to $58.00 from $51.00 in October 2026), which sits ~24 percentage points above our $44.40 base case and implies ~24.8x base FY2027 EPS.",
   "sources": [
     {
       "label": "Q3 2026 Earnings Release (Nasdaq)",
@@ -64,6 +75,11 @@
       "label": "2026 Cash Dividend Distribution (ASE Global)",
       "url": "https://www.aseglobal.com",
       "supports": "2026 cash dividend NT$6.58483862 per common share (~$0.42 per ADS)"
+    },
+    {
+      "label": "ASX analyst rating history",
+      "url": "https://www.tipranks.com/stocks/asx/forecast",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

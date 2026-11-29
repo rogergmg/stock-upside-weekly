@@ -35,7 +35,7 @@
       "analyst": "Jason Napier",
       "firm": "UBS",
       "field": "target",
-      "value": 31.20,
+      "value": 31.2,
       "source_prior": null,
       "issued_at": "2026-10-23",
       "public_at": "2026-10-23T17:00:00+01:00",
@@ -77,7 +77,7 @@
       "analyst": "Joseph Dickerson",
       "firm": "Jefferies",
       "field": "target",
-      "value": 31.20,
+      "value": 31.2,
       "source_prior": null,
       "issued_at": "2026-10-23",
       "public_at": "2026-10-23T17:00:00+01:00",
@@ -114,6 +114,16 @@
       "issued_at": "2026-10-23",
       "public_at": "2026-10-23T17:00:00+01:00",
       "source": "https://www.tipranks.com/stocks/gb:barc/forecast"
+    },
+    {
+      "analyst": "Perlie Mong",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-05",
+      "public_at": "2026-11-05T23:59:59-05:00",
+      "source": "https://www.tipranks.com/stocks/bcs/forecast"
     }
   ],
   "valuation": {
@@ -144,7 +154,7 @@
     "next_disclosure": "FY2026 Full Year Results on February 9, 2027"
   },
   "dividend_per_share": null,
-  "analyst_notes": "Following Q3 2026 results on October 22, 2026 (RoTE 11.7% in Q3, 13.8% YTD; TNAV 410p; £500m buyback), Street sentiment remains broadly constructive with Buy/Outperform ratings from Goldman Sachs (700p / $37.02), UBS (590p / $31.20), Jefferies (590p / $31.20), and RBC Capital (525p / $27.76), while Morgan Stanley holds an Equal Weight (580p / $30.67) stance. Most UK-listed BARC targets imply ~1.2x+ P/TBV on forward TNAV, sitting above our 1.10x base case ($26.47) due to higher assumed sustainable RoTE or lower cost of equity.",
+  "analyst_notes": "The November 27 review added 1 dated rating. Earlier research notes (2026-11-23). Following Q3 2026 results on October 22, 2026 (RoTE 11.7% in Q3, 13.8% YTD; TNAV 410p; £500m buyback), Street sentiment remains broadly constructive with Buy/Outperform ratings from Goldman Sachs (700p / $37.02), UBS (590p / $31.20), Jefferies (590p / $31.20), and RBC Capital (525p / $27.76), while Morgan Stanley holds an Equal Weight (580p / $30.67) stance. Most UK-listed BARC targets imply ~1.2x+ P/TBV on forward TNAV, sitting above our 1.10x base case ($26.47) due to higher assumed sustainable RoTE or lower cost of equity.",
   "sources": [
     {
       "label": "Barclays Q3 2026 Results & Investor Relations",
@@ -165,6 +175,11 @@
       "label": "StockAnalysis BCS Analyst Forecast",
       "url": "https://stockanalysis.com/stocks/bcs/forecast/",
       "supports": "BCS ADR consensus price target (~$29.00) and rating distribution"
+    },
+    {
+      "label": "BCS analyst rating history",
+      "url": "https://www.tipranks.com/stocks/bcs/forecast",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

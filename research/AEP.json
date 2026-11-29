@@ -8,8 +8,59 @@
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T07:01:00-04:00",
- "coverage": "aggregate_only",
- "events": [],
+ "coverage": "partial",
+ "events": [
+  {
+   "analyst": "Jeremy Tonet",
+   "firm": "J.P. Morgan",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/aep/ratings/"
+  },
+  {
+   "analyst": "David Arcaro",
+   "firm": "Morgan Stanley",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-23",
+   "public_at": "2026-11-23T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/aep/ratings/"
+  },
+  {
+   "analyst": "Paul Fremont",
+   "firm": "Ladenburg Thalmann & Co.",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-05",
+   "public_at": "2026-11-05T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/aep/ratings/"
+  },
+  {
+   "analyst": "Carly Davenport",
+   "firm": "Goldman Sachs",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-02",
+   "public_at": "2026-11-02T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/aep/ratings/"
+  },
+  {
+   "analyst": "Michael Lonegan",
+   "firm": "Barclays",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-02",
+   "public_at": "2026-11-02T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/aep/ratings/"
+  }
+ ],
  "valuation": {
   "method": "Forward Operating EPS x Justified P/E (FY2027 operating EPS viewed at the 12-month target date)",
   "bear": 118.13,
@@ -38,7 +89,7 @@
   "next_disclosure": "Q4 / FY2026 earnings release and FY2026 Form 10-K (expected February 2027)"
  },
  "dividend_per_share": 3.88,
- "analyst_notes": "Published consensus (StockAnalysis / MarketBeat) shows a Moderate Buy / Buy rating (roughly 16 Buy/Strong Buy, 8 Hold, 0 Sell) with an average price target of ~.25-.02 (+10.6% to +11.2% vs. the 2026-11-27 reference close of .67). Recent dated 2026 broker actions include J.P. Morgan (Jeremy Tonet, Nov 24, Hold, ), Morgan Stanley (David Arcaro, Nov 23, Buy/Overweight,  from ), Evercore ISI (Nick Amicucci, mid-Nov, Buy/Outperform,  from ), Ladenburg Thalmann (Paul Fremont, early Nov, Buy,  from ), Goldman Sachs (Carly Davenport, early Nov, Hold,  from ), Barclays (early Nov, Hold/Equal-Weight,  from ), Wells Fargo (Shahriar Pourreza, late Oct, Buy/Overweight, ), BTIG (Oct 28, Buy, ), and HSBC (Oct 20, Buy). Individual events are omitted (aggregate_only) because exact issue timestamps for each note were not verified from primary broker filings.",
+ "analyst_notes": "The November 27 review added 5 dated ratings. Earlier research notes (2026-11-23). Published consensus (StockAnalysis / MarketBeat) shows a Moderate Buy / Buy rating (roughly 16 Buy/Strong Buy, 8 Hold, 0 Sell) with an average price target of ~.25-.02 (+10.6% to +11.2% vs. the 2026-11-27 reference close of .67). Recent dated 2026 broker actions include J.P. Morgan (Jeremy Tonet, Nov 24, Hold, ), Morgan Stanley (David Arcaro, Nov 23, Buy/Overweight,  from ), Evercore ISI (Nick Amicucci, mid-Nov, Buy/Outperform,  from ), Ladenburg Thalmann (Paul Fremont, early Nov, Buy,  from ), Goldman Sachs (Carly Davenport, early Nov, Hold,  from ), Barclays (early Nov, Hold/Equal-Weight,  from ), Wells Fargo (Shahriar Pourreza, late Oct, Buy/Overweight, ), BTIG (Oct 28, Buy, ), and HSBC (Oct 20, Buy). Individual events are omitted (aggregate_only) because exact issue timestamps for each note were not verified from primary broker filings.",
  "sources": [
   {
    "label": "AEP Q3 2026 Earnings Release (Oct 28, 2026)",
@@ -54,6 +105,11 @@
    "label": "MarketBeat AEP Analyst Consensus & Price Targets",
    "url": "https://www.marketbeat.com/stocks/NASDAQ/AEP/forecast/",
    "supports": "Consensus Moderate Buy rating, ~$139.83 average price target, and broker target range"
+  },
+  {
+   "label": "AEP analyst rating history",
+   "url": "https://stockanalysis.com/stocks/aep/ratings/",
+   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
   }
  ]
 }

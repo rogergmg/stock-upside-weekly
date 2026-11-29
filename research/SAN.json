@@ -217,6 +217,36 @@
    "issued_at": "2026-11-24",
    "public_at": "2026-11-24T23:59:59+01:00",
    "source": "https://stockanalysis.com/quote/bme/SAN/ratings/"
+  },
+  {
+   "analyst": "Hans Engel",
+   "firm": "Erste Group",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-10-30",
+   "public_at": "2026-10-30T23:59:59-04:00",
+   "source": "https://www.tipranks.com/stocks/san/forecast"
+  },
+  {
+   "analyst": "Antonio Reale",
+   "firm": "Bank of America Securities",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-10-28",
+   "public_at": "2026-10-28T23:59:59-04:00",
+   "source": "https://www.tipranks.com/stocks/san/forecast"
+  },
+  {
+   "analyst": "Hugo Cruz",
+   "firm": "KBW",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-06-16",
+   "public_at": "2026-06-16T23:59:59-04:00",
+   "source": "https://www.tipranks.com/stocks/san/forecast"
   }
  ],
  "valuation": {
@@ -247,7 +277,7 @@
   "next_disclosure": "FY2026 results (early February 2027; the FY2025 release was 3 Feb 2026, the 2027 date is not confirmed in the sources), and the Q1 2027 statement; FY2027 EPS and buyback pace appear there."
  },
  "dividend_per_share": null,
- "analyst_notes": "Eight named analysts (Citi, RBC, Goldman Sachs and UBS Buy; JPMorgan and Jefferies Hold; Barclays and Morgan Stanley Buy) have dated calls from 2 Sep to 4 Nov 2026, with the cluster after the 28 Oct results. Named targets are EUR 12.90-15.00 (USD 14.46-17.02); their EUR median of 13.50 sits about 7% above the base-case EUR 12.65 (USD 13.98), so the gap is a higher FY27 earnings or multiple view. Horizons are not documented in the sources, so all target rows stay in the timeline with horizon null and are excluded from any weighted target. Barclays (21 Oct), JPMorgan (15 Oct) and Morgan Stanley (2 Sep) predate the 28 Oct results, and coverage is a partial panel.",
+ "analyst_notes": "The November 27 review added 3 dated ratings. Earlier research notes (2026-11-18). Eight named analysts (Citi, RBC, Goldman Sachs and UBS Buy; JPMorgan and Jefferies Hold; Barclays and Morgan Stanley Buy) have dated calls from 2 Sep to 4 Nov 2026, with the cluster after the 28 Oct results. Named targets are EUR 12.90-15.00 (USD 14.46-17.02); their EUR median of 13.50 sits about 7% above the base-case EUR 12.65 (USD 13.98), so the gap is a higher FY27 earnings or multiple view. Horizons are not documented in the sources, so all target rows stay in the timeline with horizon null and are excluded from any weighted target. Barclays (21 Oct), JPMorgan (15 Oct) and Morgan Stanley (2 Sep) predate the 28 Oct results, and coverage is a partial panel.",
  "sources": [
   {
    "label": "StockAnalysis, Banco Santander (BME:SAN) analyst ratings, actions 2 Sep to 4 Nov 2026 (EUR targets and prior targets)",
@@ -308,6 +338,11 @@
    "label": "Banca d Italia, euro reference rate 4 Nov 2026 (USD 1.1267)",
    "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261104",
    "supports": "FX for Citi event"
+  },
+  {
+   "label": "SAN analyst rating history",
+   "url": "https://www.tipranks.com/stocks/san/forecast",
+   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
   }
  ]
 }

@@ -114,6 +114,16 @@
       "issued_at": "2026-07-27",
       "public_at": "2026-07-27T23:59:59-04:00",
       "source": "https://www.barchart.com/stocks/quotes/CDNS/analyst-ratings"
+    },
+    {
+      "analyst": "Vivek Arya",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-09",
+      "public_at": "2026-11-09T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/cdns/ratings/"
     }
   ],
   "valuation": {
@@ -144,7 +154,7 @@
     "next_disclosure": "Q4 and FY2026 earnings release (expected late February 2027)"
   },
   "dividend_per_share": 0.0,
-  "analyst_notes": "Following Q3 2026 earnings on October 26, 2026, Needham ($430), Baird ($440), JPMorgan ($420), and Rosenblatt ($425) all raised their price targets while reiterating Buy/Outperform/Overweight ratings. Street targets cluster around $410-$415, implying ~28.5% upside versus our +9.8% base-case upside (+18.7 pp gap), reflecting a higher assumed forward P/E (~42.1x vs. 36.0x) or stronger FY2027E EPS. Coverage in this sample is concentrated in Buy-equivalent ratings, and Goldman Sachs's $470 target predates Q3 earnings.",
+  "analyst_notes": "The November 27 review added 1 dated rating. Earlier research notes (2026-11-23). Following Q3 2026 earnings on October 26, 2026, Needham ($430), Baird ($440), JPMorgan ($420), and Rosenblatt ($425) all raised their price targets while reiterating Buy/Outperform/Overweight ratings. Street targets cluster around $410-$415, implying ~28.5% upside versus our +9.8% base-case upside (+18.7 pp gap), reflecting a higher assumed forward P/E (~42.1x vs. 36.0x) or stronger FY2027E EPS. Coverage in this sample is concentrated in Buy-equivalent ratings, and Goldman Sachs's $470 target predates Q3 earnings.",
   "sources": [
     {
       "label": "SEC EDGAR - Cadence Design Systems Q3 2026 Form 10-Q",
@@ -165,6 +175,11 @@
       "label": "MarketBeat CDNS Forecast",
       "url": "https://www.marketbeat.com/stocks/NASDAQ/CDNS/forecast/",
       "supports": "JPMorgan target raise and consensus target range"
+    },
+    {
+      "label": "CDNS analyst rating history",
+      "url": "https://stockanalysis.com/stocks/cdns/ratings/",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

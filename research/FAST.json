@@ -124,6 +124,26 @@
       "issued_at": "2026-10-14",
       "public_at": "2026-10-14T23:59:59-04:00",
       "source": "https://www.investing.com/equities/fastenal-co-consensus-estimates"
+    },
+    {
+      "analyst": "David Manthey",
+      "firm": "Robert W. Baird",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/fast/ratings/"
+    },
+    {
+      "analyst": "Connor Cerniglia",
+      "firm": "Bernstein",
+      "field": "rating",
+      "value": "Sell",
+      "bucket": "Sell",
+      "issued_at": "2026-11-11",
+      "public_at": "2026-11-11T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/fast/ratings/"
     }
   ],
   "valuation": {
@@ -154,7 +174,7 @@
     "next_disclosure": "Q4 2026 earnings release on 2027-01-19"
   },
   "dividend_per_share": 1.04,
-  "analyst_notes": "Following Q3 2026 earnings on October 14, 2026 ($0.35 diluted EPS, +19.8% YoY; 21.5% operating margin), covering analysts raised targets across the board (Baird to $61, Argus to $59, Morgan Stanley to $52, D.A. Davidson to $51, Bernstein to $47). Street consensus (~$51.15) sits roughly 7% below the $55.19 close and our $54.99 base case, reflecting caution on Fastenal's ~39x forward P/E multiple rather than operational deterioration. Note: Baird's subsequent November 20, 2026 downgrade to Neutral ($56 target) occurred after the 2026-11-13 reference close and is excluded from the snapshot.",
+  "analyst_notes": "The November 27 review added 2 dated ratings. Earlier research notes (2026-11-23). Following Q3 2026 earnings on October 14, 2026 ($0.35 diluted EPS, +19.8% YoY; 21.5% operating margin), covering analysts raised targets across the board (Baird to $61, Argus to $59, Morgan Stanley to $52, D.A. Davidson to $51, Bernstein to $47). Street consensus (~$51.15) sits roughly 7% below the $55.19 close and our $54.99 base case, reflecting caution on Fastenal's ~39x forward P/E multiple rather than operational deterioration. Note: Baird's subsequent November 20, 2026 downgrade to Neutral ($56 target) occurred after the 2026-11-13 reference close and is excluded from the snapshot.",
   "sources": [
     {
       "label": "Fastenal Q3 2026 Earnings Release",
@@ -175,6 +195,11 @@
       "label": "MarketBeat FAST Forecast",
       "url": "https://www.marketbeat.com/stocks/NASDAQ/FAST/forecast/",
       "supports": "Argus Research target/rating and consensus range"
+    },
+    {
+      "label": "FAST analyst rating history",
+      "url": "https://stockanalysis.com/stocks/fast/ratings/",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

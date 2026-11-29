@@ -11,108 +11,44 @@
  "coverage": "partial",
  "events": [
   {
-   "firm": "Bank of America Securities",
-   "action": "reiterated",
-   "rating": "Buy",
-   "target": 141,
-   "note": "Maintained Buy with  price target",
-   "issued_at": "2026-11-13T12:00:00Z",
-   "public_at": "2026-11-13T12:00:00Z",
    "analyst": "Sara Senatore",
-   "field": "target",
-   "source": "StockAnalysis",
-   "value": 141
+   "firm": "Bank of America Securities",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-13",
+   "public_at": "2026-11-13T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/sbux/ratings/"
   },
   {
-   "firm": "Stifel Nicolaus",
-   "action": "initiated",
-   "rating": "Buy",
-   "target": 115,
-   "note": "Initiated coverage at Buy with  price target",
-   "issued_at": "2026-11-09T12:00:00Z",
-   "public_at": "2026-11-09T12:00:00Z",
-   "analyst": "Chris O'Cull",
-   "field": "target",
-   "source": "StockAnalysis",
-   "value": 115
-  },
-  {
-   "firm": "UBS",
-   "action": "reiterated",
-   "rating": "Neutral",
-   "target": 110,
-   "note": "Dennis Geiger raised target from  to ",
-   "issued_at": "2026-11-06T12:00:00Z",
-   "public_at": "2026-11-06T12:00:00Z",
-   "analyst": "Dennis Geiger",
-   "field": "target",
-   "source": "Benzinga",
-   "value": 110
-  },
-  {
-   "firm": "Citigroup",
-   "action": "reiterated",
-   "rating": "Neutral",
-   "target": 107,
-   "note": "Jon Tower raised target from  to ",
-   "issued_at": "2026-11-02T12:00:00Z",
-   "public_at": "2026-11-02T12:00:00Z",
    "analyst": "Jon Tower",
-   "field": "target",
-   "source": "Benzinga",
-   "value": 107
+   "firm": "Citi",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-12",
+   "public_at": "2026-11-12T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/sbux/ratings/"
   },
   {
-   "firm": "Guggenheim",
-   "action": "reiterated",
-   "rating": "Neutral",
-   "target": 103,
-   "note": "Gregory Francfort raised target from  to ",
-   "issued_at": "2026-11-02T12:00:00Z",
-   "public_at": "2026-11-02T12:00:00Z",
-   "analyst": "Gregory Francfort",
-   "field": "target",
-   "source": "Benzinga",
-   "value": 103
+   "analyst": "Matthew Smith, CFA",
+   "firm": "Stifel Nicolaus",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-09",
+   "public_at": "2026-11-09T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/sbux/ratings/"
   },
   {
-   "firm": "Evercore ISI",
-   "action": "reiterated",
-   "rating": "Buy",
-   "target": 120,
-   "note": "Maintained Buy with  price target post-Q4 FY2026",
-   "issued_at": "2026-10-30T12:00:00Z",
-   "public_at": "2026-10-30T12:00:00Z",
-   "analyst": "David Palmer",
-   "field": "target",
-   "source": "StockAnalysis",
-   "value": 120
-  },
-  {
-   "firm": "Mizuho",
-   "action": "reiterated",
-   "rating": "Neutral",
-   "target": 105,
-   "note": "Nick Setyan cut target from  to ",
-   "issued_at": "2026-10-23T12:00:00Z",
-   "public_at": "2026-10-23T12:00:00Z",
-   "analyst": "Nick Setyan",
-   "field": "target",
-   "source": "Benzinga",
-   "value": 105
-  },
-  {
-   "firm": "Wells Fargo",
-   "action": "reiterated",
-   "rating": "Overweight",
-   "target": 120,
-   "note": "Zachary Fadem cut target from  to ",
-   "issued_at": "2026-10-21T12:00:00Z",
-   "public_at": "2026-10-21T12:00:00Z",
-   "analyst": "Zachary Fadem",
-   "field": "target",
-   "source": "Benzinga",
-   "value": 120
+   "analyst": "Dennis Geiger",
+   "firm": "UBS",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-06",
+   "public_at": "2026-11-06T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/sbux/ratings/"
   }
  ],
  "valuation": {
@@ -143,7 +79,7 @@
   "next_disclosure": "Fiscal Q1 2027 results, expected late January 2027"
  },
  "dividend_per_share": null,
- "analyst_notes": "Post-Q4 FY2026 (Oct 29, 2026) analyst actions cluster between  and , with a consensus Moderate Buy and average price target around -. Stifel Nicolaus initiated at Buy () on Nov 9, while UBS (), Citigroup (), and Guggenheim () raised targets in early November; Bank of America maintained Buy () on Nov 13.",
+ "analyst_notes": "The November 27 review added 4 dated ratings. Earlier research notes (2026-11-18). Post-Q4 FY2026 (Oct 29, 2026) analyst actions cluster between  and , with a consensus Moderate Buy and average price target around -. Stifel Nicolaus initiated at Buy () on Nov 9, while UBS (), Citigroup (), and Guggenheim () raised targets in early November; Bank of America maintained Buy () on Nov 13.",
  "sources": [
   {
    "label": "Starbucks Q4 FY2026 results release",
@@ -164,6 +100,11 @@
    "label": "MarketBeat Morgan Stanley note",
    "url": "https://www.marketbeat.com/instant-alerts/starbucks-nasdaqsbux-stock-price-expected-to-rise-morgan-stanley-analyst-says-2026-07-30/",
    "supports": "Consensus target snippet"
+  },
+  {
+   "label": "SBUX analyst rating history",
+   "url": "https://stockanalysis.com/stocks/sbux/ratings/",
+   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
   }
  ]
 }

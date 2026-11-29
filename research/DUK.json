@@ -8,8 +8,79 @@
  },
  "currency": "USD",
  "earnings_at": null,
- "coverage": "unavailable",
- "events": [],
+ "coverage": "partial",
+ "events": [
+  {
+   "analyst": "Richard Sunderland",
+   "firm": "Truist Financial",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/duk/ratings/"
+  },
+  {
+   "analyst": "David Arcaro",
+   "firm": "Morgan Stanley",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-23",
+   "public_at": "2026-11-23T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/duk/ratings/"
+  },
+  {
+   "analyst": "James Thalacker",
+   "firm": "BMO Capital",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-19",
+   "public_at": "2026-11-19T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/duk/ratings/"
+  },
+  {
+   "analyst": "Marie Ferguson",
+   "firm": "Argus Research",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-18",
+   "public_at": "2026-11-18T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/duk/ratings/"
+  },
+  {
+   "analyst": "Anthony Crowdell",
+   "firm": "Mizuho Securities",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-09",
+   "public_at": "2026-11-09T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/duk/ratings/"
+  },
+  {
+   "analyst": "Alex Kania",
+   "firm": "BTIG",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-06",
+   "public_at": "2026-11-06T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/duk/ratings/"
+  },
+  {
+   "analyst": "Nicholas Amicucci",
+   "firm": "Evercore ISI",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-11-05",
+   "public_at": "2026-11-05T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/duk/ratings/"
+  }
+ ],
  "valuation": {
   "method": "Forward adjusted EPS x P/E. Each case uses FY2027 adjusted EPS (the year an investor at the 2027-11-18 target date is pricing). Anchors: Q3 2026 adjusted EPS $1.99 (vs $1.81), 2026 guidance narrowed to $6.70-6.80 with results expected near the top end, long-term 5-7% adjusted EPS growth through 2030 from a $6.30 2025 base, top half of the range from 2028. FY2027 EPS values are our assumptions off a roughly $6.77 2026 base. Multiples are judgement against regulated-utility forward ranges, not broker targets. US common share in USD, so no ADR or FX conversion applies.",
   "bear": 114.68,
@@ -38,7 +109,7 @@
   "next_disclosure": "Q4 and full-year 2026 results with 2027 guidance, expected around February 2027 (date not announced)."
  },
  "dividend_per_share": null,
- "analyst_notes": "No named-analyst calls with verifiable exact dates were retrieved, so coverage remains unavailable. November 2026 broker notes without exact issue dates in public summaries include Truist (Richard Sunderland, Buy, $142), Morgan Stanley (David Arcaro, Equal-Weight, $138), and BMO Capital (James Thalacker, Outperform, $138), alongside TD Cowen ($138 on 2026-11-19).",
+ "analyst_notes": "The November 27 review added 7 dated ratings. Earlier research notes (2026-11-18). No named-analyst calls with verifiable exact dates were retrieved, so coverage remains unavailable. November 2026 broker notes without exact issue dates in public summaries include Truist (Richard Sunderland, Buy, $142), Morgan Stanley (David Arcaro, Equal-Weight, $138), and BMO Capital (James Thalacker, Outperform, $138), alongside TD Cowen ($138 on 2026-11-19).",
  "sources": [
   {
    "label": "Duke Energy Q3 2026 earnings release (8-K)",
@@ -59,6 +130,11 @@
    "label": "Mizuho raises DUK target",
    "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-raises-price-target-duke-052743435.html",
    "supports": "firm-level target context"
+  },
+  {
+   "label": "DUK analyst rating history",
+   "url": "https://stockanalysis.com/stocks/duk/ratings/",
+   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
   }
  ]
 }

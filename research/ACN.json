@@ -11,46 +11,6 @@
  "coverage": "partial",
  "events": [
   {
-   "analyst": "Moshe Katri",
-   "firm": "Wedbush",
-   "field": "target",
-   "value": 266,
-   "issued_at": "2026-11-25",
-   "public_at": "2026-11-25T23:59:59-05:00",
-   "horizon_months": null,
-   "source": "https://www.gurufocus.com/"
-  },
-  {
-   "analyst": "Moshe Katri",
-   "firm": "Wedbush",
-   "field": "rating",
-   "value": "Outperform",
-   "bucket": "Buy",
-   "issued_at": "2026-11-25",
-   "public_at": "2026-11-25T23:59:59-05:00",
-   "source": "https://www.gurufocus.com/"
-  },
-  {
-   "analyst": "Matthew O'Neill",
-   "firm": "BofA Securities",
-   "field": "target",
-   "value": 288,
-   "issued_at": "2026-11-19",
-   "public_at": "2026-11-19T23:59:59-05:00",
-   "horizon_months": null,
-   "source": "https://www.investing.com/"
-  },
-  {
-   "analyst": "Matthew O'Neill",
-   "firm": "BofA Securities",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-19",
-   "public_at": "2026-11-19T23:59:59-05:00",
-   "source": "https://www.investing.com/"
-  },
-  {
    "analyst": "James Schneider",
    "firm": "Goldman Sachs",
    "field": "target",
@@ -62,14 +22,14 @@
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
-   "analyst": "James Schneider",
-   "firm": "Goldman Sachs",
+   "analyst": "Moshe Katri",
+   "firm": "Wedbush",
    "field": "rating",
-   "value": "Buy",
+   "value": "Outperform",
    "bucket": "Buy",
-   "issued_at": "2026-10-01",
-   "public_at": "2026-10-01T23:59:59-04:00",
-   "source": "https://www.pricetargets.com/NYSE/ACN"
+   "issued_at": "2026-11-25",
+   "public_at": "2026-11-25T23:59:59-05:00",
+   "source": "https://www.gurufocus.com/"
   },
   {
    "analyst": "Jason Kupferberg",
@@ -83,6 +43,16 @@
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
+   "analyst": "Matthew O'Neill",
+   "firm": "BofA Securities",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-19",
+   "public_at": "2026-11-19T23:59:59-05:00",
+   "source": "https://www.investing.com/"
+  },
+  {
    "analyst": "Jason Kupferberg",
    "firm": "Wells Fargo",
    "field": "target",
@@ -94,13 +64,13 @@
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
-   "analyst": "Jason Kupferberg",
-   "firm": "Wells Fargo",
+   "analyst": "James Schneider",
+   "firm": "Goldman Sachs",
    "field": "rating",
-   "value": "Equal Weight",
-   "bucket": "Hold",
-   "issued_at": "2026-10-26",
-   "public_at": "2026-10-26T23:59:59-04:00",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-10-01",
+   "public_at": "2026-10-01T23:59:59-04:00",
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
@@ -115,6 +85,37 @@
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
+   "analyst": "Kevin McVeigh",
+   "firm": "UBS",
+   "field": "target",
+   "value": 278,
+   "issued_at": "2026-10-15",
+   "public_at": "2026-10-15T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.pricetargets.com/NYSE/ACN"
+  },
+  {
+   "analyst": "Jason Kupferberg",
+   "firm": "Wells Fargo",
+   "field": "rating",
+   "value": "Equal Weight",
+   "bucket": "Hold",
+   "issued_at": "2026-10-26",
+   "public_at": "2026-10-26T23:59:59-04:00",
+   "source": "https://www.pricetargets.com/NYSE/ACN"
+  },
+  {
+   "analyst": "Bryan Bergin",
+   "firm": "TD Cowen",
+   "field": "target",
+   "value": 201,
+   "source_prior": 193,
+   "issued_at": "2026-10-15",
+   "public_at": "2026-10-15T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.pricetargets.com/NYSE/ACN"
+  },
+  {
    "analyst": "David Koning",
    "firm": "Baird",
    "field": "rating",
@@ -125,10 +126,11 @@
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
-   "analyst": "Kevin McVeigh",
-   "firm": "UBS",
+   "analyst": "James Friedman",
+   "firm": "Susquehanna",
    "field": "target",
-   "value": 278,
+   "value": 230,
+   "source_prior": 210,
    "issued_at": "2026-10-15",
    "public_at": "2026-10-15T23:59:59-04:00",
    "horizon_months": null,
@@ -145,11 +147,10 @@
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
-   "analyst": "Bryan Bergin",
-   "firm": "TD Cowen",
+   "analyst": "David Grossman",
+   "firm": "Stifel",
    "field": "target",
-   "value": 201,
-   "source_prior": 193,
+   "value": 242,
    "issued_at": "2026-10-15",
    "public_at": "2026-10-15T23:59:59-04:00",
    "horizon_months": null,
@@ -166,37 +167,6 @@
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
-   "analyst": "James Friedman",
-   "firm": "Susquehanna",
-   "field": "target",
-   "value": 230,
-   "source_prior": 210,
-   "issued_at": "2026-10-15",
-   "public_at": "2026-10-15T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.pricetargets.com/NYSE/ACN"
-  },
-  {
-   "analyst": "James Friedman",
-   "firm": "Susquehanna",
-   "field": "rating",
-   "value": "Neutral",
-   "bucket": "Hold",
-   "issued_at": "2026-10-15",
-   "public_at": "2026-10-15T23:59:59-04:00",
-   "source": "https://www.pricetargets.com/NYSE/ACN"
-  },
-  {
-   "analyst": "David Grossman",
-   "firm": "Stifel",
-   "field": "target",
-   "value": 242,
-   "issued_at": "2026-10-15",
-   "public_at": "2026-10-15T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.pricetargets.com/NYSE/ACN"
-  },
-  {
    "analyst": "Dan Dolev",
    "firm": "Mizuho",
    "field": "target",
@@ -208,13 +178,13 @@
    "source": "https://www.marketbeat.com/instant-alerts/analyst-accenture-nyse-acn-price-target-raised-to-19500-2026-10-02/"
   },
   {
-   "analyst": "Dan Dolev",
-   "firm": "Mizuho",
+   "analyst": "James Friedman",
+   "firm": "Susquehanna",
    "field": "rating",
-   "value": "Outperform",
-   "bucket": "Buy",
-   "issued_at": "2026-10-06",
-   "public_at": "2026-10-06T23:59:59-04:00",
+   "value": "Neutral",
+   "bucket": "Hold",
+   "issued_at": "2026-10-15",
+   "public_at": "2026-10-15T23:59:59-04:00",
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
@@ -240,13 +210,13 @@
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
-   "analyst": "David Paige",
-   "firm": "RBC",
+   "analyst": "Dan Dolev",
+   "firm": "Mizuho",
    "field": "rating",
    "value": "Outperform",
    "bucket": "Buy",
-   "issued_at": "2026-10-02",
-   "public_at": "2026-10-02T23:59:59-04:00",
+   "issued_at": "2026-10-06",
+   "public_at": "2026-10-06T23:59:59-04:00",
    "source": "https://www.pricetargets.com/NYSE/ACN"
   },
   {
@@ -258,6 +228,16 @@
    "issued_at": "2026-09-25",
    "public_at": "2026-09-25T23:59:59-04:00",
    "horizon_months": null,
+   "source": "https://www.pricetargets.com/NYSE/ACN"
+  },
+  {
+   "analyst": "David Paige",
+   "firm": "RBC",
+   "field": "rating",
+   "value": "Outperform",
+   "bucket": "Buy",
+   "issued_at": "2026-10-02",
+   "public_at": "2026-10-02T23:59:59-04:00",
    "source": "https://www.pricetargets.com/NYSE/ACN"
   }
  ],

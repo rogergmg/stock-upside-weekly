@@ -355,6 +355,16 @@
       "issued_at": "2026-08-04",
       "public_at": "2026-08-04T05:32:01-04:00",
       "source": "https://www.wallstreetzen.com/stocks/us/nyse/gd/stock-forecast"
+    },
+    {
+      "analyst": "Andre Madrid",
+      "firm": "BTIG",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-03",
+      "public_at": "2026-11-03T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/gd/ratings/"
     }
   ],
   "valuation": {
@@ -385,7 +395,7 @@
     "next_disclosure": "Q4 and FY2026 earnings release with initial FY2027 guidance, expected late January 2027 (estimated Jan 27-29, 2027; unconfirmed)"
   },
   "dividend_per_share": 6.36,
-  "analyst_notes": "After the Oct 30 Q3 beat, $220.3B backlog jump, and FY2026 guidance raise, six tracked analysts lifted targets (RBC $360 to $400, Citigroup $374 to $400, Bernstein $365 to $386 and reaffirmed Nov 19, UBS $379 to $388 following an unrecorded cut from its Sep 8 $408 target, Morgan Stanley $465 to $480, and Jefferies $440 to $455), while Mizuho initiated at Neutral ($390) on Nov 23 and Susquehanna ($455) and J.P. Morgan ($435) reaffirmed in mid-November. The 10-analyst 90-day weighted 12-month target of $407.74 (+12.2%, with 7 Buy and 5 Hold across all 12 ratings) sits 2.9 pp above the $397.10 (+9.3%) base case, equal to 0.5 turns of NTM P/E or $0.56 of FY2028E EPS. Morgan Stanley ($480, 12-18 month horizon) and Jefferies's Nov 2 $455 update (undocumented horizon) remain in the timeline outside the 12-month average, which explains much of the gap to the 22-analyst S&P Global mean ($417.96). TD Cowen ($380, Oct 9), Wells Fargo ($440, Aug 4), and BofA's $415 target (Jul 6, rating reaffirmed Nov 10) predate Q3 earnings, and Goldman Sachs's lone Sell rating (cut to $309 in mid-October) is excluded because its exact publication date could not be verified from an open source.",
+  "analyst_notes": "The November 27 review added 1 dated rating. Earlier research notes (2026-11-28). After the Oct 30 Q3 beat, $220.3B backlog jump, and FY2026 guidance raise, six tracked analysts lifted targets (RBC $360 to $400, Citigroup $374 to $400, Bernstein $365 to $386 and reaffirmed Nov 19, UBS $379 to $388 following an unrecorded cut from its Sep 8 $408 target, Morgan Stanley $465 to $480, and Jefferies $440 to $455), while Mizuho initiated at Neutral ($390) on Nov 23 and Susquehanna ($455) and J.P. Morgan ($435) reaffirmed in mid-November. The 10-analyst 90-day weighted 12-month target of $407.74 (+12.2%, with 7 Buy and 5 Hold across all 12 ratings) sits 2.9 pp above the $397.10 (+9.3%) base case, equal to 0.5 turns of NTM P/E or $0.56 of FY2028E EPS. Morgan Stanley ($480, 12-18 month horizon) and Jefferies's Nov 2 $455 update (undocumented horizon) remain in the timeline outside the 12-month average, which explains much of the gap to the 22-analyst S&P Global mean ($417.96). TD Cowen ($380, Oct 9), Wells Fargo ($440, Aug 4), and BofA's $415 target (Jul 6, rating reaffirmed Nov 10) predate Q3 earnings, and Goldman Sachs's lone Sell rating (cut to $309 in mid-October) is excluded because its exact publication date could not be verified from an open source.",
   "sources": [
     {
       "label": "General Dynamics Q3 2026 Form 10-Q (SEC EDGAR)",
@@ -451,6 +461,11 @@
       "label": "Morgan Stanley General Research Disclosures",
       "url": "https://www.morganstanley.com/eqr/disclosures/webapp/generalresearch",
       "supports": "Morgan Stanley 12-to-18-month target horizon (excluded from 12-month weighted target)"
+    },
+    {
+      "label": "GD analyst rating history",
+      "url": "https://stockanalysis.com/stocks/gd/ratings/",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

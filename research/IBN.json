@@ -149,6 +149,26 @@
    "field": "rating",
    "value": "BUY",
    "bucket": "Buy"
+  },
+  {
+   "analyst": "Madhur Sharma",
+   "firm": "Bank of America Securities",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-10-19",
+   "public_at": "2026-10-19T23:59:59-04:00",
+   "source": "https://www.tipranks.com/stocks/ibn/forecast"
+  },
+  {
+   "analyst": "Lim Rui Wen",
+   "firm": "DBS",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-05-12",
+   "public_at": "2026-05-12T23:59:59-04:00",
+   "source": "https://www.tipranks.com/stocks/ibn/forecast"
   }
  ],
  "valuation": {
@@ -179,7 +199,7 @@
   "next_disclosure": "Q3 FY27 results, expected mid-January 2027 (date not confirmed; check the ICICI Bank investor calendar)."
  },
  "dividend_per_share": null,
- "analyst_notes": "All seven listed brokers are unnamed in the sources and issued post-Q2 (Oct 19) Buy-equivalent calls with INR targets of 1,710 (JM) to 2,025 (Goldman), or $36 to $43 per ADR. The base case of $36.26 sits at the low end of that range, a gap that reads as about 3.0x book versus 2.8x modelled, or book near INR 650. Horizons are undocumented, so none enter the weighted target, and calls come from news roundups, not broker pages. Prior targets are not stated.",
+ "analyst_notes": "The November 27 review added 2 dated ratings. Earlier research notes (2026-11-18). All seven listed brokers are unnamed in the sources and issued post-Q2 (Oct 19) Buy-equivalent calls with INR targets of 1,710 (JM) to 2,025 (Goldman), or $36 to $43 per ADR. The base case of $36.26 sits at the low end of that range, a gap that reads as about 3.0x book versus 2.8x modelled, or book near INR 650. Horizons are undocumented, so none enter the weighted target, and calls come from news roundups, not broker pages. Prior targets are not stated.",
  "sources": [
   {
    "label": "Business Today brokerages after Q2 Oct 19 2026",
@@ -205,6 +225,11 @@
    "label": "Value Research IBN ADR",
    "url": "https://www.valueresearchonline.com/stocks/297527/icici-bank-limited-adr/",
    "supports": "ADR close $34.52 on 2026-11-13"
+  },
+  {
+   "label": "IBN analyst rating history",
+   "url": "https://www.tipranks.com/stocks/ibn/forecast",
+   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
   }
  ]
 }

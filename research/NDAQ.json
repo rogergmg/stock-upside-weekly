@@ -1,10 +1,10 @@
 {
  "issuer_id": "Nasdaq, Inc.",
  "symbol": "NDAQ",
- "researched_at": "2026-11-29",
+ "researched_at": "2026-11-23",
  "research_close": {
-  "close": 109.14,
-  "close_date": "2026-11-27"
+  "close": 108.47,
+  "close_date": "2026-11-13"
  },
  "currency": "USD",
  "earnings_at": "2026-10-22T07:00:00-04:00",
@@ -124,6 +124,16 @@
    "issued_at": "2026-10-23",
    "public_at": "2026-10-23T23:59:59-04:00",
    "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe7m-tDyMAQmQ9HKEydkiTuL19TbFHb3UaM0cr3ugexpHB6H2NnuNwNheWhx_j3Cp5MN2Zg0aBduoBQxQsKj9lbZHmfwq3IeY8Td4NDAsUorEsOTyCtoVIswp_n6qJjvWBglrPmg=="
+  },
+  {
+   "analyst": "Ashish Sabadra",
+   "firm": "RBC Capital",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-11-25",
+   "public_at": "2026-11-25T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/ndaq/ratings/"
   }
  ],
  "valuation": {
@@ -154,7 +164,7 @@
   "next_disclosure": "Q4 2026 earnings release (expected late January 2027)"
  },
  "dividend_per_share": 1.24,
- "analyst_notes": "All six named analyst updates in this sample were issued after Nasdaq's Q3 2026 earnings beat on October 22, 2026, with five Buy ratings and one Hold. Targets were raised across the board (ranging from $111 at Wells Fargo to $135 at BofA Securities), reflecting confidence in 14% organic ARR growth and FinTech momentum. The equal-weight sample target ($123.20) sits ~7.4 pp above our $115.20 base case, implying ~25.7x our $4.80 FY2027 EPS estimate.",
+ "analyst_notes": "The November 27 review added 1 dated rating. Earlier research notes (2026-11-23). All six named analyst updates in this sample were issued after Nasdaq's Q3 2026 earnings beat on October 22, 2026, with five Buy ratings and one Hold. Targets were raised across the board (ranging from $111 at Wells Fargo to $135 at BofA Securities), reflecting confidence in 14% organic ARR growth and FinTech momentum. The equal-weight sample target ($123.20) sits ~7.4 pp above our $115.20 base case, implying ~25.7x our $4.80 FY2027 EPS estimate.",
  "sources": [
   {
    "label": "Nasdaq Q3 2026 Earnings Release (Oct 22, 2026)",
@@ -180,6 +190,11 @@
    "label": "Benzinga NDAQ Goldman Sachs Update",
    "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJbBUT25OCwNbn-nd60lH0nrt7zERbHPif-2uUzG52JUgZvA83hZXP8dgbbR8Ok4K3RyxqAHmso2ylYVflWCpiFGYbR5wDt-6gxmCSzgdAsMMXWIOs_UOkgA==",
    "supports": "Goldman Sachs (Alexander Blostein) Buy rating and $120 target"
+  },
+  {
+   "label": "NDAQ analyst rating history",
+   "url": "https://stockanalysis.com/stocks/ndaq/ratings/",
+   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
   }
  ]
 }

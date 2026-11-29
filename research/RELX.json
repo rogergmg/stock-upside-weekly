@@ -8,13 +8,44 @@
   },
   "currency": "USD",
   "earnings_at": "2026-10-22T07:00:00+01:00",
-  "coverage": "unavailable",
-  "events": [],
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "David Amiras",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-25",
+      "public_at": "2026-11-25T23:59:59-05:00",
+      "source": "https://www.tipranks.com/stocks/relx/forecast"
+    },
+    {
+      "analyst": "Hans Engel",
+      "firm": "Erste Group",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-18",
+      "public_at": "2026-11-18T23:59:59-05:00",
+      "source": "https://www.tipranks.com/stocks/relx/forecast"
+    },
+    {
+      "analyst": "Ciaran Donnelly",
+      "firm": "Citi",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-10-22",
+      "public_at": "2026-10-22T23:59:59-04:00",
+      "source": "https://www.tipranks.com/stocks/relx/forecast"
+    }
+  ],
   "valuation": {
     "method": "Forward Adjusted EPS x P/E (FY2027E EPS viewed at the 12-month target date). RELX PLC NYSE ADR ratio is 1:1 with LSE ordinary shares; GBP figures converted to USD at the 2026-11-13 GBP/USD close of 1.3217.",
     "bear": 33.32,
-    "base": 45.10,
-    "bull": 53.50,
+    "base": 45.1,
+    "bull": 53.5,
     "cases": {
       "bear": {
         "driver": "Slower Legal/Risk AI monetization and macro headwinds compress growth to ~5% and multiple to 17.0x.",
@@ -24,12 +55,12 @@
       "base": {
         "driver": "Sustained ~7% underlying revenue growth, 35.5%+ operating margin, and £2.25B share buyback execution.",
         "assumption": "FY2027E Adjusted EPS £1.55 ($2.05 at 1.3217 GBP/USD) at 22.0x P/E",
-        "target": 45.10
+        "target": 45.1
       },
       "bull": {
         "driver": "Accelerated Lexis+ AI adoption in Legal (+10% H1 2026) and Risk (+8%) drives operating leverage and re-rating.",
         "assumption": "FY2027E Adjusted EPS £1.62 ($2.14 at 1.3217 GBP/USD) at 25.0x P/E",
-        "target": 53.50
+        "target": 53.5
       }
     },
     "implied_by_close": "At base FY2027E EPS of $2.05 (£1.55 at 1.3217 GBP/USD), the $40.51 close implies 19.8x forward P/E.",
@@ -38,7 +69,7 @@
     "next_disclosure": "FY 2026 full-year results expected on February 18, 2027."
   },
   "dividend_per_share": 0.91,
-  "analyst_notes": "Individual named analyst records with dated US-listing targets were unavailable; firm-level coverage on LSE: REL (converted at 1.3217 GBP/USD) shows Buy/Overweight ratings from JPMorgan (5,070p), UBS (3,780p), Barclays (3,400p), and Goldman Sachs (3,100p), alongside Hold/Neutral ratings from Citigroup (3,125p) and Morgan Stanley (2,990p) reiterated in Oct-Nov 2026. Because named analyst histories could not be verified, events are left empty and coverage is marked unavailable.",
+  "analyst_notes": "The November 27 review added 3 dated ratings. Earlier research notes (2026-11-23). Individual named analyst records with dated US-listing targets were unavailable; firm-level coverage on LSE: REL (converted at 1.3217 GBP/USD) shows Buy/Overweight ratings from JPMorgan (5,070p), UBS (3,780p), Barclays (3,400p), and Goldman Sachs (3,100p), alongside Hold/Neutral ratings from Citigroup (3,125p) and Morgan Stanley (2,990p) reiterated in Oct-Nov 2026. Because named analyst histories could not be verified, events are left empty and coverage is marked unavailable.",
   "sources": [
     {
       "label": "RELX H1 2026 Interim Results",
@@ -59,6 +90,11 @@
       "label": "TipRanks RELX Analyst Consensus",
       "url": "https://www.tipranks.com/stocks/gb:rel/forecast",
       "supports": "Firm-level ratings and LSE price targets for JPMorgan, UBS, Barclays, Citigroup, Morgan Stanley, and Goldman Sachs"
+    },
+    {
+      "label": "RELX analyst rating history",
+      "url": "https://www.tipranks.com/stocks/relx/forecast",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

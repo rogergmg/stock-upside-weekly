@@ -1,57 +1,15 @@
 {
  "issuer_id": "KKR & Co. Inc.",
  "symbol": "KKR",
- "researched_at": "2026-11-29",
+ "researched_at": "2026-11-23",
  "research_close": {
-  "close": 95.78,
-  "close_date": "2026-11-27"
+  "close": 98.05,
+  "close_date": "2026-11-13"
  },
  "currency": "USD",
  "earnings_at": "2026-11-09T06:50:00-05:00",
  "coverage": "partial",
  "events": [
-  {
-   "analyst": "Craig Siegenthaler",
-   "firm": "Bank of America Securities",
-   "field": "target",
-   "value": 137,
-   "source_prior": 138,
-   "issued_at": "2026-11-17",
-   "public_at": "2026-11-17T23:59:59-05:00",
-   "horizon_months": null,
-   "source": "https://www.moomoo.com/"
-  },
-  {
-   "analyst": "Craig Siegenthaler",
-   "firm": "Bank of America Securities",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-17",
-   "public_at": "2026-11-17T23:59:59-05:00",
-   "source": "https://www.moomoo.com/"
-  },
-  {
-   "analyst": "Ryan Coyne",
-   "firm": "Mizuho Securities",
-   "field": "target",
-   "value": 116,
-   "source_prior": null,
-   "issued_at": "2026-11-16",
-   "public_at": "2026-11-16T23:59:59-05:00",
-   "horizon_months": null,
-   "source": "https://www.investing.com/"
-  },
-  {
-   "analyst": "Ryan Coyne",
-   "firm": "Mizuho Securities",
-   "field": "rating",
-   "value": "Outperform",
-   "bucket": "Buy",
-   "issued_at": "2026-11-16",
-   "public_at": "2026-11-16T23:59:59-05:00",
-   "source": "https://www.investing.com/"
-  },
   {
    "analyst": "Michael Cyprys",
    "firm": "Morgan Stanley",
@@ -64,14 +22,14 @@
    "source": "https://www.streetinsider.com/"
   },
   {
-   "analyst": "Michael Cyprys",
-   "firm": "Morgan Stanley",
+   "analyst": "Craig Siegenthaler",
+   "firm": "Bank of America Securities",
    "field": "rating",
-   "value": "Overweight",
+   "value": "Buy",
    "bucket": "Buy",
-   "issued_at": "2026-11-10",
-   "public_at": "2026-11-10T23:59:59-05:00",
-   "source": "https://www.streetinsider.com/"
+   "issued_at": "2026-11-17",
+   "public_at": "2026-11-17T23:59:59-05:00",
+   "source": "https://www.moomoo.com/"
   },
   {
    "analyst": "Chris Kotowski",
@@ -85,14 +43,14 @@
    "source": "https://www.tipranks.com/"
   },
   {
-   "analyst": "Chris Kotowski",
-   "firm": "Oppenheimer",
+   "analyst": "Ryan Coyne",
+   "firm": "Mizuho Securities",
    "field": "rating",
    "value": "Outperform",
    "bucket": "Buy",
-   "issued_at": "2026-11-10",
-   "public_at": "2026-11-10T23:59:59-05:00",
-   "source": "https://www.tipranks.com/"
+   "issued_at": "2026-11-16",
+   "public_at": "2026-11-16T23:59:59-05:00",
+   "source": "https://www.investing.com/"
   },
   {
    "analyst": "Daniel Welden",
@@ -106,14 +64,14 @@
    "source": "https://www.investing.com/"
   },
   {
-   "analyst": "Daniel Welden",
-   "firm": "Wells Fargo",
+   "analyst": "Michael Cyprys",
+   "firm": "Morgan Stanley",
    "field": "rating",
-   "value": "Equal Weight",
-   "bucket": "Hold",
+   "value": "Overweight",
+   "bucket": "Buy",
    "issued_at": "2026-11-10",
    "public_at": "2026-11-10T23:59:59-05:00",
-   "source": "https://www.investing.com/"
+   "source": "https://www.streetinsider.com/"
   },
   {
    "analyst": "Benjamin Budish",
@@ -125,6 +83,48 @@
    "public_at": "2026-11-09T23:59:59-05:00",
    "horizon_months": null,
    "source": "https://stockanalysis.com/"
+  },
+  {
+   "analyst": "Chris Kotowski",
+   "firm": "Oppenheimer",
+   "field": "rating",
+   "value": "Outperform",
+   "bucket": "Buy",
+   "issued_at": "2026-11-10",
+   "public_at": "2026-11-10T23:59:59-05:00",
+   "source": "https://www.tipranks.com/"
+  },
+  {
+   "analyst": "Brennan Hawken",
+   "firm": "BMO Capital",
+   "field": "target",
+   "value": 109,
+   "source_prior": 118,
+   "issued_at": "2026-10-27",
+   "public_at": "2026-10-27T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.marketbeat.com/"
+  },
+  {
+   "analyst": "Daniel Welden",
+   "firm": "Wells Fargo",
+   "field": "rating",
+   "value": "Equal Weight",
+   "bucket": "Hold",
+   "issued_at": "2026-11-10",
+   "public_at": "2026-11-10T23:59:59-05:00",
+   "source": "https://www.investing.com/"
+  },
+  {
+   "analyst": "Bill Katz",
+   "firm": "TD Cowen",
+   "field": "target",
+   "value": 103,
+   "source_prior": 118,
+   "issued_at": "2026-10-12",
+   "public_at": "2026-10-12T23:59:59-04:00",
+   "horizon_months": null,
+   "source": "https://www.streetinsider.com/"
   },
   {
    "analyst": "Benjamin Budish",
@@ -139,34 +139,12 @@
   {
    "analyst": "Brennan Hawken",
    "firm": "BMO Capital",
-   "field": "target",
-   "value": 109,
-   "source_prior": 118,
-   "issued_at": "2026-10-27",
-   "public_at": "2026-10-27T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.marketbeat.com/"
-  },
-  {
-   "analyst": "Brennan Hawken",
-   "firm": "BMO Capital",
    "field": "rating",
    "value": "Outperform",
    "bucket": "Buy",
    "issued_at": "2026-10-27",
    "public_at": "2026-10-27T23:59:59-04:00",
    "source": "https://www.marketbeat.com/"
-  },
-  {
-   "analyst": "Bill Katz",
-   "firm": "TD Cowen",
-   "field": "target",
-   "value": 103,
-   "source_prior": 118,
-   "issued_at": "2026-10-12",
-   "public_at": "2026-10-12T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.streetinsider.com/"
   },
   {
    "analyst": "Bill Katz",

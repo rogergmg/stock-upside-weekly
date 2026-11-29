@@ -134,6 +134,76 @@
       "issued_at": "2026-11-09",
       "public_at": "2026-11-09T23:59:59-05:00",
       "source": "https://www.marketbeat.com"
+    },
+    {
+      "analyst": "Paul Newsome",
+      "firm": "Piper Sandler",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/all/ratings/"
+    },
+    {
+      "analyst": "Yaron Kinar",
+      "firm": "Mizuho",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/all/ratings/"
+    },
+    {
+      "analyst": "Meyer Shields",
+      "firm": "KBW",
+      "field": "rating",
+      "value": "Sell",
+      "bucket": "Sell",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/all/ratings/"
+    },
+    {
+      "analyst": "Michael Zaremski",
+      "firm": "BMO Capital",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-19",
+      "public_at": "2026-11-19T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/all/ratings/"
+    },
+    {
+      "analyst": "Bob Huang",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-16",
+      "public_at": "2026-11-16T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/all/ratings/"
+    },
+    {
+      "analyst": "Brian Meredith",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-10",
+      "public_at": "2026-11-10T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/all/ratings/"
+    },
+    {
+      "analyst": "Matthew Heimermann",
+      "firm": "Citi",
+      "field": "rating",
+      "value": "Sell",
+      "bucket": "Sell",
+      "issued_at": "2026-11-06",
+      "public_at": "2026-11-06T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/all/ratings/"
     }
   ],
   "valuation": {
@@ -164,7 +234,7 @@
     "next_disclosure": "Q4 2026 earnings release (estimated February 3, 2027)"
   },
   "dividend_per_share": 4.32,
-  "analyst_notes": "Following Allstate's Q3 2026 earnings beat ($9.76 adjusted EPS vs. $8.03 GAAP EPS) on November 4, 2026, most covering analysts raised targets (Mizuho to $311, BMO to $304, Morgan Stanley to $275, KBW to $241), while Piper Sandler trimmed its target to $294 on auto pricing adjustments. The Street consensus target (~$273.06) sits 4.5 pp below our $285.00 base case (+2.0% vs. +6.5% upside), reflecting a ~0.4x lower implied multiple (9.58x vs. 10.0x) on $28.50 base EPS due to caution around catastrophe loss volatility and auto margin normalization.",
+  "analyst_notes": "The November 27 review added 7 dated ratings. Earlier research notes (2026-11-23). Following Allstate's Q3 2026 earnings beat ($9.76 adjusted EPS vs. $8.03 GAAP EPS) on November 4, 2026, most covering analysts raised targets (Mizuho to $311, BMO to $304, Morgan Stanley to $275, KBW to $241), while Piper Sandler trimmed its target to $294 on auto pricing adjustments. The Street consensus target (~$273.06) sits 4.5 pp below our $285.00 base case (+2.0% vs. +6.5% upside), reflecting a ~0.4x lower implied multiple (9.58x vs. 10.0x) on $28.50 base EPS due to caution around catastrophe loss volatility and auto margin normalization.",
   "sources": [
     {
       "label": "Allstate Q3 2026 Earnings Release (Nov 4, 2026)",
@@ -185,6 +255,11 @@
       "label": "Allstate Analyst Ratings & Consensus",
       "url": "https://www.tipranks.com",
       "supports": "Consensus price target (~$273.06) and rating distribution"
+    },
+    {
+      "label": "ALL analyst rating history",
+      "url": "https://stockanalysis.com/stocks/all/ratings/",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

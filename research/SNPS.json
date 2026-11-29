@@ -198,6 +198,36 @@
       "issued_at": "2026-08-27",
       "public_at": "2026-08-27T23:59:59-04:00",
       "source": "https://www.benzinga.com/quote/SNPS/analyst-ratings"
+    },
+    {
+      "analyst": "James Schneider",
+      "firm": "Goldman Sachs",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-19",
+      "public_at": "2026-11-19T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/snps/ratings/"
+    },
+    {
+      "analyst": "Saket Kalia",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-19",
+      "public_at": "2026-11-19T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/snps/ratings/"
+    },
+    {
+      "analyst": "Vivek Arya",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-09",
+      "public_at": "2026-11-09T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/snps/ratings/"
     }
   ],
   "valuation": {
@@ -228,7 +258,7 @@
     "next_disclosure": "Q4 FY2026 earnings release on December 8, 2026"
   },
   "dividend_per_share": null,
-  "analyst_notes": "All 9 named analysts updated or initiated coverage after the August 26, 2026 Q3 earnings release, with 8 of 9 raising targets or initiating at Buy/Overweight (HSBC lifted to $700, Barclays initiated at $640, Needham and Rosenblatt at $620) and only Mizuho trimming to $550. The Street's ~$590-$600 average target sits ~17-19 pp above the $515.16 base case, reflecting higher assumed multiples (~31x vs. 27x) or longer-dated FY2030 FCF discounting. Explicit 12-month horizon documentation was not verified in the public summary sources, so horizon_months is set to null.",
+  "analyst_notes": "The November 27 review added 3 dated ratings. Earlier research notes (2026-11-23). All 9 named analysts updated or initiated coverage after the August 26, 2026 Q3 earnings release, with 8 of 9 raising targets or initiating at Buy/Overweight (HSBC lifted to $700, Barclays initiated at $640, Needham and Rosenblatt at $620) and only Mizuho trimming to $550. The Street's ~$590-$600 average target sits ~17-19 pp above the $515.16 base case, reflecting higher assumed multiples (~31x vs. 27x) or longer-dated FY2030 FCF discounting. Explicit 12-month horizon documentation was not verified in the public summary sources, so horizon_months is set to null.",
   "sources": [
     {
       "label": "Synopsys Q3 FY2026 Earnings Release",
@@ -249,6 +279,11 @@
       "label": "Synopsys Investor Relations - Q4 FY2026 Earnings Date",
       "url": "https://www.investor.synopsys.com",
       "supports": "Q4 FY2026 earnings date (December 8, 2026)"
+    },
+    {
+      "label": "SNPS analyst rating history",
+      "url": "https://stockanalysis.com/stocks/snps/ratings/",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
     }
   ]
 }

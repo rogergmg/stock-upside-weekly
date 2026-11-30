@@ -67,11 +67,15 @@ def event_rows(data, cutoff, zone):
             raise ValueError("public_at precedes issued_at")
         if available > cutoff:
             continue
-        identity = event["analyst"].strip()
+        raw_analyst = event.get("analyst")
+        raw_firm = event.get("firm")
+        raw_source = event.get("source")
+        identity = raw_analyst.strip() if isinstance(raw_analyst, str) else ""
+        firm = raw_firm.strip() if isinstance(raw_firm, str) else ""
         field = event["field"]
-        if field not in ("rating", "target") or not identity or not event["firm"].strip():
+        if field not in ("rating", "target") or not identity or not firm:
             raise ValueError("each event needs a named analyst, firm and rating/target field")
-        if not event["source"].strip():
+        if not isinstance(raw_source, str) or not raw_source.strip():
             raise ValueError("missing event source")
         key = (identity, field, issued)
         value = event["value"]

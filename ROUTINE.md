@@ -53,4 +53,4 @@ Three scheduled jobs keep the page current (all times Europe/Madrid). Stop and r
   ```bash
   ../.venv/bin/python -c "import json,sys; sys.path.insert(0,'.'); from common import *; from snapshot import problems; a=read(latest(DATA/'aggregate')); row=[r for r in a['issuers'] if r['symbol']=='{SYMBOL}'][0]; print(problems(json.load(open('../research/{SYMBOL}.json')), row))"
   ```
-- **Deploy:** rebuild the portfolio site with `STOCK_UPSIDE_HTML` pointing to `site/index.html`, deploy to the `rogergm` Cloudflare Pages project on `main`, and verify `https://rogergm.com/StockUpside` serves the expected `reference_session` and `built_at` timestamp.
+- **Deploy:** rebuild the portfolio site with `STOCK_UPSIDE_HTML` pointing to `site/index.html`, deploy to the `rogergm` Cloudflare Pages project on `main`, and verify `https://rogergm.com/StockUpside/` serves the expected `reference_session` and `built_at` timestamp. The portfolio build imports only the JSON data block. When changing the dashboard template, review the changes and update the portfolio's local `site/apps/StockUpside.template.html` copy before deploying.

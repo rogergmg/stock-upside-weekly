@@ -522,12 +522,19 @@ details.inline .kv { margin-top: 10px; }
   const $ = (s, el) => (el || document).querySelector(s);
   const $$ = (s, el) => Array.from((el || document).querySelectorAll(s));
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  function httpsUrl(value) {
+    if (typeof value !== "string" || !/^https:\/\//i.test(value)) return "";
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" && url.hostname && !url.username && !url.password ? url.href : "";
+    } catch { return ""; }
+  }
   const researchText = s => esc(s).replace(/(\d\+?)\s+pp\b/g, "$1%");
   const sgn = (v, d = 1) => { const a = Math.abs(v).toFixed(d); return (+a === 0 ? "" : v >= 0 ? "+" : "−") + a + "%"; };
   const pct = (v, d = 1) => v == null ? '<span class="na">n/a</span>' : `<span class="${v >= 0 ? "pos" : "neg"}">${sgn(v, d)}</span>`;
   const pts = v => v == null ? '<span class="na">n/a</span>' : `<span class="pill ${v >= 0 ? "pos" : "neg"}" title="Change in percentage points">${v >= 0 ? "+" : "−"}${Math.abs(v).toFixed(1)} pts</span>`;
   const pill = (v, d = 1) => v == null ? '<span class="na">n/a</span>' : `<span class="pill ${v >= 0 ? "pos" : "neg"}">${sgn(v, d)}</span>`;
-  const money = (v, cur) => v == null || v === "" || isNaN(+v) ? "n/a" : (cur && cur !== "USD" ? cur + " " : "$") + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  const money = (v, cur) => v == null || v === "" || isNaN(+v) ? "n/a" : (typeof cur === "string" && /^[A-Z]{3}$/.test(cur) && cur !== "USD" ? cur + " " : "$") + Number(v).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
   const capMid = c => c ? (+c.low + +c.high) / 2 : null;
   const cap = c => { const m = capMid(c); return m == null ? "n/a" : m >= 1e12 ? "$" + (m / 1e12).toFixed(2) + "T" : "$" + (m / 1e9).toFixed(0) + "B"; };
   const capRange = c => c ? `$${(c.low / 1e9).toFixed(1)}B – $${(c.high / 1e9).toFixed(1)}B` : "n/a";
@@ -550,14 +557,14 @@ details.inline .kv { margin-top: 10px; }
 
   // Data
   const iss = Object.fromEntries(D.issuers.map(r => [r.symbol, r]));
-  const rk = {};
-  D.ranked.forEach((r, i) => { rk[r.symbol] = Object.assign({ rank: i + 1 }, r); });
+  const rk = Object.create(null);
+  D.ranked.forEach((r, i) => { rk[r.symbol] = { ...r, rank: i + 1 }; });
   const elig = D.issuers.filter(r => r.status === "eligible");
   const outside = D.issuers.filter(r => r.status !== "eligible")
     .sort((a, b) => (a.status === "unverified" ? 0 : 1) - (b.status === "unverified" ? 0 : 1) || (b.market_cap_usd?.high || 0) - (a.market_cap_usd?.high || 0));
   const C = D.counts, cutB = D.cutoff_usd / 1e9;
   const X = D.changes || null;
-  const prevForecast = {};
+  const prevForecast = Object.create(null);
   ((X && X.forecast_moves) || []).forEach(m => { prevForecast[m.symbol] = m.prev_upside; });
   const newThisWeek = new Set(((X && X.previous_session && X.research) || []).filter(r => r.kind === "new").map(r => r.symbol));
   try { localStorage.removeItem("view"); } catch (e) {}
@@ -781,12 +788,12 @@ details.inline .kv { margin-top: 10px; }
       const ratingTxt = r ? (r.prior_observed != null && r.prior_observed !== r.value ? `${esc(r.prior_observed)} → ` : "") + `<b>${esc(r.value)}</b>` : '<span class="na">—</span>';
       const prior = t ? (t.source_prior != null ? t.source_prior : t.prior_observed) : null;
       const tg = t ? (prior != null && prior !== t.value ? `${money(prior)} → ` : "") + `<b>${money(t.value)}</b>` : '<span class="na">—</span>';
-      const src = (t || r).source;
+      const src = (t || r).source, url = httpsUrl(src);
       tally[act] = (tally[act] || 0) + 1;
       h += `<tr><td class="l"><span class="act"><i class="${cls}" aria-hidden="true">${icon}</i>${act}</span></td><td class="l">${ratingTxt}</td>
         <td class="l">${esc(g.analyst)}<br><span class="note">${esc(g.firm)}</span></td><td>${tg}</td><td>${t && t.revision_pct != null ? pct(t.revision_pct) : '<span class="na">—</span>'}</td>
         <td class="l">${day(g.day)}</td>
-        <td class="l">${/^https?:/.test(src) ? `<a href="${esc(src)}" target="_blank" rel="noopener">Source</a>` : esc(src)}</td></tr>`;
+        <td class="l">${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">Source</a>` : esc(src)}</td></tr>`;
     });
     return { n: rows.length, tally, html: `<table class="grid"><thead><tr><th class="l">Action</th><th class="l">Rating</th><th class="l">Analyst</th><th>Target</th><th>Change</th><th class="l">Date</th><th class="l">Source</th></tr></thead><tbody>${h || '<tr><td colspan="7" class="empty">No named analyst calls recorded.</td></tr>'}</tbody></table>` };
   }
@@ -800,7 +807,7 @@ details.inline .kv { margin-top: 10px; }
         <div class="case-v"><b>${money(v[key], cur)}</b>${pct(k.scenarios_pct[key])}</div>${c.driver ? `<p>${researchText(c.driver)}</p>` : ""}${c.assumption ? `<p class="m">${researchText(c.assumption)}</p>` : ""}</div>`; };
     const f = k.forecast, counts = f.counts;
     const ratingEffect = counts.Buy + counts.Hold + counts.Sell
-      ? `${counts.Buy} Buy · ${counts.Hold} Hold · ${counts.Sell} Sell. Compared with this week's typical rating mix and after weighting by age, the adjustment to base-case upside is ${pts(f.adjustment_pp)}.`
+      ? `${esc(counts.Buy)} Buy · ${esc(counts.Hold)} Hold · ${esc(counts.Sell)} Sell. Compared with this week's typical rating mix and after weighting by age, the adjustment to base-case upside is ${pts(f.adjustment_pp)}.`
       : "No active rating from a named analyst qualifies, so the forecast uses the independent base case.";
     const valuation = kv([
       r.sector && ["Sector", esc(r.sector) + (r.industry ? ` · ${esc(r.industry)}` : "")],
@@ -815,22 +822,22 @@ details.inline .kv { margin-top: 10px; }
       false
     ]);
     const street = `<div class="blk"><h4>Wall St. average <span class="src">Yahoo Finance, fetched ${day(D.fetched_at)}</span></h4>${a.mean != null
-      ? `<p><b>${money(a.mean, cur)}</b> · ${pct(a.upside_pct)} from the close · ${a.analysts != null ? a.analysts + " analysts" : "analyst count n/a"}${rec(a.recommendation) ? " · " + esc(rec(a.recommendation)) : ""}</p>${strip(a.low, a.high, a.mean, r.close, cur)}`
+      ? `<p><b>${money(a.mean, cur)}</b> · ${pct(a.upside_pct)} from the close · ${a.analysts != null ? esc(a.analysts) + " analysts" : "analyst count n/a"}${rec(a.recommendation) ? " · " + esc(rec(a.recommendation)) : ""}</p>${strip(a.low, a.high, a.mean, r.close, cur)}`
       : '<p class="muted">No aggregate target published.</p>'}<p class="note">The provider does not disclose individual analysts, dates or collection windows.</p></div>`;
     const cnt = rt.counts || { Buy: 0, Hold: 0, Sell: 0 }, tot = cnt.Buy + cnt.Hold + cnt.Sell;
     const seg = (n, c) => Array.from({ length: n }, () => `<i class="${c}"></i>`).join("");
-    const mix = tot ? `<div class="mix"><div class="mix-l"><span class="neg"><b>${cnt.Sell}</b> Sell</span><span><b>${cnt.Hold}</b> Hold</span><span class="pos"><b>${cnt.Buy}</b> Buy</span></div>
+    const mix = tot ? `<div class="mix"><div class="mix-l"><span class="neg"><b>${esc(cnt.Sell)}</b> Sell</span><span><b>${esc(cnt.Hold)}</b> Hold</span><span class="pos"><b>${esc(cnt.Buy)}</b> Buy</span></div>
       <div class="segs" aria-hidden="true">${seg(cnt.Sell, "s")}${seg(cnt.Hold, "h")}${seg(cnt.Buy, "b")}</div>${rt.weighted_pct ? `<span class="note">Recency-weighted: ${rt.weighted_pct.Buy.toFixed(0)}% Buy · ${rt.weighted_pct.Hold.toFixed(0)}% Hold · ${rt.weighted_pct.Sell.toFixed(0)}% Sell</span>` : ""}</div>` : "";
     const checks = t.count ? `<details class="inline"><summary>${ICON.chev}Weighting checks</summary>${kv([
       t.range && ["Target range", `${money(t.range[0], cur)} – ${money(t.range[1], cur)}`],
       ["Median age", t.median_age_days != null ? t.median_age_days + " days" : "n/a"],
       ["Largest weight", t.max_weight_pct != null ? t.max_weight_pct.toFixed(0) + "%" : "n/a"],
-      ["Since earnings", t.post_earnings != null ? `${t.post_earnings} of ${t.count} updated after ${day(d.earnings_at)}` : "earnings date not recorded"],
+      ["Since earnings", t.post_earnings != null ? `${esc(t.post_earnings)} of ${esc(t.count)} updated after ${day(d.earnings_at)}` : "earnings date not recorded"],
       se.equal && ["Equal-weight target", `${money(se.equal.target, cur)} ${pct(se.equal.upside_pct)}`],
       ["Half-life check", `45d ${pct(se["45"] && se["45"].upside_pct)} · 90d ${pct(se["90"] && se["90"].upside_pct)} · 180d ${pct(se["180"] && se["180"].upside_pct)}`]
     ])}</details>` : "";
     const named = `<div class="blk"><h4>Named analysts${d.coverage ? ` <span class="chip" title="Named analysts we could find and date, not the full Street">${d.coverage === "unavailable" ? "coverage unavailable" : esc(d.coverage) + " coverage"}</span>` : ""}</h4>${t.count
-      ? `<p>Recency-weighted target <b>${money(t.target, cur)}</b> ${pct(t.upside_pct)} from ${t.count} documented 12-month target${t.count > 1 ? "s" : ""} (90-day half-life).</p>${k.analyst_minus_base_pp != null ? `<p class="note">Gap to our base case: ${k.analyst_minus_base_pp >= 0 ? "+" : "−"}${Math.abs(k.analyst_minus_base_pp).toFixed(1)} pts</p>` : ""}${t.range ? strip(t.range[0], t.range[1], t.target, r.close, cur, "Weighted") : ""}`
+      ? `<p>Recency-weighted target <b>${money(t.target, cur)}</b> ${pct(t.upside_pct)} from ${esc(t.count)} documented 12-month target${t.count > 1 ? "s" : ""} (90-day half-life).</p>${k.analyst_minus_base_pp != null ? `<p class="note">Gap to our base case: ${k.analyst_minus_base_pp >= 0 ? "+" : "−"}${Math.abs(k.analyst_minus_base_pp).toFixed(1)} pts</p>` : ""}${t.range ? strip(t.range[0], t.range[1], t.target, r.close, cur, "Weighted") : ""}`
       : '<p class="muted">No named target with a documented 12-month horizon, so there is no weighted target.</p>'}${checks}</div>`;
     const tl = timeline(d);
     // Only real changes are tallied: upgrades, downgrades, target raises and cuts.
@@ -840,7 +847,10 @@ details.inline .kv { margin-top: 10px; }
       ${!tl.n && !mix ? '<p class="muted">No analyst ratings or target changes recorded for this stock.</p>' : `<div class="rsum"><div class="rsum-c"><h4>All recorded active ratings</h4>${mix || '<p class="muted">No mapped ratings.</p>'}</div>
       <div class="rsum-c"><h4>Changes recorded</h4>${chg ? `<p class="chg">${chg}</p>` : '<p class="muted">No upgrades, downgrades or target changes recorded.</p>'}${tl.n ? `<p class="note">${tl.n} analyst action${tl.n > 1 ? "s" : ""} below, including reiterations.</p>` : ""}</div></div>
       <div class="hist">${tl.html}</div>`}</section>`;
-    const srcs = (d.sources || []).map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label || s.url)}</a>${s.supports ? `<span class="note">· ${esc(s.supports)}</span>` : ""}</li>`).join("");
+    const srcs = (d.sources || []).map(s => {
+      const url = httpsUrl(s.url), label = esc(s.label || s.url);
+      return `<li>${url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${label}</a>` : label}${s.supports ? `<span class="note">· ${esc(s.supports)}</span>` : ""}</li>`;
+    }).join("");
     return `<div class="dgrid">
       ${d.split_adjusted ? `<p class="splitnote"><span class="chip warn">Split-adjusted</span>${esc(String(d.split_adjusted.note).replace("valuation text above is", "the case and valuation text is"))}</p>` : ""}
       <section class="dsec"><h3>Our 12-month forecast</h3>
@@ -952,7 +962,7 @@ details.inline .kv { margin-top: 10px; }
   $("#update-cadence").textContent = `Closing prices refresh after each US trading day. Every Friday night we check all ${C.eligible} stocks for new analyst ratings and price-target changes, so new ratings can move a forecast that week. Every Saturday we redo the valuation for ${batchN} stocks, starting with any that have none and then those with the oldest research. Each stock is revalued about every ${cycleWeeks} weeks, so its base case can be a few weeks older than its price. Open a stock to see when it was last researched. A newly eligible stock shows as research pending until its first valuation.`;
   $("#entry-rule").textContent = `We include US-listed companies worth more than $${cutB} billion and count each company once. We check closing price × shares outstanding against the screener. If the ±2% range crosses the cutoff, we mark the company as unverified.`;
   $("#funnel-note").textContent = `${day(D.reference_session)} close`;
-  $("#funnel").innerHTML = steps.map(([n, l, sub], i) => `<li><span class="f-step">Step ${i + 1}</span><b>${n == null ? "n/a" : n}</b><span class="f-lbl">${l}</span><span class="f-sub">${sub}</span></li>`).join("");
+  $("#funnel").innerHTML = steps.map(([n, l, sub], i) => `<li><span class="f-step">Step ${i + 1}</span><b>${n == null ? "n/a" : esc(n)}</b><span class="f-lbl">${l}</span><span class="f-sub">${sub}</span></li>`).join("");
   const loadChip = D.failures.length ? `<span class="chip warn">${D.failures.length} listings failed</span>` : `<span class="chip ok">All listings loaded</span>`;
   const valChip = D.rejected.length ? `<span class="chip warn">${D.rejected.length} files rejected</span>` : `<span class="chip ok">0 files rejected</span>`;
   $("#mcols").innerHTML = `

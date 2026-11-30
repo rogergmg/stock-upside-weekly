@@ -1,6 +1,7 @@
 """Merge a weekly aggregate row with an issuer's research file into an engine snapshot."""
 import copy
 from datetime import datetime, time
+from urllib.parse import urlsplit
 
 from common import NY
 
@@ -64,6 +65,19 @@ def engine_input(row, research=None):
     return snap
 
 
+def _linked_source(source):
+    if not isinstance(source, dict):
+        return False
+    value = source.get("url")
+    if not isinstance(value, str) or any(ord(char) <= 32 or char == "\\" for char in value):
+        return False
+    try:
+        url = urlsplit(value)
+        return url.scheme == "https" and bool(url.hostname) and url.username is None and url.password is None
+    except ValueError:
+        return False
+
+
 def problems(research, row):
     """Return a list of reasons a research file can't be used (empty = ok)."""
     errs = [f"missing {k}" for k in REQUIRED if k not in research]
@@ -87,8 +101,11 @@ def problems(research, row):
             errs.append(f"valuation.cases.{k} needs driver/assumption/target")
     if not v.get("method"):
         errs.append("valuation.method missing")
-    if len([s for s in research["sources"] if str(s.get("url", "")).startswith("http")]) < 3:
+    sources = research["sources"]
+    if not isinstance(sources, list) or len(sources) < 3:
         errs.append("need at least 3 linked sources")
+    elif not all(_linked_source(source) for source in sources):
+        errs.append("research sources must be HTTPS URLs without credentials")
     if research["coverage"] in ("aggregate_only", "unavailable") and research["events"]:
         errs.append("events conflict with coverage label")
     try:

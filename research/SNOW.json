@@ -1,235 +1,481 @@
 {
- "issuer_id": "Snowflake Inc.",
- "symbol": "SNOW",
- "researched_at": "2026-11-18",
- "research_close": {
-  "close": 291.0,
-  "close_date": "2026-11-13"
- },
- "currency": "USD",
- "earnings_at": "2026-09-02T16:05:00-04:00",
- "coverage": "partial",
- "events": [
-  {
-   "analyst": "Kirk Materne",
-   "firm": "Evercore ISI",
-   "field": "target",
-   "value": 430,
-   "source_prior": 360,
-   "issued_at": "2026-11-12",
-   "public_at": "2026-11-12T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.tikr.com/blog/snowflake-keeps-sliding-but-evercore-isi-sees-51-upside"
+  "issuer_id": "Snowflake Inc.",
+  "symbol": "SNOW",
+  "researched_at": "2026-11-18",
+  "research_close": {
+    "close": 291.0,
+    "close_date": "2026-11-13"
   },
-  {
-   "analyst": "Tyler Radke",
-   "firm": "Citi",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-25",
-   "public_at": "2026-11-25T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/snow/forecast/"
+  "currency": "USD",
+  "earnings_at": "2026-09-02T16:05:00-04:00",
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Kirk Materne",
+      "firm": "Evercore ISI",
+      "field": "target",
+      "value": 430,
+      "source_prior": 360,
+      "issued_at": "2026-11-12",
+      "public_at": "2026-11-12T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.tikr.com/blog/snowflake-keeps-sliding-but-evercore-isi-sees-51-upside"
+    },
+    {
+      "analyst": "Tyler Radke",
+      "firm": "Citi",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-25",
+      "public_at": "2026-11-25T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/snow/forecast/"
+    },
+    {
+      "analyst": "Sanjit Singh",
+      "firm": "Morgan Stanley",
+      "field": "target",
+      "value": 470,
+      "source_prior": 300,
+      "issued_at": "2026-09-03",
+      "public_at": "2026-09-03T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates"
+    },
+    {
+      "analyst": "Eric Heath",
+      "firm": "KeyBanc",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "source": "https://www.investing.com/news/analyst-ratings/keybanc-lowers-snowflake-stock-price-target-to-400-maintains-overweight-93CH-4374123"
+    },
+    {
+      "analyst": "Tyler Radke",
+      "firm": "Citi",
+      "field": "target",
+      "value": 490,
+      "source_prior": 395,
+      "issued_at": "2026-09-03",
+      "public_at": "2026-09-03T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.webull.com/news/15712340055229440"
+    },
+    {
+      "analyst": "Ryan MacWilliams",
+      "firm": "Wells Fargo",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/snow/forecast/"
+    },
+    {
+      "analyst": "Koji Ikeda",
+      "firm": "BofA Securities",
+      "field": "target",
+      "value": 470,
+      "source_prior": 395,
+      "issued_at": "2026-09-03",
+      "public_at": "2026-09-03T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates"
+    },
+    {
+      "analyst": "Derrick Wood",
+      "firm": "TD Cowen",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/snow/forecast/"
+    },
+    {
+      "analyst": "Thomas Blakey",
+      "firm": "Cantor Fitzgerald",
+      "field": "target",
+      "value": 430,
+      "source_prior": 405,
+      "issued_at": "2026-09-03",
+      "public_at": "2026-09-03T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.webull.com/news/15712340055229440"
+    },
+    {
+      "analyst": "Koji Ikeda",
+      "firm": "BofA Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/48999999/snowflake-analyst-ratings"
+    },
+    {
+      "analyst": "Karl Keirstead",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-18",
+      "public_at": "2026-11-18T23:59:59-05:00",
+      "source": "https://www.marketbeat.com/stocks/NYSE/SNOW/forecast/"
+    },
+    {
+      "analyst": "Gray Powell",
+      "firm": "BTIG",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-17",
+      "public_at": "2026-11-17T23:59:59-05:00",
+      "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/48999998/btig-maintains-buy-on-snowflake"
+    },
+    {
+      "analyst": "Kirk Materne",
+      "firm": "Evercore ISI",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-12",
+      "public_at": "2026-11-12T23:59:59-04:00",
+      "source": "https://www.tikr.com/blog/snowflake-keeps-sliding-but-evercore-isi-sees-51-upside"
+    },
+    {
+      "analyst": "Sanjit Singh",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-09-03",
+      "public_at": "2026-09-03T23:59:59-04:00",
+      "source": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates"
+    },
+    {
+      "analyst": "Tyler Radke",
+      "firm": "Citi",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-09-03",
+      "public_at": "2026-09-03T23:59:59-04:00",
+      "source": "https://www.webull.com/news/15712340055229440"
+    },
+    {
+      "analyst": "Thomas Blakey",
+      "firm": "Cantor Fitzgerald",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-09-03",
+      "public_at": "2026-09-03T23:59:59-04:00",
+      "source": "https://www.webull.com/news/15712340055229440"
+    },
+    {
+      "analyst": "Tyler Radke",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiAAvzNa0MAy6clyUR-y_LeKkbBnM1I8VVhS-06vZpLf8M6NTrUU4FUP0otgmiDFaEWOw10Eg1ZOaVjkdXpW036mQVEWTReEMClTf_Y9IgG-bG1j9FOMddNlwf9WPeC3sRLYb8z2oODW4a8Qn_VEAbvODJPuIevMzfSiKf120fqmKs9PQlbJ1cOd2EiOPCaBjrZ6nBmIMVtXJ0YhDJspWLYcgCy4HCwR5NmF0y3gEZSP-xqC0KZ7iAgd8u"
+    },
+    {
+      "analyst": "Tyler Radke",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 500,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiAAvzNa0MAy6clyUR-y_LeKkbBnM1I8VVhS-06vZpLf8M6NTrUU4FUP0otgmiDFaEWOw10Eg1ZOaVjkdXpW036mQVEWTReEMClTf_Y9IgG-bG1j9FOMddNlwf9WPeC3sRLYb8z2oODW4a8Qn_VEAbvODJPuIevMzfSiKf120fqmKs9PQlbJ1cOd2EiOPCaBjrZ6nBmIMVtXJ0YhDJspWLYcgCy4HCwR5NmF0y3gEZSP-xqC0KZ7iAgd8u",
+      "source_prior": 470
+    },
+    {
+      "analyst": "Gabriela Borges",
+      "firm": "Goldman Sachs",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4"
+    },
+    {
+      "analyst": "Gabriela Borges",
+      "firm": "Goldman Sachs",
+      "field": "target",
+      "value": 450,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4",
+      "source_prior": 436
+    },
+    {
+      "analyst": "Miller Jump",
+      "firm": "Truist Financial",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4"
+    },
+    {
+      "analyst": "Miller Jump",
+      "firm": "Truist Financial",
+      "field": "target",
+      "value": 450,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4",
+      "source_prior": 425
+    },
+    {
+      "analyst": "Gregg Moskowitz",
+      "firm": "Mizuho Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2my9G6zIDeuVTPA40tGDx1hfV0rNoOSc8VrjOHMYxUuobKexLQbrp7-Msd68hj6M1RF3JDtU46YImN581TQIGxdllKwlBcKVkk5yPBvx4hBfcHBiRYt_La2HwW-8Ukdv5wuM="
+    },
+    {
+      "analyst": "Gregg Moskowitz",
+      "firm": "Mizuho Securities",
+      "field": "target",
+      "value": 460,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2my9G6zIDeuVTPA40tGDx1hfV0rNoOSc8VrjOHMYxUuobKexLQbrp7-Msd68hj6M1RF3JDtU46YImN581TQIGxdllKwlBcKVkk5yPBvx4hBfcHBiRYt_La2HwW-8Ukdv5wuM=",
+      "source_prior": 425
+    },
+    {
+      "analyst": "Blair Abernethy",
+      "firm": "Rosenblatt Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2my9G6zIDeuVTPA40tGDx1hfV0rNoOSc8VrjOHMYxUuobKexLQbrp7-Msd68hj6M1RF3JDtU46YImN581TQIGxdllKwlBcKVkk5yPBvx4hBfcHBiRYt_La2HwW-8Ukdv5wuM="
+    },
+    {
+      "analyst": "Blair Abernethy",
+      "firm": "Rosenblatt Securities",
+      "field": "target",
+      "value": 390,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2my9G6zIDeuVTPA40tGDx1hfV0rNoOSc8VrjOHMYxUuobKexLQbrp7-Msd68hj6M1RF3JDtU46YImN581TQIGxdllKwlBcKVkk5yPBvx4hBfcHBiRYt_La2HwW-8Ukdv5wuM=",
+      "source_prior": 370
+    },
+    {
+      "analyst": "Raimo Lenschow",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Equal-Weight",
+      "bucket": "Hold",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZFELYF_9gnoOCZE6-6OYYCVwA_6MFVCVpleIstXzXNWNAUH-zgjbuwWPDixbORfZ4k6fG14XxTxqlTs5NVKsRbndtWedKHND4UVku6NReBt989exL81zDnSSN_UHmFEjojB1muNkd-VgOn85AeRucOyMy4ufslob_t0OvPPSBXHkgLnH3li3oVCGtSmTQ4oknuXfLj6WF9Q=="
+    },
+    {
+      "analyst": "Raimo Lenschow",
+      "firm": "Barclays",
+      "field": "target",
+      "value": 354,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZFELYF_9gnoOCZE6-6OYYCVwA_6MFVCVpleIstXzXNWNAUH-zgjbuwWPDixbORfZ4k6fG14XxTxqlTs5NVKsRbndtWedKHND4UVku6NReBt989exL81zDnSSN_UHmFEjojB1muNkd-VgOn85AeRucOyMy4ufslob_t0OvPPSBXHkgLnH3li3oVCGtSmTQ4oknuXfLj6WF9Q==",
+      "source_prior": 332
+    },
+    {
+      "analyst": "Matthew Hedberg",
+      "firm": "RBC Capital",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4"
+    },
+    {
+      "analyst": "Matthew Hedberg",
+      "firm": "RBC Capital",
+      "field": "target",
+      "value": 440,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4"
+    },
+    {
+      "analyst": "Ittai Kidron",
+      "firm": "Oppenheimer",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4"
+    },
+    {
+      "analyst": "Ittai Kidron",
+      "firm": "Oppenheimer",
+      "field": "target",
+      "value": 475,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4"
+    },
+    {
+      "analyst": "Karl Keirstead",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4"
+    },
+    {
+      "analyst": "Karl Keirstead",
+      "firm": "UBS",
+      "field": "target",
+      "value": 450,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtka8CqdZBAh6DmoRxNZxQ9QdeEiAnqLwzDkcnY4JfYy6p0ioNAgp4Q69zEsEU36K_te9OCojbPCwVanHvst8jFLg2oG60KkHAtWKCsxVWVBCqv0KlXCo7lTQYjTkrmXBHrRD4"
+    },
+    {
+      "analyst": "Derrick Wood",
+      "firm": "TD Cowen",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2my9G6zIDeuVTPA40tGDx1hfV0rNoOSc8VrjOHMYxUuobKexLQbrp7-Msd68hj6M1RF3JDtU46YImN581TQIGxdllKwlBcKVkk5yPBvx4hBfcHBiRYt_La2HwW-8Ukdv5wuM="
+    },
+    {
+      "analyst": "Derrick Wood",
+      "firm": "TD Cowen",
+      "field": "target",
+      "value": 450,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2my9G6zIDeuVTPA40tGDx1hfV0rNoOSc8VrjOHMYxUuobKexLQbrp7-Msd68hj6M1RF3JDtU46YImN581TQIGxdllKwlBcKVkk5yPBvx4hBfcHBiRYt_La2HwW-8Ukdv5wuM="
+    },
+    {
+      "analyst": "Rob Owens",
+      "firm": "Piper Sandler",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2my9G6zIDeuVTPA40tGDx1hfV0rNoOSc8VrjOHMYxUuobKexLQbrp7-Msd68hj6M1RF3JDtU46YImN581TQIGxdllKwlBcKVkk5yPBvx4hBfcHBiRYt_La2HwW-8Ukdv5wuM="
+    },
+    {
+      "analyst": "Rob Owens",
+      "firm": "Piper Sandler",
+      "field": "target",
+      "value": 450,
+      "issued_at": "2026-12-03",
+      "public_at": "2026-12-03T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2my9G6zIDeuVTPA40tGDx1hfV0rNoOSc8VrjOHMYxUuobKexLQbrp7-Msd68hj6M1RF3JDtU46YImN581TQIGxdllKwlBcKVkk5yPBvx4hBfcHBiRYt_La2HwW-8Ukdv5wuM="
+    },
+    {
+      "analyst": "Blair Abernethy",
+      "firm": "Rosenblatt Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-30",
+      "public_at": "2026-11-30T16:00:00-05:00",
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc1eVRvfb5F8gCN3U9gTyxpYysy6H3_x2BcKV9XC54HdpREBkpAFzVKVVgPumdqMvuJUjMblnCKTP_spJk45KFmArOIy8sNrxeJPGl8pUcUGOT9vere4i7TG2WWYcLx2XTJcLMLg=="
+    },
+    {
+      "analyst": "Blair Abernethy",
+      "firm": "Rosenblatt Securities",
+      "field": "target",
+      "value": 370,
+      "issued_at": "2026-11-30",
+      "public_at": "2026-11-30T16:00:00-05:00",
+      "horizon_months": null,
+      "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc1eVRvfb5F8gCN3U9gTyxpYysy6H3_x2BcKV9XC54HdpREBkpAFzVKVVgPumdqMvuJUjMblnCKTP_spJk45KFmArOIy8sNrxeJPGl8pUcUGOT9vere4i7TG2WWYcLx2XTJcLMLg=="
+    }
+  ],
+  "valuation": {
+    "method": "EV / forward revenue. Forward period viewed at the 12-month target date (Nov 2027) is FY2028 (year to Jan 2028) total revenue. Anchor: FY2027 product revenue guidance $6,070M (+36%, raised 2 Sep 2026); product is about 96% of total, so FY2027 total revenue is about $6.3B (estimate, no total guide). Scenario FY2028 revenue = $6.3B x (1+growth): 24% bear, 30% base, 36% bull. Equity value = EV + about $2.05B net cash (cash and investments $4.33B less $2.28B convertible notes, 31 Jul 2026) over 380M non-GAAP diluted shares (company guide). Per share in USD on the NYSE listing; no FX or ADR conversion.",
+    "bear": 211.0,
+    "base": 307.0,
+    "bull": 411.0,
+    "cases": {
+      "bear": {
+        "driver": "Consumption growth fades toward the mid-20s as AI workloads disappoint and the multiple compresses",
+        "assumption": "FY28 revenue $7.81B at 10x EV/revenue",
+        "target": 211.0
+      },
+      "base": {
+        "driver": "Product growth decelerates from 36-38% to about 30% on a larger base with AI-driven consumption continuing; margin per FY27 guide of 14.5%",
+        "assumption": "FY28 revenue $8.19B at 14x EV/revenue",
+        "target": 307.0
+      },
+      "bull": {
+        "driver": "Growth stays in the mid-30s as the Q3 guide of 37-38% persists and AI products scale",
+        "assumption": "FY28 revenue $8.57B at 18x EV/revenue",
+        "target": 411.0
+      }
+    },
+    "implied_by_close": "At $291 the market cap is about $110.6B (380M shares) and EV about $108.5B: 17.2x FY2027 estimated revenue and 13.2x base FY2028 revenue. The named-analyst targets ($430-$490) imply about 20-22x base FY2028 revenue, or FY2028 revenue near $12B at 14x.",
+    "sensitivity": "One turn of EV/revenue moves the base target by $21.6 (about 7.0 pp of the $307 base). Each 5 pp of FY2028 growth moves base revenue by $0.32B and the target by about $12 at 14x.",
+    "watch_metric": "Product revenue growth versus the 37-38% Q3 guide, and net revenue retention, with non-GAAP product gross margin against the 74% guide.",
+    "next_disclosure": "Q3 FY2027 results, expected 2 Dec 2026 after the close (outside this research cutoff)."
   },
-  {
-   "analyst": "Sanjit Singh",
-   "firm": "Morgan Stanley",
-   "field": "target",
-   "value": 470,
-   "source_prior": 300,
-   "issued_at": "2026-09-03",
-   "public_at": "2026-09-03T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates"
-  },
-  {
-   "analyst": "Eric Heath",
-   "firm": "KeyBanc",
-   "field": "rating",
-   "value": "Overweight",
-   "bucket": "Buy",
-   "issued_at": "2026-11-24",
-   "public_at": "2026-11-24T23:59:59-05:00",
-   "source": "https://www.investing.com/news/analyst-ratings/keybanc-lowers-snowflake-stock-price-target-to-400-maintains-overweight-93CH-4374123"
-  },
-  {
-   "analyst": "Tyler Radke",
-   "firm": "Citi",
-   "field": "target",
-   "value": 490,
-   "source_prior": 395,
-   "issued_at": "2026-09-03",
-   "public_at": "2026-09-03T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.webull.com/news/15712340055229440"
-  },
-  {
-   "analyst": "Ryan MacWilliams",
-   "firm": "Wells Fargo",
-   "field": "rating",
-   "value": "Overweight",
-   "bucket": "Buy",
-   "issued_at": "2026-11-24",
-   "public_at": "2026-11-24T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/snow/forecast/"
-  },
-  {
-   "analyst": "Koji Ikeda",
-   "firm": "BofA Securities",
-   "field": "target",
-   "value": 470,
-   "source_prior": 395,
-   "issued_at": "2026-09-03",
-   "public_at": "2026-09-03T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates"
-  },
-  {
-   "analyst": "Derrick Wood",
-   "firm": "TD Cowen",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-23",
-   "public_at": "2026-11-23T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/snow/forecast/"
-  },
-  {
-   "analyst": "Thomas Blakey",
-   "firm": "Cantor Fitzgerald",
-   "field": "target",
-   "value": 430,
-   "source_prior": 405,
-   "issued_at": "2026-09-03",
-   "public_at": "2026-09-03T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.webull.com/news/15712340055229440"
-  },
-  {
-   "analyst": "Koji Ikeda",
-   "firm": "BofA Securities",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-20",
-   "public_at": "2026-11-20T23:59:59-05:00",
-   "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/48999999/snowflake-analyst-ratings"
-  },
-  {
-   "analyst": "Karl Keirstead",
-   "firm": "UBS",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-18",
-   "public_at": "2026-11-18T23:59:59-05:00",
-   "source": "https://www.marketbeat.com/stocks/NYSE/SNOW/forecast/"
-  },
-  {
-   "analyst": "Gray Powell",
-   "firm": "BTIG",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-17",
-   "public_at": "2026-11-17T23:59:59-05:00",
-   "source": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/48999998/btig-maintains-buy-on-snowflake"
-  },
-  {
-   "analyst": "Kirk Materne",
-   "firm": "Evercore ISI",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-12",
-   "public_at": "2026-11-12T23:59:59-04:00",
-   "source": "https://www.tikr.com/blog/snowflake-keeps-sliding-but-evercore-isi-sees-51-upside"
-  },
-  {
-   "analyst": "Sanjit Singh",
-   "firm": "Morgan Stanley",
-   "field": "rating",
-   "value": "Overweight",
-   "bucket": "Buy",
-   "issued_at": "2026-09-03",
-   "public_at": "2026-09-03T23:59:59-04:00",
-   "source": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates"
-  },
-  {
-   "analyst": "Tyler Radke",
-   "firm": "Citi",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-09-03",
-   "public_at": "2026-09-03T23:59:59-04:00",
-   "source": "https://www.webull.com/news/15712340055229440"
-  },
-  {
-   "analyst": "Thomas Blakey",
-   "firm": "Cantor Fitzgerald",
-   "field": "rating",
-   "value": "Overweight",
-   "bucket": "Buy",
-   "issued_at": "2026-09-03",
-   "public_at": "2026-09-03T23:59:59-04:00",
-   "source": "https://www.webull.com/news/15712340055229440"
-  }
- ],
- "valuation": {
-  "method": "EV / forward revenue. Forward period viewed at the 12-month target date (Nov 2027) is FY2028 (year to Jan 2028) total revenue. Anchor: FY2027 product revenue guidance $6,070M (+36%, raised 2 Sep 2026); product is about 96% of total, so FY2027 total revenue is about $6.3B (estimate, no total guide). Scenario FY2028 revenue = $6.3B x (1+growth): 24% bear, 30% base, 36% bull. Equity value = EV + about $2.05B net cash (cash and investments $4.33B less $2.28B convertible notes, 31 Jul 2026) over 380M non-GAAP diluted shares (company guide). Per share in USD on the NYSE listing; no FX or ADR conversion.",
-  "bear": 211.0,
-  "base": 307.0,
-  "bull": 411.0,
-  "cases": {
-   "bear": {
-    "driver": "Consumption growth fades toward the mid-20s as AI workloads disappoint and the multiple compresses",
-    "assumption": "FY28 revenue $7.81B at 10x EV/revenue",
-    "target": 211.0
-   },
-   "base": {
-    "driver": "Product growth decelerates from 36-38% to about 30% on a larger base with AI-driven consumption continuing; margin per FY27 guide of 14.5%",
-    "assumption": "FY28 revenue $8.19B at 14x EV/revenue",
-    "target": 307.0
-   },
-   "bull": {
-    "driver": "Growth stays in the mid-30s as the Q3 guide of 37-38% persists and AI products scale",
-    "assumption": "FY28 revenue $8.57B at 18x EV/revenue",
-    "target": 411.0
-   }
-  },
-  "implied_by_close": "At $291 the market cap is about $110.6B (380M shares) and EV about $108.5B: 17.2x FY2027 estimated revenue and 13.2x base FY2028 revenue. The named-analyst targets ($430-$490) imply about 20-22x base FY2028 revenue, or FY2028 revenue near $12B at 14x.",
-  "sensitivity": "One turn of EV/revenue moves the base target by $21.6 (about 7.0 pp of the $307 base). Each 5 pp of FY2028 growth moves base revenue by $0.32B and the target by about $12 at 14x.",
-  "watch_metric": "Product revenue growth versus the 37-38% Q3 guide, and net revenue retention, with non-GAAP product gross margin against the 74% guide.",
-  "next_disclosure": "Q3 FY2027 results, expected 2 Dec 2026 after the close (outside this research cutoff)."
- },
- "dividend_per_share": null,
- "analyst_notes": "Named targets moved sharply up after the 2 Sep release (Morgan Stanley $300 to $470, Citi $395 to $490, BofA $395 to $470) and Evercore raised again to $430 on 12 Nov while the stock slid to $291, so named targets sit 48-68% above the close and 40-60% above the $307 base. The gap is mostly multiple: $430-$490 needs roughly 20-22x EV/revenue on base FY2028 revenue or about $12B of revenue at 14x. Horizons are undocumented so none enter the weighted target; post-report dates are the Sep 3 publication date, and Webull and Schaeffer's are secondary sources.",
- "sources": [
-  {
-   "label": "Snowflake Q2 FY2027 results release",
-   "url": "https://seekingalpha.com/pr/20639002",
-   "supports": "guidance, cash, converts, shares, release time"
-  },
-  {
-   "label": "Pulse 2 Q2 FY2027 summary",
-   "url": "https://pulse2.com/snowflake-q2-fiscal-2027-revenue-rises-35-to-1-55-billion-as-product-revenue-guidance-is-raised/",
-   "supports": "Q3 guide, operating margin"
-  },
-  {
-   "label": "Tikr Evercore ISI target",
-   "url": "https://www.tikr.com/blog/snowflake-keeps-sliding-but-evercore-isi-sees-51-upside",
-   "supports": "Evercore $430 from $360, 12 Nov 2026"
-  },
-  {
-   "label": "Webull target raises",
-   "url": "https://www.webull.com/news/15712340055229440",
-   "supports": "Citi, Cantor targets"
-  },
-  {
-   "label": "Schaeffer's post-earnings coverage",
-   "url": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates",
-   "supports": "Morgan Stanley, BofA targets"
-  }
- ]
+  "dividend_per_share": null,
+  "analyst_notes": "Named targets moved sharply up after the 2 Sep release (Morgan Stanley $300 to $470, Citi $395 to $490, BofA $395 to $470) and Evercore raised again to $430 on 12 Nov while the stock slid to $291, so named targets sit 48-68% above the close and 40-60% above the $307 base. The gap is mostly multiple: $430-$490 needs roughly 20-22x EV/revenue on base FY2028 revenue or about $12B of revenue at 14x. Horizons are undocumented so none enter the weighted target; post-report dates are the Sep 3 publication date, and Webull and Schaeffer's are secondary sources.",
+  "sources": [
+    {
+      "label": "Snowflake Q2 FY2027 results release",
+      "url": "https://seekingalpha.com/pr/20639002",
+      "supports": "guidance, cash, converts, shares, release time"
+    },
+    {
+      "label": "Pulse 2 Q2 FY2027 summary",
+      "url": "https://pulse2.com/snowflake-q2-fiscal-2027-revenue-rises-35-to-1-55-billion-as-product-revenue-guidance-is-raised/",
+      "supports": "Q3 guide, operating margin"
+    },
+    {
+      "label": "Tikr Evercore ISI target",
+      "url": "https://www.tikr.com/blog/snowflake-keeps-sliding-but-evercore-isi-sees-51-upside",
+      "supports": "Evercore $430 from $360, 12 Nov 2026"
+    },
+    {
+      "label": "Webull target raises",
+      "url": "https://www.webull.com/news/15712340055229440",
+      "supports": "Citi, Cantor targets"
+    },
+    {
+      "label": "Schaeffer's post-earnings coverage",
+      "url": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates",
+      "supports": "Morgan Stanley, BofA targets"
+    }
+  ]
 }

@@ -1,10 +1,10 @@
 {
   "issuer_id": "The Progressive Corporation",
   "symbol": "PGR",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 235.78,
-    "close_date": "2026-11-13"
+    "close": 229.16,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-15T09:00:00-04:00",
@@ -240,7 +240,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 EPS viewed at the 12-month target date). Q3 2026 GAAP EPS $4.37, combined ratio 88.7, NPW $22.3B (+4%), about 586M shares; 2026 consensus EPS about $16.3. FY2027 EPS is my estimate, not sourced consensus; the only FY2027 figure found was $15.50 from one firm.",
+    "method": "Forward EPS x P/E (FY2027 EPS viewed at the 12-month target date). Q3 2026 GAAP EPS $4.37, combined ratio 88.7, NPW $22.3B (+4%), about 586M shares; 2026 consensus EPS about $16.3. FY2027 EPS is my estimate, not sourced consensus; the only FY2027 figure found was $15.50 from one firm. Review 2026-12-04: October 2026 results (released Nov 18) show a 91.2 combined ratio (89.7 a year earlier), net premiums written up about 1% to $7.08bn and policies in force up about 6%; year-to-date combined ratio 87.9. Targets kept, but October premium growth is below the 4-5% assumed in base.",
     "bear": 180.0,
     "base": 243.0,
     "bull": 315.0,
@@ -261,10 +261,10 @@
         "target": 315.0
       }
     },
-    "implied_by_close": "At base EPS $18 the close implies 13.1x; the analyst-weighted target (null horizons, so unweighted median about 238) implies about 13.2x.",
-    "sensitivity": "One turn of P/E moves the base target by $18 (7.6 pp)",
+    "implied_by_close": "At base FY2027 EPS of $18.00 the $229.16 close implies 12.7x, against 13.5x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-12-01) is $241.50, which needs 13.4x on the same EPS and sits -0.7 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $18.00 (7.9 pp of the $229.16 close); a 5% change in base FY2027 EPS moves it by $12.15 (5.3 pp).",
     "watch_metric": "Monthly and quarterly combined ratio and policies-in-force growth",
-    "next_disclosure": "October/November 2026 monthly results (mid-December release) and Q4 2026 earnings in January 2027"
+    "next_disclosure": "November 2026 monthly results (reported as scheduled for Dec 16, 2026) and Q4 2026 earnings in January 2027"
   },
   "dividend_per_share": null,
   "analyst_notes": "Named views are clustered: eight firms with dated targets between $196 and $314 since the Q3 release, with Bank of America a high outlier and Wells Fargo the low Underweight. Most revisions were small after Q3, and the median near $238 is close to the base case, so the gap is mostly about whether the combined ratio holds near 90. Horizons are undocumented, so none enter the weighted target.",
@@ -288,6 +288,11 @@
       "label": "EPS estimates",
       "url": "https://www.benzinga.com/quote/PGR/earnings-forecasts",
       "supports": "2026 consensus EPS ~16.3"
+    },
+    {
+      "label": "Progressive Reports October 2026 Results",
+      "url": "https://globenewswire.com/news-release/2026/11/18/3405621/0/en/progressive-reports-october-2026-results.html",
+      "supports": "October combined ratio, premiums, policies in force"
     }
   ]
 }

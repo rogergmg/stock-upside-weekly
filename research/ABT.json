@@ -1,10 +1,10 @@
 {
  "issuer_id": "Abbott Laboratories",
  "symbol": "ABT",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 108.52,
-  "close_date": "2026-11-13"
+  "close": 103.81,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-21T08:30:00-04:00",
@@ -281,7 +281,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing (NYSE), no ADR conversion. Anchor: FY2026 adjusted diluted EPS guidance tightened to $5.50-$5.55 (midpoint $5.525) in the Oct 21, 2026 Q3 release, with Q4 guided to $1.62-$1.67; adjusted figures exclude the about $670M pre-tax NEC/Gill specified item, so the GAAP Q3 EPS of $0.53 is not used. Management gave no FY2027 outlook in the release, so FY2027 EPS is my assumption, set near the +9.2% adjusted Q3 EPS growth rate. Share count 1,738M diluted in Q3 2026.",
+  "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing (NYSE), no ADR conversion. Anchor: FY2026 adjusted diluted EPS guidance tightened to $5.50-$5.55 (midpoint $5.525) in the Oct 21, 2026 Q3 release, with Q4 guided to $1.62-$1.67; adjusted figures exclude the about $670M pre-tax NEC/Gill specified item, so the GAAP Q3 EPS of $0.53 is not used. Management gave no FY2027 outlook in the release, so FY2027 EPS is my assumption, set near the +9.2% adjusted Q3 EPS growth rate. Share count 1,738M diluted in Q3 2026. Review 2026-12-04: no guidance change or new filing found after the Oct 21 Q3 release that alters FY2026 adjusted EPS of $5.50-5.55. Targets kept.",
   "bear": 89.6,
   "base": 114.95,
   "bull": 134.4,
@@ -302,8 +302,8 @@
     "target": 134.4
    }
   },
-  "implied_by_close": "At base EPS of $6.05 the $108.52 close implies 17.9x FY2027 (19.6x the $5.525 FY2026 guidance midpoint). The aggregate mean target of $118.91 (26 analysts, Yahoo Finance aggregate, not used in the base case) implies about 19.7x base EPS, or $6.26 of EPS at 19x.",
-  "sensitivity": "One turn of P/E moves the base target by $6.05 (about 5.6% of the close); $0.10 of FY2027 EPS moves it by about $1.90 at 19x.",
+  "implied_by_close": "At base FY2027 adjusted EPS of $6.05 the $103.81 close implies 17.2x, against 19x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-10-22) is $122.50, which needs 20.2x on the same EPS and sits +7.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $6.05 (5.8 pp of the $103.81 close); a 5% change in base FY2027 adjusted EPS moves it by $5.75 (5.5 pp).",
   "watch_metric": "Comparable sales growth in Medical Devices and Diagnostics (Q3: +7.8% and +6.4%) and whether FY2027 adjusted EPS tracks toward $6.05 without further specified charges.",
   "next_disclosure": "Q4 and full-year 2026 results, the first point at which Abbott is expected to give FY2027 framing; the release date is not sourced in this research."
  },

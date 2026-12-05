@@ -1,10 +1,10 @@
 {
  "issuer_id": "CVS Health Corporation",
  "symbol": "CVS",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 89.35,
-  "close_date": "2026-11-13"
+  "close": 86.05,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-04T06:30:00-05:00",
@@ -146,18 +146,18 @@
   }
  ],
  "valuation": {
-  "method": "Managed care/pharmacy: forward adjusted EPS x P/E. FY2026 adjusted EPS guidance raised to at least $8.20 (Q3 adj EPS $2.09, revenue $108.4B). FY2027 EPS is my assumption (not company guidance), viewed at the Nov-2027 target date. US listing in USD, no ADR conversion.",
+  "method": "Managed care/pharmacy: forward adjusted EPS x P/E. FY2026 adjusted EPS guidance raised to at least $8.20 (Q3 adj EPS $2.09, revenue $108.4B). FY2027 EPS is my assumption (not company guidance), viewed at the Nov-2027 target date. US listing in USD, no ADR conversion. Review 2026-12-04: the Nov 4 Q3 call gave a 2027 floor of at least $8.65 adjusted EPS (about 13% growth), with formal guidance due on the Q4 call. The $9.00 base is 4% above that floor and the $8.00 bear sits 8% below it. Targets kept.",
   "bear": 72.0,
   "base": 103.5,
   "bull": 127.4,
   "cases": {
    "bear": {
-    "driver": "Elevated medical cost trend and Medicare Advantage margin pressure stall EPS",
+    "driver": "Elevated medical cost trend and 340B/Caremark client losses push 2027 EPS below the $8.65 floor",
     "assumption": "EPS $8.00 at 9.0x",
     "target": 72.0
    },
    "base": {
-    "driver": "Guidance of at least $8.20 for 2026 grows about 10% on Health Care Benefits recovery",
+    "driver": "Delivery modestly above the 'at least $8.65' 2027 floor on Health Care Benefits recovery and pharmacy growth",
     "assumption": "EPS $9.00 at 11.5x",
     "target": 103.5
    },
@@ -167,9 +167,9 @@
     "target": 127.4
    }
   },
-  "implied_by_close": "At base EPS $9.00 the close implies 9.9x; the recent named-analyst average target of about $105 implies 11.7x or EPS $10.5 at 10x",
-  "sensitivity": "One turn of P/E moves the base target by $9.00 (10.1 pp of the close)",
-  "watch_metric": "Health Care Benefits medical benefit ratio versus guidance",
+  "implied_by_close": "At base FY2027 adjusted EPS of $9.00 the $86.05 close implies 9.6x, against 11.5x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-12) is $105.50, which needs 11.7x on the same EPS and sits +2.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $9.00 (10.5 pp of the $86.05 close); a 5% change in base FY2027 adjusted EPS moves it by $5.18 (6.0 pp).",
+  "watch_metric": "Formal 2027 adjusted EPS guidance versus the $8.65 floor and the $9.00 base; Health Care Benefits medical benefit ratio",
   "next_disclosure": "Q4 and FY2026 results, expected early 2027 (10-K follows)"
  },
  "dividend_per_share": null,
@@ -199,6 +199,11 @@
    "label": "MarketBeat Barclays",
    "url": "https://www.marketbeat.com/instant-alerts/analyst-barclays-issues-pessimistic-forecast-for-cvs-health-nyse-cvs-stock-price-2026-11-05/",
    "supports": "analyst targets"
+  },
+  {
+   "label": "CVS Q3 2026 earnings call transcript",
+   "url": "https://s206.q4cdn.com/752775519/files/content_files/Q3-2026-Transcript.pdf",
+   "supports": "2027 adjusted EPS of at least $8.65"
   }
  ]
 }

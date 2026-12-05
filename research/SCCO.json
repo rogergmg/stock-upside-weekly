@@ -1,10 +1,10 @@
 {
  "issuer_id": "Southern Copper Corporation",
  "symbol": "SCCO",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 164.08,
-  "close_date": "2026-11-13"
+  "close": 152.71,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": null,
@@ -93,7 +93,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 EPS viewed at the 12-month target date, Nov 2027). US common-share listing, no ADR conversion. Anchor: Q3 2026 EPS $2.15 (record; net income about $1.8B, sales $4.7B), annualized near $8. Management gives 2027 production and capex guidance only with FY2026 results. EPS and multiples are my assumptions, not sourced forecasts; copper price strip for 2027 not sourced.",
+  "method": "Forward EPS x P/E (FY2027 EPS viewed at the 12-month target date, Nov 2027). US common-share listing, no ADR conversion. Anchor: Q3 2026 EPS $2.15 (record; net income about $1.8B, sales $4.7B), annualized near $8. Management gives 2027 production and capex guidance only with FY2026 results. EPS and multiples are my assumptions, not sourced forecasts; copper price strip for 2027 not sourced. Review 2026-12-04: no new company guidance found. Tia Maria start is now expected in the first half of 2028, which falls outside the earnings year valued here. A dated early-December copper price was not retrieved, so the Q3-level copper assumption is unverified for the move since Nov 13. Targets kept.",
   "bear": 102.0,
   "base": 160.0,
   "bull": 220.0,
@@ -114,8 +114,8 @@
     "target": 220.0
    }
   },
-  "implied_by_close": "At base EPS of $8.00 the close of $164.08 implies 20.5x; the published consensus (about $145 to $172 depending on provider) implies roughly 18 to 21.5x on the same EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $8.00 (5.0%); $1.00 of EPS at 20x moves it by $20.",
+  "implied_by_close": "At base FY2027 EPS of $8.00 the $152.71 close implies 19.1x, against 20x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-04-15) is $184.16, which needs 23.0x on the same EPS and sits +15.8 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $8.00 (5.2 pp of the $152.71 close); a 5% change in base FY2027 EPS moves it by $8.00 (5.2 pp).",
   "watch_metric": "Realized copper price and mined copper volume against the assumed $8 EPS run rate, plus 2027 production and capex guidance.",
   "next_disclosure": "Q4 and FY2026 results with 2027 guidance, expected around late January 2027 (date not confirmed)."
  },
@@ -141,6 +141,11 @@
    "label": "SCCO forecast",
    "url": "https://stockanalysis.com/stocks/scco/forecast/",
    "supports": "consensus target range"
+  },
+  {
+   "label": "Southern Copper record quarterly profit",
+   "url": "https://www.valuethemarkets.com/news/southern-copper-nyse-scco-posts-record-quarterly-profit",
+   "supports": "Q3 result and Tia Maria timing"
   }
  ]
 }

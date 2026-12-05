@@ -1,10 +1,10 @@
 {
  "issuer_id": "Altria Group, Inc.",
  "symbol": "MO",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 78.64,
-  "close_date": "2026-11-13"
+  "close": 79.28,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T07:00:00-04:00",
@@ -127,7 +127,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. FY2027 adjusted diluted EPS (the year priced at the Nov 2027 target date) times a P/E. Anchor: FY2025 adjusted EPS $5.42; FY2026 guidance raised on 2026-10-29 to $5.66-$5.74 (+4.5% to 6.0%); 9M 2026 adjusted EPS $4.33. FY2027 EPS is my assumption of about +5% on a $5.70 midpoint, from pricing, buybacks (program expanded by $1bn) and ABI income, offset by cigarette volume declines. US listing, USD, no ADR conversion. Targets are price only; dividends separate.",
+  "method": "Forward EPS x P/E. FY2027 adjusted diluted EPS (the year priced at the Nov 2027 target date) times a P/E. Anchor: FY2025 adjusted EPS $5.42; FY2026 guidance raised on 2026-10-29 to $5.66-$5.74 (+4.5% to 6.0%); 9M 2026 adjusted EPS $4.33. FY2027 EPS is my assumption of about +5% on a $5.70 midpoint, from pricing, buybacks (program expanded by $1bn) and ABI income, offset by cigarette volume declines. US listing, USD, no ADR conversion. Targets are price only; dividends separate. Review 2026-12-04: Altria confirmed it is weighing a bid for Imperial Brands (reported Nov 26-30). No terms exist, so it is not modelled; a large debt-funded deal would be a risk to the base. Targets kept.",
   "bear": 66.7,
   "base": 78.0,
   "bull": 89.2,
@@ -148,8 +148,8 @@
     "target": 89.2
    }
   },
-  "implied_by_close": "At base EPS $6.00 the $78.64 close implies 13.1x; no 12-month-documented targets are weighted, but the sample mean of $74.80 implies 12.5x on base EPS, or EPS $5.75 at 13.0x.",
-  "sensitivity": "One turn of P/E moves the base target by $6.00 (7.6 pp of the close)",
+  "implied_by_close": "At base FY2027 adjusted EPS of $6.00 the $79.28 close implies 13.2x, against 13x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-02) is $77.00, which needs 12.8x on the same EPS and sits -1.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $6.00 (7.6 pp of the $79.28 close); a 5% change in base FY2027 adjusted EPS moves it by $3.90 (4.9 pp).",
   "watch_metric": "Adjusted diluted EPS growth versus the raised $5.66-$5.74 FY2026 guidance, and domestic cigarette volume decline",
   "next_disclosure": "Q4 and FY2026 results, expected late January 2027 (date not confirmed)"
  },

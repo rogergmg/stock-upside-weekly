@@ -1,10 +1,10 @@
 {
  "issuer_id": "Petróleo Brasileiro S.A. - Petrobras",
  "symbol": "PBR",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 18.34,
-  "close_date": "2026-11-13"
+  "close": 16.49,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": null,
@@ -134,10 +134,10 @@
   }
  ],
  "valuation": {
-  "method": "Mid-cycle EPS x P/E per ADS. Petrobras reports in BRL; 1 PBR ADS = 1 common share (ratio 1:1 for the common ADS; preferred ADS is a separate line, not used). FX assumed 5.17 BRL/USD, derived from Q3 2026 net income R$39.8bn = about US$7.7bn (reported coverage, Nov 2026), no independent dated rate pulled. Roughly 12.9bn shares. FY2027 EPS viewed at the Nov 2027 target date. Price-only; dividends excluded (R$1.1873/share for Q3 = about $0.23).",
+  "method": "Mid-cycle EPS x P/E per ADS. Petrobras reports in BRL; 1 PBR ADS = 1 common share (ratio 1:1 for the common ADS; preferred ADS is a separate line, not used). FX assumed 5.17 BRL/USD, derived from Q3 2026 net income R$39.8bn = about US$7.7bn (reported coverage, Nov 2026), no independent dated rate pulled. Roughly 12.9bn shares. FY2027 EPS viewed at the Nov 2027 target date. Price-only; dividends excluded (R$1.1873/share for Q3 = about $0.23). Review 2026-12-04: on Nov 23 the board approved a 2027-2031 plan with about $122bn of capex (about 12% above the prior plan), $55-60bn of ordinary dividends and an oil assumption of $74 in 2027. EPS kept; base multiple cut from 8.5x to 8x and bull from 9.5x to 9x for the heavier spending. The model is in USD per ADS.",
   "bear": 9.75,
-  "base": 18.7,
-  "bull": 26.6,
+  "base": 17.6,
+  "bull": 25.2,
   "cases": {
    "bear": {
     "driver": "Brent falls toward $60, export tax and Brazil policy/political risk persist, payouts shrink",
@@ -146,22 +146,22 @@
    },
    "base": {
     "driver": "Q3 2026 run-rate (net income R$39.8bn, production 3.51m boe/d) partly normalised for lower oil; payout 45% of FCF",
-    "assumption": "EPS $2.20 per ADS at 8.5x",
-    "target": 18.7
+    "assumption": "FY2027 EPS per ADS $2.20 at 8x",
+    "target": 17.6
    },
    "bull": {
     "driver": "Oil near current levels (Brent about $95), production 3.3-3.4m boe/d guidance met, clean strategic plan on Nov 23",
-    "assumption": "EPS $2.80 per ADS at 9.5x",
-    "target": 26.6
+    "assumption": "FY2027 EPS per ADS $2.80 at 9x",
+    "target": 25.2
    }
   },
-  "implied_by_close": "At base EPS $2.20 the close of $18.34 implies 8.3x; the Morgan Stanley $25 target implies 11.4x or EPS $2.94 at 8.5x.",
-  "sensitivity": "One turn of P/E moves the base target by $2.20 (12.0 pp of the close).",
+  "implied_by_close": "At base FY2027 EPS per ADS of $2.20 the $16.49 close implies 7.5x, against 8x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-12) is $24.40, which needs 11.1x on the same EPS and sits +41.2 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $2.20 (13.3 pp of the $16.49 close); a 5% change in base FY2027 EPS per ADS moves it by $0.88 (5.3 pp).",
   "watch_metric": "Brent realised price and quarterly net income against R$39.8bn, plus the payout under the 45% FCF policy",
-  "next_disclosure": "Strategic plan due 2026-11-23; Q4 2026 results in early 2027"
+  "next_disclosure": "Q4 2026 results in early 2027"
  },
  "dividend_per_share": 0.23,
- "analyst_notes": "Only Morgan Stanley's post-Q3 cut (target $31 to $25, still top-rated) is dated after the 2026-11 results; others are older 2026 calls. Analyst names are not published in sources, targets have undocumented horizons so they are excluded from the weighted target. Gap to base case: $25 requires about $2.94 EPS at 8.5x, or 11.4x on base EPS.",
+ "analyst_notes": "Base target moved from $18.70 to $17.60 at the 2026-12-04 review. Earlier commentary, written against the old base: Only Morgan Stanley's post-Q3 cut (target $31 to $25, still top-rated) is dated after the 2026-11 results; others are older 2026 calls. Analyst names are not published in sources, targets have undocumented horizons so they are excluded from the weighted target. Gap to base case: $25 requires about $2.94 EPS at 8.5x, or 11.4x on base EPS.",
  "sources": [
   {
    "label": "Webull/Zhitong Q3 2026 and Morgan Stanley",
@@ -187,6 +187,11 @@
    "label": "Santander upgrade",
    "url": "https://finance.yahoo.com/markets/stocks/articles/grupo-santander-upgrades-petrobras-pbr-090017080.html",
    "supports": "Santander target"
+  },
+  {
+   "label": "OilPrice: Petrobras $122bn plan",
+   "url": "https://oilprice.com/Company-News/Petrobras-Boosts-Investment-to-122-Billion-in-New-Five-Year-Plan.amp.html",
+   "supports": "Capex, dividends, assumptions"
   }
  ]
 }

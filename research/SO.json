@@ -1,10 +1,10 @@
 {
  "issuer_id": "The Southern Company",
  "symbol": "SO",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 93.59,
-  "close_date": "2026-11-13"
+  "close": 95.82,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-05T07:30:00-05:00",
@@ -43,7 +43,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward adjusted EPS x P/E. Each case uses FY2027 adjusted EPS (the year an investor at the 2027-11-18 target date is pricing). Anchors: Q3 2026 adjusted EPS $1.94, nine-month adjusted EPS $4.40, 2026 adjusted EPS outlook raised to $4.70 (from $4.50-4.60), management guiding 8-9% adjusted EPS growth through 2028 and expecting to raise the upper end of 2027-2028 ranges; about 1,157 million average shares in Q3 2026. The exact 2027 guidance range was not retrieved, so FY2027 EPS values are our assumptions off the $4.70 base. Multiples are judgement against regulated-utility forward ranges, not broker targets. Listing is a US common share in USD, so no ADR or FX conversion applies.",
+  "method": "Forward adjusted EPS x P/E. Each case uses FY2027 adjusted EPS (the year an investor at the 2027-11-18 target date is pricing). Anchors: Q3 2026 adjusted EPS $1.94, nine-month adjusted EPS $4.40, 2026 adjusted EPS outlook raised to $4.70 (from $4.50-4.60), management guiding 8-9% adjusted EPS growth through 2028 and expecting to raise the upper end of 2027-2028 ranges; about 1,157 million average shares in Q3 2026. The exact 2027 guidance range was not retrieved, so FY2027 EPS values are our assumptions off the $4.70 base. Multiples are judgement against regulated-utility forward ranges, not broker targets. Listing is a US common share in USD, so no ADR or FX conversion applies. Review 2026-12-04: the Nov 17 8-K is an other-events filing with no guidance change. Targets kept.",
   "bear": 82.45,
   "base": 95.95,
   "bull": 105.6,
@@ -64,8 +64,8 @@
     "target": 105.6
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $5.05 the close of $93.59 implies 18.5x (19.9x on 2026 EPS of $4.70). The only named target found ($112, TD Cowen, March 2026) implies 22.2x on base EPS, or FY2027 EPS of about $5.89 at 19x.",
-  "sensitivity": "One turn of P/E moves the base target by $5.05 (5.4% of the close, 5.4 percentage points of price return). A $0.10 change in FY2027 EPS at 19x moves it by $1.90 (2.0 pp).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $5.05 the $95.82 close implies 19.0x, against 19x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-03-06) is $112.00, which needs 22.2x on the same EPS and sits +16.8 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $5.05 (5.3 pp of the $95.82 close); a 5% change in base FY2027 adjusted EPS moves it by $4.80 (5.0 pp).",
   "watch_metric": "Adjusted EPS growth versus the 8-9% path, with weather-normalized sales growth (3.5% in Q3 2026) and data-center usage (up 59% in Q3) as leading indicators.",
   "next_disclosure": "Q4 and full-year 2026 results, expected around February 2027 (date not yet announced), where 2027 guidance will be updated."
  },

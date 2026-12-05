@@ -1,13 +1,13 @@
 {
  "issuer_id": "Bank of Montreal",
  "symbol": "BMO",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 173.24,
-  "close_date": "2026-11-13"
+  "close": 160.64,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-25T07:00:00-04:00",
+ "earnings_at": "2026-12-02T05:30:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -166,34 +166,34 @@
   }
  ],
  "valuation": {
-  "method": "Bank: forward P/E on FY2027 (year to Oct 2027) adjusted EPS viewed at Nov 2027, computed in CAD and converted once to USD. NYSE BMO is the common share itself (ratio 1:1, no ADR conversion). FX: 1.4257 CAD per USD (Bank of Canada USD/CAD for 2026-11-13, as used for other Canadian banks in this set), held constant. Earnings base: nine-month FY2026 adjusted EPS C$11.11 plus Q4 at about C$3.90 gives about C$15.0; base FY2027 C$16.60 (+10%). Base C$16.60 x 15x = C$249.0 = US$174.65. Bear C$15.00 x 12.5x = C$187.5 = US$131.51. Bull C$18.00 x 16.5x = C$297.0 = US$208.31. P/E used because goodwill and tangible book were not sourced. Dividend C$1.71 per quarter, C$6.84 a year = US$4.80 at the same FX.",
-  "bear": 131.51,
-  "base": 174.65,
-  "bull": 208.31,
+  "method": "Bank: forward P/E on FY2027 (year to Oct 2027) adjusted EPS viewed at Nov 2027, computed in CAD and converted once to USD. NYSE BMO is the common share itself (ratio 1:1, no ADR conversion). FX: 1.4257 CAD per USD (Bank of Canada USD/CAD for 2026-11-13, as used for other Canadian banks in this set), held constant. Earnings base: nine-month FY2026 adjusted EPS C$11.11 plus Q4 at about C$3.90 gives about C$15.0; base FY2027 C$16.60 (+10%). Base C$16.60 x 15x = C$249.0 = US$174.65. Bear C$15.00 x 12.5x = C$187.5 = US$131.51. Bull C$18.00 x 16.5x = C$297.0 = US$208.31. P/E used because goodwill and tangible book were not sourced. Dividend C$1.71 per quarter, C$6.84 a year = US$4.80 at the same FX. Review 2026-12-04: Q4 results on Dec 2: FY2026 adjusted EPS C$14.85 (+22%), Q4 C$3.74, adjusted ROE 13.3%, dividend raised to C$1.77 a quarter; management targets a 15% ROE exiting FY2027. FY2027 EPS reset to flat in bear (C$14.85), about 10% growth in base (C$16.35) and 19% in bull (C$17.70). Multiples unchanged; USD at the Bank of Canada Dec 4 rate of 1.4213.",
+  "bear": 130.6,
+  "base": 172.55,
+  "bull": 205.48,
   "cases": {
    "bear": {
-    "driver": "Credit losses and weaker US operations hold FY2027 EPS flat on FY2026 and the multiple compresses.",
-    "assumption": "EPS C$15.00 at 12.5x = C$187.5 = US$131.51",
-    "target": 131.51
+    "driver": "FY2027 EPS stalls at the FY2026 level as capital markets and credit normalise",
+    "assumption": "FY2027 adjusted EPS C$14.85 at 12.5x = C$185.62, / 1.4213 CAD per USD",
+    "target": 130.6
    },
    "base": {
-    "driver": "Divestiture of transportation and vendor finance is absorbed, buybacks and fee growth lift FY2027 EPS about 10%; multiple stays near today's level.",
-    "assumption": "EPS C$16.60 at 15x = C$249.0 = US$174.65",
-    "target": 174.65
+    "driver": "About 10% growth on C$14.85 as ROE moves toward 15%",
+    "assumption": "FY2027 adjusted EPS C$16.35 at 15x = C$245.25, / 1.4213 CAD per USD",
+    "target": 172.55
    },
    "bull": {
     "driver": "ROE targets from the March 2026 Investor Day are met early, EPS grows 20% and the multiple re-rates.",
-    "assumption": "EPS C$18.00 at 16.5x = C$297.0 = US$208.31",
-    "target": 208.31
+    "assumption": "FY2027 adjusted EPS C$17.70 at 16.5x = C$292.05, / 1.4213 CAD per USD",
+    "target": 205.48
    }
   },
-  "implied_by_close": "At base EPS C$16.60 the close (about C$247 at 1.4257) implies about 14.9x; the analyst average target of about US$176 implies about 15.1x or EPS about C$16.7 at 15x.",
-  "sensitivity": "One turn of P/E moves the base target by about US$11.64 (6.7 pp).",
-  "watch_metric": "Q4 FY2026 adjusted EPS versus about C$3.90 and the FY2027 ROE and credit provision trend.",
-  "next_disclosure": "Q4 FY2026 results, expected 2026-12-02."
+  "implied_by_close": "At base FY2027 adjusted EPS of C$16.35 the $160.64 close implies 14.0x, against 15x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-12) is $182.00, which needs 15.8x on the same EPS and sits +5.9 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $11.50 (7.2 pp of the $160.64 close); a 5% change in base FY2027 adjusted EPS moves it by $8.63 (5.4 pp).",
+  "watch_metric": "Adjusted ROE progress toward 15% and impaired PCL against the high-30s basis point guide",
+  "next_disclosure": "Q1 FY2027 results, expected late February 2027"
  },
  "dividend_per_share": 4.8,
- "analyst_notes": "Seven named analysts since the Aug 25 Q3 release, four Hold and three Buy; targets range US$159 to US$189 and cluster near the close, so analyst upside is small. Most calls were raised on Q3 (adjusted EPS up 22%) while CIBC cut from 190 to 182. Raymond James (Nov 17) is after the reference close and excluded. Horizons are undocumented, so targets stay out of the weighted target.",
+ "analyst_notes": "Base target moved from $174.65 to $172.55 at the 2026-12-04 review. Earlier commentary, written against the old base: Seven named analysts since the Aug 25 Q3 release, four Hold and three Buy; targets range US$159 to US$189 and cluster near the close, so analyst upside is small. Most calls were raised on Q3 (adjusted EPS up 22%) while CIBC cut from 190 to 182. Raymond James (Nov 17) is after the reference close and excluded. Horizons are undocumented, so targets stay out of the weighted target.",
  "sources": [
   {
    "label": "BMO Q3 2026 earnings release",
@@ -209,6 +209,16 @@
    "label": "StockAnalysis BMO ratings",
    "url": "https://stockanalysis.com/stocks/bmo/ratings/",
    "supports": "Analyst ratings and targets"
+  },
+  {
+   "label": "BMO Q4 FY2026 results (6-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000927971/000119312526485095/d397270dex991.htm",
+   "supports": "FY2026 EPS, ROE, dividend"
+  },
+  {
+   "label": "Bank of Canada Valet USD/CAD",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+   "supports": "FX rate on 2026-12-04"
   }
  ]
 }

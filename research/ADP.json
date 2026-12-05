@@ -1,10 +1,10 @@
 {
  "issuer_id": "Automatic Data Processing, Inc.",
  "symbol": "ADP",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 309.93,
-  "close_date": "2026-11-13"
+  "close": 320.06,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T07:30:00-04:00",
@@ -200,7 +200,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. FY2026 adj EPS $11.12 (8-K); FY2027 guide adj EPS +10% to 12% (raised Oct 28 2026) gives $12.23-12.45, base $12.34 (+11%). FY2028 EPS grown ~10% to $13.57 is the earnings base viewed at the Nov 2027 target date. USD listing, no FX.",
+  "method": "Forward EPS x P/E. FY2026 adj EPS $11.12 (8-K); FY2027 guide adj EPS +10% to 12% (raised Oct 28 2026) gives $12.23-12.45, base $12.34 (+11%). FY2028 EPS grown ~10% to $13.57 is the earnings base viewed at the Nov 2027 target date. USD listing, no FX. Review 2026-12-04: the Nov 19 8-K and an acquisition of ZenBusiness do not change guidance. Targets kept.",
   "bear": 245.0,
   "base": 312.0,
   "bull": 352.0,
@@ -221,8 +221,8 @@
     "target": 352.0
    }
   },
-  "implied_by_close": "At base EPS the close implies 22.8x FY2028 EPS ($13.57) and 25.1x FY2027; the analyst-weighted target (~$310) implies about the same multiple, or EPS about $13.5 at 23x",
-  "sensitivity": "One turn of P/E moves the base target by $13.6 (4.4 pp)",
+  "implied_by_close": "At base FY2028 EPS of $13.57 the $320.06 close implies 23.6x, against 23x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-02) is $307.50, which needs 22.7x on the same EPS and sits -1.4 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $13.57 (4.2 pp of the $320.06 close); a 5% change in base FY2028 EPS moves it by $15.60 (4.9 pp).",
   "watch_metric": "US pays-per-control growth (guide flat to +1%, Q1 +2%) and client-funds interest revenue vs $1.59-1.61B guide",
   "next_disclosure": "Fiscal Q2 2027 results, expected late January 2027 (about 2027-01-28, date unconfirmed)"
  },

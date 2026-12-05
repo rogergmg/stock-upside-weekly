@@ -1,10 +1,10 @@
 {
   "issuer_id": "Sanofi",
   "symbol": "SNY",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 48.37,
-    "close_date": "2026-11-13"
+    "close": 53.77,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-30T06:30:00+02:00",
@@ -308,30 +308,30 @@
     }
   ],
   "valuation": {
-    "method": "Forward business EPS x P/E on ordinary shares (FY2027E EPS at the 12-month date), converted to the ADR. 1 SNY ADR = 0.5 ordinary share; EUR/USD 1.1127 (ECB-based fix of 11 Nov 2026, nearest sourced rate to the 13 Nov close). FY2026E business EPS ~EUR 9.4 = 9M EUR 7.52 reported plus an assumed ~EUR 1.9 Q4 after the ~EUR 500m H2 Regeneron reimbursement headwind (my estimate).",
-    "bear": 41.39,
-    "base": 52.85,
-    "bull": 65.48,
+    "method": "Forward business EPS x P/E on ordinary shares (FY2027E EPS at the 12-month date), converted to the ADR. 1 SNY ADR = 0.5 ordinary share; EUR/USD 1.1127 (ECB-based fix of 11 Nov 2026, nearest sourced rate to the 13 Nov close). FY2026E business EPS ~EUR 9.4 = 9M EUR 7.52 reported plus an assumed ~EUR 1.9 Q4 after the ~EUR 500m H2 Regeneron reimbursement headwind (my estimate). Review 2026-12-04: on Nov 24 Sanofi agreed to buy Insmed for $41bn (EUR 37.6bn) in cash, debt funded, closing expected in 1H 2027 and accretive to business EPS only by end-2028. FY2027 EPS per ordinary share lowered about 2-4% (bear EUR 9.00, base EUR 9.80, bull EUR 10.50; halved per ADR) for financing dilution; base multiple raised from 9.5x to 10x and bull from 11x to 11.5x for the longer growth runway. USD at 1.0801.",
+    "bear": 38.88,
+    "base": 52.92,
+    "bull": 65.21,
     "cases": {
       "bear": {
         "driver": "Dupixent growth slows, vaccine weakness persists, pipeline disappointments",
-        "assumption": "FY2027E EPS EUR 9.3 (flat) at 8x = EUR 74.4 per share",
-        "target": 41.39
+        "assumption": "FY2027 business EPS per ADR EUR 4.50 at 8x = EUR 36.00, x 1.0801 USD/EUR",
+        "target": 38.88
       },
       "base": {
         "driver": "Dupixent double-digit growth offsets Regeneron cost headwind and vaccine phasing",
-        "assumption": "FY2027E EPS EUR 10.0 (~+6%) at 9.5x = EUR 95 per share",
-        "target": 52.85
+        "assumption": "FY2027 business EPS per ADR EUR 4.90 at 10x = EUR 49.00, x 1.0801 USD/EUR",
+        "target": 52.92
       },
       "bull": {
         "driver": "Dupixent/pipeline beats, margin expansion, buybacks",
-        "assumption": "FY2027E EPS EUR 10.7 (~+14%) at 11x = EUR 117.7 per share",
-        "target": 65.48
+        "assumption": "FY2027 business EPS per ADR EUR 5.25 at 11.5x = EUR 60.38, x 1.0801 USD/EUR",
+        "target": 65.21
       }
     },
-    "implied_by_close": "Close $48.37 = EUR 87.0 per ordinary share, 8.7x base FY2027E EPS of EUR 10.0 (9.3x FY2026E); the analyst-average ~EUR 95 target implies 9.5x base EPS, or EPS of ~EUR 10.9 at 8.7x",
-    "sensitivity": "One turn of P/E moves the base target by about $5.6 (about 11.5 pp of the close)",
-    "watch_metric": "Dupixent sales growth and business EPS growth at constant exchange rates versus the 15-17% FY2026 guidance, plus 2027 guidance",
+    "implied_by_close": "At base FY2027 business EPS per ADR of EUR 4.90 the $53.77 close implies 10.2x, against 10x in the base case. The median of 12 named targets on file (latest per analyst, newest 2026-12-01) is $52.85, which needs 10.0x on the same EPS and sits -0.1 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $5.29 (9.8 pp of the $53.77 close); a 5% change in base FY2027 business EPS per ADR moves it by $2.65 (4.9 pp).",
+    "watch_metric": "Insmed closing, pro forma leverage and 2027 business EPS guidance",
     "next_disclosure": "Q4 and FY2026 results on 2027-01-28"
   },
   "dividend_per_share": 2.29,
@@ -356,6 +356,16 @@
       "label": "Sanofi Q3 2026 press release",
       "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-10-30-06-30-00-3392028",
       "supports": "results date and guidance"
+    },
+    {
+      "label": "Sanofi 6-K: Insmed acquisition",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001121404/000119312526473314/d130092dex991.htm",
+      "supports": "Price, financing, accretion timing"
+    },
+    {
+      "label": "ECB euro reference rates",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+      "supports": "USD per EUR on 2026-12-04"
     }
   ]
 }

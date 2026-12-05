@@ -1,10 +1,10 @@
 {
   "issuer_id": "GSK plc",
   "symbol": "GSK",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 50.45,
-    "close_date": "2026-11-13"
+    "close": 51.88,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-28T07:00:00+00:00",
@@ -184,34 +184,34 @@
     }
   ],
   "valuation": {
-    "method": "Core EPS x P/E on FY2027 core EPS viewed at the Nov-2027 target date. FY2025 core EPS 172.0p; FY2026 guided +7-9% CER (lower half, ~185p); FY2027 base ~198p (+7%). ADR = 2 ordinary shares; FX GBP/USD ~1.337 (implied by ADR close $50.45 vs LSE 1,887p x2 on Nov 11; approximate, not an official rate). Base EPS per ADR 396p = GBP3.96 = $5.29.",
-    "bear": 44.5,
-    "base": 58.2,
-    "bull": 70.2,
+    "method": "Core EPS x P/E on FY2027 core EPS viewed at the Nov-2027 target date. FY2025 core EPS 172.0p; FY2026 guided +7-9% CER (lower half, ~185p); FY2027 base ~198p (+7%). ADR = 2 ordinary shares; FX GBP/USD ~1.337 (implied by ADR close $50.45 vs LSE 1,887p x2 on Nov 11; approximate, not an official rate). Base EPS per ADR 396p = GBP3.96 = $5.29. Review 2026-12-04: the FDA approved a second lung cancer drug from the Nuvalent acquisition on Nov 17, consistent with the base. GBP EPS and multiples kept; USD restated at 1.2949 USD per GBP from ECB Dec 4 rates (about 1.337 before). 1 ADR = 2 shares.",
+    "bear": 43.12,
+    "base": 56.4,
+    "bull": 67.98,
     "cases": {
       "bear": {
         "driver": "Flat EPS: pricing/IRA pressure, Zantac/Blenrep and Nuvalent interest drag; de-rating",
-        "assumption": "FY27 core EPS 185p (=$4.95/ADR) at 9.0x",
-        "target": 44.5
+        "assumption": "FY2027 core EPS per ADR GBP 3.70 at 9x = GBP 33.30, x 1.2949 USD/GBP",
+        "target": 43.12
       },
       "base": {
         "driver": "Specialty medicines and HIV growth offset vaccine softness; EPS +7%",
-        "assumption": "FY27 core EPS 198p (=$5.29/ADR) at 11.0x",
-        "target": 58.2
+        "assumption": "FY2027 core EPS per ADR GBP 3.96 at 11x = GBP 43.56, x 1.2949 USD/GBP",
+        "target": 56.4
       },
       "bull": {
         "driver": "Pipeline wins and Nuvalent/Accelerate Growth savings lift EPS; re-rating toward peers",
-        "assumption": "FY27 core EPS 210p (=$5.62/ADR) at 12.5x",
-        "target": 70.2
+        "assumption": "FY2027 core EPS per ADR GBP 4.20 at 12.5x = GBP 52.50, x 1.2949 USD/GBP",
+        "target": 67.98
       }
     },
-    "implied_by_close": "At base EPS the close implies 9.5x FY27 core EPS (10.1x FY26); the analyst targets (mean ~$58 from converted calls) imply ~11x or EPS about $5.3",
-    "sensitivity": "One turn of P/E moves the base target by $5.29 (10.5 pp of the close)",
+    "implied_by_close": "At base FY2027 core EPS per ADR of GBP 3.96 the $51.88 close implies 10.1x, against 11x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-11-11) is $54.82, which needs 10.7x on the same EPS and sits -3.0 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $5.13 (9.9 pp of the $51.88 close); a 5% change in base FY2027 core EPS per ADR moves it by $2.82 (5.4 pp).",
     "watch_metric": "Core EPS growth vs the 7-9% guide, and Specialty Medicines sales growth",
     "next_disclosure": "FY2026 results, early February 2026-cycle (expected ~Feb 2027)"
   },
   "dividend_per_share": 1.87,
-  "analyst_notes": "Named views are scattered: Citi trimmed to 2,050p on Nov 11 (neutral), Bernstein 2,630p and Jefferies 2,500p are Buy, while J.P. Morgan 1,700p and Barclays 1,800p are Underweight. Wolfe initiated at $70 in October. Targets were converted from pence at 2 shares per ADR and ~1.337; analyst names are not published in the sources, and most calls are June-dated and stale. The Buy/Sell spread reflects roughly 9x vs 13x multiples on similar EPS.",
+  "analyst_notes": "Base target moved from $58.20 to $56.40 at the 2026-12-04 review. Earlier commentary, written against the old base: Named views are scattered: Citi trimmed to 2,050p on Nov 11 (neutral), Bernstein 2,630p and Jefferies 2,500p are Buy, while J.P. Morgan 1,700p and Barclays 1,800p are Underweight. Wolfe initiated at $70 in October. Targets were converted from pence at 2 shares per ADR and ~1.337; analyst names are not published in the sources, and most calls are June-dated and stale. The Buy/Sell spread reflects roughly 9x vs 13x multiples on similar EPS.",
   "sources": [
     {
       "label": "GSK Q3 2026 results (RNS)",
@@ -247,6 +247,11 @@
       "label": "MarketBeat Wolfe",
       "url": "https://www.marketbeat.com/instant-alerts/analyst-gsk-nyse-gsk-now-covered-by-wolfe-research-2026-10-09/",
       "supports": "Wolfe $70"
+    },
+    {
+      "label": "ECB euro reference rates (GBP and USD)",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+      "supports": "Cross rate of 0.7723 GBP per USD on 2026-12-04"
     }
   ]
 }

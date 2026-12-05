@@ -1,10 +1,10 @@
 {
  "issuer_id": "Banco Bilbao Vizcaya Argentaria, S.A.",
  "symbol": "BBVA",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 25.92,
-  "close_date": "2026-11-13"
+  "close": 23.52,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T08:00:00+01:00",
@@ -200,34 +200,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E in EUR (FY2027 EPS viewed at the 12-month target date), cross-checked to ROTE ~21-22%. ADR ratio 1 ADS = 1 ordinary share; converted at EUR/USD 1.1052 (Banque de France reference rate, 2026-11-13). Analyst EUR targets converted at the same rate.",
-  "bear": 18.57,
-  "base": 24.67,
-  "bull": 29.59,
+  "method": "Forward EPS x P/E in EUR (FY2027 EPS viewed at the 12-month target date), cross-checked to ROTE ~21-22%. ADR ratio 1 ADS = 1 ordinary share; converted at EUR/USD 1.1052 (Banque de France reference rate, 2026-11-13). Analyst EUR targets converted at the same rate. Review 2026-12-04: no results change; 6-Ks cover buyback tranches and a partial capital reduction. Slower Turkish growth is a watch item. EUR assumptions kept; USD restated at 1.0801 (1.1052 before).",
+  "bear": 18.15,
+  "base": 24.11,
+  "bull": 28.92,
   "cases": {
    "bear": {
     "driver": "Lower rates and Turkey/Mexico FX and credit stress; ROTE falls to mid-teens",
-    "assumption": "EPS EUR 2.10 at 8.0x",
-    "target": 18.57
+    "assumption": "FY2027 EPS EUR 2.10 at 8x = EUR 16.80, x 1.0801 USD/EUR",
+    "target": 18.15
    },
    "base": {
     "driver": "9M26 EPS EUR 1.57 annualises to about 2.1; FY27 growth ~12% on volumes, ROTE ~21%",
-    "assumption": "EPS EUR 2.35 at 9.5x",
-    "target": 24.67
+    "assumption": "FY2027 EPS EUR 2.35 at 9.5x = EUR 22.32, x 1.0801 USD/EUR",
+    "target": 24.11
    },
    "bull": {
     "driver": "Strong Mexico/Spain growth, buybacks, ROTE above 22%",
-    "assumption": "EPS EUR 2.55 at 10.5x",
-    "target": 29.59
+    "assumption": "FY2027 EPS EUR 2.55 at 10.5x = EUR 26.77, x 1.0801 USD/EUR",
+    "target": 28.92
    }
   },
-  "implied_by_close": "At base EPS EUR 2.35 the close (EUR 23.45) implies 10.0x; the analyst mean target (about EUR 25.2) implies 10.7x or EPS about EUR 2.65 at 9.5x",
-  "sensitivity": "One turn of P/E moves the base target by $2.60 (10.0 pp)",
+  "implied_by_close": "At base FY2027 EPS of EUR 2.35 the $23.52 close implies 9.3x, against 9.5x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-06) is $27.71, which needs 10.9x on the same EPS and sits +15.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $2.54 (10.8 pp of the $23.52 close); a 5% change in base FY2027 EPS moves it by $1.21 (5.1 pp).",
   "watch_metric": "Group ROTE and Mexico net interest income growth versus the above-21% ROTE guide",
   "next_disclosure": "FY2026 results, expected late January/early February 2027"
  },
  "dividend_per_share": 0.9,
- "analyst_notes": "Eight named analysts moved targets between 24 Sep and 6 Nov 2026 around the 29 Oct 3Q26 print. Buy-rated Goldman, Jefferies, Citi and JPM sit at EUR 26.5-28.5 while Hold-rated UBS, Barclays, RBC and Deutsche are at EUR 21.8-23.7; UBS cut 7% and RBC and Citi trimmed. Horizons are undocumented so none enter the weighted target. The base case sits below the Buy group by roughly one to two turns of P/E.",
+ "analyst_notes": "Base target moved from $24.67 to $24.11 at the 2026-12-04 review. Earlier commentary, written against the old base: Eight named analysts moved targets between 24 Sep and 6 Nov 2026 around the 29 Oct 3Q26 print. Buy-rated Goldman, Jefferies, Citi and JPM sit at EUR 26.5-28.5 while Hold-rated UBS, Barclays, RBC and Deutsche are at EUR 21.8-23.7; UBS cut 7% and RBC and Citi trimmed. Horizons are undocumented so none enter the weighted target. The base case sits below the Buy group by roughly one to two turns of P/E.",
  "sources": [
   {
    "label": "BBVA 3Q26 results",
@@ -248,6 +248,11 @@
    "label": "Quartr BBVA Q3 2026",
    "url": "https://quartr.com/events/banco-bilbao-vizcaya-argentaria-s-a-bbva-q3-2026_ojjl6kkL",
    "supports": "Q3 profit and EPS"
+  },
+  {
+   "label": "ECB euro reference rates",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+   "supports": "USD per EUR on 2026-12-04"
   }
  ]
 }

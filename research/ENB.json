@@ -1,10 +1,10 @@
 {
  "issuer_id": "Enbridge Inc.",
  "symbol": "ENB",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 47.67,
-  "close_date": "2026-11-13"
+  "close": 48.71,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-06T09:00:00-05:00",
@@ -227,34 +227,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward DCF per share x P/DCF (FY2027 DCF/share viewed at the 12-month date), in CAD then converted to USD. ENB trades 1:1 as a US listing of the ordinary share; converted at an assumed CAD 1.40 per USD (approximate Nov 2026 rate, not independently dated). FY2026 guidance DCF/share C$5.70-6.10 (midpoint C$5.90, management expects midpoint); FY2027 base assumes ~5% growth per the medium-term outlook = C$6.20.",
-  "bear": 42.14,
-  "base": 50.93,
-  "bull": 57.14,
+  "method": "Forward DCF per share x P/DCF (FY2027 DCF/share viewed at the 12-month date), in CAD then converted to USD. ENB trades 1:1 as a US listing of the ordinary share; converted at an assumed CAD 1.40 per USD (approximate Nov 2026 rate, not independently dated). FY2026 guidance DCF/share C$5.70-6.10 (midpoint C$5.90, management expects midpoint); FY2027 base assumes ~5% growth per the medium-term outlook = C$6.20. Review 2026-12-04: on Dec 2 Enbridge guided 2027 adjusted EBITDA of C$21.2-22.0bn and DCF per share of C$5.90-6.30, raised the dividend 3.1% and slipped the Tallgrass closing into 2027. Cases now match the guided range (base C$6.10 from C$6.20); USD at the Bank of Canada Dec 4 rate of 1.4213 (an assumed 1.40 before).",
+  "bear": 41.51,
+  "base": 49.36,
+  "bull": 55.41,
   "cases": {
    "bear": {
-    "driver": "Growth stalls, rates/valuation pressure",
-    "assumption": "DCF/share C$5.90 at 10.0x = C$59.0 = US$42.14",
-    "target": 42.14
+    "driver": "DCF per share lands at the bottom of 2027 guidance with higher financing costs",
+    "assumption": "FY2027 DCF per share C$5.90 at 10x = C$59.00, / 1.4213 CAD per USD",
+    "target": 41.51
    },
    "base": {
-    "driver": "~5% DCF/share growth, projects in service",
-    "assumption": "DCF/share C$6.20 at 11.5x = C$71.3 = US$50.93",
-    "target": 50.93
+    "driver": "Guidance midpoint",
+    "assumption": "FY2027 DCF per share C$6.10 at 11.5x = C$70.15, / 1.4213 CAD per USD",
+    "target": 49.36
    },
    "bull": {
-    "driver": "Faster growth, Tallgrass/gas projects accretive, multiple re-rates",
-    "assumption": "DCF/share C$6.40 at 12.5x = C$80.0 = US$57.14",
-    "target": 57.14
+    "driver": "Top of the guided range as new projects and Tallgrass contribute",
+    "assumption": "FY2027 DCF per share C$6.30 at 12.5x = C$78.75, / 1.4213 CAD per USD",
+    "target": 55.41
    }
   },
-  "implied_by_close": "At base DCF/share the close (C$66.7 at 1.40) implies 10.8x; the ~US$54 broker average implies 12.6x or DCF/share ~C$7.25",
-  "sensitivity": "One turn of P/DCF moves the base target by about US$4.43 (9.3 pp)",
-  "watch_metric": "Full-year DCF/share versus the C$5.90 midpoint and 2027 guidance growth near 5%",
-  "next_disclosure": "Q4/FY2026 results and 2027 guidance, expected February 2027"
+  "implied_by_close": "At base FY2027 DCF per share of C$6.10 the $48.71 close implies 11.3x, against 11.5x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-11-13) is $53.12, which needs 12.4x on the same EPS and sits +7.7 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $4.29 (8.8 pp of the $48.71 close); a 5% change in base FY2027 DCF per share moves it by $2.47 (5.1 pp).",
+  "watch_metric": "DCF per share against C$5.90-6.30 and debt/EBITDA of 4.5-5.0x",
+  "next_disclosure": "Q4 2026 results, expected February 2027"
  },
  "dividend_per_share": 2.8,
- "analyst_notes": "Named views on the TipRanks page are clustered in a Hold/Buy split (5 Hold, 5 Buy among those used) with targets US$48.93-58.71 against a US$47.67 close. The Street average (~US$54) sits above the base case of US$50.93, equal to roughly one extra turn of P/DCF (about 12.6x) or DCF/share near C$7.25. Several targets (Scotiabank, ATB Cormark, RBC) are identical, suggesting a shared CAD-to-USD conversion, and some are stale from September-October. Horizons are undocumented so none count toward the weighted target.",
+ "analyst_notes": "Base target moved from $50.93 to $49.36 at the 2026-12-04 review. Earlier commentary, written against the old base: Named views on the TipRanks page are clustered in a Hold/Buy split (5 Hold, 5 Buy among those used) with targets US$48.93-58.71 against a US$47.67 close. The Street average (~US$54) sits above the base case of US$50.93, equal to roughly one extra turn of P/DCF (about 12.6x) or DCF/share near C$7.25. Several targets (Scotiabank, ATB Cormark, RBC) are identical, suggesting a shared CAD-to-USD conversion, and some are stale from September-October. Horizons are undocumented so none count toward the weighted target.",
  "sources": [
   {
    "label": "Enbridge Q3 2026 results press release",
@@ -275,6 +275,16 @@
    "label": "TipRanks ENB forecast",
    "url": "https://www.tipranks.com/stocks/enb/forecast",
    "supports": "Analyst ratings and targets"
+  },
+  {
+   "label": "Enbridge 2027 financial guidance",
+   "url": "https://www.newswire.ca/news-releases/enbridge-declares-3-dividend-increase-announces-2027-financial-guidance-886745163.html",
+   "supports": "2027 EBITDA, DCF per share, dividend"
+  },
+  {
+   "label": "Bank of Canada Valet USD/CAD",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+   "supports": "FX rate on 2026-12-04"
   }
  ]
 }

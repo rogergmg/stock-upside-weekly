@@ -1,10 +1,10 @@
 {
  "issuer_id": "CME Group Inc.",
  "symbol": "CME",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 317.97,
-  "close_date": "2026-11-13"
+  "close": 319.43,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-21T07:30:00-04:00",
@@ -106,7 +106,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date. Q3 2026 adjusted EPS $3.02 (record Q3 revenue $1.74bn, +13%); FY2026 run-rate approx $12.6 assumed from reported quarters; FY2027 modelled on volume growth, ~stable margin and buybacks.",
+  "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date. Q3 2026 adjusted EPS $3.02 (record Q3 revenue $1.74bn, +13%); FY2026 run-rate approx $12.6 assumed from reported quarters; FY2027 modelled on volume growth, ~stable margin and buybacks. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 249.6,
   "base": 310.5,
   "bull": 365.0,
@@ -127,8 +127,8 @@
     "target": 365.0
    }
   },
-  "implied_by_close": "At base EPS $13.80 the close implies 23.0x; the analyst-weighted target (no 12-month horizons documented, so none weighted) is not computable; a $300 target implies 21.7x or EPS $13.33 at 22.5x",
-  "sensitivity": "One turn of P/E moves the base target by $13.80 (4.3 pp)",
+  "implied_by_close": "At base FY2027 EPS of $13.80 the $319.43 close implies 23.1x, against 22.5x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-10-09) is $290.50, which needs 21.1x on the same EPS and sits -6.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $13.80 (4.3 pp of the $319.43 close); a 5% change in base FY2027 EPS moves it by $15.53 (4.9 pp).",
   "watch_metric": "Average daily volume and rate-per-contract, plus adjusted operating margin",
   "next_disclosure": "Q4 2026 earnings, expected February 2026-27 (late Feb 2027)"
  },

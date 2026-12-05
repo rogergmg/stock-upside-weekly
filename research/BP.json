@@ -1,10 +1,10 @@
 {
  "issuer_id": "BP p.l.c.",
  "symbol": "BP",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 45.7,
-  "close_date": "2026-11-13"
+  "close": 44.23,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-30T07:00:00+00:00",
@@ -125,7 +125,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 underlying RC EPS per ADS viewed at the Nov 2027 target date). Cyclical producer, so mid-cycle judgement. ADR: 1 ADS = 6 ordinary shares; BP reports per-ADS figures in USD, so no FX conversion needed (dividend $0.0866 per share x 6 = $0.5196 per ADS). Anchor: underlying RC profit per ADS $2.22 in Q2 and $3.26 in Q3 2026 (Q3 inflated by refining margins and trading; Q1 not sourced). FY2027 EPS and multiples are our stated assumptions, not a sourced forecast.",
+  "method": "Forward EPS x P/E (FY2027 underlying RC EPS per ADS viewed at the Nov 2027 target date). Cyclical producer, so mid-cycle judgement. ADR: 1 ADS = 6 ordinary shares; BP reports per-ADS figures in USD, so no FX conversion needed (dividend $0.0866 per share x 6 = $0.5196 per ADS). Anchor: underlying RC profit per ADS $2.22 in Q2 and $3.26 in Q3 2026 (Q3 inflated by refining margins and trading; Q1 not sourced). FY2027 EPS and multiples are our stated assumptions, not a sourced forecast. Review 2026-12-04: no results since Q3; the chair was removed over conduct (reported Dec 4) and a strategy update is due Dec 15. Neither changes the FY2027 inputs yet. Targets kept.",
   "bear": 30.8,
   "base": 46.5,
   "bull": 64.0,
@@ -146,10 +146,10 @@
     "target": 64.0
    }
   },
-  "implied_by_close": "At base EPS of $6.20 the close of $45.70 implies 7.4x; the broker mean of roughly $46 to $47 (aggregator, July 2026) implies about 7.5x on the same EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $6.20 (13.6% of the close); $1.00 of EPS at 7.5x moves it by $7.50.",
+  "implied_by_close": "At base FY2027 EPS per ADS of $6.20 the $44.23 close implies 7.1x, against 7.5x in the base case. The median of 3 named targets on file (latest per analyst, newest 2026-07-16) is $41.00, which needs 6.6x on the same EPS and sits -12.4 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $6.20 (14.0 pp of the $44.23 close); a 5% change in base FY2027 EPS per ADS moves it by $2.33 (5.3 pp).",
   "watch_metric": "Realized refining margin and upstream price versus Q3 2026, and the buyback and capital allocation framework in the 15 December strategy update.",
-  "next_disclosure": "Strategy and outlook update on 15 December 2026; Q4 and FY2026 results expected early February 2027 (date not confirmed)."
+  "next_disclosure": "Strategy and outlook update on December 15, 2026"
  },
  "dividend_per_share": 2.08,
  "analyst_notes": "Updated with October–November 2026 analyst actions: Wells Fargo Overweight $63 (Oct 30), TD Cowen Hold $49 (Oct 30), Freedom Capital Markets (Sergey Pigarev) Hold $51 (Nov 4), and Evercore ISI (Stephen Richardson) In-Line $55 (Nov 4), alongside earlier 2026 calls from Piper Sandler, HSBC, and Freedom Finance.",

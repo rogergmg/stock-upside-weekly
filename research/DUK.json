@@ -1,10 +1,10 @@
 {
  "issuer_id": "Duke Energy Corporation",
  "symbol": "DUK",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 129.16,
-  "close_date": "2026-11-13"
+  "close": 132.17,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": null,
@@ -82,7 +82,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward adjusted EPS x P/E. Each case uses FY2027 adjusted EPS (the year an investor at the 2027-11-18 target date is pricing). Anchors: Q3 2026 adjusted EPS $1.99 (vs $1.81), 2026 guidance narrowed to $6.70-6.80 with results expected near the top end, long-term 5-7% adjusted EPS growth through 2030 from a $6.30 2025 base, top half of the range from 2028. FY2027 EPS values are our assumptions off a roughly $6.77 2026 base. Multiples are judgement against regulated-utility forward ranges, not broker targets. US common share in USD, so no ADR or FX conversion applies.",
+  "method": "Forward adjusted EPS x P/E. Each case uses FY2027 adjusted EPS (the year an investor at the 2027-11-18 target date is pricing). Anchors: Q3 2026 adjusted EPS $1.99 (vs $1.81), 2026 guidance narrowed to $6.70-6.80 with results expected near the top end, long-term 5-7% adjusted EPS growth through 2030 from a $6.30 2025 base, top half of the range from 2028. FY2027 EPS values are our assumptions off a roughly $6.77 2026 base. Multiples are judgement against regulated-utility forward ranges, not broker targets. US common share in USD, so no ADR or FX conversion applies. Review 2026-12-04: the Nov 17, Nov 19 and Nov 30 8-Ks are other-events filings with no change to guidance. Targets kept.",
   "bear": 114.68,
   "base": 132.83,
   "bull": 146.0,
@@ -103,8 +103,8 @@
     "target": 146.0
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $7.18 the close of $129.16 implies 18.0x (19.1x on 2026 EPS of about $6.77). Named analyst targets were not retrieved; firm-level targets from spring 2026 were $138-143.",
-  "sensitivity": "One turn of P/E moves the base target by $7.18 (5.6% of the close, 5.6 percentage points of price return).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $7.18 the $132.17 close implies 18.4x, against 18.5x in the base case. No named analyst target from the last 12 months is on file.",
+  "sensitivity": "One turn of the multiple moves the base target by $7.18 (5.4 pp of the $132.17 close); a 5% change in base FY2027 adjusted EPS moves it by $6.64 (5.0 pp).",
   "watch_metric": "Adjusted EPS versus the guided $6.70-6.80 for 2026 and the 2027 guidance midpoint relative to the 5-7% growth path.",
   "next_disclosure": "Q4 and full-year 2026 results with 2027 guidance, expected around February 2027 (date not announced)."
  },

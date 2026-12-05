@@ -1,10 +1,10 @@
 {
  "issuer_id": "ICICI Bank Limited",
  "symbol": "IBN",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 34.52,
-  "close_date": "2026-11-13"
+  "close": 37.42,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": null,
@@ -172,29 +172,29 @@
   }
  ],
  "valuation": {
-  "method": "Bank: book value per ordinary share projected to Nov 2027 x P/B, converted to the NYSE ADR at 1 ADR = 2 ordinary shares (ICICI Bank ADR listing; ratio not re-confirmed in this search) and INR 94.2 per USD (assumed, about the rupee level in mid-Nov 2026; not an official rate). Book value: INR 530.5 at Jun 2026 (GuruFocus); Sep 2026 not found, estimated about INR 545. Base grows book about 12% to INR 610 by Nov 2027 (RoE about 16%, low payout; modelled, not guided). Base 2.8x P/B = INR 1,708 per share = $36.26 per ADR. Analyst INR targets converted per ADR with the same ratio and FX.",
-  "bear": 28.81,
-  "base": 36.26,
-  "bull": 44.14,
+  "method": "Bank: book value per ordinary share projected to Nov 2027 x P/B, converted to the NYSE ADR at 1 ADR = 2 ordinary shares (ICICI Bank ADR listing; ratio not re-confirmed in this search) and INR 94.2 per USD (assumed, about the rupee level in mid-Nov 2026; not an official rate). Book value: INR 530.5 at Jun 2026 (GuruFocus); Sep 2026 not found, estimated about INR 545. Base grows book about 12% to INR 610 by Nov 2027 (RoE about 16%, low payout; modelled, not guided). Base 2.8x P/B = INR 1,708 per share = $36.26 per ADR. Analyst INR targets converted per ADR with the same ratio and FX. Review 2026-12-04: 6-Ks since the last review are routine; no results or guidance. INR book value and multiples kept; USD restated at 92.98 INR per USD from ECB Dec 4 rates (94.2 before). 1 ADR = 2 shares.",
+  "bear": 29.19,
+  "base": 36.74,
+  "bull": 44.72,
   "cases": {
    "bear": {
     "driver": "NIM keeps compressing (Q2 4.18%, down 18bp QoQ), credit costs normalise upward, RoE near 14%, multiple de-rates.",
-    "assumption": "Book INR 590 at 2.3x = INR 1,357 per share, x2/94.2",
-    "target": 28.81
+    "assumption": "projected book value per ADR INR 1,180.00 at 2.3x = INR 2,714.00, / 92.98 INR per USD",
+    "target": 29.19
    },
    "base": {
     "driver": "Advances growth stays strong (30% YoY in Q2 incl. FCNR-linked), NIM stabilises near 4.2%, RoE about 16%.",
-    "assumption": "Book INR 610 at 2.8x = INR 1,708 per share, x2/94.2",
-    "target": 36.26
+    "assumption": "projected book value per ADR INR 1,220.00 at 2.8x = INR 3,416.00, / 92.98 INR per USD",
+    "target": 36.74
    },
    "bull": {
     "driver": "NIM recovers toward 4.3%, fee and treasury income strong, RoE 17%, premium multiple holds.",
-    "assumption": "Book INR 630 at 3.3x = INR 2,079 per share, x2/94.2",
-    "target": 44.14
+    "assumption": "projected book value per ADR INR 1,260.00 at 3.3x = INR 4,158.00, / 92.98 INR per USD",
+    "target": 44.72
    }
   },
-  "implied_by_close": "The close of $34.52 is about INR 1,626 per share (34.52 x 94.2 / 2), about 3.0x estimated Sep 2026 book of INR 545 and 2.7x base Nov 2027 book of INR 610. The named-broker mean target of about INR 1,820 implies about 3.0x base book, or book near INR 650 at 2.8x.",
-  "sensitivity": "0.1x of P/B moves the base target by $1.30 per ADR (3.6 pp); INR 10 of book per share moves it by $0.59 (1.6 pp).",
+  "implied_by_close": "At base projected book value per ADR of INR 1,220.00 the $37.42 close implies 2.9x, against 2.8x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-10-19) is $38.00, which needs 2.9x on the same EPS and sits +3.4 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $13.12 (35.1 pp of the $37.42 close); a 5% change in base projected book value per ADR moves it by $1.84 (4.9 pp).",
   "watch_metric": "NIM (4.18% in Q2 FY27), advances growth ex-FCNR-B (24% YoY), RoE near 16% and book value per share growth from about INR 530 at Jun 2026.",
   "next_disclosure": "Q3 FY27 results, expected mid-January 2027 (date not confirmed; check the ICICI Bank investor calendar)."
  },
@@ -230,6 +230,11 @@
    "label": "IBN analyst rating history",
    "url": "https://www.tipranks.com/stocks/ibn/forecast",
    "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+  },
+  {
+   "label": "ECB euro reference rates (INR and USD)",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+INR.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+   "supports": "Cross rate of 92.98 INR per USD on 2026-12-04"
   }
  ]
 }

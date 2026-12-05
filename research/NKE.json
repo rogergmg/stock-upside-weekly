@@ -1,10 +1,10 @@
 {
  "issuer_id": "NIKE, Inc.",
  "symbol": "NKE",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 37.99,
-  "close_date": "2026-11-13"
+  "close": 34.74,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-01T16:15:00-04:00",
@@ -198,34 +198,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2028E diluted EPS viewed at the 12-month target date in November 2027, anchored to FY2026 actual diluted EPS of $2.10 and FY2027 adjusted diluted EPS guidance of $1.15-$1.35)",
-  "bear": 24.3,
-  "base": 34.65,
-  "bull": 48.0,
+  "method": "Forward EPS x P/E (FY2028E diluted EPS viewed at the 12-month target date in November 2027, anchored to FY2026 actual diluted EPS of $2.10 and FY2027 adjusted diluted EPS guidance of $1.15-$1.35) Review 2026-12-04: this review adds the Nov 17 investor day, which the previous review excluded: fiscal 2027 revenue guided down high single digits, fiscal 2028 adjusted EPS to decline modestly from the $1.15-1.35 fiscal 2027 guide, and a fiscal 2031 target of $3.00-3.50. The earlier $1.65 FY2028 base is inconsistent with that; EPS cut to $1.20 (bear $1.00, bull $1.35) and multiples raised to 22x/28x/33x because these are trough years with a 2031 recovery path.",
+  "bear": 22.0,
+  "base": 33.6,
+  "bull": 44.55,
   "cases": {
    "bear": {
-    "driver": "Prolonged Greater China (-26% ex-FX in Q1 FY27) and Sportswear/Jordan resets with slower Pace cost-savings realization",
-    "assumption": "FY2028E EPS $1.35 at 18x P/E",
-    "target": 24.3
+    "driver": "Fiscal 2028 EPS falls further and the 2031 framework loses credibility",
+    "assumption": "FY2028 EPS $1.00 at 22x",
+    "target": 22.0
    },
    "base": {
-    "driver": "High-single-digit FY27 revenue decline stabilizes in FY28 as North America performance growth offsets China/classic resets and Pace savings lift margins",
-    "assumption": "FY2028E EPS $1.65 at 21x P/E",
-    "target": 34.65
+    "driver": "Modest decline in fiscal 2028 EPS as guided, with the market crediting partial 2031 recovery",
+    "assumption": "FY2028 EPS $1.20 at 28x",
+    "target": 33.6
    },
    "bull": {
-    "driver": "Faster North America and global performance running/football momentum, cleaner wholesale/digital inventory, and Pace savings ahead of plan",
-    "assumption": "FY2028E EPS $2.00 at 24x P/E",
-    "target": 48.0
+    "driver": "EPS holds at the top of the fiscal 2027 range and early recovery signs appear",
+    "assumption": "FY2028 EPS $1.35 at 33x",
+    "target": 44.55
    }
   },
-  "implied_by_close": "At base FY2028E EPS of $1.65, the $37.99 close implies 23.0x (above the 21x base multiple, or $1.81 EPS at 21x); the $30.71 simple-average named-analyst target implies 18.6x base EPS or $1.46 EPS at 21x.",
-  "sensitivity": "One turn of P/E moves the base target by $1.65 (4.3 pp of price return).",
-  "watch_metric": "Greater China currency-neutral revenue growth and NIKE Brand gross margin progression (42.8% in Q1 FY27)",
-  "next_disclosure": "Q2 FY2027 earnings release on 2026-12-17"
+  "implied_by_close": "At base FY2028 EPS of $1.20 the $34.74 close implies 29.0x, against 28x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-11-06) is $30.00, which needs 25.0x on the same EPS and sits -10.4 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $1.20 (3.5 pp of the $34.74 close); a 5% change in base FY2028 EPS moves it by $1.68 (4.8 pp).",
+  "watch_metric": "Fiscal Q2 results and progress toward the fiscal 2027 guide of $1.15-1.35",
+  "next_disclosure": "Fiscal Q2 2027 results on December 17, 2026"
  },
  "dividend_per_share": 1.64,
- "analyst_notes": "Following NIKE's Q1 FY2027 earnings release and FY2027 guidance reset on October 1, 2026, all seven named analysts cut targets or downgraded, with targets clustered between $24 and $39 (simple average $30.71, -19.2% vs. the $37.99 close, compared with -8.8% for the $34.65 base case). The ~10.4 pp gap reflects Street skepticism on the pace of Greater China and Sportswear recovery—Truist downgraded to Sell at $29 on November 5, and BofA ($24) and Morgan Stanley ($27) sit near our bear case. Note that post-cutoff Investor Day updates (November 16-17, 2026) are excluded per the November 13, 2026 cutoff.",
+ "analyst_notes": "Rebuilt at the Dec 4 review on the Nov 17 investor day. Named targets issued before that date predate the new framework.",
  "sources": [
   {
    "label": "NIKE Q1 FY2027 Form 10-Q & Earnings Release (Oct 1-2, 2026)",
@@ -241,6 +241,11 @@
    "label": "Benzinga / StreetInsider / TipRanks Analyst Coverage (Oct-Nov 2026)",
    "url": "https://www.benzinga.com",
    "supports": "Named analyst ratings, price targets, and prior targets for RBC Capital, Truist, Morgan Stanley, BofA, Goldman Sachs, Citigroup, and UBS"
+  },
+  {
+   "label": "StockAnalysis: Nike fiscal 2031 targets",
+   "url": "https://stockanalysis.com/news/nike-2031-targets-investor-day/",
+   "supports": "Investor day targets and near-term outlook"
   }
  ]
 }

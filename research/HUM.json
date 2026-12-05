@@ -1,10 +1,10 @@
 {
   "issuer_id": "Humana Inc.",
   "symbol": "HUM",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 450.0,
-    "close_date": "2026-11-13"
+    "close": 429.61,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-06T06:00:00-05:00",
@@ -96,34 +96,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date)",
-    "bear": 310.0,
-    "base": 420.0,
-    "bull": 513.0,
+    "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date) Review 2026-12-04: a Dec 1 8-K said management would reaffirm FY2026 adjusted EPS of at least $9.50 and host an investor update. On Nov 16 CMS proposed the CRUSH rule with broader retrospective Medicare Advantage audits, to which Humana is heavily exposed. EPS kept; multiples cut (bear 20x to 19x, base 24x to 22.5x, bull 27x to 25.5x).",
+    "bear": 294.5,
+    "base": 393.75,
+    "bull": 484.5,
     "cases": {
       "bear": {
         "driver": "CMS retroactive audit ('CRUSH' rule) headwinds and slower Medicare Advantage margin recovery",
-        "assumption": "FY2027 adjusted EPS $15.50 at 20.0x P/E",
-        "target": 310.0
+        "assumption": "FY2027 adjusted EPS $15.50 at 19x",
+        "target": 294.5
       },
       "base": {
         "driver": "Gradual Medicare Advantage margin and Star Ratings recovery off the FY2026 ($9.50+ EPS) reset",
-        "assumption": "FY2027 adjusted EPS $17.50 at 24.0x P/E",
-        "target": 420.0
+        "assumption": "FY2027 adjusted EPS $17.50 at 22.5x",
+        "target": 393.75
       },
       "bull": {
         "driver": "Stronger-than-expected MA pricing discipline, utilization stability, and Star Ratings rebound",
-        "assumption": "FY2027 adjusted EPS $19.00 at 27.0x P/E",
-        "target": 513.0
+        "assumption": "FY2027 adjusted EPS $19.00 at 25.5x",
+        "target": 484.5
       }
     },
-    "implied_by_close": "At base FY2027 EPS of $17.50, the $450.00 close implies 25.7x; the ~$515 consensus analyst target implies 29.4x (or $21.46 EPS at 24.0x).",
-    "sensitivity": "One turn of P/E moves the base target by $17.50 (3.9 pp of price return).",
+    "implied_by_close": "At base FY2027 adjusted EPS of $17.50 the $429.61 close implies 24.5x, against 22.5x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-12) is $556.50, which needs 31.8x on the same EPS and sits +37.9 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $17.50 (4.1 pp of the $429.61 close); a 5% change in base FY2027 adjusted EPS moves it by $19.69 (4.6 pp).",
     "watch_metric": "Medicare Advantage medical cost ratio (MCR) and CMS Star Ratings / retroactive audit ('CRUSH' rule) impact",
     "next_disclosure": "Q4 2026 earnings release and FY2027 guidance (expected February 2027)"
   },
   "dividend_per_share": 3.54,
-  "analyst_notes": "Following Humana's Q3 2026 earnings beat and FY2026 adjusted EPS guidance raise (to at least $9.50) on Nov 6, 2026, Wells Fargo ($602), Barclays ($587), Piper Sandler ($526), and Guggenheim ($521) all raised their targets and reiterated Buy/Overweight ratings. Street targets sit ~21 pp above our $420.00 base case (-6.7% vs. close), implying either ~29.4x FY2027E EPS or faster multi-year margin recovery than our 24.0x base multiple.",
+  "analyst_notes": "Base target moved from $420.00 to $393.75 at the 2026-12-04 review. Earlier commentary, written against the old base: Following Humana's Q3 2026 earnings beat and FY2026 adjusted EPS guidance raise (to at least $9.50) on Nov 6, 2026, Wells Fargo ($602), Barclays ($587), Piper Sandler ($526), and Guggenheim ($521) all raised their targets and reiterated Buy/Overweight ratings. Street targets sit ~21 pp above our $420.00 base case (-6.7% vs. close), implying either ~29.4x FY2027E EPS or faster multi-year margin recovery than our 24.0x base multiple.",
   "sources": [
     {
       "label": "Humana Q3 2026 Earnings Release",
@@ -139,6 +139,16 @@
       "label": "Benzinga HUM Analyst Ratings",
       "url": "https://www.benzinga.com/quote/HUM/analyst-ratings",
       "supports": "Wells Fargo, Barclays, Piper Sandler, and Guggenheim post-Q3 2026 target raises and ratings"
+    },
+    {
+      "label": "Humana 8-K, Dec 1, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/49071/000004907126000072/hum-20261201.htm",
+      "supports": "Guidance reaffirmation"
+    },
+    {
+      "label": "StockAnalysis: CMS Medicare Advantage audit rule",
+      "url": "https://stockanalysis.com/news/unitedhealth-humana-fall-cms-medicare-advantage-audit-rule/",
+      "supports": "CMS CRUSH proposal"
     }
   ]
 }

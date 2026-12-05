@@ -1,10 +1,10 @@
 {
   "issuer_id": "Lumentum Holdings Inc.",
   "symbol": "LITE",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 596.62,
-    "close_date": "2026-11-13"
+    "close": 577.87,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-02T16:05:00-05:00",
@@ -180,34 +180,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward Non-GAAP Diluted EPS x P/E (FY2028E EPS viewed at the 12-month target date)",
-    "bear": 500.0,
-    "base": 720.0,
-    "bull": 960.0,
+    "method": "Forward Non-GAAP Diluted EPS x P/E (FY2028E EPS viewed at the 12-month target date) Review 2026-12-04: the earlier standalone P/E model did not reflect Marvell's Nov 2 agreement to acquire Lumentum for a fixed 4.5 Marvell shares per share. The method now values the deal consideration using this site's Marvell scenarios less a merger spread. A broken deal would return the shares to standalone value (earlier standalone base $720 on FY2028 EPS $30 at 24x).",
+    "bear": 310.46,
+    "base": 748.44,
+    "bull": 1175.1,
     "cases": {
       "bear": {
-        "driver": "AI optical spending moderation, China export headwinds, and Marvell merger-arbitrage/regulatory overhang compress valuation",
-        "assumption": "FY2028E Non-GAAP EPS $25.00 at 20.0x P/E",
-        "target": 500.0
+        "driver": "Marvell falls to its bear case and the deal stays priced with a wider spread",
+        "assumption": "Deal value at MRVL bear $78.40 x 4.5 = $352.80, less a 12% spread",
+        "target": 310.46
       },
       "base": {
-        "driver": "Continued AI data center optical, OCS, and CPO ramp (building on Q2 FY27 $6.05 EPS midpoint guidance and >$5B commitments)",
-        "assumption": "FY2028E Non-GAAP EPS $30.00 at 24.0x P/E",
-        "target": 720.0
+        "driver": "Marvell reaches its base case; spread narrows as approvals progress",
+        "assumption": "Deal value at MRVL base $184.80 x 4.5 = $831.60, less a 10% spread",
+        "target": 748.44
       },
       "bull": {
-        "driver": "Accelerated CPO/OCS adoption and operating margin expansion above 46% drive outsized earnings power",
-        "assumption": "FY2028E Non-GAAP EPS $32.00 at 30.0x P/E",
-        "target": 960.0
+        "driver": "Marvell reaches its bull case; approvals look secure",
+        "assumption": "Deal value at MRVL bull $280.80 x 4.5 = $1,263.60, less a 7% spread",
+        "target": 1175.1
       }
     },
-    "implied_by_close": "At $30.00 base FY2028E EPS, the $596.62 close implies 19.9x; at 24.0x, the close implies $24.86 EPS.",
-    "sensitivity": "One turn of P/E moves the base target by $30.00 (5.0 pp of price return).",
-    "watch_metric": "Q2 FY2027 revenue ($1.575B-$1.625B guidance), non-GAAP operating margin (45.0%-46.0% guidance), and Marvell merger regulatory milestones",
-    "next_disclosure": "Q2 FY2027 earnings release (expected early February 2027)"
+    "implied_by_close": "At $577.87 the shares trade 15.5% below the $683.60 value of 4.5 Marvell shares at $151.91. The base assumes Marvell at $184.80 and a 10% spread. The median of 8 named targets on file (newest 2026-11-10) is $850.00, +17.6 pp from the base-case return.",
+    "sensitivity": "Each $10 on the Marvell base moves the Lumentum base by $40.50 (7.0 pp); one point of spread moves it by $8.32 (1.4 pp).",
+    "watch_metric": "Marvell share price, regulatory and shareholder approvals for the merger",
+    "next_disclosure": "Merger proxy milestones and Lumentum fiscal Q2 2027 results, early February 2027"
   },
   "dividend_per_share": null,
-  "analyst_notes": "Following Lumentum's Nov 2, 2026 Q1 FY2027 earnings beat ($4.57 non-GAAP EPS) and concurrent announcement of an all-stock acquisition by Marvell Technology (4.5 MRVL shares per LITE share), most covering analysts reset targets downward to reflect the fixed exchange ratio and Marvell's share price (e.g., Needham to $800, UBS to $686, TD Cowen to $685, Rosenblatt to $900, Susquehanna to $950), while Raymond James raised its target to $1,328. The wide target dispersion ($685-$1,400) reflects disagreement over whether LITE trades strictly as a Marvell merger-arbitrage proxy or on standalone AI optical fundamentals.",
+  "analyst_notes": "Method changed at the Dec 4 review to deal consideration. Named targets issued before Nov 2 are standalone views.",
   "sources": [
     {
       "label": "Lumentum Q1 FY2027 Earnings Release (Nov 2, 2026)",
@@ -228,6 +228,16 @@
       "label": "Investing.com LITE Analyst Coverage",
       "url": "https://www.investing.com/equities/lumentum-holdings-inc-consensus-estimates",
       "supports": "Raymond James ($1,328) and Needham ($800) target updates"
+    },
+    {
+      "label": "Tom's Hardware: Marvell to buy Lumentum",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/marvell-to-buy-lumentum-in-usd115-billion-all-stock-deal-combined-company-to-supply-scale-up-and-scale-in-optics-for-ai-data-centers",
+      "supports": "4.5 Marvell shares per Lumentum share"
+    },
+    {
+      "label": "Marvell Q3 FY2027 release and Lumentum update",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/tm2630963d1_ex99-1.htm",
+      "supports": "Q3 results, Q4 outlook, FY2028 raise, deal timing"
     }
   ]
 }

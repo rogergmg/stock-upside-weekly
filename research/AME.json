@@ -1,10 +1,10 @@
 {
  "issuer_id": "AMETEK, Inc.",
  "symbol": "AME",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 242.11,
-  "close_date": "2026-11-13"
+  "close": 241.52,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-03T07:00:00-05:00",
@@ -116,7 +116,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward adjusted diluted EPS x P/E (FY2027 EPS viewed at the 12-month target date)",
+  "method": "Forward adjusted diluted EPS x P/E (FY2027 EPS viewed at the 12-month target date) Review 2026-12-04: the Nov 18-20 8-Ks cover note refinancing after the recent acquisition. Targets kept.",
   "bear": 211.2,
   "base": 266.0,
   "bull": 313.1,
@@ -137,8 +137,8 @@
     "target": 313.1
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $9.50, the $242.11 close implies 25.5x forward P/E.",
-  "sensitivity": "One turn of P/E moves the base target by $9.50 (3.9 pp of price return).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $9.50 the $241.52 close implies 25.4x, against 28x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-13) is $305.00, which needs 32.1x on the same EPS and sits +16.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $9.50 (3.9 pp of the $241.52 close); a 5% change in base FY2027 adjusted EPS moves it by $13.30 (5.5 pp).",
   "watch_metric": "Organic order growth and core operating margin in Electronic Instruments Group (EIG) and Electromechanical Group (EMG)",
   "next_disclosure": "Q4 2026 earnings release (expected early February 2027)"
  },

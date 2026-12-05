@@ -1,10 +1,10 @@
 {
  "issuer_id": "Realty Income Corporation",
  "symbol": "O",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 58.82,
-  "close_date": "2026-11-13"
+  "close": 60.25,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-02T16:05:00-05:00",
@@ -187,7 +187,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward AFFO per share x P/AFFO multiple (FY2027E AFFO viewed at the 12-month target date)",
+  "method": "Forward AFFO per share x P/AFFO multiple (FY2027E AFFO viewed at the 12-month target date) Review 2026-12-04: the Nov 17 8-K covers board or officer changes and a Regulation FD item. Targets kept.",
   "bear": 54.0,
   "base": 62.1,
   "bull": 70.5,
@@ -208,8 +208,8 @@
     "target": 70.5
    }
   },
-  "implied_by_close": "At base FY2027E AFFO of $4.60, the $58.82 close implies 12.8x P/AFFO; the $61.72 equal-weight analyst target implies 13.4x P/AFFO or $4.57 AFFO at 13.5x.",
-  "sensitivity": "One turn of P/AFFO moves the base target by $4.60 (7.8 pp).",
+  "implied_by_close": "At base FY2027 AFFO per share of $4.60 the $60.25 close implies 13.1x, against 13.5x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-11) is $61.00, which needs 13.3x on the same EPS and sits -1.8 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $4.60 (7.6 pp of the $60.25 close); a 5% change in base FY2027 AFFO per share moves it by $3.11 (5.2 pp).",
   "watch_metric": "FY2027 AFFO per share growth, initial cash investment yield vs. weighted average cost of capital, and 10-year Treasury yield.",
   "next_disclosure": "Q4 2026 earnings release and FY2027 AFFO guidance (expected February 2027)."
  },

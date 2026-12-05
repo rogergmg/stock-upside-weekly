@@ -1,10 +1,10 @@
 {
   "issuer_id": "Becton, Dickinson and Company",
   "symbol": "BDX",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 218.03,
-    "close_date": "2026-11-13"
+    "close": 217.58,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-05T06:30:00-05:00",
@@ -210,7 +210,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS viewed at the 12-month target date)",
+    "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS viewed at the 12-month target date) Review 2026-12-04: BD filed its 10-K and priced EUR 500m of notes on Dec 1; guidance unchanged. Targets kept.",
     "bear": 182.7,
     "base": 224.4,
     "bull": 251.6,
@@ -231,8 +231,8 @@
         "target": 251.6
       }
     },
-    "implied_by_close": "At base FY2027 EPS of $13.20, the $218.03 close implies 16.5x; the equal-weight named-analyst target of $225.88 implies 17.1x (or $13.29 EPS at 17.0x).",
-    "sensitivity": "One turn of P/E moves the base target by $13.20 (6.1 pp)",
+    "implied_by_close": "At base FY2027 adjusted EPS of $13.20 the $217.58 close implies 16.5x, against 17x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-06) is $227.50, which needs 17.2x on the same EPS and sits +1.4 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $13.20 (6.1 pp of the $217.58 close); a 5% change in base FY2027 adjusted EPS moves it by $11.22 (5.2 pp).",
     "watch_metric": "Constant-currency revenue growth (ex-Alaris headwind) and adjusted operating margin in Q1 FY2027",
     "next_disclosure": "Q1 FY2027 earnings release (expected early February 2027)"
   },

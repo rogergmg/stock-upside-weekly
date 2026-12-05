@@ -1,10 +1,10 @@
 {
  "issuer_id": "IDEXX Laboratories, Inc.",
  "symbol": "IDXX",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 704.23,
-  "close_date": "2026-11-13"
+  "close": 721.02,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-02T07:00:00-05:00",
@@ -95,7 +95,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date) Review 2026-12-04: on Dec 3 IDEXX added 5 million shares to its buyback authorization, consistent with the per-share assumptions. Targets kept.",
   "bear": 576.0,
   "base": 709.8,
   "bull": 805.0,
@@ -116,8 +116,8 @@
     "target": 805.0
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $16.90, the $704.23 close implies 41.67x forward P/E; the Street consensus target (~$718) implies 42.49x forward P/E or $17.10 EPS at 42.0x.",
-  "sensitivity": "One turn of forward P/E moves the base target by $16.90 (2.4 pp of price return).",
+  "implied_by_close": "At base FY2027 EPS of $16.90 the $721.02 close implies 42.7x, against 42x in the base case. The median of 3 named targets on file (latest per analyst, newest 2026-11-03) is $750.00, which needs 44.4x on the same EPS and sits +5.6 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $16.90 (2.3 pp of the $721.02 close); a 5% change in base FY2027 EPS moves it by $35.49 (4.9 pp).",
   "watch_metric": "U.S. and international Companion Animal Group (CAG) Diagnostics recurring organic revenue growth and comparable operating margin expansion.",
   "next_disclosure": "Q4 2026 / Full-Year 2026 earnings release and initial FY2027 guidance (expected early February 2027)."
  },
@@ -143,6 +143,11 @@
    "label": "ChartsView IDXX Dividend History",
    "url": "https://chartsview.co.uk/",
    "supports": "Confirmation that IDEXX Laboratories does not pay a cash dividend"
+  },
+  {
+   "label": "IDEXX 8-K, Dec 3, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/idxx-20261203.htm",
+   "supports": "Buyback authorization"
   }
  ]
 }

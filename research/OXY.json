@@ -1,10 +1,10 @@
 {
  "issuer_id": "Occidental Petroleum Corporation",
  "symbol": "OXY",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 58.75,
-  "close_date": "2026-11-13"
+  "close": 54.56,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-09T16:05:00-05:00",
@@ -125,7 +125,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date) Review 2026-12-04: the Nov 18 and Dec 3 filings cover upsized debt tender offers, which support deleveraging. Targets kept.",
   "bear": 48.4,
   "base": 64.8,
   "bull": 84.5,
@@ -146,8 +146,8 @@
     "target": 84.5
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $5.40, the $58.75 close implies 10.9x; the 5-analyst average target (~$76.40) implies 14.1x at $5.40 EPS, or $6.37 EPS at 12.0x.",
-  "sensitivity": "One turn of P/E on base FY2027E EPS ($5.40) moves the base target by $5.40 (+9.2 pp).",
+  "implied_by_close": "At base FY2027 EPS of $5.40 the $54.56 close implies 10.1x, against 12x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-13) is $76.00, which needs 14.1x on the same EPS and sits +20.5 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $5.40 (9.9 pp of the $54.56 close); a 5% change in base FY2027 EPS moves it by $3.24 (5.9 pp).",
   "watch_metric": "Q4 2026 production (1.43-1.47 MMboed guidance), capex (~$1.3B), and 2027 capital/production outlook (~$5.9B capex).",
   "next_disclosure": "Q4 2026 earnings release (expected February 2027) and FY2026 Form 10-K."
  },
@@ -173,6 +173,11 @@
    "label": "Investing.com OXY Earnings & Consensus Estimates",
    "url": "https://www.investing.com/equities/occidental-petro-earnings",
    "supports": "FY2026 and FY2027 consensus EPS estimates"
+  },
+  {
+   "label": "Occidental 8-K, Dec 3, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/797468/000095015726001314/form8-k.htm",
+   "supports": "Tender offer early results"
   }
  ]
 }

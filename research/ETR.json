@@ -1,10 +1,10 @@
 {
  "issuer_id": "Entergy Corporation",
  "symbol": "ETR",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 111.15,
-  "close_date": "2026-11-13"
+  "close": 109.97,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-02T07:00:00-06:00",
@@ -105,7 +105,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date) Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 93.1,
   "base": 117.3,
   "bull": 131.25,
@@ -126,8 +126,8 @@
     "target": 131.25
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $5.10, the $111.15 close implies 21.8x; the 3-analyst equal-weight target of $124.33 implies 24.4x (or $5.41 EPS at 23.0x).",
-  "sensitivity": "One turn of P/E moves the base target by $5.10 (4.6 pp).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $5.10 the $109.97 close implies 21.6x, against 23x in the base case. The median of 3 named targets on file (latest per analyst, newest 2026-11-03) is $122.00, which needs 23.9x on the same EPS and sits +4.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $5.10 (4.6 pp of the $109.97 close); a 5% change in base FY2027 adjusted EPS moves it by $5.87 (5.3 pp).",
   "watch_metric": "Large-load industrial and data-center signings and FY2027 adjusted EPS trajectory toward the upper half of $4.90-$5.20",
   "next_disclosure": "Q4 2026 / FY2026 earnings release and Form 10-K (expected February 2027)"
  },

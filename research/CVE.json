@@ -1,10 +1,10 @@
 {
   "issuer_id": "Cenovus Energy Inc.",
   "symbol": "CVE",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 29.08,
-    "close_date": "2026-11-13"
+    "close": 28.32,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-04T06:00:00-07:00",
@@ -180,29 +180,29 @@
     }
   ],
   "valuation": {
-    "method": "Forward Adjusted Funds Flow (AFFO) per share x P/AFFO multiple (FY2027E AFFO viewed at the 12-month target date), converted from CAD to USD at 1.4271 USD/CAD (2026-11-13 close).",
-    "bear": 23.67,
-    "base": 35.05,
-    "bull": 44.33,
+    "method": "Forward Adjusted Funds Flow (AFFO) per share x P/AFFO multiple (FY2027E AFFO viewed at the 12-month target date), converted from CAD to USD at 1.4271 USD/CAD (2026-11-13 close). Review 2026-12-04: on Dec 4 Cenovus completed the Athabasca Oil acquisition (C$4.3bn cash and 31.7m shares). CAD per-share assumptions kept; USD restated at the Bank of Canada Dec 4 rate of 1.4213.",
+    "bear": 23.75,
+    "base": 35.18,
+    "bull": 44.5,
     "cases": {
       "bear": {
         "driver": "Weaker WTI crude and wider WCS-WTI heavy oil differential compress upstream realizations and downstream margins",
-        "assumption": "FY2027E AFFO US$5.26/sh (C$7.50) at 4.5x P/AFFO",
-        "target": 23.67
+        "assumption": "FY2027 AFFO per share C$7.50 at 4.5x = C$33.75, / 1.4213 CAD per USD",
+        "target": 23.75
       },
       "base": {
         "driver": "Record >1,000 MBOE/d upstream production, disciplined C$5.0B-C$5.3B capex, and continued share buybacks following net debt reduction to C$3.0B",
-        "assumption": "FY2027E AFFO US$7.01/sh (C$10.00) at 5.0x P/AFFO",
-        "target": 35.05
+        "assumption": "FY2027 AFFO per share C$10.00 at 5x = C$50.00, / 1.4213 CAD per USD",
+        "target": 35.18
       },
       "bull": {
         "driver": "Sustained >1,025 MBOE/d output, tight WCS differentials, and accelerated per-share AFFO accretion from aggressive buybacks",
-        "assumption": "FY2027E AFFO US$8.06/sh (C$11.50) at 5.5x P/AFFO",
-        "target": 44.33
+        "assumption": "FY2027 AFFO per share C$11.50 at 5.5x = C$63.25, / 1.4213 CAD per USD",
+        "target": 44.5
       }
     },
-    "implied_by_close": "At base FY2027E AFFO of US$7.01/sh (C$10.00 at 1.4271 USD/CAD), the US$29.08 close implies 4.15x P/AFFO; the analyst-weighted target (~US$38.30) implies 5.46x P/AFFO or US$7.66/sh AFFO at 5.0x.",
-    "sensitivity": "One turn of P/AFFO moves the base target by US$7.01 (24.1 pp).",
+    "implied_by_close": "At base FY2027 AFFO per share of C$10.00 the $28.32 close implies 4.0x, against 5x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-05) is $38.19, which needs 5.4x on the same EPS and sits +10.6 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $7.04 (24.8 pp of the $28.32 close); a 5% change in base FY2027 AFFO per share moves it by $1.76 (6.2 pp).",
     "watch_metric": "Upstream oil sands production (MBOE/d), WCS-WTI heavy oil differential, and net debt / share buyback pace",
     "next_disclosure": "Q4 and Full-Year 2026 earnings release (expected February 2027)"
   },
@@ -228,6 +228,11 @@
       "label": "MarketBeat CVE Analyst Ratings",
       "url": "https://www.marketbeat.com/stocks/NYSE/CVE/forecast/",
       "supports": "TD Securities and Raymond James Nov 5, 2026 price target raises"
+    },
+    {
+      "label": "Bank of Canada Valet USD/CAD",
+      "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+      "supports": "FX rate on 2026-12-04"
     }
   ]
 }

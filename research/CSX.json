@@ -1,10 +1,10 @@
 {
  "issuer_id": "CSX Corporation",
  "symbol": "CSX",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 52.05,
-  "close_date": "2026-11-13"
+  "close": 52.36,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-21T16:05:00-04:00",
@@ -148,7 +148,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 EPS viewed at the 12-month target date. USD listing, no ADR conversion. Q3 2026 adjusted EPS $0.57, revenue $4.02B, operating margin 39.1%; FY2026 EPS about $2.0 (analyst expectation $1.99). FY2027 EPS is my assumption, not a sourced filing figure; P/E multiples are judgment vs. Class I rail history.",
+  "method": "Forward EPS x P/E: FY2027 EPS viewed at the 12-month target date. USD listing, no ADR conversion. Q3 2026 adjusted EPS $0.57, revenue $4.02B, operating margin 39.1%; FY2026 EPS about $2.0 (analyst expectation $1.99). FY2027 EPS is my assumption, not a sourced filing figure; P/E multiples are judgment vs. Class I rail history. Review 2026-12-04: the Nov 17 8-K replaces a credit agreement; no guidance change. Targets kept.",
   "bear": 38.95,
   "base": 52.9,
   "bull": 65.0,
@@ -169,8 +169,8 @@
     "target": 65.0
    }
   },
-  "implied_by_close": "At base EPS $2.30 the close implies 22.6x; the roughly $51 consensus target implies 22.2x or EPS about $2.22 at 23x",
-  "sensitivity": "One turn of P/E moves the base target by $2.30 (4.4 pp)",
+  "implied_by_close": "At base FY2027 EPS of $2.30 the $52.36 close implies 22.8x, against 23x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-10-22) is $54.00, which needs 23.5x on the same EPS and sits +2.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $2.30 (4.4 pp of the $52.36 close); a 5% change in base FY2027 EPS moves it by $2.65 (5.1 pp).",
   "watch_metric": "Operating ratio and volume growth",
   "next_disclosure": "Q4 2026 earnings, late January 2027 (date not confirmed)"
  },

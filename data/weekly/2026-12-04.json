@@ -2,7 +2,7 @@
   "universe": "US-listed equities (NYSE, Nasdaq, NYSE American) with whole-company market cap > US$50B",
   "reference_session": "2026-12-04",
   "cutoff_usd": 50000000000,
-  "built_at": "2026-12-05T16:04:18.856403+00:00",
+  "built_at": "2026-12-05T16:06:03.427148+00:00",
   "fetched_at": "2026-12-05T15:01:04.442899+00:00",
   "universe_source": "https://api.nasdaq.com/api/screener/stocks",
   "counts": {
@@ -221,40 +221,6 @@
         "bear": -32.900644153816124,
         "base": 39.07866484481749,
         "bull": 134.23775131758734
-      },
-      "base_total_return_pct": null,
-      "analyst_upside_pct": null,
-      "target_count": 0,
-      "coverage": "partial",
-      "analyst_minus_base_pp": null
-    },
-    {
-      "symbol": "INTU",
-      "issuer_id": "Intuit Inc.",
-      "close": 276.65,
-      "close_date": "2026-12-04",
-      "currency": "USD",
-      "market_cap_usd": {
-        "low": 70533666567,
-        "high": 74346573849
-      },
-      "forecast": {
-        "target": 377.34456879428666,
-        "upside_pct": 36.397819914797275,
-        "adjustment_pp": -1.6827873507006437,
-        "counts": {
-          "Buy": 2,
-          "Hold": 0,
-          "Sell": 1
-        },
-        "net": 0.06935932594310601,
-        "relative_net": -0.1662654002040475,
-        "capped": false
-      },
-      "scenarios_pct": {
-        "bear": -2.4037592626061812,
-        "base": 38.080607265497925,
-        "bull": 82.17964937646846
       },
       "base_total_return_pct": null,
       "analyst_upside_pct": null,
@@ -1181,6 +1147,40 @@
       "analyst_minus_base_pp": null
     },
     {
+      "symbol": "INTU",
+      "issuer_id": "Intuit Inc.",
+      "close": 276.65,
+      "close_date": "2026-12-04",
+      "currency": "USD",
+      "market_cap_usd": {
+        "low": 70533666567,
+        "high": 74346573849
+      },
+      "forecast": {
+        "target": 340.2284556325646,
+        "upside_pct": 22.98154911713884,
+        "adjustment_pp": -1.4536578230382793,
+        "counts": {
+          "Buy": 2,
+          "Hold": 0,
+          "Sell": 1
+        },
+        "net": 0.06935932594310601,
+        "relative_net": -0.1662654002040475,
+        "capped": false
+      },
+      "scenarios_pct": {
+        "bear": -10.536779324055667,
+        "base": 24.435206940177117,
+        "bull": 61.93746611241641
+      },
+      "base_total_return_pct": null,
+      "analyst_upside_pct": null,
+      "target_count": 0,
+      "coverage": "partial",
+      "analyst_minus_base_pp": null
+    },
+    {
       "symbol": "KKR",
       "issuer_id": "KKR & Co. Inc.",
       "close": 94.77,
@@ -1793,40 +1793,6 @@
       "analyst_minus_base_pp": null
     },
     {
-      "symbol": "ING",
-      "issuer_id": "ING Groep N.V.",
-      "close": 29.74,
-      "close_date": "2026-12-04",
-      "currency": "USD",
-      "market_cap_usd": {
-        "low": 82405449955,
-        "high": 89258666219
-      },
-      "forecast": {
-        "target": 35.37302542966537,
-        "upside_pct": 18.94090595045518,
-        "adjustment_pp": 0.3800451569111291,
-        "counts": {
-          "Buy": 6,
-          "Hold": 2,
-          "Sell": 0
-        },
-        "net": 0.46095045283170993,
-        "relative_net": 0.05972281620363001,
-        "capped": false
-      },
-      "scenarios_pct": {
-        "bear": -16.37525218560861,
-        "base": 18.560860793544048,
-        "bull": 44.014794889038335
-      },
-      "base_total_return_pct": null,
-      "analyst_upside_pct": null,
-      "target_count": 0,
-      "coverage": "partial",
-      "analyst_minus_base_pp": null
-    },
-    {
       "symbol": "AEM",
       "issuer_id": "Agnico Eagle Mines Limited",
       "close": 182.71,
@@ -2099,6 +2065,40 @@
       "analyst_minus_base_pp": null
     },
     {
+      "symbol": "CNQ",
+      "issuer_id": "Canadian Natural Resources Limited",
+      "close": 47.1,
+      "close_date": "2026-12-04",
+      "currency": "USD",
+      "market_cap_usd": {
+        "low": 93937530540,
+        "high": 98187606629
+      },
+      "forecast": {
+        "target": 55.08805798769141,
+        "upside_pct": 16.95978341335755,
+        "adjustment_pp": -1.3417027862178226,
+        "counts": {
+          "Buy": 1,
+          "Hold": 2,
+          "Sell": 0
+        },
+        "net": 0.12569587369113777,
+        "relative_net": -0.13459893765891257,
+        "capped": false
+      },
+      "scenarios_pct": {
+        "bear": -21.57112526539278,
+        "base": 18.301486199575372,
+        "bull": 55.35031847133758
+      },
+      "base_total_return_pct": 22.016985138004248,
+      "analyst_upside_pct": null,
+      "target_count": 0,
+      "coverage": "partial",
+      "analyst_minus_base_pp": null
+    },
+    {
       "symbol": "USB",
       "issuer_id": "U.S. Bancorp",
       "close": 56.72,
@@ -2235,34 +2235,34 @@
       "analyst_minus_base_pp": null
     },
     {
-      "symbol": "CNQ",
-      "issuer_id": "Canadian Natural Resources Limited",
-      "close": 47.1,
+      "symbol": "ING",
+      "issuer_id": "ING Groep N.V.",
+      "close": 29.74,
       "close_date": "2026-12-04",
       "currency": "USD",
       "market_cap_usd": {
-        "low": 93937530540,
-        "high": 98187606629
+        "low": 82405449955,
+        "high": 89258666219
       },
       "forecast": {
-        "target": 54.919740474412144,
-        "upside_pct": 16.60242138941007,
-        "adjustment_pp": -1.3381306275750702,
+        "target": 34.57033790293621,
+        "upside_pct": 16.241889384452612,
+        "adjustment_pp": 0.3710084160598737,
         "counts": {
-          "Buy": 1,
+          "Buy": 6,
           "Hold": 2,
           "Sell": 0
         },
-        "net": 0.12569587369113777,
-        "relative_net": -0.13459893765891257,
+        "net": 0.46095045283170993,
+        "relative_net": 0.05972281620363001,
         "capped": false
       },
       "scenarios_pct": {
-        "bear": -21.825902335456476,
-        "base": 17.940552016985137,
-        "bull": 54.88322717622081
+        "bear": -18.291862811028917,
+        "base": 15.870880968392736,
+        "bull": 40.719569603227974
       },
-      "base_total_return_pct": 21.656050955414013,
+      "base_total_return_pct": null,
       "analyst_upside_pct": null,
       "target_count": 0,
       "coverage": "partial",
@@ -3935,40 +3935,6 @@
       "analyst_minus_base_pp": null
     },
     {
-      "symbol": "BNS",
-      "issuer_id": "The Bank of Nova Scotia",
-      "close": 83.86,
-      "close_date": "2026-12-04",
-      "currency": "USD",
-      "market_cap_usd": {
-        "low": 99458610836,
-        "high": 103740340895
-      },
-      "forecast": {
-        "target": 91.89622566290127,
-        "upside_pct": 9.582906824351628,
-        "adjustment_pp": -1.6501005689228774,
-        "counts": {
-          "Buy": 2,
-          "Hold": 6,
-          "Sell": 0
-        },
-        "net": 0.1460701145587929,
-        "relative_net": -0.23553605737850639,
-        "capped": false
-      },
-      "scenarios_pct": {
-        "bear": -16.789887908418795,
-        "base": 11.233007393274505,
-        "bull": 34.83186262818984
-      },
-      "base_total_return_pct": 15.048891008824231,
-      "analyst_upside_pct": null,
-      "target_count": 0,
-      "coverage": "partial",
-      "analyst_minus_base_pp": null
-    },
-    {
       "symbol": "JNJ",
       "issuer_id": "Johnson & Johnson",
       "close": 268.29,
@@ -4405,6 +4371,40 @@
         "bull": 25.106238313785482
       },
       "base_total_return_pct": null,
+      "analyst_upside_pct": null,
+      "target_count": 0,
+      "coverage": "partial",
+      "analyst_minus_base_pp": null
+    },
+    {
+      "symbol": "BNS",
+      "issuer_id": "The Bank of Nova Scotia",
+      "close": 83.86,
+      "close_date": "2026-12-04",
+      "currency": "USD",
+      "market_cap_usd": {
+        "low": 99458610836,
+        "high": 103740340895
+      },
+      "forecast": {
+        "target": 90.73153550663088,
+        "upside_pct": 8.194056172944046,
+        "adjustment_pp": -1.6318441370964967,
+        "counts": {
+          "Buy": 2,
+          "Hold": 6,
+          "Sell": 0
+        },
+        "net": 0.1460701145587929,
+        "relative_net": -0.23553605737850639,
+        "capped": false
+      },
+      "scenarios_pct": {
+        "bear": -17.88695444788934,
+        "base": 9.825900310040543,
+        "bull": 32.64965418554734
+      },
+      "base_total_return_pct": 13.64178392559027,
       "analyst_upside_pct": null,
       "target_count": 0,
       "coverage": "partial",
@@ -4881,40 +4881,6 @@
         "bull": 27.441638875655073
       },
       "base_total_return_pct": 9.599809433063363,
-      "analyst_upside_pct": null,
-      "target_count": 0,
-      "coverage": "partial",
-      "analyst_minus_base_pp": null
-    },
-    {
-      "symbol": "ELV",
-      "issuer_id": "Elevance Health, Inc.",
-      "close": 388.96,
-      "close_date": "2026-12-04",
-      "currency": "USD",
-      "market_cap_usd": {
-        "low": 82057811346,
-        "high": 85717841351
-      },
-      "forecast": {
-        "target": 417.54364666433554,
-        "upside_pct": 7.348736801813943,
-        "adjustment_pp": -0.6315182372646255,
-        "counts": {
-          "Buy": 0,
-          "Hold": 1,
-          "Sell": 0
-        },
-        "net": 0.0,
-        "relative_net": -0.1002593198230403,
-        "capped": false
-      },
-      "scenarios_pct": {
-        "bear": -17.215137803373096,
-        "base": 7.9802550390785685,
-        "bull": 27.519539284245166
-      },
-      "base_total_return_pct": 9.749074454956808,
       "analyst_upside_pct": null,
       "target_count": 0,
       "coverage": "partial",
@@ -8349,6 +8315,40 @@
         "bull": 44.06391199004649
       },
       "base_total_return_pct": null,
+      "analyst_upside_pct": null,
+      "target_count": 0,
+      "coverage": "partial",
+      "analyst_minus_base_pp": null
+    },
+    {
+      "symbol": "ELV",
+      "issuer_id": "Elevance Health, Inc.",
+      "close": 388.96,
+      "close_date": "2026-12-04",
+      "currency": "USD",
+      "market_cap_usd": {
+        "low": 82057811346,
+        "high": 85717841351
+      },
+      "forecast": {
+        "target": 387.9446839436277,
+        "upside_pct": -0.26103353979132204,
+        "adjustment_pp": -0.528413218935707,
+        "counts": {
+          "Buy": 0,
+          "Hold": 1,
+          "Sell": 0
+        },
+        "net": 0.0,
+        "relative_net": -0.1002593198230403,
+        "capped": false
+      },
+      "scenarios_pct": {
+        "bear": -20.81447963800905,
+        "base": 0.26737967914438504,
+        "bull": 19.292472233648706
+      },
+      "base_total_return_pct": 2.0361990950226247,
       "analyst_upside_pct": null,
       "target_count": 0,
       "coverage": "partial",
@@ -23943,13 +23943,13 @@
       ]
     },
     "NVDA": {
-      "researched_at": "2026-11-23",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 165.05,
-        "close_date": "2026-11-23"
+        "close": 138.81,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E on FY2028 (year ending Jan 2028) non-GAAP diluted EPS (which includes stock-based compensation, per NVIDIA's reporting basis), viewed at the Nov 2027 12-month target date. Q3 FY27 delivered $115.84B revenue (+103% YoY, Data Center $107.6B), 74.9% non-GAAP gross margin, $8.84B non-GAAP opex, and $2.68 non-GAAP EPS on 24.19B diluted shares; Q4 FY27 (14-week) guidance of $130.0B revenue (zero China Data Center compute), 71.0-72.0% gross margin, $10.7B non-GAAP opex, and 17% tax implies ~$2.85 Q4 EPS and ~$9.62 FY27 EPS (~$423.7B revenue). Balance sheet holds $53.5B cash and marketable debt securities vs $32.4B long-term debt, with $227.3B buyback authorization remaining, $518B supply/lease/other commitments, and $118B partner credit guarantees. USD listing, no FX.",
+        "method": "Forward EPS x P/E on FY2028 (year ending Jan 2028) non-GAAP diluted EPS (which includes stock-based compensation, per NVIDIA's reporting basis), viewed at the Nov 2027 12-month target date. Q3 FY27 delivered $115.84B revenue (+103% YoY, Data Center $107.6B), 74.9% non-GAAP gross margin, $8.84B non-GAAP opex, and $2.68 non-GAAP EPS on 24.19B diluted shares; Q4 FY27 (14-week) guidance of $130.0B revenue (zero China Data Center compute), 71.0-72.0% gross margin, $10.7B non-GAAP opex, and 17% tax implies ~$2.85 Q4 EPS and ~$9.62 FY27 EPS (~$423.7B revenue). Balance sheet holds $53.5B cash and marketable debt securities vs $32.4B long-term debt, with $227.3B buyback authorization remaining, $518B supply/lease/other commitments, and $118B partner credit guarantees. USD listing, no FX. Review 2026-12-04: since the Nov 23 review the shares fell as the rally on the CEO's reinstatement faded; no new results or guidance were found. Targets kept.",
         "bear": 104.0,
         "base": 210.25,
         "bull": 310.5,
@@ -23970,8 +23970,8 @@
             "target": 310.5
           }
         },
-        "implied_by_close": "At base FY28 EPS of $14.50, the $165.05 close implies 11.4x. The engine's 5-analyst 12-month-horizon weighted target ($224.00, +35.7% vs +27.4% base) implies 15.4x base EPS, or $15.45 EPS at 14.5x; the broader 56-analyst Yahoo Finance mean ($244.18, +47.9%) implies 16.8x base EPS or $16.84 EPS at 14.5x.",
-        "sensitivity": "One turn of P/E moves the base target by $14.50 (8.8 pp of the close); $1.00 of FY28 EPS moves it by $14.50 (8.8 pp).",
+        "implied_by_close": "At base FY28 EPS of $14.50 the $138.81 close implies 9.6x, against 14.5x in the base case. The median of 13 named targets on file (latest per analyst, newest 2026-12-04) is $240.00, which needs 16.6x on the same EPS and sits +21.4 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $14.50 (10.4 pp of the $138.81 close); a 5% change in base FY28 EPS moves it by $10.51 (7.6 pp).",
         "watch_metric": "Filing of the delayed Q3 FY27 Form 10-Q (risk factors/SEC disclosure), Q4 FY27 gross margin vs 71.0-72.0% guide, and accounts receivable/DSO (64 days in Q3) alongside neocloud credit-guarantee exposure",
         "next_disclosure": "Q3 FY2027 Form 10-Q (expected by Dec 4, 2026) and Q4 FY2027 earnings release (late February 2027)"
       },
@@ -30452,13 +30452,13 @@
       ]
     },
     "ANT": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 88.91,
-        "close_date": "2026-11-20"
+        "close": 126.0,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Loss-making growth company: forward EV/revenue. Target-date (Nov 2027) investor prices NTM revenue (about FY2028). Equity = (NTM revenue x EV/revenue + net cash at target date) / ~18.5B fully diluted shares (about 18.1B implied by the $1.5T fully diluted value at the $83 IPO price, plus about 2% dilution). Net cash starts near $213B (about $131.8B cash and short-term investments at 2026-09-30 plus about $81.3B IPO proceeds) and is reduced for compute capex burn; debt and exact diluted count are not verified from the filing, so net cash and share count are model assumptions. USD listing, no FX. Operating loss was only $1.26B on $33.2B 9M revenue; the $104B net loss is mostly non-cash fair-value changes.",
+        "method": "Loss-making growth company: forward EV/revenue. Target-date (Nov 2027) investor prices NTM revenue (about FY2028). Equity = (NTM revenue x EV/revenue + net cash at target date) / ~18.5B fully diluted shares (about 18.1B implied by the $1.5T fully diluted value at the $83 IPO price, plus about 2% dilution). Net cash starts near $213B (about $131.8B cash and short-term investments at 2026-09-30 plus about $81.3B IPO proceeds) and is reduced for compute capex burn; debt and exact diluted count are not verified from the filing, so net cash and share count are model assumptions. USD listing, no FX. Operating loss was only $1.26B on $33.2B 9M revenue; the $104B net loss is mostly non-cash fair-value changes. Review 2026-12-04: the shares rose from $88.91 to $126.00 with no new financial results; the Nov 25 8-K documents IPO agreements and post-listing coverage began, including a Hold initiation reported Dec 2. Revenue, multiple and cash assumptions kept, so the base now sits well below the price.",
         "bear": 43.24,
         "base": 90.27,
         "bull": 151.35,
@@ -30479,7 +30479,7 @@
             "target": 151.35
           }
         },
-        "implied_by_close": "At base NTM revenue of $190B the close (about $1.64T on 18.5B shares; about $1.4T EV after about $200B net cash) implies about 7.4x EV/revenue; the equal-weight analyst target of about $134 implies about 12.3x, or about $230B of NTM revenue at 8x.",
+        "implied_by_close": "At the $126.00 close and about 18.5bn diluted shares the equity is about $2.33tn; after the assumed $150bn of target-date net cash that is about 11.5x the $190bn base NTM revenue, against 8x in the base case. The median of 5 named targets on file (newest 2026-11-19) is $135.00, +35.5 pp from the base-case return.",
         "sensitivity": "One turn of EV/revenue moves the base target by $10.27 (11.6% of the base, 11.5% of the close); $10B of NTM revenue at 8x moves it by $4.32.",
         "watch_metric": "Quarterly revenue and run-rate growth (Q3 2026 revenue $17.0B vs $11.6B in Q2) and operating margin; the base needs run-rate to reach about $190B by Q3 2027 with operating loss near breakeven.",
         "next_disclosure": "First public-company earnings report (Q4 2026), expected early 2027; date not yet announced in sources found."
@@ -30556,6 +30556,11 @@
           "label": "TipRanks via Globe and Mail",
           "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/8950026/anthropic-stock-why-are-analysts-divided-after-record-ipo/",
           "supports": "Analyst divergence summary"
+        },
+        {
+          "label": "Anthropic 8-K, Nov 25, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+          "supports": "IPO agreements"
         }
       ],
       "coverage": "partial",
@@ -58815,13 +58820,13 @@
       ]
     },
     "CCZ": {
-      "researched_at": "2026-11-23",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 62.32,
-        "close_date": "2026-11-13"
+        "close": 64.0,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Fixed-income / exchangeable debenture valuation (12-month horizon): pull-to-par and credit-spread sensitivity on Comcast Holdings Corp. 2.0% Exchangeable Subordinated Debentures due 2029 (guaranteed by Comcast Corporation), plus embedded reference-equity exchange option value.",
+        "method": "Fixed-income / exchangeable debenture valuation (12-month horizon): pull-to-par and credit-spread sensitivity on Comcast Holdings Corp. 2.0% Exchangeable Subordinated Debentures due 2029 (guaranteed by Comcast Corporation), plus embedded reference-equity exchange option value. Review 2026-12-04: no change at Comcast affecting the debenture's credit or exchange terms was found; valuation kept.",
         "bear": 56.0,
         "base": 66.0,
         "bull": 72.0,
@@ -58842,7 +58847,7 @@
             "target": 72.0
           }
         },
-        "implied_by_close": "At $62.32, the 2.0% debenture trades at a discount to par, pricing in subordinated duration/credit risk and limited near-term exchange-option value; no named equity analyst targets exist for comparison.",
+        "implied_by_close": "At $64.00 the debenture trades close to the $66 base, which assumes 12 months of carry and pull-to-par at stable subordinated yields.",
         "sensitivity": "A 100 bps parallel shift in subordinated discount yield over a ~2-year remaining effective duration moves the 12-month target by roughly $1.25-$1.50 (~2.0-2.4 pp).",
         "watch_metric": "Comcast Corporation consolidated net leverage, free cash flow, and 10-Q/10-K Long-Term Debt / ZONES carrying value disclosures",
         "next_disclosure": "Comcast Corporation Q4 / FY2026 Form 10-K (expected February 2027)"
@@ -95534,13 +95539,13 @@
       ]
     },
     "MRSH": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 207.78,
-        "close_date": "2026-11-13"
+        "close": 215.28,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward adjusted EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date). FY2026 adjusted EPS ~ $10.45 = 9M $8.29 plus Q4 ~ $2.16 (roughly in line with the ~$10.45 sell-side consensus cited by MarketBeat). Q3 diluted shares 479M; $2.0B buybacks YTD. US-listed common, USD, no ADR conversion. Management gave only directional 2026 guidance (underlying growth similar to 2025, margin expansion).",
+        "method": "Forward adjusted EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date). FY2026 adjusted EPS ~ $10.45 = 9M $8.29 plus Q4 ~ $2.16 (roughly in line with the ~$10.45 sell-side consensus cited by MarketBeat). Q3 diluted shares 479M; $2.0B buybacks YTD. US-listed common, USD, no ADR conversion. Management gave only directional 2026 guidance (underlying growth similar to 2025, margin expansion). Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 174.4,
         "base": 217.55,
         "bull": 249.9,
@@ -95561,8 +95566,8 @@
             "target": 249.9
           }
         },
-        "implied_by_close": "At base EPS $11.45 the close implies 18.1x; the ~$196 average of the six named targets implies 17.1x or EPS near $10.3 at 19x",
-        "sensitivity": "One turn of P/E moves the base target by $11.45 (5.5 pp)",
+        "implied_by_close": "At base FY2027 EPS of $11.45 the $215.28 close implies 18.8x, against 19x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-10-20) is $199.00, which needs 17.4x on the same EPS and sits -8.6 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $11.45 (5.3 pp of the $215.28 close); a 5% change in base FY2027 EPS moves it by $10.88 (5.1 pp).",
         "watch_metric": "Underlying revenue growth (5% in Q3 2026) and adjusted operating margin expansion",
         "next_disclosure": "Q4 and full-year 2026 results, expected mid/late January 2027"
       },
@@ -95897,40 +95902,40 @@
       ]
     },
     "BNS": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 92.54,
-        "close_date": "2026-11-13"
+        "close": 83.86,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Bank: forward P/E on FY2027 (year to Oct 2027) adjusted EPS viewed at Nov 2027, computed in CAD and converted once to USD. NYSE BNS is the common share itself (ratio 1:1, no ADR conversion). FX: 1.4257 CAD per USD (Bank of Canada rate for 2026-11-13, held constant; same as used for other Canadian banks in this set). Earnings base: nine-month FY2026 adjusted EPS C$6.35 (Q3 C$2.28) plus Q4 at about C$2.30 gives about C$8.65; base FY2027 C$9.50 (+10%). Base 9.50 x 14x = C$133.0 = US$93.28. Bear 8.65 x 11.5x = C$99.48 = US$69.78. Bull 10.40 x 15.5x = C$161.2 = US$113.07. P/E used because tangible book was not sourced. Dividend assumed C$1.14 per quarter (Q2 declared level; later raise not verified), C$4.56 a year = US$3.20.",
-        "bear": 69.78,
-        "base": 93.28,
-        "bull": 113.07,
+        "method": "Bank: forward P/E on FY2027 (year to Oct 2027) adjusted EPS viewed at Nov 2027, computed in CAD and converted once to USD. NYSE BNS is the common share itself (ratio 1:1, no ADR conversion). FX: 1.4257 CAD per USD (Bank of Canada rate for 2026-11-13, held constant; same as used for other Canadian banks in this set). Earnings base: nine-month FY2026 adjusted EPS C$6.35 (Q3 C$2.28) plus Q4 at about C$2.30 gives about C$8.65; base FY2027 C$9.50 (+10%). Base 9.50 x 14x = C$133.0 = US$93.28. Bear 8.65 x 11.5x = C$99.48 = US$69.78. Bull 10.40 x 15.5x = C$161.2 = US$113.07. P/E used because tangible book was not sourced. Dividend assumed C$1.14 per quarter (Q2 declared level; later raise not verified), C$4.56 a year = US$3.20. Review 2026-12-04: Q4 results on Dec 2: FY2026 adjusted EPS C$8.51 (earlier estimate C$8.65, +20%), adjusted ROE 13.5% against a 14%+ objective. FY2027 EPS reset to flat in bear (C$8.51), about 10% growth in base (C$9.35) and 20% in bull (C$10.20). Multiples unchanged; USD at the Bank of Canada Dec 4 rate of 1.4213.",
+        "bear": 68.86,
+        "base": 92.1,
+        "bull": 111.24,
         "cases": {
           "bear": {
-            "driver": "Credit losses and international restructuring hold FY2027 EPS flat and the multiple compresses.",
-            "assumption": "EPS C$8.65 at 11.5x = C$99.48 = US$69.78",
-            "target": 69.78
+            "driver": "FY2027 EPS stalls at the FY2026 level",
+            "assumption": "FY2027 adjusted EPS C$8.51 at 11.5x = C$97.86, / 1.4213 CAD per USD",
+            "target": 68.86
           },
           "base": {
-            "driver": "Reset strategy, Canadian banking margin expansion, markets strength and buybacks lift EPS about 10%; multiple near today's.",
-            "assumption": "EPS C$9.50 at 14x = C$133.0 = US$93.28",
-            "target": 93.28
+            "driver": "About 10% growth on C$8.51 as ROE moves above 14%",
+            "assumption": "FY2027 adjusted EPS C$9.35 at 14x = C$130.90, / 1.4213 CAD per USD",
+            "target": 92.1
           },
           "bull": {
             "driver": "ROE moves well above the 14% target, EPS grows 20% and the multiple re-rates toward peers.",
-            "assumption": "EPS C$10.40 at 15.5x = C$161.2 = US$113.07",
-            "target": 113.07
+            "assumption": "FY2027 adjusted EPS C$10.20 at 15.5x = C$158.10, / 1.4213 CAD per USD",
+            "target": 111.24
           }
         },
-        "implied_by_close": "At base EPS C$9.50 the close (about C$131.9 at 1.4257) implies about 13.9x; the analyst average target of about US$92 implies about 13.8x or EPS about C$9.4 at 14x.",
-        "sensitivity": "One turn of P/E moves the base target by about US$6.66 (7.1 pp).",
-        "watch_metric": "Q4 FY2026 adjusted EPS versus about C$2.30 and adjusted ROE versus the 14% target.",
-        "next_disclosure": "Q4 FY2026 results, expected early December 2026 (date not verified)."
+        "implied_by_close": "At base FY2027 adjusted EPS of C$9.35 the $83.86 close implies 12.7x, against 14x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-12) is $92.00, which needs 14.0x on the same EPS and sits -0.1 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $6.58 (7.8 pp of the $83.86 close); a 5% change in base FY2027 adjusted EPS moves it by $4.60 (5.5 pp).",
+        "watch_metric": "Adjusted ROE against the 14%+ objective and provisions",
+        "next_disclosure": "Q1 FY2027 results, expected late February 2027"
       },
       "dividend_per_share": 3.2,
-      "analyst_notes": "Seven named analysts since the Aug 25 Q3 release: six Hold, one Buy (National Bank); targets US$84 to US$99, averaging about US$92, so analyst upside is near zero. Most raised targets modestly after the Q3 beat. A Raymond James Buy at US$100 dated Nov 17 is after the reference close and excluded. Horizons are not documented, so none are weighted.",
+      "analyst_notes": "Base target moved from $93.28 to $92.10 at the 2026-12-04 review. Earlier commentary, written against the old base: Seven named analysts since the Aug 25 Q3 release: six Hold, one Buy (National Bank); targets US$84 to US$99, averaging about US$92, so analyst upside is near zero. Most raised targets modestly after the Q3 beat. A Raymond James Buy at US$100 dated Nov 17 is after the reference close and excluded. Horizons are not documented, so none are weighted.",
       "sources": [
         {
           "label": "StockAnalysis BNS ratings",
@@ -95946,14 +95951,24 @@
           "label": "Scotiabank Q3 2026 press release PDF",
           "url": "https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q3/Q326_Quarterly_Press_Release-EN.pdf",
           "supports": "EPS, ROE, CET1"
+        },
+        {
+          "label": "Scotiabank Q4 FY2026 results (6-K exhibit)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm",
+          "supports": "FY2026 EPS and ROE"
+        },
+        {
+          "label": "Bank of Canada Valet USD/CAD",
+          "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+          "supports": "FX rate on 2026-12-04"
         }
       ],
       "coverage": "partial",
-      "earnings_at": "2026-08-25T06:00:00-04:00",
+      "earnings_at": "2026-12-02T07:00:00-05:00",
       "split_adjusted": null,
       "ratings": {
         "count": 8,
-        "post_earnings": 8,
+        "post_earnings": 0,
         "earnings_order_unknown": 0,
         "median_age_days": 57.0,
         "max_weight_pct": 16.810107095479538,
@@ -95965,7 +95980,7 @@
             "bucket": "Hold",
             "issued_at": "2026-08-27",
             "age_days": 99,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://stockanalysis.com/stocks/bns/ratings/",
             "weight": 0.08470036120007274
           },
@@ -95976,7 +95991,7 @@
             "bucket": "Hold",
             "issued_at": "2026-11-20",
             "age_days": 14,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://stockanalysis.com/stocks/bns/ratings/",
             "weight": 0.16300141308050795
           },
@@ -95987,7 +96002,7 @@
             "bucket": "Buy",
             "issued_at": "2026-11-24",
             "age_days": 10,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://stockanalysis.com/stocks/bns/ratings/",
             "weight": 0.16810107095479537
           },
@@ -95998,7 +96013,7 @@
             "bucket": "Hold",
             "issued_at": "2026-11-12",
             "age_days": 22,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://stockanalysis.com/stocks/bns/ratings/",
             "weight": 0.1532615267402074
           },
@@ -96009,7 +96024,7 @@
             "bucket": "Buy",
             "issued_at": "2026-08-26",
             "age_days": 100,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://stockanalysis.com/stocks/bns/ratings/",
             "weight": 0.08405053547739769
           },
@@ -96020,7 +96035,7 @@
             "bucket": "Hold",
             "issued_at": "2026-09-03",
             "age_days": 92,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://stockanalysis.com/stocks/bns/ratings/",
             "weight": 0.08939201079611173
           },
@@ -96031,7 +96046,7 @@
             "bucket": "Hold",
             "issued_at": "2026-09-03",
             "age_days": 92,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://stockanalysis.com/stocks/bns/ratings/",
             "weight": 0.08939201079611173
           },
@@ -96042,7 +96057,7 @@
             "bucket": "Hold",
             "issued_at": "2026-11-24",
             "age_days": 10,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://stockanalysis.com/stocks/bns/ratings/",
             "weight": 0.16810107095479537
           }
@@ -97824,13 +97839,13 @@
       ]
     },
     "EQIX": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 1053.79,
-        "close_date": "2026-11-13"
+        "close": 1014.52,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "REIT: forward AFFO per share x multiple. FY2026 diluted AFFO/share guidance $43.71-$44.11 (midpoint $43.91, includes $31M atNorth fee). I model FY2027 AFFO/share viewed at the Nov 2027 target date; growth assumptions are mine, not guidance. USD common-stock listing, no ADR conversion.",
+        "method": "REIT: forward AFFO per share x multiple. FY2026 diluted AFFO/share guidance $43.71-$44.11 (midpoint $43.91, includes $31M atNorth fee). I model FY2027 AFFO/share viewed at the Nov 2027 target date; growth assumptions are mine, not guidance. USD common-stock listing, no ADR conversion. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 900.0,
         "base": 1140.0,
         "bull": 1336.5,
@@ -97851,8 +97866,8 @@
             "target": 1336.5
           }
         },
-        "implied_by_close": "At base AFFO $47.50 the close implies 22.2x; the ~$1,234 consensus target (third-party tracker, not the sampled named calls) implies 26.0x or AFFO $51.4 at 24x",
-        "sensitivity": "One turn of P/E moves the base target by $47.50 (4.5 pp of the close)",
+        "implied_by_close": "At base FY2027 AFFO per share of $47.50 the $1,014.52 close implies 21.4x, against 24x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-10-29) is $1,267.50, which needs 26.7x on the same EPS and sits +12.6 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $47.50 (4.7 pp of the $1,014.52 close); a 5% change in base FY2027 AFFO per share moves it by $57.00 (5.6 pp).",
         "watch_metric": "Normalized constant-currency AFFO/share growth versus the ~8% base and net new bookings",
         "next_disclosure": "Q4/FY2026 results and FY2027 guidance, expected February 2027 (date not confirmed)"
       },
@@ -100054,13 +100069,13 @@
       ]
     },
     "MMM": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 183.66,
-        "close_date": "2026-11-13"
+        "close": 192.04,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E. FY2027 adjusted EPS viewed at the 12-month target date (about Nov 2027) times a justified multiple. Q3 2026 adjusted EPS was $2.50 and FY2026 adjusted EPS guidance was raised to $9.10-$9.15 (release of Oct 20, 2026; new non-GAAP basis excludes intangible amortization). FY2027 EPS is my own assumption (about 9.5% growth on the guidance midpoint from organic growth above 3.5%, margin expansion and buybacks); a consensus FY2027 figure was not sourced. NYSE common stock in USD, so no ADR or FX conversion applies. Dividend per share not sourced.",
+        "method": "Forward EPS x P/E. FY2027 adjusted EPS viewed at the 12-month target date (about Nov 2027) times a justified multiple. Q3 2026 adjusted EPS was $2.50 and FY2026 adjusted EPS guidance was raised to $9.10-$9.15 (release of Oct 20, 2026; new non-GAAP basis excludes intangible amortization). FY2027 EPS is my own assumption (about 9.5% growth on the guidance midpoint from organic growth above 3.5%, margin expansion and buybacks); a consensus FY2027 figure was not sourced. NYSE common stock in USD, so no ADR or FX conversion applies. Dividend per share not sourced. Review 2026-12-04: coverage in early December reports management pointing to faster growth in 2027 on industrial demand and data centers, consistent with the base. No formal guidance. Targets kept.",
         "bear": 156.4,
         "base": 200.0,
         "bull": 243.0,
@@ -100081,8 +100096,8 @@
             "target": 243.0
           }
         },
-        "implied_by_close": "At base EPS of $10.00 the close of $183.66 implies 18.4x; the median named target of $188.50 implies about 18.9x base EPS, or EPS of about $9.43 at 20x.",
-        "sensitivity": "One turn of P/E moves the base target by $10.00 (about 5.4 pp of the close).",
+        "implied_by_close": "At base FY2027 EPS of $10.00 the $192.04 close implies 19.2x, against 20x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-04) is $189.50, which needs 18.9x on the same EPS and sits -5.5 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $10.00 (5.2 pp of the $192.04 close); a 5% change in base FY2027 EPS moves it by $10.00 (5.2 pp).",
         "watch_metric": "Adjusted organic sales growth and adjusted operating margin against the above 3.5% growth and FY2026 EPS guidance of $9.10-$9.15.",
         "next_disclosure": "Q4 and full-year 2026 results with 2027 outlook, expected late January 2027 (date not verified)."
       },
@@ -100417,13 +100432,13 @@
       ]
     },
     "PWR": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 559.03,
-        "close_date": "2026-11-20"
+        "close": 654.85,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS (the earnings an investor is pricing at the Nov-2027 target date) x justified P/E. FY2026 adjusted EPS guidance midpoint $18.10 (range $17.90-$18.30) grown by an assumed 2027 rate; management says 'strong double-digit' 2027 adjusted EPS growth. Listing is the US common share (USD), no ADR conversion. Share count held roughly flat (about 152-153M diluted).",
+        "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS (the earnings an investor is pricing at the Nov-2027 target date) x justified P/E. FY2026 adjusted EPS guidance midpoint $18.10 (range $17.90-$18.30) grown by an assumed 2027 rate; management says 'strong double-digit' 2027 adjusted EPS growth. Listing is the US common share (USD), no ADR conversion. Share count held roughly flat (about 152-153M diluted). Review 2026-12-04: no new results or guidance; the shares rose 17% as infrastructure stocks recovered from the AI sell-off. Targets kept.",
         "bear": 424.6,
         "base": 593.6,
         "bull": 759.0,
@@ -100444,8 +100459,8 @@
             "target": 759.0
           }
         },
-        "implied_by_close": "At base EPS $21.20 the $559.03 close implies 26.4x (30.9x the 2026 guide midpoint). The 3 named targets are stale and horizon-undocumented; the Yahoo Finance aggregate mean of $769.78 (30 analysts) implies 36.3x on base EPS, or EPS about $27.50 at 28x (about 30% above the model).",
-        "sensitivity": "One turn of P/E moves the base target by $21.20 (3.8 pp of the close). $1 of 2027 EPS moves it by $28.",
+        "implied_by_close": "At base FY2027 EPS of $21.20 the $654.85 close implies 30.9x, against 28x in the base case. The median of 3 named targets on file (latest per analyst, newest 2026-09-24) is $733.00, which needs 34.6x on the same EPS and sits +21.3 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $21.20 (3.2 pp of the $654.85 close); a 5% change in base FY2027 EPS moves it by $29.68 (4.5 pp).",
         "watch_metric": "Total backlog (record $63.7B at Q3 2026) and adjusted EPS guidance for 2027, especially whether 765kV transmission projects convert into backlog",
         "next_disclosure": "Q4/FY2026 results and 2027 guidance, expected around late February 2027 (date not confirmed)"
       },
@@ -100822,13 +100837,13 @@
       ]
     },
     "ICE": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 178.51,
-        "close_date": "2026-11-13"
+        "close": 176.49,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date. Q3 2026 adjusted EPS $2.02 (+18%), 9M $6.27; FY2026 approx $8.27 assuming Q4 near $2.00; Q4 diluted shares guided 558-563m. FY2027 modelled on recurring revenue growth (exchange ~9%, FI&D ~8% guided for 2026), stable margin and buybacks; MarketAxess acquisition (expected close Q1 2027) excluded as terms and financing not modelled, buybacks paused after close per CFO.",
+        "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date. Q3 2026 adjusted EPS $2.02 (+18%), 9M $6.27; FY2026 approx $8.27 assuming Q4 near $2.00; Q4 diluted shares guided 558-563m. FY2027 modelled on recurring revenue growth (exchange ~9%, FI&D ~8% guided for 2026), stable margin and buybacks; MarketAxess acquisition (expected close Q1 2027) excluded as terms and financing not modelled, buybacks paused after close per CFO. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 153.0,
         "base": 191.1,
         "bull": 220.8,
@@ -100849,8 +100864,8 @@
             "target": 220.8
           }
         },
-        "implied_by_close": "At base EPS $9.10 the close implies 19.6x; the analyst-weighted target is not computable (no 12-month horizons documented, so none weighted); a $190 target implies 20.9x or EPS $9.05 at 21x",
-        "sensitivity": "One turn of P/E moves the base target by $9.10 (5.1 pp)",
+        "implied_by_close": "At base FY2027 EPS of $9.10 the $176.49 close implies 19.4x, against 21x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-10-30) is $195.00, which needs 21.4x on the same EPS and sits +2.2 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $9.10 (5.2 pp of the $176.49 close); a 5% change in base FY2027 EPS moves it by $9.55 (5.4 pp).",
         "watch_metric": "Futures and options ADV and exchange recurring revenue growth versus the 9% guide, plus MarketAxess closing and leverage",
         "next_disclosure": "Q4 2026 earnings, February 4, 2027"
       },
@@ -101211,13 +101226,13 @@
       ]
     },
     "BNY": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 153.41,
-        "close_date": "2026-11-13"
+        "close": 146.14,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Bank: forward P/E on FY2027 EPS viewed at Nov 2027. NYSE BNY is the common share (no ADR, USD, no FX). FY2026 base: nine-month GAAP EPS $7.02 plus Q4 about $2.35 gives about $9.4 (Q3 adjusted $2.37, Q2 $2.46). Base FY2027 EPS $10.30 (+10%) at 15.5x = $159.65. Bear $9.20 at 12.5x = $115.00. Bull $11.30 at 17.5x = $197.75. P/E used as primary; tangible book $32.22 (Sep 30 2026) implies base about 5.0x TBV, consistent with ROTCE near 29%.",
+        "method": "Bank: forward P/E on FY2027 EPS viewed at Nov 2027. NYSE BNY is the common share (no ADR, USD, no FX). FY2026 base: nine-month GAAP EPS $7.02 plus Q4 about $2.35 gives about $9.4 (Q3 adjusted $2.37, Q2 $2.46). Base FY2027 EPS $10.30 (+10%) at 15.5x = $159.65. Bear $9.20 at 12.5x = $115.00. Bull $11.30 at 17.5x = $197.75. P/E used as primary; tangible book $32.22 (Sep 30 2026) implies base about 5.0x TBV, consistent with ROTCE near 29%. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 115.0,
         "base": 159.65,
         "bull": 197.75,
@@ -101238,8 +101253,8 @@
             "target": 197.75
           }
         },
-        "implied_by_close": "At base EPS $10.30 the close implies 14.9x; the average analyst target of about $162 implies 15.7x on the same EPS, or EPS about $10.45 at 15.5x.",
-        "sensitivity": "One turn of P/E moves the base target by $10.30 (6.7 pp of the close).",
+        "implied_by_close": "At base FY2027 EPS of $10.30 the $146.14 close implies 14.2x, against 15.5x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-06) is $162.50, which needs 15.8x on the same EPS and sits +2.0 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $10.30 (7.0 pp of the $146.14 close); a 5% change in base FY2027 EPS moves it by $7.98 (5.5 pp).",
         "watch_metric": "Fee revenue growth and net interest revenue versus guidance, plus ROTCE staying near 29%.",
         "next_disclosure": "Q4 2026 earnings release, expected mid-January 2027."
       },
@@ -102727,13 +102742,13 @@
       ]
     },
     "CSX": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 52.05,
-        "close_date": "2026-11-13"
+        "close": 52.36,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: FY2027 EPS viewed at the 12-month target date. USD listing, no ADR conversion. Q3 2026 adjusted EPS $0.57, revenue $4.02B, operating margin 39.1%; FY2026 EPS about $2.0 (analyst expectation $1.99). FY2027 EPS is my assumption, not a sourced filing figure; P/E multiples are judgment vs. Class I rail history.",
+        "method": "Forward EPS x P/E: FY2027 EPS viewed at the 12-month target date. USD listing, no ADR conversion. Q3 2026 adjusted EPS $0.57, revenue $4.02B, operating margin 39.1%; FY2026 EPS about $2.0 (analyst expectation $1.99). FY2027 EPS is my assumption, not a sourced filing figure; P/E multiples are judgment vs. Class I rail history. Review 2026-12-04: the Nov 17 8-K replaces a credit agreement; no guidance change. Targets kept.",
         "bear": 38.95,
         "base": 52.9,
         "bull": 65.0,
@@ -102754,8 +102769,8 @@
             "target": 65.0
           }
         },
-        "implied_by_close": "At base EPS $2.30 the close implies 22.6x; the roughly $51 consensus target implies 22.2x or EPS about $2.22 at 23x",
-        "sensitivity": "One turn of P/E moves the base target by $2.30 (4.4 pp)",
+        "implied_by_close": "At base FY2027 EPS of $2.30 the $52.36 close implies 22.8x, against 23x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-10-22) is $54.00, which needs 23.5x on the same EPS and sits +2.1 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $2.30 (4.4 pp of the $52.36 close); a 5% change in base FY2027 EPS moves it by $2.65 (5.1 pp).",
         "watch_metric": "Operating ratio and volume growth",
         "next_disclosure": "Q4 2026 earnings, late January 2027 (date not confirmed)"
       },
@@ -103469,13 +103484,13 @@
       ]
     },
     "WM": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 243.83,
-        "close_date": "2026-11-13"
+        "close": 244.42,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS viewed at the Nov 2027 target date. FY2026 base ~$8.10 (consensus ~$8.09; Q3 adj EPS $2.15, guidance of revenue $26.3-26.5B, adj EBITDA $8.15-8.25B, FCF $3.75-3.85B reaffirmed). FY2027 grows ~10% on pricing above cost inflation, Stericycle synergies, recycling/renewable energy and buybacks. Share count and FY2027 path are my estimates; no company EPS guidance found.",
+        "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS viewed at the Nov 2027 target date. FY2026 base ~$8.10 (consensus ~$8.09; Q3 adj EPS $2.15, guidance of revenue $26.3-26.5B, adj EBITDA $8.15-8.25B, FCF $3.75-3.85B reaffirmed). FY2027 grows ~10% on pricing above cost inflation, Stericycle synergies, recycling/renewable energy and buybacks. Share count and FY2027 path are my estimates; no company EPS guidance found. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 210.0,
         "base": 250.6,
         "bull": 282.0,
@@ -103496,8 +103511,8 @@
             "target": 282.0
           }
         },
-        "implied_by_close": "At base EPS $8.95 the close implies 27.2x; the ~$257 analyst mean implies 28.7x or EPS $9.18 at 28x",
-        "sensitivity": "One turn of P/E moves the base target by $8.95 (3.7 pp)",
+        "implied_by_close": "At base FY2027 EPS of $8.95 the $244.42 close implies 27.3x, against 28x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-10-30) is $261.00, which needs 29.2x on the same EPS and sits +4.3 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $8.95 (3.7 pp of the $244.42 close); a 5% change in base FY2027 EPS moves it by $12.53 (5.1 pp).",
         "watch_metric": "Q4 collection and disposal core price vs cost inflation and adjusted operating EBITDA margin, plus FY2027 EPS guidance",
         "next_disclosure": "Q4 2026 earnings, late January 2027"
       },
@@ -103842,35 +103857,35 @@
       ]
     },
     "CNQ": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 49.75,
-        "close_date": "2026-11-13"
+        "close": 47.1,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E (FY2027 diluted adjusted EPS viewed at the Nov 2027 target date) with mid-cycle commodity logic. CNQ US listing is the ordinary share, ratio 1:1, so no ADR ratio; reporting currency is CAD, converted at USD/CAD 1.4257 (Bank of Canada rate for 2026-11-13 per a secondary report). FY2026 anchor: 9M diluted adjusted EPS C$5.01 (Q3 C$1.65, Q2 C$2.19) plus an assumed Q4 of about C$1.6, giving about C$6.6. FY2027 EPS and multiples are our assumptions, not a sourced forecast. Analyst targets are C$ values converted at the same FX.",
-        "bear": 36.82,
-        "base": 55.55,
-        "bull": 72.95,
+        "method": "Forward EPS x P/E (FY2027 diluted adjusted EPS viewed at the Nov 2027 target date) with mid-cycle commodity logic. CNQ US listing is the ordinary share, ratio 1:1, so no ADR ratio; reporting currency is CAD, converted at USD/CAD 1.4257 (Bank of Canada rate for 2026-11-13 per a secondary report). FY2026 anchor: 9M diluted adjusted EPS C$5.01 (Q3 C$1.65, Q2 C$2.19) plus an assumed Q4 of about C$1.6, giving about C$6.6. FY2027 EPS and multiples are our assumptions, not a sourced forecast. Analyst targets are C$ values converted at the same FX. Review 2026-12-04: on Nov 16 Canadian Natural agreed to buy Advantage Energy in a deal of about $1.77bn, small relative to its size and not separately modelled. CAD assumptions kept; USD at the Bank of Canada Dec 4 rate of 1.4213 (1.4257 before).",
+        "bear": 36.94,
+        "base": 55.72,
+        "bull": 73.17,
         "cases": {
           "bear": {
             "driver": "WTI falls well below the Q3 US$85.68 average, WCS differentials widen, multiple compresses.",
-            "assumption": "FY2027 EPS C$5.00 at 10.5x = C$52.50 = US$36.82",
-            "target": 36.82
+            "assumption": "FY2027 EPS C$5.00 at 10.5x = C$52.50, / 1.4213 CAD per USD",
+            "target": 36.94
           },
           "base": {
             "driver": "Prices ease from Q3 levels, production holds near 1.65 MMboe/d, net debt below the C$13B target so returns stay high (buybacks 58.2M shares YTD).",
-            "assumption": "FY2027 EPS C$6.60 at 12x = C$79.20 = US$55.55",
-            "target": 55.55
+            "assumption": "FY2027 EPS C$6.60 at 12x = C$79.20, / 1.4213 CAD per USD",
+            "target": 55.72
           },
           "bull": {
             "driver": "Strip stays near current levels, volumes and buybacks lift per-share earnings, premium multiple for low-decline oil sands.",
-            "assumption": "FY2027 EPS C$8.00 at 13x = C$104.00 = US$72.95",
-            "target": 72.95
+            "assumption": "FY2027 EPS C$8.00 at 13x = C$104.00, / 1.4213 CAD per USD",
+            "target": 73.17
           }
         },
-        "implied_by_close": "Close US$49.75 = C$70.93; at base EPS C$6.60 that is 10.7x. The analyst targets found (C$59 to C$80, about US$41 to US$56) imply roughly 9x to 12x on the same EPS.",
-        "sensitivity": "One turn of P/E moves the base target by US$4.63 (8.3%); C$1.00 of EPS at 12x moves it by US$8.42.",
+        "implied_by_close": "At base FY2027 EPS of C$6.60 the $47.10 close implies 10.1x, against 12x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-05-04) is $46.30, which needs 10.0x on the same EPS and sits -20.0 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $4.64 (9.9 pp of the $47.10 close); a 5% change in base FY2027 EPS moves it by $2.79 (5.9 pp).",
         "watch_metric": "Realized WTI/WCS price and annual production vs about 1.65 MMboe/d, plus net debt vs the C$13B target",
         "next_disclosure": "Q4 and full-year 2026 results, expected early March 2027"
       },
@@ -103896,6 +103911,11 @@
           "label": "Wells Fargo target",
           "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-natural-resources-cnq-price-072120662.html",
           "supports": "analyst event"
+        },
+        {
+          "label": "Bank of Canada Valet USD/CAD",
+          "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+          "supports": "FX rate on 2026-12-04"
         }
       ],
       "coverage": "partial",
@@ -104166,13 +104186,13 @@
       ]
     },
     "EQNR": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 42.95,
-        "close_date": "2026-11-13"
+        "close": 39.67,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E (FY2027 adjusted EPS per ADS viewed at the Nov 2027 target date). Integrated oil and gas, mid-cycle judgement. ADR ratio 1 ADS = 1 ordinary share, and Equinor reports in USD, so no FX conversion is needed. Anchor: Q3 2026 adjusted EPS $1.20 (adjusted net income $2.86B) and a $0.39 quarterly dividend, from the Oct 28 2026 release. FY2027 EPS and multiples are our stated assumptions, not a sourced forecast.",
+        "method": "Forward EPS x P/E (FY2027 adjusted EPS per ADS viewed at the Nov 2027 target date). Integrated oil and gas, mid-cycle judgement. ADR ratio 1 ADS = 1 ordinary share, and Equinor reports in USD, so no FX conversion is needed. Anchor: Q3 2026 adjusted EPS $1.20 (adjusted net income $2.86B) and a $0.39 quarterly dividend, from the Oct 28 2026 release. FY2027 EPS and multiples are our stated assumptions, not a sourced forecast. Review 2026-12-04: 6-Ks since the last review cover buybacks and share transactions; no guidance change. Targets kept.",
         "bear": 22.4,
         "base": 39.9,
         "bull": 58.8,
@@ -104193,8 +104213,8 @@
             "target": 58.8
           }
         },
-        "implied_by_close": "At base EPS $4.20 the close implies 10.2x; the sampled TD Cowen $38 target implies 9.0x, or EPS $4.00 at 9.5x",
-        "sensitivity": "One turn of P/E moves the base target by $4.20 (9.8 pp of the close)",
+        "implied_by_close": "At base FY2027 EPS of $4.20 the $39.67 close implies 9.4x, against 9.5x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-07-24) is $38.00, which needs 9.0x on the same EPS and sits -4.8 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $4.20 (10.6 pp of the $39.67 close); a 5% change in base FY2027 EPS moves it by $2.00 (5.0 pp).",
         "watch_metric": "Adjusted EPS per share and realised liquids and gas prices against the $1.20 Q3 level",
         "next_disclosure": "Equinor fourth quarter 2026 results, expected early February 2027 (date not confirmed)"
       },
@@ -104442,13 +104462,13 @@
       ]
     },
     "MSI": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 520.21,
-        "close_date": "2026-11-20"
+        "close": 566.97,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: FY2027 non-GAAP diluted EPS viewed at the 12-month target date (Nov 2027), USD per MSI common share. Anchor: FY2026 non-GAAP EPS guidance $17.94-$17.99 (Q4 guide $5.47-$5.52; ~168M diluted shares; non-GAAP tax 21.5-22%) per the Q3 release of 2026-11-04. FY2027 EPS is my assumption (revenue growth near 8-9% from record $16.6B backlog, modest margin expansion, buybacks offsetting D-Fend/Silvus dilution and higher interest). Multiples are my judgment, not sourced peer data. Non-GAAP EPS excludes the contingent Silvus earnout charge that cut GAAP EPS to $3.06 in Q3.",
+        "method": "Forward EPS x P/E: FY2027 non-GAAP diluted EPS viewed at the 12-month target date (Nov 2027), USD per MSI common share. Anchor: FY2026 non-GAAP EPS guidance $17.94-$17.99 (Q4 guide $5.47-$5.52; ~168M diluted shares; non-GAAP tax 21.5-22%) per the Q3 release of 2026-11-04. FY2027 EPS is my assumption (revenue growth near 8-9% from record $16.6B backlog, modest margin expansion, buybacks offsetting D-Fend/Silvus dilution and higher interest). Multiples are my judgment, not sourced peer data. Non-GAAP EPS excludes the contingent Silvus earnout charge that cut GAAP EPS to $3.06 in Q3. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 415.8,
         "base": 517.4,
         "bull": 600.3,
@@ -104469,8 +104489,8 @@
             "target": 600.3
           }
         },
-        "implied_by_close": "At base EPS $19.90 the close of $520.21 implies 26.1x; the simple average of the three named targets ($549.67) implies 27.6x on $19.90, or EPS $21.14 at a constant 26x. No horizon-documented targets exist, so no weighted analyst target is computed.",
-        "sensitivity": "One turn of P/E moves the base target by $19.90 (3.8 pp of the close); $1 of FY2027 EPS moves it by $26.",
+        "implied_by_close": "At base FY2027 EPS of $19.90 the $566.97 close implies 28.5x, against 26x in the base case. The median of 3 named targets on file (latest per analyst, newest 2026-11-05) is $575.00, which needs 28.9x on the same EPS and sits +10.2 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $19.90 (3.5 pp of the $566.97 close); a 5% change in base FY2027 EPS moves it by $25.87 (4.6 pp).",
         "watch_metric": "Non-GAAP operating margin and backlog growth (record $16.6B, +14% in Q3), which drive FY2027 EPS vs the $19.90 base",
         "next_disclosure": "Q4 and FY2026 earnings release (expected early Feb 2027) with FY2027 guidance"
       },
@@ -104775,13 +104795,13 @@
       ]
     },
     "BX": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 110.8,
-        "close_date": "2026-11-20"
+        "close": 121.88,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Distributable earnings (DE) per common share x P/E, using FY2027 DE/share as an investor would price it at the 12-month target date (Nov 2027). Reported anchors: Q3 2026 DE $1.32/share (Q3 2025 $1.52), FRE $1.57bn ($1.26/share), net realizations $331.5m, quarterly dividend $1.12 (Blackstone Q3 2026 8-K/10-Q). The FY2027 DE/share inputs are my own model assumptions, not company guidance and not sourced analyst estimates; realizations are the swing factor. USD listing, no FX conversion.",
+        "method": "Distributable earnings (DE) per common share x P/E, using FY2027 DE/share as an investor would price it at the 12-month target date (Nov 2027). Reported anchors: Q3 2026 DE $1.32/share (Q3 2025 $1.52), FRE $1.57bn ($1.26/share), net realizations $331.5m, quarterly dividend $1.12 (Blackstone Q3 2026 8-K/10-Q). The FY2027 DE/share inputs are my own model assumptions, not company guidance and not sourced analyst estimates; realizations are the swing factor. USD listing, no FX conversion. Review 2026-12-04: headlines since the last review cover deal talks and fewer private-credit withdrawal requests; no guidance change. Targets kept.",
         "bear": 79.9,
         "base": 123.2,
         "bull": 165.0,
@@ -104802,8 +104822,8 @@
             "target": 165.0
           }
         },
-        "implied_by_close": "At base DE of $5.60 the $110.80 close implies 19.8x; the two named analyst targets ($122, $127; mean $124.50, null horizon so unweighted) imply 22.2x on the same EPS, or DE of about $5.66 at 22x",
-        "sensitivity": "One turn of P/E moves the base target by $5.60 (5.1 pp of the close); $0.50 of DE moves it by $11.00 at 22x",
+        "implied_by_close": "At base FY2027 distributable earnings per share of $5.60 the $121.88 close implies 21.8x, against 22x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-10-02) is $124.50, which needs 22.2x on the same EPS and sits +1.1 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $5.60 (4.6 pp of the $121.88 close); a 5% change in base FY2027 distributable earnings per share moves it by $6.16 (5.1 pp).",
         "watch_metric": "Net realizations and fee-related earnings per share (Q3 2026: $331.5m and $1.26), which drive whether run-rate DE reaches about $5.60",
         "next_disclosure": "Q4 2026 results, expected late January 2027 (date not confirmed)"
       },
@@ -105169,13 +105189,13 @@
       ]
     },
     "TT": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 386.29,
-        "close_date": "2026-11-20"
+        "close": 422.35,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS (viewed at the 12-month target date, Nov 2026 to Nov 2027) times a justified P/E. Listing is the US common share, USD, no ADR conversion. FY2026 adjusted EPS guidance $15.20-$15.30 (Q3 reported $4.86; Q4 guide $3.40-$3.50, includes ~$0.10 tax headwind); FY2027 EPS is my own assumption from organic growth, margin and buybacks, not company guidance.",
+        "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS (viewed at the 12-month target date, Nov 2026 to Nov 2027) times a justified P/E. Listing is the US common share, USD, no ADR conversion. FY2026 adjusted EPS guidance $15.20-$15.30 (Q3 reported $4.86; Q4 guide $3.40-$3.50, includes ~$0.10 tax headwind); FY2027 EPS is my own assumption from organic growth, margin and buybacks, not company guidance. Review 2026-12-04: Trane completed the Cancoil Thermal acquisition, a small bolt-on. Targets kept.",
         "bear": 324.0,
         "base": 415.0,
         "bull": 509.6,
@@ -105196,8 +105216,8 @@
             "target": 509.6
           }
         },
-        "implied_by_close": "At base EPS $17.30 the close of $386.29 implies 22.3x; the equal-weighted named target of about $515 implies 29.8x, or EPS about $21.5 at the base 24x (about 24% above the model).",
-        "sensitivity": "One turn of P/E moves the base target by $17.30 (4.5 pp of the close).",
+        "implied_by_close": "At base FY2027 EPS of $17.30 the $422.35 close implies 24.4x, against 24x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-11) is $500.00, which needs 28.9x on the same EPS and sits +20.1 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $17.30 (4.1 pp of the $422.35 close); a 5% change in base FY2027 EPS moves it by $20.75 (4.9 pp).",
         "watch_metric": "Organic orders and backlog conversion in Commercial HVAC (data-center share), and adjusted EPS vs the FY2026 $15.20-$15.30 guide and initial FY2027 guide",
         "next_disclosure": "Q4/FY2026 earnings release, expected around late Jan to early Feb 2027 (date not confirmed)"
       },
@@ -105570,13 +105590,13 @@
       ]
     },
     "EMR": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 150.93,
-        "close_date": "2026-11-20"
+        "close": 166.98,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E. Target date Nov 2027, so an investor prices FY2028 (Sep 2028) adjusted EPS. FY2027 adjusted EPS guidance is about $7.25 (+10%); base assumes roughly 10% further growth to $7.95. Native USD listing, no FX or ADR conversion. Adjusted EPS basis, GAAP guidance is about $5.70.",
+        "method": "Forward EPS x P/E. Target date Nov 2027, so an investor prices FY2028 (Sep 2028) adjusted EPS. FY2027 adjusted EPS guidance is about $7.25 (+10%); base assumes roughly 10% further growth to $7.95. Native USD listing, no FX or ADR conversion. Adjusted EPS basis, GAAP guidance is about $5.70. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 123.25,
         "base": 166.95,
         "bull": 190.9,
@@ -105597,8 +105617,8 @@
             "target": 190.9
           }
         },
-        "implied_by_close": "At base EPS $7.95 the close implies 19.0x (20.8x FY2027 guided EPS). The published Yahoo mean target of $183.11 (28 analysts, aggregate only) implies 23.0x at base EPS, or EPS $8.72 at 21x. The named-analyst weighted target is unavailable because no call has a documented 12-month horizon.",
-        "sensitivity": "One turn of P/E moves the base target by $7.95 (5.3% of close).",
+        "implied_by_close": "At base FY2027 EPS of $7.95 the $166.98 close implies 21.0x, against 21x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-11-17) is $187.50, which needs 23.6x on the same EPS and sits +12.3 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $7.95 (4.8 pp of the $166.98 close); a 5% change in base FY2027 EPS moves it by $8.35 (5.0 pp).",
         "watch_metric": "Underlying orders growth and adjusted segment EBITA margin against the 29% FY2027 guide",
         "next_disclosure": "Fiscal Q1 2027 earnings (expected early Feb 2027), Q1 adjusted EPS guide $1.58-$1.62"
       },
@@ -106254,13 +106274,13 @@
       ]
     },
     "HWM": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 209.16,
-        "close_date": "2026-11-20"
+        "close": 228.64,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: adjusted EPS over the 12 months after the 2027-11 target date (blend of FY2027 and FY2028) times a justified P/E, plus buyback-reduced share count. FY2026 guidance adj. EPS $5.49-5.51; FY2027 revenue guided ~$11.5B (+12%). Model EPS figures are my assumptions, not company guidance.",
+        "method": "Forward EPS x P/E: adjusted EPS over the 12 months after the 2027-11 target date (blend of FY2027 and FY2028) times a justified P/E, plus buyback-reduced share count. FY2026 guidance adj. EPS $5.49-5.51; FY2027 revenue guided ~$11.5B (+12%). Model EPS figures are my assumptions, not company guidance. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 158.0,
         "base": 230.0,
         "bull": 293.0,
@@ -106281,8 +106301,8 @@
             "target": 293.0
           }
         },
-        "implied_by_close": "At base forward EPS $7.20 the close implies 29.1x; the Yahoo mean target $296 implies 41x at $7.20 or EPS $9.25 at 32x. Close is 38x FY2026 guided EPS $5.50 and about 32x my FY2027 estimate $6.45.",
-        "sensitivity": "One turn of P/E moves the base target by $7.20 (3.4 pp of the close)",
+        "implied_by_close": "At base forward EPS of $7.20 the $228.64 close implies 31.8x, against 32x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-03) is $316.50, which needs 44.0x on the same EPS and sits +37.8 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $7.20 (3.1 pp of the $228.64 close); a 5% change in base forward EPS moves it by $11.50 (5.0 pp).",
         "watch_metric": "Organic revenue growth and adjusted EBITDA margin (Q3 was +25% organic, 32.5% margin) versus the ~12% 2027 revenue growth guide",
         "next_disclosure": "Q4/FY2026 earnings release, expected February 2027 (date not confirmed in sources)"
       },
@@ -109082,13 +109102,13 @@
       ]
     },
     "CMCSA": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 24.9,
-        "close_date": "2026-11-20"
+        "close": 24.45,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date (Nov 2027), on the current consolidated structure ahead of the planned mid-2027 NBCUniversal/Sky separation (not modelled). FY2026 adjusted EPS base is about $3.55 = reported Q1 $0.79 + Q2 $1.04 + Q3 $1.07 plus Q4 consensus of about $0.65 (secondary sources). Full 10-Q share count and net debt could not be fetched (SEC site not reachable in this session), so the model works at the EPS level. All EPS and P/E inputs are my model assumptions.",
+        "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date (Nov 2027), on the current consolidated structure ahead of the planned mid-2027 NBCUniversal/Sky separation (not modelled). FY2026 adjusted EPS base is about $3.55 = reported Q1 $0.79 + Q2 $1.04 + Q3 $1.07 plus Q4 consensus of about $0.65 (secondary sources). Full 10-Q share count and net debt could not be fetched (SEC site not reachable in this session), so the model works at the EPS level. All EPS and P/E inputs are my model assumptions. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 19.53,
         "base": 26.25,
         "bull": 32.73,
@@ -109109,8 +109129,8 @@
             "target": 32.73
           }
         },
-        "implied_by_close": "At base EPS $3.50 the close implies 7.1x. An analyst target of about $27 implies 7.7x at base EPS, or EPS of about $3.80 at 7.1x.",
-        "sensitivity": "One turn of P/E moves the base target by $3.50 (14.1 pp of the close).",
+        "implied_by_close": "At base FY2027 EPS of $3.50 the $24.45 close implies 7.0x, against 7.5x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-10-23) is $27.00, which needs 7.7x on the same EPS and sits +3.1 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $3.50 (14.3 pp of the $24.45 close); a 5% change in base FY2027 EPS moves it by $1.31 (5.4 pp).",
         "watch_metric": "Domestic residential broadband net adds (Q3: -144k vs -91k a year earlier) and the adjusted EPS run-rate against the roughly $0.65 Q4 consensus",
         "next_disclosure": "Q4 2026 earnings release, expected late January 2027 (date not confirmed)"
       },
@@ -109480,13 +109500,13 @@
       ]
     },
     "CTAS": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 220.01,
-        "close_date": "2026-11-20"
+        "close": 222.38,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E. At the 12-month target date (Nov 2027) an investor prices FY2028 (year to May 2028) diluted EPS. Anchored on FY2027 adjusted EPS guidance of $5.45-$5.54 (Sep 23, 2026 release; standalone, excludes the pending UniFirst acquisition and its transaction costs), grown at the operating assumptions below. UniFirst ($155 cash + 0.772 CTAS shares per UniFirst share, ~$5.5bn EV, expected close 2H calendar 2026) is excluded from all cases; financing and share issuance would shift EPS and are unquantified here. Price-only targets; USD per share of the US listing.",
+        "method": "Forward EPS x P/E. At the 12-month target date (Nov 2027) an investor prices FY2028 (year to May 2028) diluted EPS. Anchored on FY2027 adjusted EPS guidance of $5.45-$5.54 (Sep 23, 2026 release; standalone, excludes the pending UniFirst acquisition and its transaction costs), grown at the operating assumptions below. UniFirst ($155 cash + 0.772 CTAS shares per UniFirst share, ~$5.5bn EV, expected close 2H calendar 2026) is excluded from all cases; financing and share issuance would shift EPS and are unquantified here. Price-only targets; USD per share of the US listing. Review 2026-12-04: on Dec 2 the FTC and states sued to block the $5.5bn UniFirst acquisition. All cases already exclude the deal, so targets are kept; a blocked deal would remove integration upside and transaction risk.",
         "bear": 166.75,
         "base": 216.0,
         "bull": 248.0,
@@ -109507,8 +109527,8 @@
             "target": 248.0
           }
         },
-        "implied_by_close": "At base EPS of $6.00 the $220.01 close implies 36.7x FY2028 EPS (40.0x the $5.50 FY2027 guide midpoint). The sample's equal-weight target is about $223, which implies about 37x base EPS, or about $6.20 EPS at a constant 36x (about 3% above the model).",
-        "sensitivity": "One turn of P/E moves the base target by $6.00 (2.7 pp of the close); a $0.10 change in FY2028 EPS moves it by $3.60.",
+        "implied_by_close": "At base FY2028 EPS of $6.00 the $222.38 close implies 37.1x, against 36x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-09-30) is $230.00, which needs 38.3x on the same EPS and sits +6.3 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $6.00 (2.7 pp of the $222.38 close); a 5% change in base FY2028 EPS moves it by $10.80 (4.9 pp).",
         "watch_metric": "Organic revenue growth and operating margin in Uniform Rental and Facility Services against the FY2027 guide of $12.15-$12.27bn revenue and $5.45-$5.54 EPS; plus UniFirst closing terms and financing.",
         "next_disclosure": "Fiscal 2027 second-quarter results, expected in December 2026 (date per company; confirm on the company's investor page)."
       },
@@ -111135,13 +111155,13 @@
       ]
     },
     "MNST": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 43.69,
-        "close_date": "2026-11-20"
+        "close": 45.15,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E (FY2027 diluted EPS, split-adjusted after the 2-for-1 split effective 2026-08-11, viewed at the Nov-2027 target date). FY2026E base ~$1.16 = 9M-2026 diluted EPS $0.87 (reported) + ~$0.29 Q4 (third-party aggregate estimate, not company guidance). FY2027 EPS and multiples are my model assumptions.",
+        "method": "Forward EPS x P/E (FY2027 diluted EPS, split-adjusted after the 2-for-1 split effective 2026-08-11, viewed at the Nov-2027 target date). FY2026E base ~$1.16 = 9M-2026 diluted EPS $0.87 (reported) + ~$0.29 Q4 (third-party aggregate estimate, not company guidance). FY2027 EPS and multiples are my model assumptions. Review 2026-12-04: Monster held an investor day around Dec 1 (8-K furnished); no change to the earnings inputs was identified. Targets kept.",
         "bear": 33.6,
         "base": 45.5,
         "bull": 55.2,
@@ -111162,8 +111182,8 @@
             "target": 55.2
           }
         },
-        "implied_by_close": "At base EPS $1.30 the $43.69 close implies 33.6x; the equal-weight named-analyst target of about $52.4 (8 firms) implies about 40.3x on $1.30, or EPS of about $1.50 at 35x. Close is 37.7x FY2026E EPS $1.16.",
-        "sensitivity": "One turn of P/E moves the base target by $1.30 (3.0 pp of the close); $0.10 of EPS moves it by $3.50 at 35x (8.0 pp).",
+        "implied_by_close": "At base FY2027 EPS of $1.30 the $45.15 close implies 34.7x, against 35x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-12-04) is $52.00, which needs 40.0x on the same EPS and sits +14.4 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $1.30 (2.9 pp of the $45.15 close); a 5% change in base FY2027 EPS moves it by $2.27 (5.0 pp).",
         "watch_metric": "Gross margin (Q3 2026: 54.7% vs 55.7% a year earlier) and international sales growth (+28.1% in Q3); gross margin above 55.5% supports the base case, below 54% points toward the bear case.",
         "next_disclosure": "Q4 and FY2026 results, expected around late February 2027 (date not confirmed in sources); 10-K to follow."
       },
@@ -112045,13 +112065,13 @@
       ]
     },
     "PNC": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 213.12,
-        "close_date": "2026-11-20"
+        "close": 212.82,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Bank: forward EPS x P/E cross-checked to P/TBV. Viewed at the Nov-2027 target date the market prices roughly FY2028 (NTM) diluted EPS. Anchor: Q3 2026 GAAP diluted EPS $4.97 (adjusted $5.09), TBV/share $107.64, FY2026 guidance NII +~15.5%, expenses +~9.5%, tax ~19.5%, Q4 NII +~4% q/q. EPS projections and multiples are my assumptions, not company guidance. Only press-summary access was available; the 10-Q/8-K were not opened directly.",
+        "method": "Bank: forward EPS x P/E cross-checked to P/TBV. Viewed at the Nov-2027 target date the market prices roughly FY2028 (NTM) diluted EPS. Anchor: Q3 2026 GAAP diluted EPS $4.97 (adjusted $5.09), TBV/share $107.64, FY2026 guidance NII +~15.5%, expenses +~9.5%, tax ~19.5%, Q4 NII +~4% q/q. EPS projections and multiples are my assumptions, not company guidance. Only press-summary access was available; the 10-Q/8-K were not opened directly. Review 2026-12-04: the Nov 23 8-K covers a board appointment, and Q4 call details were announced Dec 4. Targets kept.",
         "bear": 175.75,
         "base": 236.5,
         "bull": 282.0,
@@ -112072,8 +112092,8 @@
             "target": 282.0
           }
         },
-        "implied_by_close": "At base EPS $21.50 the $213.12 close implies 9.9x; the recency-weighted analyst target (about $254) implies 11.8x on base EPS, or EPS about $23.1 at 11.0x.",
-        "sensitivity": "One turn of P/E moves the base target by $21.50 (about 10.1 pp of price return); $1 of EPS moves it $11.",
+        "implied_by_close": "At base NTM EPS of $21.50 the $212.82 close implies 9.9x, against 11x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-12-01) is $259.50, which needs 12.1x on the same EPS and sits +10.8 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $21.50 (10.1 pp of the $212.82 close); a 5% change in base NTM EPS moves it by $11.83 (5.6 pp).",
         "watch_metric": "Net interest income and NIM versus the Q4 guide of about +4% q/q (NIM approaching 3%), plus net charge-offs",
         "next_disclosure": "Q4 2026 earnings release, expected mid-January 2027"
       },
@@ -112552,13 +112572,13 @@
       ]
     },
     "AMT": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 184.21,
-        "close_date": "2026-11-20"
+        "close": 187.78,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "REIT AFFO per share x multiple: FY2027 AFFO/share (company calls 2026 the trough, with inflection in 2027) times a justified P/AFFO at the 12-month target date. FY2026 guidance midpoint $11.10 (range $11.04-$11.16) is the anchor; FY2027 is my assumption, not company guidance. No FX: USD-listed common shares.",
+        "method": "REIT AFFO per share x multiple: FY2027 AFFO/share (company calls 2026 the trough, with inflection in 2027) times a justified P/AFFO at the 12-month target date. FY2026 guidance midpoint $11.10 (range $11.04-$11.16) is the anchor; FY2027 is my assumption, not company guidance. No FX: USD-listed common shares. Review 2026-12-04: on Nov 23 American Tower announced a proposed DISH/EchoStar settlement with a $525m cash payment due by Dec 31 (about $1 a share, one-off), and on Nov 25 issued EUR 1.2bn of notes. Neither changes recurring AFFO materially. Targets kept.",
         "bear": 168.0,
         "base": 205.0,
         "bull": 230.0,
@@ -112579,8 +112599,8 @@
             "target": 230.0
           }
         },
-        "implied_by_close": "At base AFFO $11.70 the close implies 15.7x; the equal-weight mean of the four named targets (about $210; not a weighted target because horizons are undocumented) implies roughly 17.9x base AFFO, or about $12.00 AFFO at 17.5x.",
-        "sensitivity": "One turn of P/AFFO moves the base target by $11.70 (6.4 pp of the close)",
+        "implied_by_close": "At base AFFO per share of $11.70 the $187.78 close implies 16.0x, against 17.5x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-09-30) is $209.50, which needs 17.9x on the same EPS and sits +2.4 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $11.70 (6.2 pp of the $187.78 close); a 5% change in base AFFO per share moves it by $10.25 (5.5 pp).",
         "watch_metric": "Organic tenant billings growth ex-DISH and full-year 2027 AFFO per share guidance versus $11.70",
         "next_disclosure": "Q4/FY2026 results and 2027 outlook, expected around late February 2027; date not yet confirmed"
       },
@@ -112616,6 +112636,11 @@
           "label": "Investing.com AMT consensus page",
           "url": "https://www.investing.com/equities/amer-tower-corp-consensus-estimates",
           "supports": "Mizuho Buy, $220 target, Jul 29"
+        },
+        {
+          "label": "American Tower 8-K, Nov 23, 2026",
+          "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/amt-20261123.htm",
+          "supports": "DISH/EchoStar settlement"
         }
       ],
       "coverage": "partial",
@@ -112949,13 +112974,13 @@
       ]
     },
     "MDLZ": {
-      "researched_at": "2026-11-21",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 66.28,
-        "close_date": "2026-11-20"
+        "close": 66.53,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS viewed at the 12-month target date (Nov 2027), USD per MDLZ share (US-listed common, no ADR/FX conversion). FY2025 adjusted EPS $2.92; FY2026 guidance adjusted EPS growth flat to +5% constant currency plus about $0.04 FX (Q3 2026 release), implying about $3.00-3.10; FY2027 built from that base. Stifel's published estimates ($3.05 FY26, $3.36 FY27) used only as a cross-check, not as an anchor. Primary 8-K/10-K pages could not be fetched in this session (sec.gov blocked), so figures come from secondary summaries of the releases.",
+        "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS viewed at the 12-month target date (Nov 2027), USD per MDLZ share (US-listed common, no ADR/FX conversion). FY2025 adjusted EPS $2.92; FY2026 guidance adjusted EPS growth flat to +5% constant currency plus about $0.04 FX (Q3 2026 release), implying about $3.00-3.10; FY2027 built from that base. Stifel's published estimates ($3.05 FY26, $3.36 FY27) used only as a cross-check, not as an anchor. Primary 8-K/10-K pages could not be fetched in this session (sec.gov blocked), so figures come from secondary summaries of the releases. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
         "bear": 55.8,
         "base": 67.65,
         "bull": 77.6,
@@ -112976,8 +113001,8 @@
             "target": 77.6
           }
         },
-        "implied_by_close": "At base EPS $3.30 the close of $66.28 implies 20.1x; the analyst-weighted target of about $73 implies 22.1x at base EPS, or EPS about $3.56 at a constant 20.5x.",
-        "sensitivity": "One turn of P/E moves the base target by $3.30 (about 5.0 pp of price return).",
+        "implied_by_close": "At base FY2027 EPS of $3.30 the $66.53 close implies 20.2x, against 20.5x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-02) is $73.00, which needs 22.1x on the same EPS and sits +8.0 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $3.30 (5.0 pp of the $66.53 close); a 5% change in base FY2027 EPS moves it by $3.38 (5.1 pp).",
         "watch_metric": "Adjusted operating margin and constant-currency adjusted EPS growth, which must show Q4 2026 delivery of the flat-to-+5% full-year range (nine-month EPS is -4.1% cc)",
         "next_disclosure": "Q4 and FY2026 earnings release, expected February 2027 (date not confirmed)"
       },
@@ -113374,40 +113399,40 @@
       ]
     },
     "ING": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 33.22,
-        "close_date": "2026-11-13"
+        "close": 29.74,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E in EUR (FY2027 EPS viewed at the 12-month target date), cross-checked to ROTE ~15-16%. ADR ratio 1 ADS = 1 ordinary share; converted at EUR/USD 1.1052 (Banque de France reference rate, 2026-11-13). Analyst EUR targets converted at the same rate.",
-        "bear": 24.87,
-        "base": 35.26,
-        "bull": 42.83,
+        "method": "Forward EPS x P/E in EUR (FY2027 EPS viewed at the 12-month target date), cross-checked to ROTE ~15-16%. ADR ratio 1 ADS = 1 ordinary share; converted at EUR/USD 1.1052 (Banque de France reference rate, 2026-11-13). Analyst EUR targets converted at the same rate. Review 2026-12-04: no results or guidance change; 6-Ks report buyback progress. EUR assumptions kept; USD restated at 1.0801 (1.1052 before).",
+        "bear": 24.3,
+        "base": 34.46,
+        "bull": 41.85,
         "cases": {
           "bear": {
             "driver": "Rate cuts compress NII and credit provisions rise; ROTE falls to low teens",
-            "assumption": "EPS EUR 2.50 at 9.0x",
-            "target": 24.87
+            "assumption": "FY2027 EPS EUR 2.50 at 9x = EUR 22.50, x 1.0801 USD/EUR",
+            "target": 24.3
           },
           "base": {
             "driver": "FY26 EPS about EUR 2.5 (3Q26 net result EUR 1.85bn, ROTE 16.3%); FY27 growth ~15% on fees and volume growth, buybacks",
-            "assumption": "EPS EUR 2.90 at 11.0x",
-            "target": 35.26
+            "assumption": "FY2027 EPS EUR 2.90 at 11x = EUR 31.90, x 1.0801 USD/EUR",
+            "target": 34.46
           },
           "bull": {
             "driver": "Fee growth near 10%, lending growth and buybacks lift ROTE above 17%",
-            "assumption": "EPS EUR 3.10 at 12.5x",
-            "target": 42.83
+            "assumption": "FY2027 EPS EUR 3.10 at 12.5x = EUR 38.75, x 1.0801 USD/EUR",
+            "target": 41.85
           }
         },
-        "implied_by_close": "At base EPS EUR 2.90 the close (about EUR 30.06) implies 10.4x; the analyst mean target (about EUR 35.8) implies 12.3x or EPS about EUR 3.25 at 11x",
-        "sensitivity": "One turn of P/E moves the base target by $3.21 (9.7 pp)",
+        "implied_by_close": "At base FY2027 EPS of EUR 2.90 the $29.74 close implies 9.5x, against 11x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-09) is $40.34, which needs 12.9x on the same EPS and sits +19.8 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $3.13 (10.5 pp of the $29.74 close); a 5% change in base FY2027 EPS moves it by $1.72 (5.8 pp).",
         "watch_metric": "Group ROTE and fee income growth versus 3Q26 ROTE 16.3% and fees up 9.3% year on year",
         "next_disclosure": "FY2026 results, expected early February 2027"
       },
       "dividend_per_share": null,
-      "analyst_notes": "Eight named analysts updated between 29 Oct and 9 Nov 2026 around the 3Q26 print; six are Buy at EUR 35.0-39.4 and Jefferies and BofA are Hold at EUR 31.0 and 30.5. Goldman, Citi, JPM and Barclays raised targets. Horizons are undocumented so none enter the weighted target. The base case sits about one turn of P/E below the Buy group; EPS FY26-27 estimates are provider aggregates.",
+      "analyst_notes": "Base target moved from $35.26 to $34.46 at the 2026-12-04 review. Earlier commentary, written against the old base: Eight named analysts updated between 29 Oct and 9 Nov 2026 around the 3Q26 print; six are Buy at EUR 35.0-39.4 and Jefferies and BofA are Hold at EUR 31.0 and 30.5. Goldman, Citi, JPM and Barclays raised targets. Horizons are undocumented so none enter the weighted target. The base case sits about one turn of P/E below the Buy group; EPS FY26-27 estimates are provider aggregates.",
       "sources": [
         {
           "label": "ING 3Q26 results coverage",
@@ -113433,6 +113458,11 @@
           "label": "Banque de France EUR parities 2026-11-13",
           "url": "https://www.banque-france.fr/en/statistics/rates-and-prices/exchange-rates-daily-parities-2026-11-13",
           "supports": "EUR/USD 1.1052"
+        },
+        {
+          "label": "ECB euro reference rates",
+          "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+          "supports": "USD per EUR on 2026-12-04"
         }
       ],
       "coverage": "partial",
@@ -113787,40 +113817,40 @@
       ]
     },
     "ELV": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 429.69,
-        "close_date": "2026-11-13"
+        "close": 388.96,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, Nov 2027). Management guides 2026 adjusted EPS to at least $29.00 (includes non-recurring investment income) and at least 12% 2027 growth from a baseline of at least $26.75, i.e. about $30.0 base. Diluted shares ~217.6M (Q3 2026), ~$5.0B buyback authorization remaining.",
-        "bear": 322.0,
-        "base": 420.0,
-        "bull": 496.0,
+        "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, Nov 2027). Management guides 2026 adjusted EPS to at least $29.00 (includes non-recurring investment income) and at least 12% 2027 growth from a baseline of at least $26.75, i.e. about $30.0 base. Diluted shares ~217.6M (Q3 2026), ~$5.0B buyback authorization remaining. Review 2026-12-04: management had pointed to about 12% earnings growth for 2027 (reported Nov 13), consistent with the base. On Nov 16 CMS proposed the CRUSH rule with broader retrospective Medicare Advantage audits, and the sector fell. EPS kept; multiples cut (bear 11.5x to 11x, base 14x to 13x, bull 15.5x to 14.5x) for the audit risk.",
+        "bear": 308.0,
+        "base": 390.0,
+        "bull": 464.0,
         "cases": {
           "bear": {
             "driver": "Medicaid and ACA cost trend reverses recent rate-driven gains; 2027 EPS grows only ~5% off the $26.75 baseline",
-            "assumption": "EPS $28.00 at 11.5x",
-            "target": 322.0
+            "assumption": "FY2027 EPS $28.00 at 11x",
+            "target": 308.0
           },
           "base": {
             "driver": "2027 adjusted EPS grows the guided 12% from the $26.75 baseline, helped by buybacks and Medicaid repricing",
-            "assumption": "EPS $30.00 at 14.0x",
-            "target": 420.0
+            "assumption": "FY2027 EPS $30.00 at 13x",
+            "target": 390.0
           },
           "bull": {
             "driver": "Benefit ratio keeps improving from 90.6% in Q3; 2027 EPS grows ~20% off baseline and multiple re-rates",
-            "assumption": "EPS $32.00 at 15.5x",
-            "target": 496.0
+            "assumption": "FY2027 EPS $32.00 at 14.5x",
+            "target": 464.0
           }
         },
-        "implied_by_close": "At base EPS $30.00 the $429.69 close implies 14.3x; the analyst-weighted target (~$475) implies about 15.8x or EPS ~$34",
-        "sensitivity": "One turn of P/E moves the base target by $30 (7.1 pp of the close)",
+        "implied_by_close": "At base FY2027 EPS of $30.00 the $388.96 close implies 13.0x, against 13x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-10-27) is $488.50, which needs 16.3x on the same EPS and sits +25.3 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $30.00 (7.7 pp of the $388.96 close); a 5% change in base FY2027 EPS moves it by $19.50 (5.0 pp).",
         "watch_metric": "Full-year benefit expense ratio and Medicaid margin versus the $26.75 2027 baseline",
         "next_disclosure": "Q4 2026 earnings and 2027 guidance, expected January 2027"
       },
       "dividend_per_share": 6.88,
-      "analyst_notes": "Targets rose across the board after the Oct 21 Q3 beat and guidance raise, with most firms moving up $3-$63. Named targets (about $406-$523) sit above my $420 base because they capitalize roughly 15-16x on EPS near $31-34, versus my 14x on $30. Analyst names are mostly not disclosed in aggregator sources and the target horizon is undocumented, so these calls do not enter the weighted target.",
+      "analyst_notes": "Base target moved from $420.00 to $390.00 at the 2026-12-04 review. Earlier commentary, written against the old base: Targets rose across the board after the Oct 21 Q3 beat and guidance raise, with most firms moving up $3-$63. Named targets (about $406-$523) sit above my $420 base because they capitalize roughly 15-16x on EPS near $31-34, versus my 14x on $30. Analyst names are mostly not disclosed in aggregator sources and the target horizon is undocumented, so these calls do not enter the weighted target.",
       "sources": [
         {
           "label": "Q3 2026 earnings release (8-K)",
@@ -113841,6 +113871,11 @@
           "label": "MarketBeat TD Cowen",
           "url": "https://www.marketbeat.com/instant-alerts/analyst-elevance-health-nyse-elv-stock-price-target-raised-at-td-cowen-2026-10-23/",
           "supports": "analyst targets"
+        },
+        {
+          "label": "StockAnalysis: CMS Medicare Advantage audit rule",
+          "url": "https://stockanalysis.com/news/unitedhealth-humana-fall-cms-medicare-advantage-audit-rule/",
+          "supports": "CMS CRUSH proposal and sector reaction"
         }
       ],
       "coverage": "partial",
@@ -127162,40 +127197,40 @@
       ]
     },
     "INTU": {
-      "researched_at": "2026-11-18",
+      "researched_at": "2026-12-04",
       "research_close": {
-        "close": 341.7,
-        "close_date": "2026-11-13"
+        "close": 276.65,
+        "close_date": "2026-12-04"
       },
       "valuation": {
-        "method": "Forward EPS x P/E, forward period viewed at the 12-month target date (Nov 2027) taken as FY2028 (July 2028) non-GAAP diluted EPS. Anchor: FY2027 guidance of revenue $23.28-23.51B (+9-10%) and non-GAAP EPS $22.88-$23.12; from Aug 1 2026 Intuit no longer excludes share-based compensation, so this is not comparable with FY2026 $24.27. FY2028 EPS is my own assumption: bear $22.50, base $25.50 (about 10% growth), bull $28.00. Per share of the USD Nasdaq listing; no ADR or FX conversion applies.",
-        "bear": 270.0,
-        "base": 382.0,
-        "bull": 504.0,
+        "method": "Forward EPS x P/E, forward period viewed at the 12-month target date (Nov 2027) taken as FY2028 (July 2028) non-GAAP diluted EPS. Anchor: FY2027 guidance of revenue $23.28-23.51B (+9-10%) and non-GAAP EPS $22.88-$23.12; from Aug 1 2026 Intuit no longer excludes share-based compensation, so this is not comparable with FY2026 $24.27. FY2028 EPS is my own assumption: bear $22.50, base $25.50 (about 10% growth), bull $28.00. Per share of the USD Nasdaq listing; no ADR or FX conversion applies. Review 2026-12-04: this review adds the Nov 19 fiscal Q1 report: Q1 non-GAAP EPS $2.91 beat guidance, FY2027 non-GAAP EPS guidance of $22.88-23.12 reiterated, revenue outlook now $23.08-23.37bn (8-9%), and Mailchimp to be sold to Bending Spoons for $3.68bn. The shares fell 19% on the weaker revenue outlook. EPS kept; multiples cut (bear 12x to 11x, base 15x to 13.5x, bull 18x to 16x) for slower growth.",
+        "bear": 247.5,
+        "base": 344.25,
+        "bull": 448.0,
         "cases": {
           "bear": {
             "driver": "AI disruption of TurboTax and small-business software caps growth at mid single digits and the multiple compresses",
-            "assumption": "FY28 EPS $22.50 at 12x",
-            "target": 270.0
+            "assumption": "FY2028 EPS $22.50 at 11x",
+            "target": 247.5
           },
           "base": {
             "driver": "Revenue grows 9-10% as guided, consumer recovers slowly, buybacks add to EPS",
-            "assumption": "FY28 EPS $25.50 at 15x",
-            "target": 382.0
+            "assumption": "FY2028 EPS $25.50 at 13.5x",
+            "target": 344.25
           },
           "bull": {
             "driver": "Mailchimp/QuickBooks AI-led growth re-accelerates revenue toward low double digits and the multiple re-rates",
-            "assumption": "FY28 EPS $28.00 at 18x",
-            "target": 504.0
+            "assumption": "FY2028 EPS $28.00 at 16x",
+            "target": 448.0
           }
         },
-        "implied_by_close": "At FY2027 guide midpoint EPS $23.00 the close of $341.70 implies 14.9x; at base FY2028 EPS $25.50 it implies 13.4x. The named Aug-2026 targets average about $337 (range $290-$430), which is 13.2x base EPS, or EPS $22.5 at 15x.",
-        "sensitivity": "One turn of P/E moves the base target by $25.50 (7.5% of the close).",
-        "watch_metric": "Consumer/TurboTax revenue growth against the 4-6% guide and non-GAAP operating margin on the new SBC-inclusive basis.",
-        "next_disclosure": "Q1 FY2027 results (guide: revenue $4.294-4.313B, EPS $2.44-$2.48), expected late November 2026."
+        "implied_by_close": "At base FY2028 EPS of $25.50 the $276.65 close implies 10.8x, against 13.5x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-08-26) is $331.00, which needs 13.0x on the same EPS and sits -4.8 pp from the base-case return.",
+        "sensitivity": "One turn of the multiple moves the base target by $25.50 (9.2 pp of the $276.65 close); a 5% change in base FY2028 EPS moves it by $17.21 (6.2 pp).",
+        "watch_metric": "Q2 revenue of $4.93-4.95bn and non-GAAP EPS of $3.17-3.22; closing of the Mailchimp sale",
+        "next_disclosure": "Fiscal Q2 2027 results, expected late February 2027"
       },
       "dividend_per_share": null,
-      "analyst_notes": "After the Aug 25 FY2027 guide, firms cut targets: Morgan Stanley $315 from $335, JPMorgan downgraded to Neutral at $331, Piper Sandler $290; Truist held at $350 (from $410) before results and Mizuho stayed Outperform at $430. Targets average about $337, near the close and below the $382 base, a gap equal to roughly 1.5 turns of P/E or about $2.5 of EPS. No horizon is documented, so none enters the weighted target; the sample is thin, comes from aggregators, and some figures conflict across sources.",
+      "analyst_notes": "Updated at the Dec 4 review for the Nov 19 report and Mailchimp sale; multiples were cut. See the implied-by-close line for named targets on file, some of which predate the report.",
       "sources": [
         {
           "label": "Intuit Q4 FY2026 earnings release (8-K)",
@@ -127216,14 +127251,19 @@
           "label": "Barchart JPMorgan downgrades Intuit",
           "url": "https://www.barchart.com/story/news/4138017/jpmorgan-just-downgraded-intuit-stock-here-s-why",
           "supports": "JPMorgan downgrade and target"
+        },
+        {
+          "label": "Intuit Q1 FY2027 release",
+          "url": "https://www.sec.gov/Archives/edgar/data/896878/000089687826000043/fy27q1earningspressrelease.htm",
+          "supports": "Q1 results, guidance, Mailchimp sale"
         }
       ],
       "coverage": "partial",
-      "earnings_at": "2026-08-25T16:05:00-04:00",
+      "earnings_at": "2026-11-19T16:05:00-05:00",
       "split_adjusted": null,
       "ratings": {
         "count": 9,
-        "post_earnings": 7,
+        "post_earnings": 5,
         "earnings_order_unknown": 0,
         "median_age_days": 14,
         "max_weight_pct": 14.400229605711528,
@@ -127257,7 +127297,7 @@
             "bucket": "Hold",
             "issued_at": "2026-08-26",
             "age_days": 100,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://www.barchart.com/story/news/4138017/jpmorgan-just-downgraded-intuit-stock-here-s-why",
             "weight": 0.07425377403076422
           },
@@ -127268,7 +127308,7 @@
             "bucket": "Hold",
             "issued_at": "2026-08-26",
             "age_days": 100,
-            "after_earnings": true,
+            "after_earnings": false,
             "source": "https://app.sentisense.ai/stories/analysts-slash-intuit-price-targets-on-aug-26-new-low-of-290-set-by-piper-sandle-08262026",
             "weight": 0.07425377403076422
           },
@@ -155389,6 +155429,12 @@
         "delta_pp": 17.18249145509227
       },
       {
+        "symbol": "INTU",
+        "upside": 22.98154911713884,
+        "prev_upside": 38.456001640838075,
+        "delta_pp": -15.474452523699235
+      },
+      {
         "symbol": "ORCL",
         "upside": 44.984861259455634,
         "prev_upside": 59.390538881816205,
@@ -155465,6 +155511,12 @@
         "upside": 10.814912976890422,
         "prev_upside": 2.794831569176294,
         "delta_pp": 8.020081407714128
+      },
+      {
+        "symbol": "ELV",
+        "upside": -0.26103353979132204,
+        "prev_upside": 7.755941771950839,
+        "delta_pp": -8.016975311742161
       },
       {
         "symbol": "STX",
@@ -155989,12 +156041,6 @@
         "delta_pp": -2.096121679179353
       },
       {
-        "symbol": "INTU",
-        "upside": 36.397819914797275,
-        "prev_upside": 38.456001640838075,
-        "delta_pp": -2.0581817260408
-      },
-      {
         "symbol": "COR",
         "upside": 7.221238266958879,
         "prev_upside": 9.2328383971056,
@@ -156173,12 +156219,6 @@
         "upside": 2.09598536038999,
         "prev_upside": 0.5110916372671729,
         "delta_pp": 1.5848937231228173
-      },
-      {
-        "symbol": "ING",
-        "upside": 18.94090595045518,
-        "prev_upside": 17.357780502632494,
-        "delta_pp": 1.5831254478226846
       },
       {
         "symbol": "AXP",
@@ -156361,6 +156401,12 @@
         "delta_pp": 1.1486001282160014
       },
       {
+        "symbol": "BNS",
+        "upside": 8.194056172944046,
+        "prev_upside": 9.336785595735755,
+        "delta_pp": -1.1427294227917084
+      },
+      {
         "symbol": "C",
         "upside": 18.4773771721353,
         "prev_upside": 17.34493550511583,
@@ -156371,6 +156417,12 @@
         "upside": 3.989903217905568,
         "prev_upside": 5.113862046870123,
         "delta_pp": -1.1239588289645552
+      },
+      {
+        "symbol": "ING",
+        "upside": 16.241889384452612,
+        "prev_upside": 17.357780502632494,
+        "delta_pp": -1.1158911181798814
       },
       {
         "symbol": "O",
@@ -156805,12 +156857,6 @@
         "delta_pp": 0.41725203511077336
       },
       {
-        "symbol": "ELV",
-        "upside": 7.348736801813943,
-        "prev_upside": 7.755941771950839,
-        "delta_pp": -0.40720497013689627
-      },
-      {
         "symbol": "PG",
         "upside": -1.8628959879187168,
         "prev_upside": -1.4582250468114961,
@@ -156895,6 +156941,12 @@
         "delta_pp": -0.3090470537471589
       },
       {
+        "symbol": "CNQ",
+        "upside": 16.95978341335755,
+        "prev_upside": 16.68937523722246,
+        "delta_pp": 0.2704081761350885
+      },
+      {
         "symbol": "SCCO",
         "upside": -0.2262458254207321,
         "prev_upside": 0.04201680672268908,
@@ -156923,12 +156975,6 @@
         "upside": 2.5178733350958393,
         "prev_upside": 2.2664572258063678,
         "delta_pp": 0.25141610928947156
-      },
-      {
-        "symbol": "BNS",
-        "upside": 9.582906824351628,
-        "prev_upside": 9.336785595735755,
-        "delta_pp": 0.24612122861587338
       },
       {
         "symbol": "LYG",
@@ -157069,12 +157115,6 @@
         "delta_pp": 0.10419605569867407
       },
       {
-        "symbol": "CNQ",
-        "upside": 16.60242138941007,
-        "prev_upside": 16.68937523722246,
-        "delta_pp": -0.08695384781239213
-      },
-      {
         "symbol": "UNP",
         "upside": -5.8293171045089816,
         "prev_upside": -5.745912185889738,
@@ -157151,7 +157191,17 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "AMT",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "ANET",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "ANT",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157231,6 +157281,16 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "BNS",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "BNY",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "BP",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
@@ -157242,6 +157302,11 @@
       },
       {
         "symbol": "BUD",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "BX",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157261,6 +157326,11 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "CCZ",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "CEG",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
@@ -157271,7 +157341,17 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "CMCSA",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "CME",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "CNQ",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157302,6 +157382,16 @@
       },
       {
         "symbol": "CSCO",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "CSX",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "CTAS",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157346,7 +157436,27 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "ELV",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "EMR",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "ENB",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "EQIX",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "EQNR",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157431,6 +157541,11 @@
         "kind": "new"
       },
       {
+        "symbol": "HWM",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "IBM",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
@@ -157441,7 +157556,22 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "ICE",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "ING",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "INTC",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "INTU",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157516,12 +157646,27 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "MDLZ",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "MDT",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
       {
         "symbol": "MFG",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "MMM",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "MNST",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157541,12 +157686,22 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "MRSH",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "MS",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
       {
         "symbol": "MSFT",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "MSI",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157577,6 +157732,11 @@
       },
       {
         "symbol": "NOW",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "NVDA",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157651,7 +157811,17 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "PNC",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "PSX",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "PWR",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -157806,6 +157976,11 @@
         "kind": "refreshed"
       },
       {
+        "symbol": "TT",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
         "symbol": "TTE",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
@@ -157877,6 +158052,11 @@
       },
       {
         "symbol": "WFC",
+        "researched_at": "2026-12-04",
+        "kind": "refreshed"
+      },
+      {
+        "symbol": "WM",
         "researched_at": "2026-12-04",
         "kind": "refreshed"
       },
@@ -158250,6 +158430,14 @@
         "price_change_pct": -1.6289698816359999
       },
       {
+        "symbol": "INTU",
+        "base": 24.435206940177117,
+        "prev_base": 40.178342079189754,
+        "delta_pp": -15.743135139012637,
+        "re_researched": true,
+        "price_change_pct": 1.5192103042090066
+      },
+      {
         "symbol": "ORCL",
         "base": 41.509433962264154,
         "prev_base": 56.003342928777045,
@@ -158270,7 +158458,7 @@
         "base": 51.46603270657734,
         "prev_base": 39.63604967789068,
         "delta_pp": 11.829983028686655,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -7.810320781032076
       },
       {
@@ -158344,6 +158532,14 @@
         "delta_pp": 8.286986000750316,
         "re_researched": true,
         "price_change_pct": -7.215350459879488
+      },
+      {
+        "symbol": "ELV",
+        "base": 0.26737967914438504,
+        "prev_base": 8.395488682994813,
+        "delta_pp": -8.128109003850428,
+        "re_researched": true,
+        "price_change_pct": 0.3845459003277485
       },
       {
         "symbol": "FTNT",
@@ -158678,7 +158874,7 @@
         "base": 9.170305676855895,
         "prev_base": 12.773682473319397,
         "delta_pp": -3.603376796463502,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 3.3006931455605626
       },
       {
@@ -158718,7 +158914,7 @@
         "base": -9.353287012292892,
         "prev_base": -12.741812194978538,
         "delta_pp": 3.3885251826856457,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -3.738166637267004
       },
       {
@@ -158742,7 +158938,7 @@
         "base": 0.7751937984496124,
         "prev_base": 3.976234003656307,
         "delta_pp": -3.2010402052066946,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 3.176416819012795
       },
       {
@@ -158782,7 +158978,7 @@
         "base": -28.357142857142858,
         "prev_base": -25.421348314606742,
         "delta_pp": -2.935794542536115,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 4.097818902842021
       },
       {
@@ -158830,7 +159026,7 @@
         "base": 3.125,
         "prev_base": 5.905006418485238,
         "delta_pp": -2.7800064184852378,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 2.695763799743256
       },
       {
@@ -158894,7 +159090,7 @@
         "base": -1.740262815200663,
         "prev_base": -4.272005905148552,
         "delta_pp": 2.5317430899478888,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -2.5765823952758726
       },
       {
@@ -159042,14 +159238,6 @@
         "price_change_pct": -1.799117630206848
       },
       {
-        "symbol": "INTU",
-        "base": 38.080607265497925,
-        "prev_base": 40.178342079189754,
-        "delta_pp": -2.0977348136918295,
-        "re_researched": false,
-        "price_change_pct": 1.5192103042090066
-      },
-      {
         "symbol": "ARM",
         "base": 4.963132783939526,
         "prev_base": 2.8781383955909368,
@@ -159086,7 +159274,7 @@
         "base": 7.361963190184049,
         "prev_base": 5.379365716579687,
         "delta_pp": 1.9825974736043621,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -1.8466479325572105
       },
       {
@@ -159174,7 +159362,7 @@
         "base": -2.8689630362442666,
         "prev_base": -1.0943724529511425,
         "delta_pp": -1.7745905832931241,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 1.8270067310774296
       },
       {
@@ -159182,7 +159370,7 @@
         "base": 1.0830324909747293,
         "prev_base": -0.6852075775896815,
         "delta_pp": 1.7682400685644108,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -1.7492946392583697
       },
       {
@@ -159290,14 +159478,6 @@
         "price_change_pct": 1.7446098844583036
       },
       {
-        "symbol": "ING",
-        "base": 18.560860793544048,
-        "prev_base": 16.98739216987392,
-        "delta_pp": 1.5734686236701272,
-        "re_researched": false,
-        "price_change_pct": -1.3271400132714106
-      },
-      {
         "symbol": "AMGN",
         "base": -8.004532811373236,
         "prev_base": -6.496062992125984,
@@ -159334,7 +159514,7 @@
         "base": -0.017966223499820338,
         "prev_base": -1.5044247787610618,
         "delta_pp": 1.4864585552612415,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -1.4867256637168147
       },
       {
@@ -159414,7 +159594,7 @@
         "base": 9.244560010948407,
         "prev_base": 7.8789107372119735,
         "delta_pp": 1.365649273736433,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -1.2500844651665788
       },
       {
@@ -159502,8 +159682,16 @@
         "base": 0.5948215535339398,
         "prev_base": -0.5835314458612492,
         "delta_pp": 1.1783529993951891,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -1.1713853468770297
+      },
+      {
+        "symbol": "BNS",
+        "base": 9.825900310040543,
+        "prev_base": 10.99476439790576,
+        "delta_pp": -1.1688640878652166,
+        "re_researched": true,
+        "price_change_pct": -0.2141837220371312
       },
       {
         "symbol": "RCL",
@@ -159520,6 +159708,14 @@
         "delta_pp": -1.1240914533960846,
         "re_researched": false,
         "price_change_pct": 1.090604026845643
+      },
+      {
+        "symbol": "ING",
+        "base": 15.870880968392736,
+        "prev_base": 16.98739216987392,
+        "delta_pp": -1.1165112014811847,
+        "re_researched": true,
+        "price_change_pct": -1.3271400132714106
       },
       {
         "symbol": "IMO",
@@ -159638,7 +159834,7 @@
         "base": 2.528434661647983,
         "prev_base": 3.5023955063604824,
         "delta_pp": -0.9739608447124994,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 0.9499421774326722
       },
       {
@@ -159742,7 +159938,7 @@
         "base": 1.0544407283537718,
         "prev_base": 1.9112755890757482,
         "delta_pp": -0.8568348607219765,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 0.8478943177027132
       },
       {
@@ -159798,7 +159994,7 @@
         "base": 11.126773799454938,
         "prev_base": 10.31812669092266,
         "delta_pp": 0.8086471085322771,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -0.7276798208788127
       },
       {
@@ -159934,7 +160130,7 @@
         "base": 1.0313216195569137,
         "prev_base": 0.4176157934700076,
         "delta_pp": 0.6137058260869062,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -0.6074411541381886
       },
       {
@@ -159958,7 +160154,7 @@
         "base": 4.144969797958758,
         "prev_base": 4.728491386081584,
         "delta_pp": -0.5835215881228253,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 0.5602974289155238
       },
       {
@@ -160090,14 +160286,6 @@
         "price_change_pct": 0.4484304932735439
       },
       {
-        "symbol": "ELV",
-        "base": 7.9802550390785685,
-        "prev_base": 8.395488682994813,
-        "delta_pp": -0.4152336439162445,
-        "re_researched": false,
-        "price_change_pct": 0.3845459003277485
-      },
-      {
         "symbol": "PG",
         "base": -1.8080509438253354,
         "prev_base": -1.398801027690551,
@@ -160198,7 +160386,7 @@
         "base": 0.5797832114948324,
         "prev_base": 0.25125628140703515,
         "delta_pp": 0.3285269300877972,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -0.3266331658291377
       },
       {
@@ -160258,11 +160446,19 @@
         "price_change_pct": 0.24215740231150473
       },
       {
+        "symbol": "CNQ",
+        "base": 18.301486199575372,
+        "prev_base": 18.0407989800255,
+        "delta_pp": 0.2606872195498724,
+        "re_researched": true,
+        "price_change_pct": 0.08499787505311662
+      },
+      {
         "symbol": "EQIX",
         "base": 12.36841067697039,
         "prev_base": 12.11203335824712,
         "delta_pp": 0.2563773187232705,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -0.22815782227293413
       },
       {
@@ -160298,14 +160494,6 @@
         "price_change_pct": 0.2466592578537874
       },
       {
-        "symbol": "BNS",
-        "base": 11.233007393274505,
-        "prev_base": 10.99476439790576,
-        "delta_pp": 0.23824299536874527,
-        "re_researched": false,
-        "price_change_pct": -0.2141837220371312
-      },
-      {
         "symbol": "TDG",
         "base": 12.711831882433875,
         "prev_base": 12.499179736203162,
@@ -160326,7 +160514,7 @@
         "base": -8.742967000017638,
         "prev_base": -8.533243764032033,
         "delta_pp": -0.20972323598560472,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 0.22981597044213764
       },
       {
@@ -160478,7 +160666,7 @@
         "base": 1.6834510747031415,
         "prev_base": 1.7905507071922961,
         "delta_pp": -0.10709963248915466,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": 0.10532651218779776
       },
       {
@@ -160486,16 +160674,8 @@
         "base": 8.278089410164881,
         "prev_base": 8.173893354466207,
         "delta_pp": 0.10419605569867407,
-        "re_researched": false,
+        "re_researched": true,
         "price_change_pct": -0.09623004641683419
-      },
-      {
-        "symbol": "CNQ",
-        "base": 17.940552016985137,
-        "prev_base": 18.0407989800255,
-        "delta_pp": -0.1002469630403624,
-        "re_researched": false,
-        "price_change_pct": 0.08499787505311662
       },
       {
         "symbol": "UNP",

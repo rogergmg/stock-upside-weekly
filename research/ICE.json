@@ -1,10 +1,10 @@
 {
  "issuer_id": "Intercontinental Exchange, Inc.",
  "symbol": "ICE",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 178.51,
-  "close_date": "2026-11-13"
+  "close": 176.49,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T08:00:00-04:00",
@@ -157,7 +157,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date. Q3 2026 adjusted EPS $2.02 (+18%), 9M $6.27; FY2026 approx $8.27 assuming Q4 near $2.00; Q4 diluted shares guided 558-563m. FY2027 modelled on recurring revenue growth (exchange ~9%, FI&D ~8% guided for 2026), stable margin and buybacks; MarketAxess acquisition (expected close Q1 2027) excluded as terms and financing not modelled, buybacks paused after close per CFO.",
+  "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date. Q3 2026 adjusted EPS $2.02 (+18%), 9M $6.27; FY2026 approx $8.27 assuming Q4 near $2.00; Q4 diluted shares guided 558-563m. FY2027 modelled on recurring revenue growth (exchange ~9%, FI&D ~8% guided for 2026), stable margin and buybacks; MarketAxess acquisition (expected close Q1 2027) excluded as terms and financing not modelled, buybacks paused after close per CFO. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 153.0,
   "base": 191.1,
   "bull": 220.8,
@@ -178,8 +178,8 @@
     "target": 220.8
    }
   },
-  "implied_by_close": "At base EPS $9.10 the close implies 19.6x; the analyst-weighted target is not computable (no 12-month horizons documented, so none weighted); a $190 target implies 20.9x or EPS $9.05 at 21x",
-  "sensitivity": "One turn of P/E moves the base target by $9.10 (5.1 pp)",
+  "implied_by_close": "At base FY2027 EPS of $9.10 the $176.49 close implies 19.4x, against 21x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-10-30) is $195.00, which needs 21.4x on the same EPS and sits +2.2 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $9.10 (5.2 pp of the $176.49 close); a 5% change in base FY2027 EPS moves it by $9.55 (5.4 pp).",
   "watch_metric": "Futures and options ADV and exchange recurring revenue growth versus the 9% guide, plus MarketAxess closing and leverage",
   "next_disclosure": "Q4 2026 earnings, February 4, 2027"
  },

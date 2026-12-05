@@ -1,10 +1,10 @@
 {
  "issuer_id": "Elevance Health, Inc.",
  "symbol": "ELV",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 429.69,
-  "close_date": "2026-11-13"
+  "close": 388.96,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-21T06:00:00-04:00",
@@ -148,34 +148,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, Nov 2027). Management guides 2026 adjusted EPS to at least $29.00 (includes non-recurring investment income) and at least 12% 2027 growth from a baseline of at least $26.75, i.e. about $30.0 base. Diluted shares ~217.6M (Q3 2026), ~$5.0B buyback authorization remaining.",
-  "bear": 322.0,
-  "base": 420.0,
-  "bull": 496.0,
+  "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, Nov 2027). Management guides 2026 adjusted EPS to at least $29.00 (includes non-recurring investment income) and at least 12% 2027 growth from a baseline of at least $26.75, i.e. about $30.0 base. Diluted shares ~217.6M (Q3 2026), ~$5.0B buyback authorization remaining. Review 2026-12-04: management had pointed to about 12% earnings growth for 2027 (reported Nov 13), consistent with the base. On Nov 16 CMS proposed the CRUSH rule with broader retrospective Medicare Advantage audits, and the sector fell. EPS kept; multiples cut (bear 11.5x to 11x, base 14x to 13x, bull 15.5x to 14.5x) for the audit risk.",
+  "bear": 308.0,
+  "base": 390.0,
+  "bull": 464.0,
   "cases": {
    "bear": {
     "driver": "Medicaid and ACA cost trend reverses recent rate-driven gains; 2027 EPS grows only ~5% off the $26.75 baseline",
-    "assumption": "EPS $28.00 at 11.5x",
-    "target": 322.0
+    "assumption": "FY2027 EPS $28.00 at 11x",
+    "target": 308.0
    },
    "base": {
     "driver": "2027 adjusted EPS grows the guided 12% from the $26.75 baseline, helped by buybacks and Medicaid repricing",
-    "assumption": "EPS $30.00 at 14.0x",
-    "target": 420.0
+    "assumption": "FY2027 EPS $30.00 at 13x",
+    "target": 390.0
    },
    "bull": {
     "driver": "Benefit ratio keeps improving from 90.6% in Q3; 2027 EPS grows ~20% off baseline and multiple re-rates",
-    "assumption": "EPS $32.00 at 15.5x",
-    "target": 496.0
+    "assumption": "FY2027 EPS $32.00 at 14.5x",
+    "target": 464.0
    }
   },
-  "implied_by_close": "At base EPS $30.00 the $429.69 close implies 14.3x; the analyst-weighted target (~$475) implies about 15.8x or EPS ~$34",
-  "sensitivity": "One turn of P/E moves the base target by $30 (7.1 pp of the close)",
+  "implied_by_close": "At base FY2027 EPS of $30.00 the $388.96 close implies 13.0x, against 13x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-10-27) is $488.50, which needs 16.3x on the same EPS and sits +25.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $30.00 (7.7 pp of the $388.96 close); a 5% change in base FY2027 EPS moves it by $19.50 (5.0 pp).",
   "watch_metric": "Full-year benefit expense ratio and Medicaid margin versus the $26.75 2027 baseline",
   "next_disclosure": "Q4 2026 earnings and 2027 guidance, expected January 2027"
  },
  "dividend_per_share": 6.88,
- "analyst_notes": "Targets rose across the board after the Oct 21 Q3 beat and guidance raise, with most firms moving up $3-$63. Named targets (about $406-$523) sit above my $420 base because they capitalize roughly 15-16x on EPS near $31-34, versus my 14x on $30. Analyst names are mostly not disclosed in aggregator sources and the target horizon is undocumented, so these calls do not enter the weighted target.",
+ "analyst_notes": "Base target moved from $420.00 to $390.00 at the 2026-12-04 review. Earlier commentary, written against the old base: Targets rose across the board after the Oct 21 Q3 beat and guidance raise, with most firms moving up $3-$63. Named targets (about $406-$523) sit above my $420 base because they capitalize roughly 15-16x on EPS near $31-34, versus my 14x on $30. Analyst names are mostly not disclosed in aggregator sources and the target horizon is undocumented, so these calls do not enter the weighted target.",
  "sources": [
   {
    "label": "Q3 2026 earnings release (8-K)",
@@ -196,6 +196,11 @@
    "label": "MarketBeat TD Cowen",
    "url": "https://www.marketbeat.com/instant-alerts/analyst-elevance-health-nyse-elv-stock-price-target-raised-at-td-cowen-2026-10-23/",
    "supports": "analyst targets"
+  },
+  {
+   "label": "StockAnalysis: CMS Medicare Advantage audit rule",
+   "url": "https://stockanalysis.com/news/unitedhealth-humana-fall-cms-medicare-advantage-audit-rule/",
+   "supports": "CMS CRUSH proposal and sector reaction"
   }
  ]
 }

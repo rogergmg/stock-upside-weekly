@@ -1,13 +1,13 @@
 {
  "issuer_id": "The Bank of Nova Scotia",
  "symbol": "BNS",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 92.54,
-  "close_date": "2026-11-13"
+  "close": 83.86,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-25T06:00:00-04:00",
+ "earnings_at": "2026-12-02T07:00:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -176,34 +176,34 @@
   }
  ],
  "valuation": {
-  "method": "Bank: forward P/E on FY2027 (year to Oct 2027) adjusted EPS viewed at Nov 2027, computed in CAD and converted once to USD. NYSE BNS is the common share itself (ratio 1:1, no ADR conversion). FX: 1.4257 CAD per USD (Bank of Canada rate for 2026-11-13, held constant; same as used for other Canadian banks in this set). Earnings base: nine-month FY2026 adjusted EPS C$6.35 (Q3 C$2.28) plus Q4 at about C$2.30 gives about C$8.65; base FY2027 C$9.50 (+10%). Base 9.50 x 14x = C$133.0 = US$93.28. Bear 8.65 x 11.5x = C$99.48 = US$69.78. Bull 10.40 x 15.5x = C$161.2 = US$113.07. P/E used because tangible book was not sourced. Dividend assumed C$1.14 per quarter (Q2 declared level; later raise not verified), C$4.56 a year = US$3.20.",
-  "bear": 69.78,
-  "base": 93.28,
-  "bull": 113.07,
+  "method": "Bank: forward P/E on FY2027 (year to Oct 2027) adjusted EPS viewed at Nov 2027, computed in CAD and converted once to USD. NYSE BNS is the common share itself (ratio 1:1, no ADR conversion). FX: 1.4257 CAD per USD (Bank of Canada rate for 2026-11-13, held constant; same as used for other Canadian banks in this set). Earnings base: nine-month FY2026 adjusted EPS C$6.35 (Q3 C$2.28) plus Q4 at about C$2.30 gives about C$8.65; base FY2027 C$9.50 (+10%). Base 9.50 x 14x = C$133.0 = US$93.28. Bear 8.65 x 11.5x = C$99.48 = US$69.78. Bull 10.40 x 15.5x = C$161.2 = US$113.07. P/E used because tangible book was not sourced. Dividend assumed C$1.14 per quarter (Q2 declared level; later raise not verified), C$4.56 a year = US$3.20. Review 2026-12-04: Q4 results on Dec 2: FY2026 adjusted EPS C$8.51 (earlier estimate C$8.65, +20%), adjusted ROE 13.5% against a 14%+ objective. FY2027 EPS reset to flat in bear (C$8.51), about 10% growth in base (C$9.35) and 20% in bull (C$10.20). Multiples unchanged; USD at the Bank of Canada Dec 4 rate of 1.4213.",
+  "bear": 68.86,
+  "base": 92.1,
+  "bull": 111.24,
   "cases": {
    "bear": {
-    "driver": "Credit losses and international restructuring hold FY2027 EPS flat and the multiple compresses.",
-    "assumption": "EPS C$8.65 at 11.5x = C$99.48 = US$69.78",
-    "target": 69.78
+    "driver": "FY2027 EPS stalls at the FY2026 level",
+    "assumption": "FY2027 adjusted EPS C$8.51 at 11.5x = C$97.86, / 1.4213 CAD per USD",
+    "target": 68.86
    },
    "base": {
-    "driver": "Reset strategy, Canadian banking margin expansion, markets strength and buybacks lift EPS about 10%; multiple near today's.",
-    "assumption": "EPS C$9.50 at 14x = C$133.0 = US$93.28",
-    "target": 93.28
+    "driver": "About 10% growth on C$8.51 as ROE moves above 14%",
+    "assumption": "FY2027 adjusted EPS C$9.35 at 14x = C$130.90, / 1.4213 CAD per USD",
+    "target": 92.1
    },
    "bull": {
     "driver": "ROE moves well above the 14% target, EPS grows 20% and the multiple re-rates toward peers.",
-    "assumption": "EPS C$10.40 at 15.5x = C$161.2 = US$113.07",
-    "target": 113.07
+    "assumption": "FY2027 adjusted EPS C$10.20 at 15.5x = C$158.10, / 1.4213 CAD per USD",
+    "target": 111.24
    }
   },
-  "implied_by_close": "At base EPS C$9.50 the close (about C$131.9 at 1.4257) implies about 13.9x; the analyst average target of about US$92 implies about 13.8x or EPS about C$9.4 at 14x.",
-  "sensitivity": "One turn of P/E moves the base target by about US$6.66 (7.1 pp).",
-  "watch_metric": "Q4 FY2026 adjusted EPS versus about C$2.30 and adjusted ROE versus the 14% target.",
-  "next_disclosure": "Q4 FY2026 results, expected early December 2026 (date not verified)."
+  "implied_by_close": "At base FY2027 adjusted EPS of C$9.35 the $83.86 close implies 12.7x, against 14x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-12) is $92.00, which needs 14.0x on the same EPS and sits -0.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $6.58 (7.8 pp of the $83.86 close); a 5% change in base FY2027 adjusted EPS moves it by $4.60 (5.5 pp).",
+  "watch_metric": "Adjusted ROE against the 14%+ objective and provisions",
+  "next_disclosure": "Q1 FY2027 results, expected late February 2027"
  },
  "dividend_per_share": 3.2,
- "analyst_notes": "Seven named analysts since the Aug 25 Q3 release: six Hold, one Buy (National Bank); targets US$84 to US$99, averaging about US$92, so analyst upside is near zero. Most raised targets modestly after the Q3 beat. A Raymond James Buy at US$100 dated Nov 17 is after the reference close and excluded. Horizons are not documented, so none are weighted.",
+ "analyst_notes": "Base target moved from $93.28 to $92.10 at the 2026-12-04 review. Earlier commentary, written against the old base: Seven named analysts since the Aug 25 Q3 release: six Hold, one Buy (National Bank); targets US$84 to US$99, averaging about US$92, so analyst upside is near zero. Most raised targets modestly after the Q3 beat. A Raymond James Buy at US$100 dated Nov 17 is after the reference close and excluded. Horizons are not documented, so none are weighted.",
  "sources": [
   {
    "label": "StockAnalysis BNS ratings",
@@ -219,6 +219,16 @@
    "label": "Scotiabank Q3 2026 press release PDF",
    "url": "https://www.scotiabank.com/content/dam/scotiabank/corporate/quarterly-reports/2026/q3/Q326_Quarterly_Press_Release-EN.pdf",
    "supports": "EPS, ROE, CET1"
+  },
+  {
+   "label": "Scotiabank Q4 FY2026 results (6-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000009631/000119312526484394/d144450dex991.htm",
+   "supports": "FY2026 EPS and ROE"
+  },
+  {
+   "label": "Bank of Canada Valet USD/CAD",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+   "supports": "FX rate on 2026-12-04"
   }
  ]
 }

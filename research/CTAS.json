@@ -1,10 +1,10 @@
 {
  "issuer_id": "Cintas Corporation",
  "symbol": "CTAS",
- "researched_at": "2026-11-21",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 220.01,
-  "close_date": "2026-11-20"
+  "close": 222.38,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-09-23T08:30:00-04:00",
@@ -196,7 +196,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. At the 12-month target date (Nov 2027) an investor prices FY2028 (year to May 2028) diluted EPS. Anchored on FY2027 adjusted EPS guidance of $5.45-$5.54 (Sep 23, 2026 release; standalone, excludes the pending UniFirst acquisition and its transaction costs), grown at the operating assumptions below. UniFirst ($155 cash + 0.772 CTAS shares per UniFirst share, ~$5.5bn EV, expected close 2H calendar 2026) is excluded from all cases; financing and share issuance would shift EPS and are unquantified here. Price-only targets; USD per share of the US listing.",
+  "method": "Forward EPS x P/E. At the 12-month target date (Nov 2027) an investor prices FY2028 (year to May 2028) diluted EPS. Anchored on FY2027 adjusted EPS guidance of $5.45-$5.54 (Sep 23, 2026 release; standalone, excludes the pending UniFirst acquisition and its transaction costs), grown at the operating assumptions below. UniFirst ($155 cash + 0.772 CTAS shares per UniFirst share, ~$5.5bn EV, expected close 2H calendar 2026) is excluded from all cases; financing and share issuance would shift EPS and are unquantified here. Price-only targets; USD per share of the US listing. Review 2026-12-04: on Dec 2 the FTC and states sued to block the $5.5bn UniFirst acquisition. All cases already exclude the deal, so targets are kept; a blocked deal would remove integration upside and transaction risk.",
   "bear": 166.75,
   "base": 216.0,
   "bull": 248.0,
@@ -217,8 +217,8 @@
     "target": 248.0
    }
   },
-  "implied_by_close": "At base EPS of $6.00 the $220.01 close implies 36.7x FY2028 EPS (40.0x the $5.50 FY2027 guide midpoint). The sample's equal-weight target is about $223, which implies about 37x base EPS, or about $6.20 EPS at a constant 36x (about 3% above the model).",
-  "sensitivity": "One turn of P/E moves the base target by $6.00 (2.7 pp of the close); a $0.10 change in FY2028 EPS moves it by $3.60.",
+  "implied_by_close": "At base FY2028 EPS of $6.00 the $222.38 close implies 37.1x, against 36x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-09-30) is $230.00, which needs 38.3x on the same EPS and sits +6.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $6.00 (2.7 pp of the $222.38 close); a 5% change in base FY2028 EPS moves it by $10.80 (4.9 pp).",
   "watch_metric": "Organic revenue growth and operating margin in Uniform Rental and Facility Services against the FY2027 guide of $12.15-$12.27bn revenue and $5.45-$5.54 EPS; plus UniFirst closing terms and financing.",
   "next_disclosure": "Fiscal 2027 second-quarter results, expected in December 2026 (date per company; confirm on the company's investor page)."
  },

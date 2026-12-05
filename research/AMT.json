@@ -1,10 +1,10 @@
 {
  "issuer_id": "American Tower Corporation",
  "symbol": "AMT",
- "researched_at": "2026-11-21",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 184.21,
-  "close_date": "2026-11-20"
+  "close": 187.78,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-27T07:00:00-04:00",
@@ -155,7 +155,7 @@
   }
  ],
  "valuation": {
-  "method": "REIT AFFO per share x multiple: FY2027 AFFO/share (company calls 2026 the trough, with inflection in 2027) times a justified P/AFFO at the 12-month target date. FY2026 guidance midpoint $11.10 (range $11.04-$11.16) is the anchor; FY2027 is my assumption, not company guidance. No FX: USD-listed common shares.",
+  "method": "REIT AFFO per share x multiple: FY2027 AFFO/share (company calls 2026 the trough, with inflection in 2027) times a justified P/AFFO at the 12-month target date. FY2026 guidance midpoint $11.10 (range $11.04-$11.16) is the anchor; FY2027 is my assumption, not company guidance. No FX: USD-listed common shares. Review 2026-12-04: on Nov 23 American Tower announced a proposed DISH/EchoStar settlement with a $525m cash payment due by Dec 31 (about $1 a share, one-off), and on Nov 25 issued EUR 1.2bn of notes. Neither changes recurring AFFO materially. Targets kept.",
   "bear": 168.0,
   "base": 205.0,
   "bull": 230.0,
@@ -176,8 +176,8 @@
     "target": 230.0
    }
   },
-  "implied_by_close": "At base AFFO $11.70 the close implies 15.7x; the equal-weight mean of the four named targets (about $210; not a weighted target because horizons are undocumented) implies roughly 17.9x base AFFO, or about $12.00 AFFO at 17.5x.",
-  "sensitivity": "One turn of P/AFFO moves the base target by $11.70 (6.4 pp of the close)",
+  "implied_by_close": "At base AFFO per share of $11.70 the $187.78 close implies 16.0x, against 17.5x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-09-30) is $209.50, which needs 17.9x on the same EPS and sits +2.4 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $11.70 (6.2 pp of the $187.78 close); a 5% change in base AFFO per share moves it by $10.25 (5.5 pp).",
   "watch_metric": "Organic tenant billings growth ex-DISH and full-year 2027 AFFO per share guidance versus $11.70",
   "next_disclosure": "Q4/FY2026 results and 2027 outlook, expected around late February 2027; date not yet confirmed"
  },
@@ -213,6 +213,11 @@
    "label": "Investing.com AMT consensus page",
    "url": "https://www.investing.com/equities/amer-tower-corp-consensus-estimates",
    "supports": "Mizuho Buy, $220 target, Jul 29"
+  },
+  {
+   "label": "American Tower 8-K, Nov 23, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000169/amt-20261123.htm",
+   "supports": "DISH/EchoStar settlement"
   }
  ]
 }

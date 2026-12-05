@@ -1,10 +1,10 @@
 {
  "issuer_id": "Canadian Natural Resources Limited",
  "symbol": "CNQ",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 49.75,
-  "close_date": "2026-11-13"
+  "close": 47.1,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-05T07:00:00-05:00",
@@ -138,29 +138,29 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 diluted adjusted EPS viewed at the Nov 2027 target date) with mid-cycle commodity logic. CNQ US listing is the ordinary share, ratio 1:1, so no ADR ratio; reporting currency is CAD, converted at USD/CAD 1.4257 (Bank of Canada rate for 2026-11-13 per a secondary report). FY2026 anchor: 9M diluted adjusted EPS C$5.01 (Q3 C$1.65, Q2 C$2.19) plus an assumed Q4 of about C$1.6, giving about C$6.6. FY2027 EPS and multiples are our assumptions, not a sourced forecast. Analyst targets are C$ values converted at the same FX.",
-  "bear": 36.82,
-  "base": 55.55,
-  "bull": 72.95,
+  "method": "Forward EPS x P/E (FY2027 diluted adjusted EPS viewed at the Nov 2027 target date) with mid-cycle commodity logic. CNQ US listing is the ordinary share, ratio 1:1, so no ADR ratio; reporting currency is CAD, converted at USD/CAD 1.4257 (Bank of Canada rate for 2026-11-13 per a secondary report). FY2026 anchor: 9M diluted adjusted EPS C$5.01 (Q3 C$1.65, Q2 C$2.19) plus an assumed Q4 of about C$1.6, giving about C$6.6. FY2027 EPS and multiples are our assumptions, not a sourced forecast. Analyst targets are C$ values converted at the same FX. Review 2026-12-04: on Nov 16 Canadian Natural agreed to buy Advantage Energy in a deal of about $1.77bn, small relative to its size and not separately modelled. CAD assumptions kept; USD at the Bank of Canada Dec 4 rate of 1.4213 (1.4257 before).",
+  "bear": 36.94,
+  "base": 55.72,
+  "bull": 73.17,
   "cases": {
    "bear": {
     "driver": "WTI falls well below the Q3 US$85.68 average, WCS differentials widen, multiple compresses.",
-    "assumption": "FY2027 EPS C$5.00 at 10.5x = C$52.50 = US$36.82",
-    "target": 36.82
+    "assumption": "FY2027 EPS C$5.00 at 10.5x = C$52.50, / 1.4213 CAD per USD",
+    "target": 36.94
    },
    "base": {
     "driver": "Prices ease from Q3 levels, production holds near 1.65 MMboe/d, net debt below the C$13B target so returns stay high (buybacks 58.2M shares YTD).",
-    "assumption": "FY2027 EPS C$6.60 at 12x = C$79.20 = US$55.55",
-    "target": 55.55
+    "assumption": "FY2027 EPS C$6.60 at 12x = C$79.20, / 1.4213 CAD per USD",
+    "target": 55.72
    },
    "bull": {
     "driver": "Strip stays near current levels, volumes and buybacks lift per-share earnings, premium multiple for low-decline oil sands.",
-    "assumption": "FY2027 EPS C$8.00 at 13x = C$104.00 = US$72.95",
-    "target": 72.95
+    "assumption": "FY2027 EPS C$8.00 at 13x = C$104.00, / 1.4213 CAD per USD",
+    "target": 73.17
    }
   },
-  "implied_by_close": "Close US$49.75 = C$70.93; at base EPS C$6.60 that is 10.7x. The analyst targets found (C$59 to C$80, about US$41 to US$56) imply roughly 9x to 12x on the same EPS.",
-  "sensitivity": "One turn of P/E moves the base target by US$4.63 (8.3%); C$1.00 of EPS at 12x moves it by US$8.42.",
+  "implied_by_close": "At base FY2027 EPS of C$6.60 the $47.10 close implies 10.1x, against 12x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-05-04) is $46.30, which needs 10.0x on the same EPS and sits -20.0 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $4.64 (9.9 pp of the $47.10 close); a 5% change in base FY2027 EPS moves it by $2.79 (5.9 pp).",
   "watch_metric": "Realized WTI/WCS price and annual production vs about 1.65 MMboe/d, plus net debt vs the C$13B target",
   "next_disclosure": "Q4 and full-year 2026 results, expected early March 2027"
  },
@@ -186,6 +186,11 @@
    "label": "Wells Fargo target",
    "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-natural-resources-cnq-price-072120662.html",
    "supports": "analyst event"
+  },
+  {
+   "label": "Bank of Canada Valet USD/CAD",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+   "supports": "FX rate on 2026-12-04"
   }
  ]
 }

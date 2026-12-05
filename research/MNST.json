@@ -1,10 +1,10 @@
 {
   "issuer_id": "Monster Beverage Corporation",
   "symbol": "MNST",
-  "researched_at": "2026-11-21",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 43.69,
-    "close_date": "2026-11-20"
+    "close": 45.15,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-05T16:00:00-05:00",
@@ -221,7 +221,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 diluted EPS, split-adjusted after the 2-for-1 split effective 2026-08-11, viewed at the Nov-2027 target date). FY2026E base ~$1.16 = 9M-2026 diluted EPS $0.87 (reported) + ~$0.29 Q4 (third-party aggregate estimate, not company guidance). FY2027 EPS and multiples are my model assumptions.",
+    "method": "Forward EPS x P/E (FY2027 diluted EPS, split-adjusted after the 2-for-1 split effective 2026-08-11, viewed at the Nov-2027 target date). FY2026E base ~$1.16 = 9M-2026 diluted EPS $0.87 (reported) + ~$0.29 Q4 (third-party aggregate estimate, not company guidance). FY2027 EPS and multiples are my model assumptions. Review 2026-12-04: Monster held an investor day around Dec 1 (8-K furnished); no change to the earnings inputs was identified. Targets kept.",
     "bear": 33.6,
     "base": 45.5,
     "bull": 55.2,
@@ -242,8 +242,8 @@
         "target": 55.2
       }
     },
-    "implied_by_close": "At base EPS $1.30 the $43.69 close implies 33.6x; the equal-weight named-analyst target of about $52.4 (8 firms) implies about 40.3x on $1.30, or EPS of about $1.50 at 35x. Close is 37.7x FY2026E EPS $1.16.",
-    "sensitivity": "One turn of P/E moves the base target by $1.30 (3.0 pp of the close); $0.10 of EPS moves it by $3.50 at 35x (8.0 pp).",
+    "implied_by_close": "At base FY2027 EPS of $1.30 the $45.15 close implies 34.7x, against 35x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-12-04) is $52.00, which needs 40.0x on the same EPS and sits +14.4 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $1.30 (2.9 pp of the $45.15 close); a 5% change in base FY2027 EPS moves it by $2.27 (5.0 pp).",
     "watch_metric": "Gross margin (Q3 2026: 54.7% vs 55.7% a year earlier) and international sales growth (+28.1% in Q3); gross margin above 55.5% supports the base case, below 54% points toward the bear case.",
     "next_disclosure": "Q4 and FY2026 results, expected around late February 2027 (date not confirmed in sources); 10-K to follow."
   },

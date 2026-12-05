@@ -1,17 +1,17 @@
 {
   "issuer_id": "Comcast Holdings ZONES",
   "symbol": "CCZ",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 62.32,
-    "close_date": "2026-11-13"
+    "close": 64.0,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-22T08:30:00-04:00",
   "coverage": "unavailable",
   "events": [],
   "valuation": {
-    "method": "Fixed-income / exchangeable debenture valuation (12-month horizon): pull-to-par and credit-spread sensitivity on Comcast Holdings Corp. 2.0% Exchangeable Subordinated Debentures due 2029 (guaranteed by Comcast Corporation), plus embedded reference-equity exchange option value.",
+    "method": "Fixed-income / exchangeable debenture valuation (12-month horizon): pull-to-par and credit-spread sensitivity on Comcast Holdings Corp. 2.0% Exchangeable Subordinated Debentures due 2029 (guaranteed by Comcast Corporation), plus embedded reference-equity exchange option value. Review 2026-12-04: no change at Comcast affecting the debenture's credit or exchange terms was found; valuation kept.",
     "bear": 56.0,
     "base": 66.0,
     "bull": 72.0,
@@ -32,7 +32,7 @@
         "target": 72.0
       }
     },
-    "implied_by_close": "At $62.32, the 2.0% debenture trades at a discount to par, pricing in subordinated duration/credit risk and limited near-term exchange-option value; no named equity analyst targets exist for comparison.",
+    "implied_by_close": "At $64.00 the debenture trades close to the $66 base, which assumes 12 months of carry and pull-to-par at stable subordinated yields.",
     "sensitivity": "A 100 bps parallel shift in subordinated discount yield over a ~2-year remaining effective duration moves the 12-month target by roughly $1.25-$1.50 (~2.0-2.4 pp).",
     "watch_metric": "Comcast Corporation consolidated net leverage, free cash flow, and 10-Q/10-K Long-Term Debt / ZONES carrying value disclosures",
     "next_disclosure": "Comcast Corporation Q4 / FY2026 Form 10-K (expected February 2027)"

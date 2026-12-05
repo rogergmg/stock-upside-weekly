@@ -1,10 +1,10 @@
 {
  "issuer_id": "Howmet Aerospace Inc.",
  "symbol": "HWM",
- "researched_at": "2026-11-21",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 209.16,
-  "close_date": "2026-11-20"
+  "close": 228.64,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T08:30:00-04:00",
@@ -85,7 +85,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: adjusted EPS over the 12 months after the 2027-11 target date (blend of FY2027 and FY2028) times a justified P/E, plus buyback-reduced share count. FY2026 guidance adj. EPS $5.49-5.51; FY2027 revenue guided ~$11.5B (+12%). Model EPS figures are my assumptions, not company guidance.",
+  "method": "Forward EPS x P/E: adjusted EPS over the 12 months after the 2027-11 target date (blend of FY2027 and FY2028) times a justified P/E, plus buyback-reduced share count. FY2026 guidance adj. EPS $5.49-5.51; FY2027 revenue guided ~$11.5B (+12%). Model EPS figures are my assumptions, not company guidance. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 158.0,
   "base": 230.0,
   "bull": 293.0,
@@ -106,8 +106,8 @@
     "target": 293.0
    }
   },
-  "implied_by_close": "At base forward EPS $7.20 the close implies 29.1x; the Yahoo mean target $296 implies 41x at $7.20 or EPS $9.25 at 32x. Close is 38x FY2026 guided EPS $5.50 and about 32x my FY2027 estimate $6.45.",
-  "sensitivity": "One turn of P/E moves the base target by $7.20 (3.4 pp of the close)",
+  "implied_by_close": "At base forward EPS of $7.20 the $228.64 close implies 31.8x, against 32x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-03) is $316.50, which needs 44.0x on the same EPS and sits +37.8 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $7.20 (3.1 pp of the $228.64 close); a 5% change in base forward EPS moves it by $11.50 (5.0 pp).",
   "watch_metric": "Organic revenue growth and adjusted EBITDA margin (Q3 was +25% organic, 32.5% margin) versus the ~12% 2027 revenue growth guide",
   "next_disclosure": "Q4/FY2026 earnings release, expected February 2027 (date not confirmed in sources)"
  },

@@ -1,10 +1,10 @@
 {
   "issuer_id": "The PNC Financial Services Group, Inc.",
   "symbol": "PNC",
-  "researched_at": "2026-11-21",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 213.12,
-    "close_date": "2026-11-20"
+    "close": 212.82,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-15T06:30:00-04:00",
@@ -222,7 +222,7 @@
     }
   ],
   "valuation": {
-    "method": "Bank: forward EPS x P/E cross-checked to P/TBV. Viewed at the Nov-2027 target date the market prices roughly FY2028 (NTM) diluted EPS. Anchor: Q3 2026 GAAP diluted EPS $4.97 (adjusted $5.09), TBV/share $107.64, FY2026 guidance NII +~15.5%, expenses +~9.5%, tax ~19.5%, Q4 NII +~4% q/q. EPS projections and multiples are my assumptions, not company guidance. Only press-summary access was available; the 10-Q/8-K were not opened directly.",
+    "method": "Bank: forward EPS x P/E cross-checked to P/TBV. Viewed at the Nov-2027 target date the market prices roughly FY2028 (NTM) diluted EPS. Anchor: Q3 2026 GAAP diluted EPS $4.97 (adjusted $5.09), TBV/share $107.64, FY2026 guidance NII +~15.5%, expenses +~9.5%, tax ~19.5%, Q4 NII +~4% q/q. EPS projections and multiples are my assumptions, not company guidance. Only press-summary access was available; the 10-Q/8-K were not opened directly. Review 2026-12-04: the Nov 23 8-K covers a board appointment, and Q4 call details were announced Dec 4. Targets kept.",
     "bear": 175.75,
     "base": 236.5,
     "bull": 282.0,
@@ -243,8 +243,8 @@
         "target": 282.0
       }
     },
-    "implied_by_close": "At base EPS $21.50 the $213.12 close implies 9.9x; the recency-weighted analyst target (about $254) implies 11.8x on base EPS, or EPS about $23.1 at 11.0x.",
-    "sensitivity": "One turn of P/E moves the base target by $21.50 (about 10.1 pp of price return); $1 of EPS moves it $11.",
+    "implied_by_close": "At base NTM EPS of $21.50 the $212.82 close implies 9.9x, against 11x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-12-01) is $259.50, which needs 12.1x on the same EPS and sits +10.8 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $21.50 (10.1 pp of the $212.82 close); a 5% change in base NTM EPS moves it by $11.83 (5.6 pp).",
     "watch_metric": "Net interest income and NIM versus the Q4 guide of about +4% q/q (NIM approaching 3%), plus net charge-offs",
     "next_disclosure": "Q4 2026 earnings release, expected mid-January 2027"
   },

@@ -1,10 +1,10 @@
 {
  "issuer_id": "Anthropic, PBC",
  "symbol": "ANT",
- "researched_at": "2026-11-21",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 88.91,
-  "close_date": "2026-11-20"
+  "close": 126.0,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": null,
@@ -142,7 +142,7 @@
   }
  ],
  "valuation": {
-  "method": "Loss-making growth company: forward EV/revenue. Target-date (Nov 2027) investor prices NTM revenue (about FY2028). Equity = (NTM revenue x EV/revenue + net cash at target date) / ~18.5B fully diluted shares (about 18.1B implied by the $1.5T fully diluted value at the $83 IPO price, plus about 2% dilution). Net cash starts near $213B (about $131.8B cash and short-term investments at 2026-09-30 plus about $81.3B IPO proceeds) and is reduced for compute capex burn; debt and exact diluted count are not verified from the filing, so net cash and share count are model assumptions. USD listing, no FX. Operating loss was only $1.26B on $33.2B 9M revenue; the $104B net loss is mostly non-cash fair-value changes.",
+  "method": "Loss-making growth company: forward EV/revenue. Target-date (Nov 2027) investor prices NTM revenue (about FY2028). Equity = (NTM revenue x EV/revenue + net cash at target date) / ~18.5B fully diluted shares (about 18.1B implied by the $1.5T fully diluted value at the $83 IPO price, plus about 2% dilution). Net cash starts near $213B (about $131.8B cash and short-term investments at 2026-09-30 plus about $81.3B IPO proceeds) and is reduced for compute capex burn; debt and exact diluted count are not verified from the filing, so net cash and share count are model assumptions. USD listing, no FX. Operating loss was only $1.26B on $33.2B 9M revenue; the $104B net loss is mostly non-cash fair-value changes. Review 2026-12-04: the shares rose from $88.91 to $126.00 with no new financial results; the Nov 25 8-K documents IPO agreements and post-listing coverage began, including a Hold initiation reported Dec 2. Revenue, multiple and cash assumptions kept, so the base now sits well below the price.",
   "bear": 43.24,
   "base": 90.27,
   "bull": 151.35,
@@ -163,7 +163,7 @@
     "target": 151.35
    }
   },
-  "implied_by_close": "At base NTM revenue of $190B the close (about $1.64T on 18.5B shares; about $1.4T EV after about $200B net cash) implies about 7.4x EV/revenue; the equal-weight analyst target of about $134 implies about 12.3x, or about $230B of NTM revenue at 8x.",
+  "implied_by_close": "At the $126.00 close and about 18.5bn diluted shares the equity is about $2.33tn; after the assumed $150bn of target-date net cash that is about 11.5x the $190bn base NTM revenue, against 8x in the base case. The median of 5 named targets on file (newest 2026-11-19) is $135.00, +35.5 pp from the base-case return.",
   "sensitivity": "One turn of EV/revenue moves the base target by $10.27 (11.6% of the base, 11.5% of the close); $10B of NTM revenue at 8x moves it by $4.32.",
   "watch_metric": "Quarterly revenue and run-rate growth (Q3 2026 revenue $17.0B vs $11.6B in Q2) and operating margin; the base needs run-rate to reach about $190B by Q3 2027 with operating loss near breakeven.",
   "next_disclosure": "First public-company earnings report (Q4 2026), expected early 2027; date not yet announced in sources found."
@@ -240,6 +240,11 @@
    "label": "TipRanks via Globe and Mail",
    "url": "https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/8950026/anthropic-stock-why-are-analysts-divided-after-record-ipo/",
    "supports": "Analyst divergence summary"
+  },
+  {
+   "label": "Anthropic 8-K, Nov 25, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+   "supports": "IPO agreements"
   }
  ]
 }

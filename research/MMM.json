@@ -1,10 +1,10 @@
 {
  "issuer_id": "3M Company",
  "symbol": "MMM",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 183.66,
-  "close_date": "2026-11-13"
+  "close": 192.04,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-20T06:30:00-04:00",
@@ -152,7 +152,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. FY2027 adjusted EPS viewed at the 12-month target date (about Nov 2027) times a justified multiple. Q3 2026 adjusted EPS was $2.50 and FY2026 adjusted EPS guidance was raised to $9.10-$9.15 (release of Oct 20, 2026; new non-GAAP basis excludes intangible amortization). FY2027 EPS is my own assumption (about 9.5% growth on the guidance midpoint from organic growth above 3.5%, margin expansion and buybacks); a consensus FY2027 figure was not sourced. NYSE common stock in USD, so no ADR or FX conversion applies. Dividend per share not sourced.",
+  "method": "Forward EPS x P/E. FY2027 adjusted EPS viewed at the 12-month target date (about Nov 2027) times a justified multiple. Q3 2026 adjusted EPS was $2.50 and FY2026 adjusted EPS guidance was raised to $9.10-$9.15 (release of Oct 20, 2026; new non-GAAP basis excludes intangible amortization). FY2027 EPS is my own assumption (about 9.5% growth on the guidance midpoint from organic growth above 3.5%, margin expansion and buybacks); a consensus FY2027 figure was not sourced. NYSE common stock in USD, so no ADR or FX conversion applies. Dividend per share not sourced. Review 2026-12-04: coverage in early December reports management pointing to faster growth in 2027 on industrial demand and data centers, consistent with the base. No formal guidance. Targets kept.",
   "bear": 156.4,
   "base": 200.0,
   "bull": 243.0,
@@ -173,8 +173,8 @@
     "target": 243.0
    }
   },
-  "implied_by_close": "At base EPS of $10.00 the close of $183.66 implies 18.4x; the median named target of $188.50 implies about 18.9x base EPS, or EPS of about $9.43 at 20x.",
-  "sensitivity": "One turn of P/E moves the base target by $10.00 (about 5.4 pp of the close).",
+  "implied_by_close": "At base FY2027 EPS of $10.00 the $192.04 close implies 19.2x, against 20x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-04) is $189.50, which needs 18.9x on the same EPS and sits -5.5 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $10.00 (5.2 pp of the $192.04 close); a 5% change in base FY2027 EPS moves it by $10.00 (5.2 pp).",
   "watch_metric": "Adjusted organic sales growth and adjusted operating margin against the above 3.5% growth and FY2026 EPS guidance of $9.10-$9.15.",
   "next_disclosure": "Q4 and full-year 2026 results with 2027 outlook, expected late January 2027 (date not verified)."
  },

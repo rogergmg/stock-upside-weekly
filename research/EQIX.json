@@ -1,10 +1,10 @@
 {
  "issuer_id": "Equinix, Inc.",
  "symbol": "EQIX",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 1053.79,
-  "close_date": "2026-11-13"
+  "close": 1014.52,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T16:05:00-04:00",
@@ -208,7 +208,7 @@
   }
  ],
  "valuation": {
-  "method": "REIT: forward AFFO per share x multiple. FY2026 diluted AFFO/share guidance $43.71-$44.11 (midpoint $43.91, includes $31M atNorth fee). I model FY2027 AFFO/share viewed at the Nov 2027 target date; growth assumptions are mine, not guidance. USD common-stock listing, no ADR conversion.",
+  "method": "REIT: forward AFFO per share x multiple. FY2026 diluted AFFO/share guidance $43.71-$44.11 (midpoint $43.91, includes $31M atNorth fee). I model FY2027 AFFO/share viewed at the Nov 2027 target date; growth assumptions are mine, not guidance. USD common-stock listing, no ADR conversion. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 900.0,
   "base": 1140.0,
   "bull": 1336.5,
@@ -229,8 +229,8 @@
     "target": 1336.5
    }
   },
-  "implied_by_close": "At base AFFO $47.50 the close implies 22.2x; the ~$1,234 consensus target (third-party tracker, not the sampled named calls) implies 26.0x or AFFO $51.4 at 24x",
-  "sensitivity": "One turn of P/E moves the base target by $47.50 (4.5 pp of the close)",
+  "implied_by_close": "At base FY2027 AFFO per share of $47.50 the $1,014.52 close implies 21.4x, against 24x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-10-29) is $1,267.50, which needs 26.7x on the same EPS and sits +12.6 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $47.50 (4.7 pp of the $1,014.52 close); a 5% change in base FY2027 AFFO per share moves it by $57.00 (5.6 pp).",
   "watch_metric": "Normalized constant-currency AFFO/share growth versus the ~8% base and net new bookings",
   "next_disclosure": "Q4/FY2026 results and FY2027 guidance, expected February 2027 (date not confirmed)"
  },

@@ -1,10 +1,10 @@
 {
  "issuer_id": "Blackstone Inc.",
  "symbol": "BX",
- "researched_at": "2026-11-21",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 110.8,
-  "close_date": "2026-11-20"
+  "close": 121.88,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-22T08:30:00-04:00",
@@ -142,7 +142,7 @@
   }
  ],
  "valuation": {
-  "method": "Distributable earnings (DE) per common share x P/E, using FY2027 DE/share as an investor would price it at the 12-month target date (Nov 2027). Reported anchors: Q3 2026 DE $1.32/share (Q3 2025 $1.52), FRE $1.57bn ($1.26/share), net realizations $331.5m, quarterly dividend $1.12 (Blackstone Q3 2026 8-K/10-Q). The FY2027 DE/share inputs are my own model assumptions, not company guidance and not sourced analyst estimates; realizations are the swing factor. USD listing, no FX conversion.",
+  "method": "Distributable earnings (DE) per common share x P/E, using FY2027 DE/share as an investor would price it at the 12-month target date (Nov 2027). Reported anchors: Q3 2026 DE $1.32/share (Q3 2025 $1.52), FRE $1.57bn ($1.26/share), net realizations $331.5m, quarterly dividend $1.12 (Blackstone Q3 2026 8-K/10-Q). The FY2027 DE/share inputs are my own model assumptions, not company guidance and not sourced analyst estimates; realizations are the swing factor. USD listing, no FX conversion. Review 2026-12-04: headlines since the last review cover deal talks and fewer private-credit withdrawal requests; no guidance change. Targets kept.",
   "bear": 79.9,
   "base": 123.2,
   "bull": 165.0,
@@ -163,8 +163,8 @@
     "target": 165.0
    }
   },
-  "implied_by_close": "At base DE of $5.60 the $110.80 close implies 19.8x; the two named analyst targets ($122, $127; mean $124.50, null horizon so unweighted) imply 22.2x on the same EPS, or DE of about $5.66 at 22x",
-  "sensitivity": "One turn of P/E moves the base target by $5.60 (5.1 pp of the close); $0.50 of DE moves it by $11.00 at 22x",
+  "implied_by_close": "At base FY2027 distributable earnings per share of $5.60 the $121.88 close implies 21.8x, against 22x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-10-02) is $124.50, which needs 22.2x on the same EPS and sits +1.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $5.60 (4.6 pp of the $121.88 close); a 5% change in base FY2027 distributable earnings per share moves it by $6.16 (5.1 pp).",
   "watch_metric": "Net realizations and fee-related earnings per share (Q3 2026: $331.5m and $1.26), which drive whether run-rate DE reaches about $5.60",
   "next_disclosure": "Q4 2026 results, expected late January 2027 (date not confirmed)"
  },

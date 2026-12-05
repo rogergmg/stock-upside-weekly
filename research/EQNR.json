@@ -1,10 +1,10 @@
 {
  "issuer_id": "Equinor ASA",
  "symbol": "EQNR",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 42.95,
-  "close_date": "2026-11-13"
+  "close": 39.67,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T07:00:00+01:00",
@@ -93,7 +93,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 adjusted EPS per ADS viewed at the Nov 2027 target date). Integrated oil and gas, mid-cycle judgement. ADR ratio 1 ADS = 1 ordinary share, and Equinor reports in USD, so no FX conversion is needed. Anchor: Q3 2026 adjusted EPS $1.20 (adjusted net income $2.86B) and a $0.39 quarterly dividend, from the Oct 28 2026 release. FY2027 EPS and multiples are our stated assumptions, not a sourced forecast.",
+  "method": "Forward EPS x P/E (FY2027 adjusted EPS per ADS viewed at the Nov 2027 target date). Integrated oil and gas, mid-cycle judgement. ADR ratio 1 ADS = 1 ordinary share, and Equinor reports in USD, so no FX conversion is needed. Anchor: Q3 2026 adjusted EPS $1.20 (adjusted net income $2.86B) and a $0.39 quarterly dividend, from the Oct 28 2026 release. FY2027 EPS and multiples are our stated assumptions, not a sourced forecast. Review 2026-12-04: 6-Ks since the last review cover buybacks and share transactions; no guidance change. Targets kept.",
   "bear": 22.4,
   "base": 39.9,
   "bull": 58.8,
@@ -114,8 +114,8 @@
     "target": 58.8
    }
   },
-  "implied_by_close": "At base EPS $4.20 the close implies 10.2x; the sampled TD Cowen $38 target implies 9.0x, or EPS $4.00 at 9.5x",
-  "sensitivity": "One turn of P/E moves the base target by $4.20 (9.8 pp of the close)",
+  "implied_by_close": "At base FY2027 EPS of $4.20 the $39.67 close implies 9.4x, against 9.5x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-07-24) is $38.00, which needs 9.0x on the same EPS and sits -4.8 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $4.20 (10.6 pp of the $39.67 close); a 5% change in base FY2027 EPS moves it by $2.00 (5.0 pp).",
   "watch_metric": "Adjusted EPS per share and realised liquids and gas prices against the $1.20 Q3 level",
   "next_disclosure": "Equinor fourth quarter 2026 results, expected early February 2027 (date not confirmed)"
  },

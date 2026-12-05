@@ -1,10 +1,10 @@
 {
   "issuer_id": "Palantir Technologies Inc.",
   "symbol": "PLTR",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 167.99,
-    "close_date": "2026-11-13"
+    "close": 177.92,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-02T16:00:00-05:00",
@@ -310,7 +310,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E. Target date Nov 2027, so investors price FY2028 adjusted diluted EPS. FY2026 base: revenue $8.53B (company guide $8.530-8.534B), adj. operating income $5.247B (61.5%). Adj. net income taken as 79% of adj. operating income (Q3 2026: adj. EPS $0.44 x 2.574B diluted shares = $1.13B vs adj. op income $1.427B). Diluted shares 2.60B base (basic ~2.41B at Oct 26, 2026 plus dilution). Listing is the US common share, USD, no ADR conversion.",
+    "method": "Forward EPS x P/E. Target date Nov 2027, so investors price FY2028 adjusted diluted EPS. FY2026 base: revenue $8.53B (company guide $8.530-8.534B), adj. operating income $5.247B (61.5%). Adj. net income taken as 79% of adj. operating income (Q3 2026: adj. EPS $0.44 x 2.574B diluted shares = $1.13B vs adj. op income $1.427B). Diluted shares 2.60B base (basic ~2.41B at Oct 26, 2026 plus dilution). Listing is the US common share, USD, no ADR conversion. Review 2026-12-04: SEC filing index and headlines show no new results or guidance since the last review. Targets kept.",
     "bear": 80.0,
     "base": 179.0,
     "bull": 262.0,
@@ -331,8 +331,8 @@
         "target": 262.0
       }
     },
-    "implied_by_close": "At base EPS $3.44 the 167.99 close implies 48.8x; the equal-weight mean of latest named targets (~$220) implies 64x, or EPS ~$4.23 at 52x.",
-    "sensitivity": "One turn of P/E moves the base target by $3.44 (2.0 pp of the close)",
+    "implied_by_close": "At base FY2028 EPS of $3.44 the $177.92 close implies 51.7x, against 52x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-12-01) is $234.00, which needs 68.0x on the same EPS and sits +30.9 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $3.44 (1.9 pp of the $177.92 close); a 5% change in base FY2028 EPS moves it by $8.95 (5.0 pp).",
     "watch_metric": "US commercial revenue growth (FY2026 guide of at least 143%) and adjusted operating margin holding near 62%",
     "next_disclosure": "Q4 2026 results and FY2027 guidance, expected around February 2027 (date not yet announced)"
   },

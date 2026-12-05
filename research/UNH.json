@@ -1,10 +1,10 @@
 {
   "issuer_id": "UnitedHealth Group Incorporated",
   "symbol": "UNH",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 407.46,
-    "close_date": "2026-11-13"
+    "close": 362.16,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-13T05:55:00-04:00",
@@ -217,34 +217,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, Nov 2027). FY2026 adjusted EPS guided to at least $20.50 (9M actual $18.30, implied Q4 ~$2.20); FY2027 EPS is my estimate built on management's 13-16% long-term growth target and its comment that 2027 expectations look conservative. Diluted shares ~902M (Q3 2026).",
-    "bear": 312.0,
-    "base": 423.0,
-    "bull": 497.0,
+    "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, Nov 2027). FY2026 adjusted EPS guided to at least $20.50 (9M actual $18.30, implied Q4 ~$2.20); FY2027 EPS is my estimate built on management's 13-16% long-term growth target and its comment that 2027 expectations look conservative. Diluted shares ~902M (Q3 2026). Review 2026-12-04: on Nov 16 CMS proposed the CRUSH anti-fraud rule, which includes broader retrospective Medicare Advantage audits; comments run to Jan 19, 2027 and it is not final. The shares fell sharply. EPS assumptions kept, but each multiple cut by one turn (bear 14.5x to 13.5x, base 18x to 17x, bull 19.5x to 18.5x) for the audit and clawback risk.",
+    "bear": 290.25,
+    "base": 399.5,
+    "bull": 471.75,
     "cases": {
       "bear": {
         "driver": "Commercial and Medicaid cost trend reverses the Q3 MCR gain (88.4%); 2027 EPS grows only ~5% off a $20.50 base",
-        "assumption": "EPS $21.50 at 14.5x",
-        "target": 311.75
+        "assumption": "FY2027 adjusted EPS $21.50 at 13.5x",
+        "target": 290.25
       },
       "base": {
         "driver": "2026 lands near $20.70; FY2027 EPS grows ~13-14% on margin repair and buybacks (~$5B YTD) at the low end of the 13-16% target",
-        "assumption": "EPS $23.50 at 18.0x",
-        "target": 423.0
+        "assumption": "FY2027 adjusted EPS $23.50 at 17x",
+        "target": 399.5
       },
       "bull": {
         "driver": "MCR keeps improving, 2027 rates (MA +2.48%) and repricing lift EPS ~23%",
-        "assumption": "EPS $25.50 at 19.5x",
-        "target": 497.25
+        "assumption": "FY2027 adjusted EPS $25.50 at 18.5x",
+        "target": 471.75
       }
     },
-    "implied_by_close": "At base EPS $23.50 the $407.46 close implies 17.3x; the recency-weighted analyst target (~$470) implies about 20.0x on that EPS, or EPS about $26.1 at 18x",
-    "sensitivity": "One turn of P/E moves the base target by $23.50 (5.8 pp of the close)",
-    "watch_metric": "Consolidated medical care ratio (Q3 2026: 88.4%) and the initial 2027 adjusted EPS outlook",
+    "implied_by_close": "At base FY2027 adjusted EPS of $23.50 the $362.16 close implies 15.4x, against 17x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-12-03) is $450.00, which needs 19.1x on the same EPS and sits +13.9 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $23.50 (6.5 pp of the $362.16 close); a 5% change in base FY2027 adjusted EPS moves it by $19.98 (5.5 pp).",
+    "watch_metric": "Final CRUSH rule terms on retrospective Medicare Advantage audits; Q4 medical care ratio and initial 2027 adjusted EPS outlook",
     "next_disclosure": "Q4 and full-year 2026 results and 2027 guidance, expected mid-January 2027 (date not confirmed in sources)"
   },
   "dividend_per_share": null,
-  "analyst_notes": "Named post-Q3 target moves were mixed: Piper Sandler ($504) and RBC ($498) raised, while Baird ($427), Barclays ($440) and Raymond James ($450, valuation-only) trimmed, all within about a week of the Oct 13 print. Ratings were refreshed through Nov 27 while targets and valuation stay as of Nov 13: the only rating change found is TD Cowen's Ryan Langston, who upgraded to Buy from Hold on Nov 20 (target $402 to $455, not entered here), and no named downgrade turned up after the Nov 16-18 selloff on the CMS audit proposal; Wells Fargo, Evercore ISI, Mizuho, Goldman Sachs, Morgan Stanley and Bernstein were shown as maintained or reiterated. 'Buy' on the StockAnalysis and TipRanks-sourced rows is that provider's wording, not the broker's own scale, so Outperform then Buy for one analyst is not a rating change. The post-Q3 target sample averages roughly $470 versus a $423 base, a gap of about 2.7 turns of P/E on my EPS or about $2.6 of EPS at 18x; analyst EPS inputs are not disclosed. Only five firms with dated target calls were verified, horizons are undocumented so none enter the weighted target, and several other targets (UBS $490, KeyBanc $500, Bernstein $500, Goldman, JPMorgan $524) lacked verifiable dates and were excluded.",
+  "analyst_notes": "Base target moved from $423.00 to $399.50 at the 2026-12-04 review. Earlier commentary, written against the old base: Named post-Q3 target moves were mixed: Piper Sandler ($504) and RBC ($498) raised, while Baird ($427), Barclays ($440) and Raymond James ($450, valuation-only) trimmed, all within about a week of the Oct 13 print. Ratings were refreshed through Nov 27 while targets and valuation stay as of Nov 13: the only rating change found is TD Cowen's Ryan Langston, who upgraded to Buy from Hold on Nov 20 (target $402 to $455, not entered here), and no named downgrade turned up after the Nov 16-18 selloff on the CMS audit proposal; Wells Fargo, Evercore ISI, Mizuho, Goldman Sachs, Morgan Stanley and Bernstein were shown as maintained or reiterated. 'Buy' on the StockAnalysis and TipRanks-sourced rows is that provider's wording, not the broker's own scale, so Outperform then Buy for one analyst is not a rating change. The post-Q3 target sample averages roughly $470 versus a $423 base, a gap of about 2.7 turns of P/E on my EPS or about $2.6 of EPS at 18x; analyst EPS inputs are not disclosed. Only five firms with dated target calls were verified, horizons are undocumented so none enter the weighted target, and several other targets (UBS $490, KeyBanc $500, Bernstein $500, Goldman, JPMorgan $524) lacked verifiable dates and were excluded.",
   "sources": [
     {
       "label": "UnitedHealth Q3 2026 results (8-K)",
@@ -310,6 +310,16 @@
       "label": "StockAnalysis UNH ratings table",
       "url": "https://stockanalysis.com/stocks/unh/ratings/",
       "supports": "Dated named rows for Wright, Hynes, Fidel, Wilkes; its 'Buy' is the provider's label"
+    },
+    {
+      "label": "TIKR: UnitedHealth falls on CMS fraud rule",
+      "url": "https://www.tikr.com/blog/unitedhealth-sinks-12-on-cms-fraud-rule-as-warren-says-giants-take-a-cut-at-every-step",
+      "supports": "CMS CRUSH proposal and reaction"
+    },
+    {
+      "label": "StockAnalysis: UnitedHealth, Humana fall on CMS rule",
+      "url": "https://stockanalysis.com/news/unitedhealth-humana-fall-cms-medicare-advantage-audit-rule/",
+      "supports": "Comment period and share move"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
  "issuer_id": "HSBC Holdings plc",
  "symbol": "HSBC",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 89.62,
-  "close_date": "2026-11-13"
+  "close": 82.98,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-27T07:00:00+00:00",
@@ -245,7 +245,7 @@
   }
  ],
  "valuation": {
-  "method": "Bank: tangible net asset value (TNAV) per ordinary share projected to the 12-month target date (Nov 2027) x P/TNAV, converted to the NYSE ADR at 1 ADR = 5 ordinary shares (ADR ratio from memory of the HSBC/BNY Mellon program; confirm on the depositary page). HSBC reports in USD, so no FX is needed for the valuation itself: Q3 2026 TNAV $9.41 per ordinary share ($47.05 per ADR; 6-K of 2026-10-27). Base grows TNAV about 6% to $9.95 by Nov 2027 (RoTE 17%+ target, 50% payout, ongoing $1bn buybacks, CET1 13.9% vs 14-14.5% target). Steady-state check P/TNAV = (RoTE 17% - g 4%)/(COE 11% - 4%) = 1.86x, so base uses 1.85x. Cross-check: $18.41 per ordinary share is about 10.3x model FY2027 EPS of about $1.78 (9M26 diluted EPS $1.26; assumption, not guidance). Analyst targets are published in GBp for the London line; converted per ADR as GBp/100 x 5 x GBP/USD 1.323 (approximate Nov 13 2026 level, ~1.322-1.323 intraday; not an official close). Same conversion applied to each prior target.",
+  "method": "Bank: tangible net asset value (TNAV) per ordinary share projected to the 12-month target date (Nov 2027) x P/TNAV, converted to the NYSE ADR at 1 ADR = 5 ordinary shares (ADR ratio from memory of the HSBC/BNY Mellon program; confirm on the depositary page). HSBC reports in USD, so no FX is needed for the valuation itself: Q3 2026 TNAV $9.41 per ordinary share ($47.05 per ADR; 6-K of 2026-10-27). Base grows TNAV about 6% to $9.95 by Nov 2027 (RoTE 17%+ target, 50% payout, ongoing $1bn buybacks, CET1 13.9% vs 14-14.5% target). Steady-state check P/TNAV = (RoTE 17% - g 4%)/(COE 11% - 4%) = 1.86x, so base uses 1.85x. Cross-check: $18.41 per ordinary share is about 10.3x model FY2027 EPS of about $1.78 (9M26 diluted EPS $1.26; assumption, not guidance). Analyst targets are published in GBp for the London line; converted per ADR as GBp/100 x 5 x GBP/USD 1.323 (approximate Nov 13 2026 level, ~1.322-1.323 intraday; not an official close). Same conversion applied to each prior target. Review 2026-12-04: no results or guidance change; recent 6-Ks are mainly buyback notices. USD per-ADR tangible book assumptions and multiples kept.",
   "bear": 67.2,
   "base": 92.03,
   "bull": 113.3,
@@ -266,8 +266,8 @@
     "target": 113.3
    }
   },
-  "implied_by_close": "The close of $89.62 ($17.92 per ordinary share) is 1.90x Q3 TNAV of $9.41 and 1.80x base Nov 2027 TNAV of $9.95. The equal-weight named target of about $100.6 per ADR ($20.12 per share) implies 2.02x base TNAV, or TNAV of about $10.88 at a constant 1.85x.",
-  "sensitivity": "0.1x of P/TNAV moves the base target by $4.98 per ADR (5.6 pp of price return); $0.10 of TNAV per ordinary share moves it by $0.93 (1.0 pp).",
+  "implied_by_close": "At base TNAV per ADR of $49.75 the $82.98 close implies 1.7x, against 1.85x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-11-10) is $99.92, which needs 2.0x on the same EPS and sits +9.5 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $49.75 (60.0 pp of the $82.98 close); a 5% change in base TNAV per ADR moves it by $4.60 (5.5 pp).",
   "watch_metric": "RoTE excluding notable items (base needs 17% or better), TNAV per share growth from $9.41, banking NII tracking the $46bn-plus guide, and ECL near 45bp of loans.",
   "next_disclosure": "FY2026 results, expected late February 2027 (date not confirmed; check the HSBC investor calendar)."
  },

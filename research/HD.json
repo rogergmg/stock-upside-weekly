@@ -1,13 +1,13 @@
 {
  "issuer_id": "The Home Depot, Inc.",
  "symbol": "HD",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 348.69,
-  "close_date": "2026-11-13"
+  "close": 356.79,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-18T06:00:00-04:00",
+ "earnings_at": "2026-11-17T06:00:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -224,7 +224,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS (fiscal year ending Jan 2028) viewed at the 12-month target date (Nov 2027), using only information public by the 2026-11-13 close. Anchored on FY2026 guidance of adjusted EPS growth of about flat to +4% from $14.69 ($14.69-$15.28, midpoint about $14.98). Q2 FY2026 (reported 2026-08-18): sales $47.9B, comps +1.7%, adjusted EPS $4.92. Currency USD, US listing, no ADR conversion. The Q3 release of 2026-11-17 is after the reference close and excluded (see analyst_notes).",
+  "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS (fiscal year ending Jan 2028) viewed at the 12-month target date (Nov 2027), using only information public by the 2026-11-13 close. Anchored on FY2026 guidance of adjusted EPS growth of about flat to +4% from $14.69 ($14.69-$15.28, midpoint about $14.98). Q2 FY2026 (reported 2026-08-18): sales $47.9B, comps +1.7%, adjusted EPS $4.92. Currency USD, US listing, no ADR conversion. The Q3 release of 2026-11-17 is after the reference close and excluded (see analyst_notes). Review 2026-12-04: this review adds the Nov 17 Q3 release, which the previous review excluded: sales $43.4bn (+4.9%), comps +2.2%, adjusted EPS $3.86, FY2026 guidance now about +1.4% comps and about +2% adjusted EPS growth (about $14.98, the earlier midpoint). Richard McPhail becomes CEO. Base needs about 5% growth in FY2027. Targets kept.",
   "bear": 281.2,
   "base": 363.4,
   "bull": 422.5,
@@ -245,13 +245,13 @@
     "target": 422.5
    }
   },
-  "implied_by_close": "At base EPS $15.80 the close implies 22.1x; the analyst-weighted target of about $395 implies 25.0x on base EPS, or about $17.2 EPS at 23x",
-  "sensitivity": "One turn of P/E moves the base target by $15.80 (4.5 pp of the close)",
-  "watch_metric": "US comparable sales growth and operating margin (FY2026 guide: comps flat to +2%, adjusted EPS flat to +4%)",
+  "implied_by_close": "At base FY2027 adjusted EPS of $15.80 the $356.79 close implies 22.6x, against 23x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-09) is $398.00, which needs 25.2x on the same EPS and sits +9.7 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $15.80 (4.4 pp of the $356.79 close); a 5% change in base FY2027 adjusted EPS moves it by $18.17 (5.1 pp).",
+  "watch_metric": "US comparable sales and operating margin against FY2026 guidance (about +1.4% comps, about +2% adjusted EPS)",
   "next_disclosure": "Q4 and fiscal 2026 results, expected February 2027"
  },
  "dividend_per_share": null,
- "analyst_notes": "Named calls cluster around the Aug 18-19 Q2 release and the Nov 17 Q3 release. Since the Q3 release, rating events with source wording were added for Goldman Sachs (Buy), JPMorgan (Overweight), Bernstein (Market Perform), RBC Capital (Sector Perform), Truist (Buy), Evercore ISI, Mizuho and Telsey Advisory (Outperform) and Guggenheim (Buy); all kept their ratings. Piper Sandler (Overweight, Nov 13) and Bernstein (Nov 10) were also added. The Q3 target changes were verified in the sources but are not entered as target events here, so the older target rows for these brokers stay in the timeline unrevised; most Nov 17-23 moves were cuts of $5-$25 (JPMorgan to $390, Goldman $371, Telsey $400, Guggenheim $400, Evercore and Mizuho $385, RBC $334) against small raises at Truist ($376) and Bernstein ($360). The valuation keeps its Nov 13 information cutoff and excludes the Q3 release. Targets of $373-$425 in the file sit 7-22% above the Nov 13 close versus the 4% base case, a gap of roughly 2 P/E turns (25x vs 23x) or about $1.4 EPS. The unnamed Aug-Oct Truist, Guggenheim, Jefferies, Melius and UBS rows predate the Q3 release and remain firm-only histories. Published consensus (MarketBeat, 32-33 analysts) is about $371-375 with 18-20 Buy, 12-13 Hold and 1 Sell; Stifel was reported cautious but no named rating or target was verified.",
+ "analyst_notes": "Updated at the Dec 4 review to include the Nov 17 Q3 report: guidance narrowed around the prior midpoint, so the base is unchanged. See the implied-by-close line for the current comparison with named targets.",
  "sources": [
   {
    "label": "Home Depot Q2 FY2026 earnings release (2026-08-18)",

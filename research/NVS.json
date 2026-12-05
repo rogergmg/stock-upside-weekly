@@ -1,10 +1,10 @@
 {
   "issuer_id": "Novartis AG",
   "symbol": "NVS",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 160.5,
-    "close_date": "2026-11-13"
+    "close": 156.41,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-27T07:00:00+01:00",
@@ -156,10 +156,10 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2027 core diluted EPS (USD, Novartis reports in USD) viewed at the Nov 2027 target date. ADR conversion: 1 NVS ADS = 1 Novartis AG ordinary share (ADR ratio from the FY2025 Form 20-F ADR footnote that the depositary JPMorgan Chase Bank holds one share per ADR, as returned by search; the cover-page text could not be opened directly, so confirm on the 20-F or the depositary page). Because EPS is reported in USD no FX is applied to the valuation; the ADR value equals the per-share value x 1. FX is only used for CHF analyst targets (SIX line): converted at USD/CHF 0.84 (CHF per USD; Trading Economics, Nov 13 2026 intraday touch, not an official close), i.e. CHF 115 = $136.90, and the same rate is applied to the prior CHF 120 = $142.86.",
+    "method": "Forward EPS x P/E: FY2027 core diluted EPS (USD, Novartis reports in USD) viewed at the Nov 2027 target date. ADR conversion: 1 NVS ADS = 1 Novartis AG ordinary share (ADR ratio from the FY2025 Form 20-F ADR footnote that the depositary JPMorgan Chase Bank holds one share per ADR, as returned by search; the cover-page text could not be opened directly, so confirm on the 20-F or the depositary page). Because EPS is reported in USD no FX is applied to the valuation; the ADR value equals the per-share value x 1. FX is only used for CHF analyst targets (SIX line): converted at USD/CHF 0.84 (CHF per USD; Trading Economics, Nov 13 2026 intraday touch, not an official close), i.e. CHF 115 = $136.90, and the same rate is applied to the prior CHF 120 = $142.86. Review 2026-12-04: at its Nov 19 management day Novartis rolled mid-term guidance to about 5% constant-currency sales CAGR for 2026-2031 (before: 5-6% for 2025-2030), kept a 40%+ core margin by 2029 and raised peak-sales views for Kesimpta, Scemblix and Leqvio. EPS kept; base multiple cut from 17x to 16.5x and bull from 19x to 18.5x for the lower growth rate.",
     "bear": 121.8,
-    "base": 163.2,
-    "bull": 195.7,
+    "base": 158.4,
+    "bull": 190.55,
     "cases": {
       "bear": {
         "driver": "Generic erosion of Entresto, Tasigna and Promacta outpaces Kisqali, Pluvicto, Scemblix, Cosentyx and Leqvio growth, and the Avidity deal and R&D charges weigh on margin; core EPS falls about 5% from the FY2026 run-rate.",
@@ -168,22 +168,22 @@
       },
       "base": {
         "driver": "2026 guidance (net sales low single-digit growth; core operating income now low single-digit growth) holds, with 2027 sales growth of about 3-4%, core margin edging toward the 40%+ 2029 goal, and buybacks (up to $4.9bn remaining under the $10bn program) lowering the share count by about 1.5-2% a year.",
-        "assumption": "FY2026E core EPS about $9.20 (9M26 $6.85 plus Q4 about $2.35, my estimate); FY2027E core EPS $9.60 at 17.0x = $163.2",
-        "target": 163.2
+        "assumption": "FY2027 core EPS $9.60 at 16.5x",
+        "target": 158.4
       },
       "bull": {
         "driver": "Pipeline and launches (Kisqali, Pluvicto, Scemblix, Leqvio, abelacimab) push mid-term sales growth to the 5-6% CAGR upper end, margin reaches 41-42% early, and buybacks continue.",
-        "assumption": "FY2027 core EPS $10.30 at 19.0x = $195.7",
-        "target": 195.7
+        "assumption": "FY2027 core EPS $10.30 at 18.5x",
+        "target": 190.55
       }
     },
-    "implied_by_close": "At base FY2027 EPS $9.60 the close of $160.50 implies 16.7x (17.4x on FY2026E $9.20). The equal-weight USD-equivalent named target of about $152.8 implies 15.9x base EPS, or EPS of about $8.99 at a constant 17x.",
-    "sensitivity": "One turn of P/E moves the base target by $9.60 (6.0 pp of price return); $0.10 of FY2027 EPS moves it by $1.70 (1.1 pp).",
+    "implied_by_close": "At base FY2027 core EPS of $9.60 the $156.41 close implies 16.3x, against 16.5x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-02) is $147.00, which needs 15.3x on the same EPS and sits -7.3 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $9.60 (6.1 pp of the $156.41 close); a 5% change in base FY2027 core EPS moves it by $7.92 (5.1 pp).",
     "watch_metric": "Core operating income growth and core EPS versus the $9.20 FY2026E run-rate, especially generic erosion of Entresto/Tasigna/Promacta against Kisqali, Pluvicto and Scemblix growth, and the 2027 core margin outlook.",
     "next_disclosure": "Q4 and full-year 2026 results on February 3, 2027 (per the Q3 coverage on Quartr)."
   },
   "dividend_per_share": null,
-  "analyst_notes": "The November 27 review added 2 dated ratings. Earlier research notes (2026-11-18). Six named analysts were found (Morgan Stanley, BofA, Deutsche Bank, HSBC, TD Cowen, Berenberg); JPMorgan, UBS, RBC, Jefferies, Bernstein and Barclays updates after the Oct 27 Q3 release were omitted because the sources do not name the analyst or give a target. Morgan Stanley raised $156 to $163 and Deutsche Bank downgraded to Sell with a CHF 115 target (about $136.9, cut from CHF 120), while TD Cowen's $180 Hold is Sept and the highest. The equal-weight named target of about $152.8 sits 4.9% below the close, about 6.6 pp under the +1.7% base return, which equals 15.9x versus the 17x base multiple; horizons are undocumented so none enter the weighted target, and three of the five targets predate the Q3 release. MarketScreener shows a Hold consensus of 23 analysts averaging $153.93.",
+  "analyst_notes": "Base target moved from $163.20 to $158.40 at the 2026-12-04 review. Earlier commentary, written against the old base: The November 27 review added 2 dated ratings. Earlier research notes (2026-11-18). Six named analysts were found (Morgan Stanley, BofA, Deutsche Bank, HSBC, TD Cowen, Berenberg); JPMorgan, UBS, RBC, Jefferies, Bernstein and Barclays updates after the Oct 27 Q3 release were omitted because the sources do not name the analyst or give a target. Morgan Stanley raised $156 to $163 and Deutsche Bank downgraded to Sell with a CHF 115 target (about $136.9, cut from CHF 120), while TD Cowen's $180 Hold is Sept and the highest. The equal-weight named target of about $152.8 sits 4.9% below the close, about 6.6 pp under the +1.7% base return, which equals 15.9x versus the 17x base multiple; horizons are undocumented so none enter the weighted target, and three of the five targets predate the Q3 release. MarketScreener shows a Hold consensus of 23 analysts averaging $153.93.",
   "sources": [
     {
       "label": "Novartis Q3 2026 media release (Oct 27 2026)",
@@ -224,6 +224,11 @@
       "label": "NVS analyst rating history",
       "url": "https://stockanalysis.com/stocks/nvs/ratings/",
       "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    },
+    {
+      "label": "Novartis 6-K, Nov 19, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001114448/000117184326007584/f6k_111926.htm",
+      "supports": "Mid-term guidance and peak-sales raises"
     }
   ]
 }

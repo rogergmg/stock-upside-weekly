@@ -1,10 +1,10 @@
 {
   "issuer_id": "Chevron Corporation",
   "symbol": "CVX",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 219.89,
-    "close_date": "2026-11-13"
+    "close": 212.31,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-30T08:30:00-04:00",
@@ -306,7 +306,7 @@
     }
   ],
   "valuation": {
-    "method": "Cyclical integrated producer: FY2027 diluted EPS (the period an investor prices at the Nov 2027 target date) x mid-cycle P/E. Anchors from the Q3 2026 release: adjusted EPS $5.28 (GAAP $5.06), diluted shares 1,962.9M, Brent averaged $97 in Q3 (Q2 $104), net debt about $20.7B after a $7.8B quarterly cut, quarterly dividend $1.78. Street FY2026 EPS is about $18.15 (MarketBeat). The 2027 EPS levels are my assumptions: EIA projects Brent about $79 in 2027, versus a 2026 average well above $85, and I scale earnings down for lower crude and normalising refining margins; they are not company guidance and the per-dollar Brent sensitivity is my estimate, not sourced from the filing. Hess synergies ($1.5B) are already captured. Dividends of about $7.12 (4 x $1.78, not growth-adjusted) are excluded from price targets.",
+    "method": "Cyclical integrated producer: FY2027 diluted EPS (the period an investor prices at the Nov 2027 target date) x mid-cycle P/E. Anchors from the Q3 2026 release: adjusted EPS $5.28 (GAAP $5.06), diluted shares 1,962.9M, Brent averaged $97 in Q3 (Q2 $104), net debt about $20.7B after a $7.8B quarterly cut, quarterly dividend $1.78. Street FY2026 EPS is about $18.15 (MarketBeat). The 2027 EPS levels are my assumptions: EIA projects Brent about $79 in 2027, versus a 2026 average well above $85, and I scale earnings down for lower crude and normalising refining margins; they are not company guidance and the per-dollar Brent sensitivity is my estimate, not sourced from the filing. Hess synergies ($1.5B) are already captured. Dividends of about $7.12 (4 x $1.78, not growth-adjusted) are excluded from price targets. Review 2026-12-04: on Dec 2 Chevron set 2027 organic capex at $18.5-19.5bn plus $2.4-2.8bn of affiliate capex, inside its long-term range. No earnings guidance changed. Targets kept.",
     "bear": 123.5,
     "base": 210.0,
     "bull": 279.0,
@@ -327,8 +327,8 @@
         "target": 279.0
       }
     },
-    "implied_by_close": "At base EPS $14.00 the $219.89 close implies 15.7x; the named-sample target (about $240-245 across the 11 firms, all horizons undocumented) implies about 17.2x at base EPS, or about $16.0 EPS at 15.0x (about 14% above base). The close is about 12.1x Street FY2026 EPS of $18.15.",
-    "sensitivity": "One turn of P/E moves the base target by $14.00 (6.4 pp of the close); $1.00 of EPS moves it by $15.00 (6.8 pp).",
+    "implied_by_close": "At base FY2027 EPS of $14.00 the $212.31 close implies 15.2x, against 15x in the base case. The median of 13 named targets on file (latest per analyst, newest 2026-12-04) is $241.00, which needs 17.2x on the same EPS and sits +14.6 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $14.00 (6.6 pp of the $212.31 close); a 5% change in base FY2027 EPS moves it by $10.50 (4.9 pp).",
     "watch_metric": "Adjusted quarterly EPS and Brent realisation: the base case needs quarterly adjusted EPS to settle near $3.5, down from $5.28 in Q3, with US downstream earnings falling back from $3.58B.",
     "next_disclosure": "Q4 and full-year 2026 results, expected around late January or early February 2027 (date not confirmed in sources)"
   },
@@ -374,6 +374,11 @@
       "label": "Investing.com Goldman target",
       "url": "https://www.investing.com/news/analyst-ratings/goldman-sachs-raises-chevron-stock-price-target-to-241-on-valuation-93CH-4959261",
       "supports": "Goldman 241 from 228"
+    },
+    {
+      "label": "Chevron 2027 capex budget",
+      "url": "https://boereport.com/2026/12/02/chevron-announces-2027-capex-budget-of-18-5-to-19-5-billion/amp/",
+      "supports": "2027 capex ranges"
     }
   ]
 }

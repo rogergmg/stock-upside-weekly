@@ -1,10 +1,10 @@
 {
  "issuer_id": "Morgan Stanley",
  "symbol": "MS",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 190.65,
-  "close_date": "2026-11-13"
+  "close": 169.9,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-14T07:30:00-04:00",
@@ -210,7 +210,7 @@
   }
  ],
  "valuation": {
-  "method": "Bank: tangible book value per common share (TBVPS) projected to the 12-month target date (Nov 2027) x P/TBV. Q3 2026 TBVPS $53.96 (up 10.9% from $48.64 a year earlier), ROTCE 22.6%, diluted EPS $3.03, CET1 14.9%. Base TBVPS grows about 9%/yr (ROTCE low 20s less dividends of $4.60/share and buybacks) to about $59.5 in Nov 2027. Steady-state check: P/TBV = (ROTCE 22% - g 6%)/(COE 10.5% - 6%) = 3.5x. Cross-check: $59.5 x 3.5 = $208, roughly 16x an assumed FY2027 EPS of about $13 (model assumption, not guidance). USD listing, no ADR conversion. Share count and TBVPS not independently verified in the 10-Q (fetch timed out); figures come from secondary summaries of the Q3 release.",
+  "method": "Bank: tangible book value per common share (TBVPS) projected to the 12-month target date (Nov 2027) x P/TBV. Q3 2026 TBVPS $53.96 (up 10.9% from $48.64 a year earlier), ROTCE 22.6%, diluted EPS $3.03, CET1 14.9%. Base TBVPS grows about 9%/yr (ROTCE low 20s less dividends of $4.60/share and buybacks) to about $59.5 in Nov 2027. Steady-state check: P/TBV = (ROTCE 22% - g 6%)/(COE 10.5% - 6%) = 3.5x. Cross-check: $59.5 x 3.5 = $208, roughly 16x an assumed FY2027 EPS of about $13 (model assumption, not guidance). USD listing, no ADR conversion. Share count and TBVPS not independently verified in the 10-Q (fetch timed out); figures come from secondary summaries of the Q3 release. Review 2026-12-04: the Nov 20 8-K is an other-events filing with no change to results or targets. The 11% fall came with a broad market sell-off; TBVPS path and multiple kept.",
   "bear": 147.0,
   "base": 208.0,
   "bull": 258.0,
@@ -231,8 +231,8 @@
     "target": 258.0
    }
   },
-  "implied_by_close": "The close of $190.65 is 3.53x Q3 TBVPS of $53.96 and 3.20x base Nov 2027 TBVPS of $59.5. The recency-weighted named-analyst target (about $225, dominated by Barclays $262 and UBS $240) implies about 3.8x base TBVPS, or TBVPS near $64 at a constant 3.5x.",
-  "sensitivity": "0.1x of P/TBV moves the base target by $5.95 (3.1 pp of price return); a full turn is $59.5 (31 pp). $1 of TBVPS moves the target $3.5.",
+  "implied_by_close": "At base TBVPS of $59.50 the $169.90 close implies 2.9x, against 3.5x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-06) is $210.00, which needs 3.5x on the same EPS and sits +1.2 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $59.50 (35.0 pp of the $169.90 close); a 5% change in base TBVPS moves it by $10.40 (6.1 pp).",
   "watch_metric": "Reported ROTCE (base case needs about 20-22%) and TBVPS growth (base needs about 9% y/y), together with wealth-management net new assets and trading revenue.",
   "next_disclosure": "Q4 2026 earnings, expected about mid-January 2027 (estimate; confirm on the company IR calendar)."
  },

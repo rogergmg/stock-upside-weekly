@@ -1,10 +1,10 @@
 {
  "issuer_id": "Shell plc",
  "symbol": "SHEL",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 99.08,
-  "close_date": "2026-11-13"
+  "close": 97.87,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T07:05:00+00:00",
@@ -203,7 +203,7 @@
   }
  ],
  "valuation": {
-  "method": "Mid-cycle adjusted EPS x P/E, per ADS. Shell reports in USD, so the valuation needs no FX conversion (no dated FX rate applied). ADS ratio: 1 ADS = 2 Shell ordinary shares (Shell's Q4 2025 interim dividend announcement; depositary JPMorgan Chase Bank, N.A.), so each per-share figure is doubled to an ADS figure. Model: FY2027 adjusted earnings / average ordinary shares (about 5.4bn after buybacks; 2.83bn ADS-equivalent in the weekly aggregate = 5.65bn ordinary) = adjusted EPS per ordinary share; x 2 = adjusted EPS per ADS; x P/E applied at the 12-month target date (November 2026 to November 2027). Price-only; dividends excluded from targets (annualised $0.3906 per ordinary share quarterly = $3.12 per ADS, shown in dividend_per_share).",
+  "method": "Mid-cycle adjusted EPS x P/E, per ADS. Shell reports in USD, so the valuation needs no FX conversion (no dated FX rate applied). ADS ratio: 1 ADS = 2 Shell ordinary shares (Shell's Q4 2025 interim dividend announcement; depositary JPMorgan Chase Bank, N.A.), so each per-share figure is doubled to an ADS figure. Model: FY2027 adjusted earnings / average ordinary shares (about 5.4bn after buybacks; 2.83bn ADS-equivalent in the weekly aggregate = 5.65bn ordinary) = adjusted EPS per ordinary share; x 2 = adjusted EPS per ADS; x P/E applied at the 12-month target date (November 2026 to November 2027). Price-only; dividends excluded from targets (annualised $0.3906 per ordinary share quarterly = $3.12 per ADS, shown in dividend_per_share). Review 2026-12-04: no guidance change; Shell completed the Tri Star Energy acquisition in early December and 6-Ks were routine. Targets kept.",
   "bear": 66.5,
   "base": 112.0,
   "bull": 144.5,
@@ -224,8 +224,8 @@
     "target": 144.5
    }
   },
-  "implied_by_close": "At base adjusted EPS of $14.00 per ADS the close of $99.08 implies 7.1x. The analyst reference points (MarketBeat 2026-10-26 consensus target $106.63 across about 25 analysts, Webull/Barchart average $104.64) imply about 7.6x-8.0x the base EPS, or about $13.3 per ADS ($6.66 per share) at 8x, i.e. about 5% below the base EPS. The sell-side FY2027 EPS spread ($8.56-$11.77 per ordinary share on one tracker, unverified basis) is well above the base case, so the close is roughly consistent with the base earnings path at a low multiple.",
-  "sensitivity": "One turn of P/E on base ADS EPS of $14.00 moves the base target by $14.00 (14.1 pp of the close). A $1.00 per ordinary share change in FY2027 EPS moves the base target by $16.00 at 8x (16 pp of the close).",
+  "implied_by_close": "At base adjusted EPS per ADS of $14.00 the $97.87 close implies 7.0x, against 8x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-10-15) is $110.00, which needs 7.9x on the same EPS and sits -2.0 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $14.00 (14.3 pp of the $97.87 close); a 5% change in base adjusted EPS per ADS moves it by $5.60 (5.7 pp).",
   "watch_metric": "Integrated Gas and Marketing adjusted earnings and the indicative refining margin: the base case needs FY2027 adjusted earnings near $38bn (about $7 per ordinary share) with refining margins well above the mid-cycle level and buybacks continuing at about $5bn per quarter. A sustained fall in the indicative refining margin toward the Q2 2026 level of $24/bbl would move the case toward the bear.",
   "next_disclosure": "Q4 and full-year 2026 results with the Capital Markets Update, scheduled for 4 February 2027 according to Shell's investor calendar as reported by secondary sources (not verified against Shell's own calendar page)"
  },

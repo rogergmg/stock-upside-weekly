@@ -1,10 +1,10 @@
 {
  "issuer_id": "AbbVie Inc.",
  "symbol": "ABBV",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 295.03,
-  "close_date": "2026-11-13"
+  "close": 289.55,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-30T06:30:00-04:00",
@@ -201,7 +201,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 non-GAAP diluted EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing, no ADR conversion. Anchor: FY2026 adjusted EPS guidance $13.95-$13.99 after $0.69/share of acquired IPR&D and milestones expense through Q3 (about $14.65 before that charge); 1,772M diluted shares. FY2027 EPS is my own assumption: management gave no 2027 outlook in the Q3 release, and a post-Q3 adjusted 2027 consensus was not sourced (a pre-Q3 secondary source cites roughly $16).",
+  "method": "Forward EPS x P/E: FY2027 non-GAAP diluted EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing, no ADR conversion. Anchor: FY2026 adjusted EPS guidance $13.95-$13.99 after $0.69/share of acquired IPR&D and milestones expense through Q3 (about $14.65 before that charge); 1,772M diluted shares. FY2027 EPS is my own assumption: management gave no 2027 outlook in the Q3 release, and a post-Q3 adjusted 2027 consensus was not sourced (a pre-Q3 secondary source cites roughly $16). Review 2026-12-04: no guidance change found. News since the last review (a dividend increase, mixed mid-stage depression data, a delayed filing for an expanded cancer-drug use) does not change the FY2027 earnings inputs. Targets kept.",
   "bear": 222.0,
   "base": 304.0,
   "bull": 344.0,
@@ -222,8 +222,8 @@
     "target": 344.0
    }
   },
-  "implied_by_close": "At base EPS of $16.00 the $295.03 close implies 18.4x; the average of the sourced post-Q3 targets (about $327) implies 20.4x at $16.00, or about $17.20 EPS at 19x.",
-  "sensitivity": "One turn of P/E moves the base target by $16 (about 5.4 pp of the close).",
+  "implied_by_close": "At base FY2027 EPS of $16.00 the $289.55 close implies 18.1x, against 19x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-02) is $327.50, which needs 20.5x on the same EPS and sits +8.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $16.00 (5.5 pp of the $289.55 close); a 5% change in base FY2027 EPS moves it by $15.20 (5.2 pp).",
   "watch_metric": "Combined Skyrizi and Rinvoq quarterly revenue (Q3 2026: $5.78B and $2.71B) and the size of acquired IPR&D/milestone charges, plus initial 2027 adjusted EPS guidance.",
   "next_disclosure": "Q4 and FY2026 results with initial 2027 guidance, expected around early February 2027 (date not confirmed)."
  },

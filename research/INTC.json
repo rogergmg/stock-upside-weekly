@@ -1,10 +1,10 @@
 {
  "issuer_id": "Intel Corporation",
  "symbol": "INTC",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 59.66,
-  "close_date": "2026-11-13"
+  "close": 58.51,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T16:30:00-04:00",
@@ -167,7 +167,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2028 non-GAAP EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing, no ADR conversion. Anchors: Q3 2026 non-GAAP EPS $0.52 on revenue $16.5B (non-GAAP GM 44.1%, tax 11.0%), Q2 non-GAAP EPS $0.42, Q4 guide revenue $15.0-16.0B and non-GAAP EPS $0.25 (GM 38.0%), diluted shares 5,307M after a $23B equity raise. FY2028 EPS and multiples are my own assumptions; Intel gives no guidance beyond Q4.",
+  "method": "Forward EPS x P/E: FY2028 non-GAAP EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing, no ADR conversion. Anchors: Q3 2026 non-GAAP EPS $0.52 on revenue $16.5B (non-GAAP GM 44.1%, tax 11.0%), Q2 non-GAAP EPS $0.42, Q4 guide revenue $15.0-16.0B and non-GAAP EPS $0.25 (GM 38.0%), diluted shares 5,307M after a $23B equity raise. FY2028 EPS and multiples are my own assumptions; Intel gives no guidance beyond Q4. Review 2026-12-04: no new results or guidance. Headlines on 18A yields, possible Tesla foundry work and an OpenAI-led chip sell-off are unconfirmed or sentiment driven. Targets kept.",
   "bear": 30.8,
   "base": 67.2,
   "bull": 105.0,
@@ -188,8 +188,8 @@
     "target": 105.0
    }
   },
-  "implied_by_close": "At base EPS $2.40 the $59.66 close implies 24.9x; the weighted analyst target (about $80-85) implies about 34x at that EPS, or about $3.00 EPS at 28x.",
-  "sensitivity": "One turn of P/E moves the base target by $2.40 (about 4.0 pp of the close); $0.10 of EPS moves it $2.80.",
+  "implied_by_close": "At base FY2028 non-GAAP EPS of $2.40 the $58.51 close implies 24.4x, against 28x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-11-12) is $80.00, which needs 33.3x on the same EPS and sits +21.9 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $2.40 (4.1 pp of the $58.51 close); a 5% change in base FY2028 non-GAAP EPS moves it by $3.36 (5.7 pp).",
   "watch_metric": "Data Center and AI revenue growth and non-GAAP gross margin recovery from the 38% Q4 guide",
   "next_disclosure": "Q4 2026 earnings release, expected late January 2027"
  },

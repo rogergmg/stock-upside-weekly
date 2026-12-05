@@ -1,10 +1,10 @@
 {
  "issuer_id": "Wells Fargo & Company",
  "symbol": "WFC",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 86.05,
-  "close_date": "2026-11-13"
+  "close": 80.59,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-13T06:30:00-04:00",
@@ -53,7 +53,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E on FY2027 diluted EPS viewed at the 12-month target date (Nov 2027), USD listing, no ADR conversion. Run-rate: Q3 2026 diluted EPS $1.87 (released 2026-10-13), annualized $7.48. Base FY2027 EPS $8.00 (about 7% above run-rate, consistent with Q3 net income up 6% and NII up 5%) at 11.5x, the middle of WFC's recent trading range. Bear EPS $7.00 at 10x. Bull EPS $8.80 at 13x. Cross-check on tangible book: one source gives TBVPS of about $44.46 (not confirmed against the 10-Q). With Q3 ROTCE of 16.3% and a 10.5% cost of equity, steady-state P/TBV = (16.3% - 4%) / (10.5% - 4%) = 1.89x, which at $44.46 is about $84 today and supports the base-case multiple range. Dividend: aggregate indicated rate of $2.00 a year used as the gross cash yield over the horizon.",
+  "method": "Forward EPS x P/E on FY2027 diluted EPS viewed at the 12-month target date (Nov 2027), USD listing, no ADR conversion. Run-rate: Q3 2026 diluted EPS $1.87 (released 2026-10-13), annualized $7.48. Base FY2027 EPS $8.00 (about 7% above run-rate, consistent with Q3 net income up 6% and NII up 5%) at 11.5x, the middle of WFC's recent trading range. Bear EPS $7.00 at 10x. Bull EPS $8.80 at 13x. Cross-check on tangible book: one source gives TBVPS of about $44.46 (not confirmed against the 10-Q). With Q3 ROTCE of 16.3% and a 10.5% cost of equity, steady-state P/TBV = (16.3% - 4%) / (10.5% - 4%) = 1.89x, which at $44.46 is about $84 today and supports the base-case multiple range. Dividend: aggregate indicated rate of $2.00 a year used as the gross cash yield over the horizon. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 70.0,
   "base": 92.0,
   "bull": 114.4,
@@ -74,8 +74,8 @@
     "target": 114.4
    }
   },
-  "implied_by_close": "At base EPS of $8.00 the close of $86.05 implies 10.8x. The Yahoo-aggregated analyst mean target of $97.38 (24 analysts, range $88-$108) implies about 12.2x base EPS, or EPS of about $8.45 at a constant 11.5x; the analysts' assumptions are unknown.",
-  "sensitivity": "One turn of P/E moves the base target by $8.00 (9.3 pp of price return); $0.50 of FY2027 EPS moves it by $5.75 (6.7 pp).",
+  "implied_by_close": "At base FY2027 EPS of $8.00 the $80.59 close implies 10.1x, against 11.5x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-06-29) is $102.00, which needs 12.8x on the same EPS and sits +12.4 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $8.00 (9.9 pp of the $80.59 close); a 5% change in base FY2027 EPS moves it by $4.60 (5.7 pp).",
   "watch_metric": "Quarterly NII and ROTCE: the base case needs NII tracking the Q4 2026 guide of about $13B and ROTCE rising from 16.3% toward 17%, with noninterest expense flat-to-down.",
   "next_disclosure": "Q4 2026 earnings (date not confirmed in the sources; the aggregate's next-earnings timestamp is 2027-01-14, which should be checked against the IR calendar)."
  },

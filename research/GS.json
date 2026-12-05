@@ -1,10 +1,10 @@
 {
   "issuer_id": "The Goldman Sachs Group, Inc.",
   "symbol": "GS",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 916.56,
-    "close_date": "2026-11-13"
+    "close": 819.5,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-13T06:45:00-04:00",
@@ -168,7 +168,7 @@
     }
   ],
   "valuation": {
-    "method": "Profitable diversified bank: forward EPS x justified P/E, with FY2027 EPS (the year that a Nov 2027 buyer prices as the next-12-month earnings base) multiplied by a P/E at the 12-month target date (Nov 2027). Anchors: 9M 2026 diluted EPS $55.56 (Q1 about $17.57, Q2 $20.98, Q3 $17.01, reported Oct 13, 2026); Q3 book value per common share $372.64 (Sept 30, 2026). FY2026 consensus about $73.68 (Chartmill, Nov 7, 2026; not verified against a primary source). FY2027 base EPS of $74 is set from the Benzinga quarterly 2027 consensus (Q1 $19.21, Q2 $18.11, Q3 $18.20, plus an assumed Q4 near $18.5), which is an analyst-derived model assumption, not guidance. USD listing, no ADR conversion. Dividend $20 per share annualized ($5.00 Q4 declared Oct 13, 2026).",
+    "method": "Profitable diversified bank: forward EPS x justified P/E, with FY2027 EPS (the year that a Nov 2027 buyer prices as the next-12-month earnings base) multiplied by a P/E at the 12-month target date (Nov 2027). Anchors: 9M 2026 diluted EPS $55.56 (Q1 about $17.57, Q2 $20.98, Q3 $17.01, reported Oct 13, 2026); Q3 book value per common share $372.64 (Sept 30, 2026). FY2026 consensus about $73.68 (Chartmill, Nov 7, 2026; not verified against a primary source). FY2027 base EPS of $74 is set from the Benzinga quarterly 2027 consensus (Q1 $19.21, Q2 $18.11, Q3 $18.20, plus an assumed Q4 near $18.5), which is an analyst-derived model assumption, not guidance. USD listing, no ADR conversion. Dividend $20 per share annualized ($5.00 Q4 declared Oct 13, 2026). Review 2026-12-04: no new results; Goldman completed the NEOS acquisition in early December, too small to change the inputs. The 11% fall came with a market sell-off. Targets kept.",
     "bear": 690.0,
     "base": 962.0,
     "bull": 1275.0,
@@ -189,8 +189,8 @@
         "target": 1275.0
       }
     },
-    "implied_by_close": "The close of $916.56 is 12.4x the $74 base FY2027 EPS and about 2.5x Q3 book value per share of $372.64. The median named-analyst target of about $1,000 (stockanalysis, 26 analysts, mean $1,031) implies 13.5x base EPS, or EPS of about $77 at a constant 13.0x.",
-    "sensitivity": "One turn of P/E moves the base target by $74 (about 8.1 pp of price return); $1 of EPS moves it by $13 (about 1.4 pp).",
+    "implied_by_close": "At base FY2027 EPS of $74.00 the $819.50 close implies 11.1x, against 13x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-30) is $1,050.00, which needs 14.2x on the same EPS and sits +10.7 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $74.00 (9.0 pp of the $819.50 close); a 5% change in base FY2027 EPS moves it by $48.10 (5.9 pp).",
     "watch_metric": "Quarterly EPS run-rate versus about $18.5 and annualized ROE versus about 19%, together with IB fee growth and Global Banking & Markets net revenue (Q3 $13.46bn, up 32% y/y).",
     "next_disclosure": "Q4 2026 earnings, expected about 2027-01-19 (next earnings timestamp in the listing data; confirm on the company IR calendar)."
   },

@@ -1,10 +1,10 @@
 {
  "issuer_id": "NextEra Energy, Inc.",
  "symbol": "NEE",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 85.12,
-  "close_date": "2026-11-13"
+  "close": 87.44,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-21T08:30:00-04:00",
@@ -104,7 +104,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward adjusted EPS x justified P/E. Each case uses FY2027 adjusted EPS (the period an investor at the 2027-11-18 target date is pricing) for NextEra standalone, excluding the pending all-stock Dominion Energy combination, which is expected to close in 2H 2027 and would change the share count and earnings base. Forward P/E is chosen over EV/EBITDA because NEE is a regulated utility plus renewables developer whose earnings are reported as adjusted EPS and whose holding-company debt is already in the share price. Anchors: 2026 adjusted EPS guidance $3.92-4.02 (management targeting the high end; 9M 2026 adjusted EPS $3.47), 2025 base $3.71, company target of 8%+ adjusted EPS CAGR through 2032, and Q3 2026 diluted shares of 2,098 million. Multiples are our judgement against the stock's own forward range and the rate backdrop, not broker targets.",
+  "method": "Forward adjusted EPS x justified P/E. Each case uses FY2027 adjusted EPS (the period an investor at the 2027-11-18 target date is pricing) for NextEra standalone, excluding the pending all-stock Dominion Energy combination, which is expected to close in 2H 2027 and would change the share count and earnings base. Forward P/E is chosen over EV/EBITDA because NEE is a regulated utility plus renewables developer whose earnings are reported as adjusted EPS and whose holding-company debt is already in the share price. Anchors: 2026 adjusted EPS guidance $3.92-4.02 (management targeting the high end; 9M 2026 adjusted EPS $3.47), 2025 base $3.71, company target of 8%+ adjusted EPS CAGR through 2032, and Q3 2026 diluted shares of 2,098 million. Multiples are our judgement against the stock's own forward range and the rate backdrop, not broker targets. Review 2026-12-04: the DOJ closed its antitrust review of the Dominion acquisition (reported Nov 19-20) and state hearings began; FPL debt sales were filed Dec 2 and Dec 4. EPS inputs unchanged. Targets kept.",
   "bear": 68.85,
   "base": 85.0,
   "bull": 95.7,
@@ -125,8 +125,8 @@
     "target": 95.7
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $4.25 the close of $85.12 implies 20.0x (21.2x on the 2026 high-end guide of $4.02). The Yahoo provider aggregate mean of $94 implies 22.1x on base EPS, or FY2027 EPS of about $4.70 at 20x (+10.6%). Named analyst targets were not available on a common basis, so the gap is shown against the provider aggregate only.",
-  "sensitivity": "One turn of P/E moves the base target by $4.25 (5.0% of target, 5.0 percentage points of price return). A $0.10 change in FY2027 EPS at 20x moves it by $2.00 (2.4 pp).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $4.25 the $87.44 close implies 20.6x, against 20x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-10-14) is $111.00, which needs 26.1x on the same EPS and sits +29.7 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $4.25 (4.9 pp of the $87.44 close); a 5% change in base FY2027 adjusted EPS moves it by $4.25 (4.9 pp).",
   "watch_metric": "Adjusted EPS growth against the 8%+ path, with FPL regulatory capital employed growth (9.2% y/y in Q3 2026) and renewables backlog conversion (36.7 GW) as the leading indicators; Dominion approval milestones also matter because they set the timing of the share-count change.",
   "next_disclosure": "Q4 and full-year 2026 results, expected around late January 2027 based on the prior-year timing (date not yet announced); Virginia and South Carolina Dominion hearings in Nov-Dec 2026 with final orders expected January 2027."
  },
@@ -182,6 +182,11 @@
    "label": "NEE analyst rating history",
    "url": "https://stockanalysis.com/stocks/nee/ratings/",
    "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+  },
+  {
+   "label": "Reuters-reported DOJ closure via MarketScreener / NextEra 8-K Dec 4",
+   "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm",
+   "supports": "FPL bond sale, Dec 4"
   }
  ]
 }

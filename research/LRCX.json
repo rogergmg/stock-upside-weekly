@@ -1,10 +1,10 @@
 {
  "issuer_id": "Lam Research Corporation",
  "symbol": "LRCX",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 225.92,
-  "close_date": "2026-11-13"
+  "close": 196.5,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-21T16:05:00-04:00",
@@ -166,7 +166,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. At the Nov 2027 target date an investor prices FY2028 (year to June 2028) non-GAAP diluted EPS. Built from Q1 FY2027 results (revenue $8.22B, non-GAAP EPS $2.20, op margin 40.2%, 1,255.8M diluted shares) and the Dec-quarter guide (revenue $8.60B +/- $0.4B, op margin 40.5%, EPS $2.33, 1.253B shares). Model: FY2028 revenue x operating margin x (1 - tax) / ~1.24-1.25B shares; tax 13-15% (derived 11-17% recent quarters); interest/other ignored; net cash is small (cash $7.4B vs debt $3.7B) and is not added. Price-only targets; dividend shown separately. All EPS and multiples are model assumptions, not company guidance. No FY2028 consensus was sourced.",
+  "method": "Forward EPS x P/E. At the Nov 2027 target date an investor prices FY2028 (year to June 2028) non-GAAP diluted EPS. Built from Q1 FY2027 results (revenue $8.22B, non-GAAP EPS $2.20, op margin 40.2%, 1,255.8M diluted shares) and the Dec-quarter guide (revenue $8.60B +/- $0.4B, op margin 40.5%, EPS $2.33, 1.253B shares). Model: FY2028 revenue x operating margin x (1 - tax) / ~1.24-1.25B shares; tax 13-15% (derived 11-17% recent quarters); interest/other ignored; net cash is small (cash $7.4B vs debt $3.7B) and is not added. Price-only targets; dividend shown separately. All EPS and multiples are model assumptions, not company guidance. No FY2028 consensus was sourced. Review 2026-12-04: no company update since the last review; the 13% fall came with a semiconductor sell-off. Targets kept.",
   "bear": 134,
   "base": 260,
   "bull": 361,
@@ -187,8 +187,8 @@
     "target": 361
    }
   },
-  "implied_by_close": "At base EPS $11.80 the 225.92 close implies 19.1x; the recency-weighted analyst target (roughly $350, Oct-Nov calls) implies about 29.7x at base EPS, or about $15.90 EPS at a constant 22x.",
-  "sensitivity": "One turn of P/E moves the base target by about $11.80 (about 5.2 pp of return); $1 of EPS moves it by $22.",
+  "implied_by_close": "At base FY2027 EPS of $11.80 the $196.50 close implies 16.7x, against 22x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-09) is $380.00, which needs 32.2x on the same EPS and sits +61.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $11.80 (6.0 pp of the $196.50 close); a 5% change in base FY2027 EPS moves it by $13.00 (6.6 pp).",
   "watch_metric": "Quarterly revenue vs the $8.6B +/- $0.4B guide and the China share of revenue (35% in Sept quarter, guided significantly lower), plus operating margin vs 40.5%",
   "next_disclosure": "Fiscal Q2 2027 (December quarter) earnings, expected late January 2027 (date not confirmed)"
  },

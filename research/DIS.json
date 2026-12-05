@@ -1,13 +1,13 @@
 {
  "issuer_id": "The Walt Disney Company",
  "symbol": "DIS",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 118.97,
-  "close_date": "2026-11-13"
+  "close": 130.03,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-06T06:45:00-04:00",
+ "earnings_at": "2026-11-17T16:05:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -134,34 +134,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x justified P/E. Listing is the NYSE common stock in USD (no ADR conversion). Base EPS is the FY2026 adjusted EPS guidance (about 12% growth excluding the 53rd week, on FY2025 adjusted EPS of about $5.93, so about $6.64), grown one year to FY2027 at the 12-month target date (Nov 2027). Bear 5% growth at 16x, base 10% growth at 18x, bull 15% growth at 20x. Information cutoff is the 2026-11-13 close; the Q4 FY2026 release scheduled for 2026-11-17 is a subsequent event and is not used.",
-  "bear": 111.52,
-  "base": 131.4,
-  "bull": 152.8,
+  "method": "Forward EPS x justified P/E. Listing is the NYSE common stock in USD (no ADR conversion). Base EPS is the FY2026 adjusted EPS guidance (about 12% growth excluding the 53rd week, on FY2025 adjusted EPS of about $5.93, so about $6.64), grown one year to FY2027 at the 12-month target date (Nov 2027). Bear 5% growth at 16x, base 10% growth at 18x, bull 15% growth at 20x. Information cutoff is the 2026-11-13 close; the Q4 FY2026 release scheduled for 2026-11-17 is a subsequent event and is not used. Review 2026-12-04: the Nov 17 fiscal Q4 report was excluded last time and is now used. FY2026 adjusted EPS was $7.02, or about $6.85 without the 53rd week ($0.17), and Disney guided to double-digit FY2027 growth on that ex-53rd-week basis, about $9bn of buybacks and about $11bn of free cash flow. EPS reset to 5% growth in bear ($7.19), 11% in base ($7.60) and 15% in bull ($7.88); multiples unchanged.",
+  "bear": 115.04,
+  "base": 136.8,
+  "bull": 157.6,
   "cases": {
    "bear": {
-    "driver": "Growth slows to mid-single digits; parks and streaming margin gains fade; market keeps a discount multiple",
-    "assumption": "EPS $6.97 (+5% on $6.64) x 16x",
-    "target": 111.52
+    "driver": "FY2027 adjusted EPS growth misses the double-digit guide at about 5%",
+    "assumption": "FY2027 adjusted EPS $7.19 at 16x",
+    "target": 115.04
    },
    "base": {
-    "driver": "Management's double-digit EPS growth framework is met; buybacks of about $9B a year support per-share growth",
-    "assumption": "EPS $7.30 (+10% on $6.64) x 18x",
-    "target": 131.4
+    "driver": "Delivery of the double-digit guide at about 11% on $6.85",
+    "assumption": "FY2027 adjusted EPS $7.60 at 18x",
+    "target": 136.8
    },
    "bull": {
-    "driver": "Experiences and streaming profit beat the framework; multiple re-rates toward the historical premium",
-    "assumption": "EPS $7.64 (+15% on $6.64) x 20x",
-    "target": 152.8
+    "driver": "Growth of about 15% with buybacks and streaming margins ahead of plan",
+    "assumption": "FY2027 adjusted EPS $7.88 at 20x",
+    "target": 157.6
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $7.30 the close of $118.97 implies 16.3x; on FY2026 EPS of $6.64 it implies 17.9x. The aggregate analyst mean of $126.79 implies about 17.4x base EPS, so the gap to the base case is mostly multiple, not EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $7.30 (about 5.6%, or 6.1 pp of price return). A two-point EPS change at 18x moves it by about $36.",
-  "watch_metric": "FY2027 adjusted EPS growth against the double-digit framework, with Experiences operating income growth and streaming operating margin as the drivers",
-  "next_disclosure": "Q1 FY2027 earnings (expected around February 2027), where FY2027 guidance is tested; the FY2026 Q4 and full-year results released 2026-11-17 are a subsequent event to review in a later run"
+  "implied_by_close": "At base FY2027 adjusted EPS of $7.60 the $130.03 close implies 17.1x, against 18x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-08-06) is $123.50, which needs 16.2x on the same EPS and sits -10.2 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $7.60 (5.8 pp of the $130.03 close); a 5% change in base FY2027 adjusted EPS moves it by $6.84 (5.3 pp).",
+  "watch_metric": "FY2027 adjusted EPS tracking double-digit growth on $6.85; Q1 segment operating income of about $5.4bn",
+  "next_disclosure": "Q1 FY2027 results, expected February 2027"
  },
  "dividend_per_share": null,
- "analyst_notes": "Only two named analysts with dated calls could be verified from the sources reached: Steven Cahall (Wells Fargo) raised the target from $125 to $132 and kept Overweight on 2026-08-06, and Mike Hickey (Benchmark) reiterated Buy with a $115 target the same day. Neither source documents a 12-month horizon, so these calls stay in the timeline but are excluded from the weighted target. The aggregate mean of $126.79 across about 30 analysts includes many unnamed or undated targets, so it cannot be reconciled to named calls; the base case at $131.40 sits above the aggregate mean, and the gap is attributable to multiple (about 18x against an implied 17.4x) rather than a disputed EPS base.",
+ "analyst_notes": "Rebased at the Dec 4 review on the Nov 17 report and FY2027 guidance. See the implied-by-close line for the comparison with named targets on file.",
  "sources": [
   {
    "label": "Q3 FY2026 earnings call highlights (adjusted EPS $2.06, FY2026 guidance)",
@@ -192,6 +192,11 @@
    "label": "24/7 Wall St: consensus target $128.34 across 33 analysts (2026-09-15)",
    "url": "https://247wallst.com/investing/2026/09/15/disney-trades-well-below-wall-streets-target-heres-what-closes-the-gap/",
    "supports": "Published consensus context, not used in the valuation"
+  },
+  {
+   "label": "Disney Q4 FY2026 earnings release",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001744489/000174448926000065/fy2026_q4xerxex991.htm",
+   "supports": "FY2026 adjusted EPS, FY2027 guidance"
   }
  ]
 }

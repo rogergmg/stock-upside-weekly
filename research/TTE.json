@@ -1,10 +1,10 @@
 {
  "issuer_id": "TotalEnergies SE",
  "symbol": "TTE",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 90.74,
-  "close_date": "2026-11-13"
+  "close": 87.42,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T07:00:00+01:00",
@@ -296,7 +296,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward adjusted EPS x P/E. FY2027 adjusted EPS per share, viewed at the 12-month target date (November 2027), x a P/E applied to that earnings period. Listing: TTE on the NYSE has been the ordinary share since 8 December 2025, when the ADR program terminated; the TotalEnergies FAQ states 1 ADR = 1 NYSE ordinary share, so the ratio is 1:1 and no ratio conversion is applied. The US-market depositary per the FAQ is DTC. TotalEnergies reports in USD (financial currency USD), so model EPS and targets need no FX conversion. Analyst targets that the aggregator shows in USD but that are round euro amounts (UBS, RBC, Citi, Bank of America, Jefferies, DBS, J.P. Morgan, Goldman Sachs, Barclays) were converted at the Banque de France euro reference rate of 1.1052 USD per EUR for 13 November 2026, the reference close date. The EUR originals (93, 90, 95, 89, 90, 87, 85, 82, 100, 95) are inferred by dividing the TipRanks USD figures by 1.0994, which reproduces integers exactly; the original euro notes were not opened. Targets are price-only; dividends are excluded and dividend_per_share is null. Base EPS $10.50 is a model assumption: Q3 2026 adjusted EPS was $4.03 at Brent $97/b and a European refining margin marker of $33.2/b, against Q2 2026 at $2.68 with Brent $103.8/b and a margin of $13.5/b, so FY2027 is set below the Q3 run-rate on partial normalisation of refining margins and gas prices.",
+  "method": "Forward adjusted EPS x P/E. FY2027 adjusted EPS per share, viewed at the 12-month target date (November 2027), x a P/E applied to that earnings period. Listing: TTE on the NYSE has been the ordinary share since 8 December 2025, when the ADR program terminated; the TotalEnergies FAQ states 1 ADR = 1 NYSE ordinary share, so the ratio is 1:1 and no ratio conversion is applied. The US-market depositary per the FAQ is DTC. TotalEnergies reports in USD (financial currency USD), so model EPS and targets need no FX conversion. Analyst targets that the aggregator shows in USD but that are round euro amounts (UBS, RBC, Citi, Bank of America, Jefferies, DBS, J.P. Morgan, Goldman Sachs, Barclays) were converted at the Banque de France euro reference rate of 1.1052 USD per EUR for 13 November 2026, the reference close date. The EUR originals (93, 90, 95, 89, 90, 87, 85, 82, 100, 95) are inferred by dividing the TipRanks USD figures by 1.0994, which reproduces integers exactly; the original euro notes were not opened. Targets are price-only; dividends are excluded and dividend_per_share is null. Base EPS $10.50 is a model assumption: Q3 2026 adjusted EPS was $4.03 at Brent $97/b and a European refining margin marker of $33.2/b, against Q2 2026 at $2.68 with Brent $103.8/b and a margin of $13.5/b, so FY2027 is set below the Q3 run-rate on partial normalisation of refining margins and gas prices. Review 2026-12-04: TotalEnergies agreed to take over a Shell European renewables portfolio and other 6-Ks and notices cover buybacks and share counts. No guidance change. Targets kept.",
   "bear": 60.0,
   "base": 94.5,
   "bull": 125.0,
@@ -317,8 +317,8 @@
     "target": 125.0
    }
   },
-  "implied_by_close": "At base EPS of $10.50 the close of $90.74 implies 8.6x. The equal-weight mean of the 13 named analyst targets dated on or before the 13 November close ($99.91, median $99.47) implies about 9.5x at base EPS, or about $11.10 of EPS at 9.0x (about 6% above the base case).",
-  "sensitivity": "One turn of P/E on base EPS of $10.50 moves the base target by $10.50 (11.6 pp of the close). A $1.00 change in FY2027 EPS moves the base target by $9.00 at 9.0x (9.9 pp of the close).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $10.50 the $87.42 close implies 8.3x, against 9x in the base case. The median of 13 named targets on file (latest per analyst, newest 2026-11-06) is $99.47, which needs 9.5x on the same EPS and sits +5.7 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $10.50 (12.0 pp of the $87.42 close); a 5% change in base FY2027 adjusted EPS moves it by $4.73 (5.4 pp).",
   "watch_metric": "Adjusted EPS per share and the European refining margin marker. The base case needs FY2027 adjusted EPS near $10.50, i.e. about $2.63 per quarter against Q3 2026's $4.03, so it assumes the refining margin stays well above its Q2 2026 level. A sustained fall of the margin marker toward $13.5/b, or Brent falling below about $75/b, would move the case toward the bear.",
   "next_disclosure": "Q4 and full-year 2026 results, with 2027 guidance, expected in early 2027. The exact date is not confirmed in the sources reviewed, and the company has not provided a 2027 outlook in the Q3 2026 release."
  },

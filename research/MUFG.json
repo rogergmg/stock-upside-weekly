@@ -1,10 +1,10 @@
 {
  "issuer_id": "Mitsubishi UFJ Financial Group, Inc.",
  "symbol": "MUFG",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 21.83,
-  "close_date": "2026-11-13"
+  "close": 20.45,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-13T16:00:00+09:00",
@@ -62,29 +62,29 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E at the 12-month target date (mid-Nov 2027). An investor then prices fiscal year ending March 2028 (FY28) net profit per ordinary share. Ordinary-share basis: FY27 (year to 31 Mar 2027) profit attributable to owners of the parent target of JPY 2.8 trillion (raised from JPY 2.7 trillion on 13 Nov 2026) divided by about 10.69 billion shares (11,278,786,507 issued less 588,924,413 treasury shares, per the company's 13 Nov 2026 release as reported by panabee.com). ADR conversion: 1 ADR = 1 ordinary share (depositary ratio per the MUFG ADR listing at Hargreaves Lansdown and the 2019 Form 20-F; the depositary notice itself was not opened). Converted to USD at JPY 159.70 per USD, the approximate 13 Nov 2026 close reported by TradingNEWS; an official BOJ 13 Nov 2026 rate was not extractable, so the FX input is secondary. Thus FY27 EPS is about $1.64 per ADR. Scenario EPS is FY28 net profit in JPY trillions / 10.69bn shares / 159.70. Scenario FX is held constant; a 10 percent yen move changes all targets proportionally. Dividend: JPY 100 annual forecast (JPY 48 interim paid, JPY 52 year-end forecast) = about $0.63 per ADR at 159.70. Price returns exclude this dividend.",
-  "bear": 16.11,
-  "base": 22.93,
-  "bull": 26.33,
+  "method": "Forward EPS x P/E at the 12-month target date (mid-Nov 2027). An investor then prices fiscal year ending March 2028 (FY28) net profit per ordinary share. Ordinary-share basis: FY27 (year to 31 Mar 2027) profit attributable to owners of the parent target of JPY 2.8 trillion (raised from JPY 2.7 trillion on 13 Nov 2026) divided by about 10.69 billion shares (11,278,786,507 issued less 588,924,413 treasury shares, per the company's 13 Nov 2026 release as reported by panabee.com). ADR conversion: 1 ADR = 1 ordinary share (depositary ratio per the MUFG ADR listing at Hargreaves Lansdown and the 2019 Form 20-F; the depositary notice itself was not opened). Converted to USD at JPY 159.70 per USD, the approximate 13 Nov 2026 close reported by TradingNEWS; an official BOJ 13 Nov 2026 rate was not extractable, so the FX input is secondary. Thus FY27 EPS is about $1.64 per ADR. Scenario EPS is FY28 net profit in JPY trillions / 10.69bn shares / 159.70. Scenario FX is held constant; a 10 percent yen move changes all targets proportionally. Dividend: JPY 100 annual forecast (JPY 48 interim paid, JPY 52 year-end forecast) = about $0.63 per ADR at 159.70. Price returns exclude this dividend. Review 2026-12-04: no new results since the Nov 13 guidance raise to JPY 2.8 trillion; 6-Ks since then include buyback notices. JPY assumptions and multiples kept; USD restated at 161.05 JPY per USD from ECB Dec 4 rates (159.70 before).",
+  "bear": 15.98,
+  "base": 22.72,
+  "bull": 26.11,
   "cases": {
    "bear": {
     "driver": "Net interest margin squeeze from a slower Japanese rate path and higher credit costs, plus a weaker yen reversing part of the 2026 profit gain; FY28 net profit falls about 14% below the FY27 target.",
-    "assumption": "FY28 net profit JPY 2.5 trillion, EPS about JPY 234 = $1.46 per ADR at 159.70, at 11.0x (a discount to the 13.3x implied by the close).",
-    "target": 16.11
+    "assumption": "FY2028 EPS per ADR JPY 234.00 at 11x = JPY 2,574.00, / 161.05 JPY per USD",
+    "target": 15.98
    },
    "base": {
     "driver": "Fee income and domestic loan growth continue; buybacks (up to JPY 200bn from 16 Nov 2026) offset dilution, and FY28 net profit grows about 3.6% from the raised FY27 target to JPY 2.9 trillion.",
-    "assumption": "FY28 net profit JPY 2.9 trillion, EPS about JPY 271 = $1.70 per ADR at 159.70, at 13.5x (close to the current 13.3x FY27 multiple).",
-    "target": 22.93
+    "assumption": "FY2028 EPS per ADR JPY 271.00 at 13.5x = JPY 3,658.50, / 161.05 JPY per USD",
+    "target": 22.72
    },
    "bull": {
     "driver": "Rate normalization lifts margins further, overseas and capital-markets fees grow faster, and the market re-rates Japanese megabanks toward a 14.5x multiple after strong capital returns.",
-    "assumption": "FY28 net profit JPY 3.1 trillion, EPS about JPY 290 = $1.82 per ADR at 159.70, at 14.5x.",
-    "target": 26.33
+    "assumption": "FY2028 EPS per ADR JPY 290.00 at 14.5x = JPY 4,205.00, / 161.05 JPY per USD",
+    "target": 26.11
    }
   },
-  "implied_by_close": "At base FY28 EPS of $1.70 the 21.83 close implies 12.9x. On FY27 EPS of $1.64 the close implies 13.3x. The one named analyst target in the sample, $25.09 (BofA, 3 Aug 2026), implies about 14.8x base EPS, or EPS of $2.04 at a constant 12.3x, close to the bull case.",
-  "sensitivity": "One turn of P/E moves the base target by $1.70 (about 7.4 percent of the base target). A 5 percent yen appreciation (USD/JPY from 159.7 to about 152) lifts all USD targets by about 5 percent, and a 5 percent depreciation lowers them by the same amount.",
+  "implied_by_close": "At base FY2028 EPS per ADR of JPY 271.00 the $20.45 close implies 12.2x, against 13.5x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-08-03) is $25.09, which needs 14.9x on the same EPS and sits +11.6 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $1.68 (8.2 pp of the $20.45 close); a 5% change in base FY2028 EPS per ADR moves it by $1.14 (5.6 pp).",
   "watch_metric": "Net profit attributable to owners of the parent for FY27 versus the JPY 2.8 trillion target, especially net interest income and credit costs in the Q3 FY27 release, and ordinary-share buyback progress against the JPY 200bn programme.",
   "next_disclosure": "Q3 FY27 results (quarter to 31 Dec 2026), expected around late January or early February 2027 on MUFG's investor relations calendar; the company's FY27 annual results in May 2027 will set the FY28 base."
  },
@@ -120,6 +120,11 @@
    "label": "MUFG Tokyo results schedule (traders.co.jp)",
    "url": "https://traders.co.jp/stocks/8306/",
    "supports": "Half-year results release time of 13 Nov 2026 16:00 JST, used as earnings_at"
+  },
+  {
+   "label": "ECB euro reference rates (JPY and USD)",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+   "supports": "Cross rate of 161.05 JPY per USD on 2026-12-04"
   }
  ]
 }

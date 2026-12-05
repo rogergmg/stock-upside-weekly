@@ -1,10 +1,10 @@
 {
   "issuer_id": "Amgen Inc.",
   "symbol": "AMGN",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 465.67,
-    "close_date": "2026-11-13"
+    "close": 485.35,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-03T16:00:00-05:00",
@@ -200,7 +200,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward non-GAAP EPS x justified P/E, with FY2027 EPS viewed at the 12-month target date (Nov 2027). FY2026 non-GAAP EPS guidance is $22.90-$23.70 (midpoint $23.30) from the Q3 2026 release; FY2027 EPS of about $23.5-$23.7 is a third-party consensus range and is not a company figure. Listing is the USD Nasdaq share, so no FX conversion is needed. Bear, base and bull EPS are model assumptions, not company guidance. Sensitivities use the same EPS base.",
+    "method": "Forward non-GAAP EPS x justified P/E, with FY2027 EPS viewed at the 12-month target date (Nov 2027). FY2026 non-GAAP EPS guidance is $22.90-$23.70 (midpoint $23.30) from the Q3 2026 release; FY2027 EPS of about $23.5-$23.7 is a third-party consensus range and is not a company figure. Listing is the USD Nasdaq share, so no FX conversion is needed. Bear, base and bull EPS are model assumptions, not company guidance. Sensitivities use the same EPS base. Review 2026-12-04: on Nov 24 Amgen settled with BMS, allowing a US launch of its Opdivo biosimilar from Oct 2028, outside the FY2027 earnings year. Targets kept.",
     "bear": 328.0,
     "base": 446.5,
     "bull": 525.0,
@@ -221,8 +221,8 @@
         "target": 525.0
       }
     },
-    "implied_by_close": "At base EPS of $23.50 the close of $465.67 implies 19.8x; at the 19x base multiple the close is about 4% above the base target. The sample mean of the seven analyst targets above (about $404) implies 17.2x base EPS, and the 29-analyst Yahoo Finance mean of $432.84 implies 18.4x.",
-    "sensitivity": "One turn of P/E moves the base target by $23.50 (about 5.0 pp of the close). A $1.00 change in FY2027 EPS at 19x moves the base target by $19.00 (about 4.1 pp).",
+    "implied_by_close": "At base FY2027 EPS of $23.50 the $485.35 close implies 20.7x, against 19x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-12-02) is $425.00, which needs 18.1x on the same EPS and sits -4.4 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $23.50 (4.8 pp of the $485.35 close); a 5% change in base FY2027 EPS moves it by $22.33 (4.6 pp).",
     "watch_metric": "Gross-to-net and volume trend for Prolia and Enbrel, together with FY2027 non-GAAP EPS guidance. A guide below about $23 would weaken the base case; MariTide Phase 3 timing and any 2027 launch plan would support it.",
     "next_disclosure": "Q4 and FY2026 results and FY2027 guidance, expected around early February 2027 (date not confirmed in the sources reviewed)."
   },
@@ -288,6 +288,11 @@
       "label": "Bullstory AMGN upside and consensus",
       "url": "https://bullstory.io/en/stocks/amgn/forecast/upside",
       "supports": "Aggregate 29-analyst mean target and Hold consensus as of 13 Nov 2026 (context only)"
+    },
+    {
+      "label": "Amgen 8-K, Nov 24, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312526475833/amgn-20261124.htm",
+      "supports": "ABP 206 settlement and launch date"
     }
   ]
 }

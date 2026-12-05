@@ -1,10 +1,10 @@
 {
  "issuer_id": "Applied Materials, Inc.",
  "symbol": "AMAT",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 370.5,
-  "close_date": "2026-11-13"
+  "close": 321.6,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-12T16:05:00-05:00",
@@ -116,7 +116,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E at the 12-month target date. An investor in mid-Nov 2027 prices fiscal 2028 (Oct 2028 year-end) non-GAAP diluted EPS, so each case uses FY2028 EPS x a P/E, per share in USD (US-listed common, no ADR conversion). Base year FY2026: revenue $34.45B, non-GAAP EPS $12.89 (GAAP $12.62); Q4 FY26 revenue $10.41B, non-GAAP EPS $4.16; Q1 FY27 guide revenue $11.1B +/- $0.5B (14-week quarter), EPS $4.35 +/- $0.20. Roughly 0.80B diluted shares (market cap about $302B at $380.95 per MarketBeat), held flat with buybacks offsetting dilution. Share count and FY2028 EPS are my estimates; I could not open the 10-K or the full release (403), so figures come from press summaries.",
+  "method": "Forward EPS x P/E at the 12-month target date. An investor in mid-Nov 2027 prices fiscal 2028 (Oct 2028 year-end) non-GAAP diluted EPS, so each case uses FY2028 EPS x a P/E, per share in USD (US-listed common, no ADR conversion). Base year FY2026: revenue $34.45B, non-GAAP EPS $12.89 (GAAP $12.62); Q4 FY26 revenue $10.41B, non-GAAP EPS $4.16; Q1 FY27 guide revenue $11.1B +/- $0.5B (14-week quarter), EPS $4.35 +/- $0.20. Roughly 0.80B diluted shares (market cap about $302B at $380.95 per MarketBeat), held flat with buybacks offsetting dilution. Share count and FY2028 EPS are my estimates; I could not open the 10-K or the full release (403), so figures come from press summaries. Review 2026-12-04: no new results or guidance since the Nov 12 fiscal Q4 report. The fall to $321.60 came with a semiconductor sell-off; EPS and multiples kept.",
   "bear": 224.0,
   "base": 418.0,
   "bull": 594.0,
@@ -137,8 +137,8 @@
     "target": 594.0
    }
   },
-  "implied_by_close": "At base EPS $22 the $370.50 close implies 16.8x; the 4-name analyst average target of $521 implies 23.7x on base EPS, or EPS $27.4 at 19x.",
-  "sensitivity": "One turn of P/E moves the base target by $22 (5.9 pp of the close).",
+  "implied_by_close": "At base FY2027 EPS of $22.00 the $321.60 close implies 14.6x, against 19x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-13) is $487.50, which needs 22.2x on the same EPS and sits +21.6 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $22.00 (6.8 pp of the $321.60 close); a 5% change in base FY2027 EPS moves it by $20.90 (6.5 pp).",
   "watch_metric": "Semiconductor Systems revenue growth and the Q1 FY27 non-GAAP EPS against the $4.35 guide midpoint, tracking the more than 30% 2027 WFE growth call.",
   "next_disclosure": "Fiscal Q1 2027 earnings, expected mid-February 2027 (date not confirmed)."
  },

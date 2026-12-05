@@ -1,10 +1,10 @@
 {
   "issuer_id": "Texas Instruments Incorporated",
   "symbol": "TXN",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 303.6,
-    "close_date": "2026-11-13"
+    "close": 282.19,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-21T16:01:00-04:00",
@@ -147,7 +147,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2027 diluted EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing (NASDAQ), no ADR conversion, so per-share values are on the same basis as the close. Anchor: reported GAAP diluted EPS of $1.68 (Q1 2026), $2.14 (Q2), $2.62 (Q3), plus Q4 2026 guidance midpoint $2.62 (range $2.45-$2.79) gives about $9.06 for FY2026. Management gave no 2027 outlook in the Q3 release and the release reports no non-GAAP EPS. FY2027 EPS of $11.00 (about +21%) is my own assumption: Q3 revenue was up 28% year over year, and the Q4 guide holds near the Q3 run-rate of $2.62 per quarter (about $10.50 annualized), with modest growth on top. Diluted shares about 921M (Q3 2026). Dividend excluded (price-only); the Q3 release cites $1.42 quarterly declared, but a secondary source shows a higher $6.08 annual rate, so the dividend is not netted in.",
+    "method": "Forward EPS x P/E: FY2027 diluted EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing (NASDAQ), no ADR conversion, so per-share values are on the same basis as the close. Anchor: reported GAAP diluted EPS of $1.68 (Q1 2026), $2.14 (Q2), $2.62 (Q3), plus Q4 2026 guidance midpoint $2.62 (range $2.45-$2.79) gives about $9.06 for FY2026. Management gave no 2027 outlook in the Q3 release and the release reports no non-GAAP EPS. FY2027 EPS of $11.00 (about +21%) is my own assumption: Q3 revenue was up 28% year over year, and the Q4 guide holds near the Q3 run-rate of $2.62 per quarter (about $10.50 annualized), with modest growth on top. Diluted shares about 921M (Q3 2026). Dividend excluded (price-only); the Q3 release cites $1.42 quarterly declared, but a secondary source shows a higher $6.08 annual rate, so the dividend is not netted in. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
     "bear": 211.0,
     "base": 308.0,
     "bull": 372.0,
@@ -168,8 +168,8 @@
         "target": 372.0
       }
     },
-    "implied_by_close": "At base EPS of $11.00 the $303.60 close implies 27.6x. The unweighted average of the four post-Q3 named price targets ($310; 4 calls, no horizon documented) implies about 28.2x at $11.00, or about $11.07 EPS at 28x. The analyst-weighted target is not computed because no horizon is documented for these calls.",
-    "sensitivity": "One turn of P/E moves the base target by $11.00 (about 3.6 pp of the close). A $1.00 change in FY2027 EPS at 28x moves the base target by $28 (about 9 pp).",
+    "implied_by_close": "At base FY2027 EPS of $11.00 the $282.19 close implies 25.7x, against 28x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-12-03) is $310.00, which needs 28.2x on the same EPS and sits +0.7 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $11.00 (3.9 pp of the $282.19 close); a 5% change in base FY2027 EPS moves it by $15.40 (5.5 pp).",
     "watch_metric": "Gross margin (Q3 2026: 64.2%) and revenue against the Q4 2026 guide of $5.80B-$6.30B, and the Q1 2027 outlook: a Q1 2027 revenue and EPS guide that implies a sequential EPS step-up above $2.62 would support the base case. A guide that falls back toward the $2.23-$2.57 range seen in Q3 guidance would weaken it.",
     "next_disclosure": "Q4 and full-year 2026 results with the Q1 2027 outlook, expected late January 2027 (date not confirmed in sources)."
   },

@@ -1,10 +1,10 @@
 {
  "issuer_id": "KLA Corporation",
  "symbol": "KLAC",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 152.32,
-  "close_date": "2026-11-13"
+  "close": 145.65,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T16:05:00-04:00",
@@ -42,7 +42,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. KLA's fiscal year ends June, so at the Nov 2027 12-month target date an investor prices FY2028 (July 2027 to June 2028) non-GAAP diluted EPS, the same convention as LRCX. Anchored on the Q1 FY2027 print (reported Oct 28, 2026 after the close): revenue $4.136B, non-GAAP diluted EPS $1.22, non-GAAP net income $1.603B, diluted shares 1,311.1M. Q2 FY2027 guide (December quarter): revenue $4.7B +/- $0.2B, non-GAAP EPS $1.44 +/- $0.11, 1,306M shares, non-GAAP gross margin 62.5%. Model: FY2028 revenue x non-GAAP net margin / ~1.306B diluted shares. Non-GAAP net margin was 38.8% in Q1 and about 40% implied by Q2 guidance. Base case assumes FY2028 revenue about $21.0B (about +12% on an FY2027 run-rate of about $18.7B built from Q1, the Q2 guide, and assumed H2 revenue of $4.9B and $5.0B) at a 40% net margin. Interest, other income and the net-cash position are ignored; price-only targets with dividends shown separately. The FY2027 quarterly path beyond Q2 and the FY2028 figures are model assumptions, not company guidance; no sourced FY2028 consensus was found.",
+  "method": "Forward EPS x P/E. KLA's fiscal year ends June, so at the Nov 2027 12-month target date an investor prices FY2028 (July 2027 to June 2028) non-GAAP diluted EPS, the same convention as LRCX. Anchored on the Q1 FY2027 print (reported Oct 28, 2026 after the close): revenue $4.136B, non-GAAP diluted EPS $1.22, non-GAAP net income $1.603B, diluted shares 1,311.1M. Q2 FY2027 guide (December quarter): revenue $4.7B +/- $0.2B, non-GAAP EPS $1.44 +/- $0.11, 1,306M shares, non-GAAP gross margin 62.5%. Model: FY2028 revenue x non-GAAP net margin / ~1.306B diluted shares. Non-GAAP net margin was 38.8% in Q1 and about 40% implied by Q2 guidance. Base case assumes FY2028 revenue about $21.0B (about +12% on an FY2027 run-rate of about $18.7B built from Q1, the Q2 guide, and assumed H2 revenue of $4.9B and $5.0B) at a 40% net margin. Interest, other income and the net-cash position are ignored; price-only targets with dividends shown separately. The FY2027 quarterly path beyond Q2 and the FY2028 figures are model assumptions, not company guidance; no sourced FY2028 consensus was found. Review 2026-12-04: no new results or guidance; the shares fell with the semiconductor sell-off. Targets kept.",
   "bear": 104,
   "base": 160,
   "bull": 211,
@@ -63,8 +63,8 @@
     "target": 211
    }
   },
-  "implied_by_close": "At base EPS $6.40 the 152.32 close implies 23.8x. The MarketBeat consensus target of $220.35 (Oct-Nov 2026, not individually dated here) implies 34.4x at base EPS, or about $8.80 EPS at a constant 25x (about 37% above the model).",
-  "sensitivity": "One turn of P/E moves the base target by $6.40 (about 4.2 pp of return); $0.10 of FY2028 EPS moves it by $2.50 (about 1.6 pp).",
+  "implied_by_close": "At base FY2027 EPS of $6.40 the $145.65 close implies 22.8x, against 25x in the base case. No named analyst target from the last 12 months is on file.",
+  "sensitivity": "One turn of the multiple moves the base target by $6.40 (4.4 pp of the $145.65 close); a 5% change in base FY2027 EPS moves it by $8.00 (5.5 pp).",
   "watch_metric": "Quarterly revenue vs the $4.7B +/- $0.2B December-quarter guide, and the non-GAAP operating or net margin vs the 62.5% gross margin guide (net margin about 40%).",
   "next_disclosure": "Fiscal Q2 2027 (December quarter) earnings, expected late January 2027 (date not confirmed in sources)"
  },

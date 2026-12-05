@@ -1,10 +1,10 @@
 {
   "issuer_id": "BHP Group Limited",
   "symbol": "BHP",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 79.49,
-    "close_date": "2026-11-13"
+    "close": 76.16,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-08-18T08:30:00+10:00",
@@ -63,7 +63,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E per ADR (NYSE: BHP, USD), with FY2027 (year to 30 June 2027) EPS viewed at the 12-month target date (Nov 2027). Share basis: 1 ADR = 2 ordinary shares, per the cover footnote of BHP's FY2025 Form 20-F (SEC, 'Each American Depositary Receipt represents two ordinary shares of BHP Group Limited'); the ADR ratio is therefore applied as x2 to ordinary-share EPS. FX: none applied. BHP reports its results and EPS in US dollars, so ordinary-share EPS is already USD and the ADR values are USD without conversion. A dated AUD/USD rate for 13 Nov 2026 could not be sourced (RBA F11.1 CSV fetch was truncated and a second download was not permitted), and the ASX ordinary price is not used, so no AUD conversion enters the targets. Base year: FY2026 underlying EPS of 260.0 US cents per ordinary share (RTTNews, 18 Aug 2026, secondary coverage of the release), i.e. US$5.20 per ADR. FY2027 is set as an operating assumption, not a sourced consensus: copper guidance for FY27 of 1.65-1.8 Mt is below FY26 output and capex is about US$11bn. Base: FY27 EPS US$2.40 per ordinary share (US$4.80 per ADR) at 15x = US$72.00. Bear: US$1.90 per ordinary share (US$3.80 per ADR) at 11x = US$41.80. Bull: US$2.80 per ordinary share (US$5.60 per ADR) at 17x = US$95.20. Dividends are excluded from the targets (price-only basis). Ordinary-share and ADR prices are not otherwise mixed.",
+    "method": "Forward EPS x P/E per ADR (NYSE: BHP, USD), with FY2027 (year to 30 June 2027) EPS viewed at the 12-month target date (Nov 2027). Share basis: 1 ADR = 2 ordinary shares, per the cover footnote of BHP's FY2025 Form 20-F (SEC, 'Each American Depositary Receipt represents two ordinary shares of BHP Group Limited'); the ADR ratio is therefore applied as x2 to ordinary-share EPS. FX: none applied. BHP reports its results and EPS in US dollars, so ordinary-share EPS is already USD and the ADR values are USD without conversion. A dated AUD/USD rate for 13 Nov 2026 could not be sourced (RBA F11.1 CSV fetch was truncated and a second download was not permitted), and the ASX ordinary price is not used, so no AUD conversion enters the targets. Base year: FY2026 underlying EPS of 260.0 US cents per ordinary share (RTTNews, 18 Aug 2026, secondary coverage of the release), i.e. US$5.20 per ADR. FY2027 is set as an operating assumption, not a sourced consensus: copper guidance for FY27 of 1.65-1.8 Mt is below FY26 output and capex is about US$11bn. Base: FY27 EPS US$2.40 per ordinary share (US$4.80 per ADR) at 15x = US$72.00. Bear: US$1.90 per ordinary share (US$3.80 per ADR) at 11x = US$41.80. Bull: US$2.80 per ordinary share (US$5.60 per ADR) at 17x = US$95.20. Dividends are excluded from the targets (price-only basis). Ordinary-share and ADR prices are not otherwise mixed. Review 2026-12-04: BHP and Lundin approved the $8.7bn Vicuna copper project in Argentina in early December and a CEO transition is under way. Neither changes FY2027 earnings. Targets kept.",
     "bear": 41.8,
     "base": 72.0,
     "bull": 95.2,
@@ -84,8 +84,8 @@
         "target": 95.2
       }
     },
-    "implied_by_close": "At base FY27 ADR EPS of US$4.80 the 79.49 close implies 16.6x (15.3x on FY26 ADR EPS of US$5.20). The MarketBeat consensus target of US$78.00 (10 analysts, as shown on 17 Nov 2026) implies 16.3x base EPS, about 8% above the base target; the gap is an EPS or multiple difference, and the analysts' assumptions are not sourced.",
-    "sensitivity": "One turn of P/E on base ADR EPS moves the base target by US$4.80 (about 6.0 pp of the close). A US$0.10 change in FY27 ordinary-share EPS moves the base target by US$7.20 at 15x (about 9.1 pp of the close).",
+    "implied_by_close": "At base FY2027 EPS per ADR of $4.80 the $76.16 close implies 15.9x, against 15x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-04-28) is $95.00, which needs 19.8x on the same EPS and sits +30.2 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $4.80 (6.3 pp of the $76.16 close); a 5% change in base FY2027 EPS per ADR moves it by $3.60 (4.7 pp).",
     "watch_metric": "FY27 copper output and unit costs against the 1.65-1.8 Mt guide, and the realised copper and iron ore price. A copper run-rate below guidance or an iron ore price below the level implied by FY26 EBITDA of about US$33bn would weaken the base case; sustained copper output near FY26's ~2 Mt would support it.",
     "next_disclosure": "BHP Operational review for the quarter ending 30 September 2026 (already published) and the Q3 FY27 operational review (quarter to 31 March 2027, typically April 2027); the next full-year result is in August 2027."
   },

@@ -1,10 +1,10 @@
 {
   "issuer_id": "Citigroup Inc.",
   "symbol": "C",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 124.01,
-    "close_date": "2026-11-13"
+    "close": 116.59,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-13T06:30:00-04:00",
@@ -82,7 +82,7 @@
     }
   ],
   "valuation": {
-    "method": "Bank: tangible book value per common share (TBVPS) projected to the 12-month target date (Nov 2027) x P/TBV. Q3 2026 TBVPS $101.59 (reported 2026-10-13), growing about 6% a year (Q3 TBVPS up 6% y/y) to about $108 in Nov 2027 in the base case. P/TBV uses the steady-state check P/TBV = (ROTCE - g)/(COE - g): base (12% - 5%)/(10.5% - 5%) = 1.27x, with ROTCE 12% at the midpoint of management's 11-13% near-term target and COE 10.5% as a modelling assumption. Diluted shares about 1.84bn are derived from Q3 net income $5.245bn / diluted EPS $2.85 (not from a filing cover). USD listing, no ADR conversion.",
+    "method": "Bank: tangible book value per common share (TBVPS) projected to the 12-month target date (Nov 2027) x P/TBV. Q3 2026 TBVPS $101.59 (reported 2026-10-13), growing about 6% a year (Q3 TBVPS up 6% y/y) to about $108 in Nov 2027 in the base case. P/TBV uses the steady-state check P/TBV = (ROTCE - g)/(COE - g): base (12% - 5%)/(10.5% - 5%) = 1.27x, with ROTCE 12% at the midpoint of management's 11-13% near-term target and COE 10.5% as a modelling assumption. Diluted shares about 1.84bn are derived from Q3 net income $5.245bn / diluted EPS $2.85 (not from a filing cover). USD listing, no ADR conversion. Review 2026-12-04: the Nov 27 8-K carries exhibits only; no results or target change. Targets kept.",
     "bear": 93.0,
     "base": 137.0,
     "bull": 161.0,
@@ -103,8 +103,8 @@
         "target": 161.0
       }
     },
-    "implied_by_close": "The close of $124.01 is 1.22x Q3 TBVPS of $101.59 and 1.15x base-case Nov 2027 TBVPS of $108. Aggregator consensus of roughly $144-152 (undated mix, see analyst_notes) implies about 1.35x base TBVPS, or TBVPS of about $113 at a constant 1.27x.",
-    "sensitivity": "0.1x of P/TBV moves the base target by $10.80 (8.7 pp of price return); $1 of TBVPS moves it by about $1.27 (1.0 pp).",
+    "implied_by_close": "At base TBVPS of $108.00 the $116.59 close implies 1.1x, against 1.27x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-11-30) is $150.00, which needs 1.4x on the same EPS and sits +11.2 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $108.00 (92.6 pp of the $116.59 close); a 5% change in base TBVPS moves it by $6.85 (5.9 pp).",
     "watch_metric": "Reported ROTCE against the 11-13% near-term target (base needs about 12% for 2027), together with TBVPS growth (base needs about 6% y/y) and the buyback pace against the $30bn programme.",
     "next_disclosure": "Q4 2026 earnings, expected in mid-January 2027 (date not verified; confirm on the Citi IR calendar)."
   },

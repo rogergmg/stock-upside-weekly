@@ -1,13 +1,13 @@
 {
  "issuer_id": "The TJX Companies, Inc.",
  "symbol": "TJX",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 134.37,
-  "close_date": "2026-11-13"
+  "close": 138.83,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-19T06:30:00-04:00",
+ "earnings_at": "2026-11-18T08:00:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -196,7 +196,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2028 adjusted diluted EPS (year ending Jan 2028) viewed at the Nov 2027 target date. Anchor: FY2027 adjusted EPS guidance $5.15-$5.20 (excludes IEEPA tariff refund benefit; GAAP $5.31-$5.36), Q2 adjusted EPS $1.22, comps +4%, FY comp guide +3-4%. FY2028 EPS assumes ~8% growth from comps, store growth toward 7,500 and margin. USD US listing, no ADR conversion. Q3 release after the 2026-11-13 close is excluded.",
+  "method": "Forward EPS x P/E: FY2028 adjusted diluted EPS (year ending Jan 2028) viewed at the Nov 2027 target date. Anchor: FY2027 adjusted EPS guidance $5.15-$5.20 (excludes IEEPA tariff refund benefit; GAAP $5.31-$5.36), Q2 adjusted EPS $1.22, comps +4%, FY comp guide +3-4%. FY2028 EPS assumes ~8% growth from comps, store growth toward 7,500 and margin. USD US listing, no ADR conversion. Q3 release after the 2026-11-13 close is excluded. Review 2026-12-04: this review adds the Nov 18 Q3 release, excluded last time: FY2027 adjusted EPS guidance of $5.17-5.20 (from $5.15-5.20), comps now about +4%. The $5.60 FY2028 base is about 8% above that. Targets kept.",
   "bear": 111.3,
   "base": 140.0,
   "bull": 163.8,
@@ -217,13 +217,13 @@
     "target": 163.8
    }
   },
-  "implied_by_close": "At base EPS $5.60 the $134.37 close implies 24.0x; the analyst-weighted target (~$172) implies 30.7x or EPS ~$6.88 at 25x",
-  "sensitivity": "One turn of P/E moves the base target by $5.60 (4.2 pp of the close)",
-  "watch_metric": "Marmaxx and consolidated comparable sales growth versus the 3-4% full-year guide, and pretax margin",
-  "next_disclosure": "Q3 FY2027 earnings release, 2026-11-19 (guide: EPS $1.36-$1.38, comps +2-3%)"
+  "implied_by_close": "At base FY2028 adjusted EPS of $5.60 the $138.83 close implies 24.8x, against 25x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-08-20) is $175.50, which needs 31.3x on the same EPS and sits +25.6 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $5.60 (4.0 pp of the $138.83 close); a 5% change in base FY2028 adjusted EPS moves it by $7.00 (5.0 pp).",
+  "watch_metric": "Comparable sales and adjusted pretax margin against the 12.0-12.1% FY2027 guide",
+  "next_disclosure": "Q4 FY2027 results, expected late February 2027"
  },
  "dividend_per_share": null,
- "analyst_notes": "Targets after Q2 (Aug 20) were mostly trimmed or held (Evercore 175 to 173, Barclays 190 to 188) with Citigroup cutting to Neutral at $154 from $182; JPMorgan alone raised (168 to 171). Named analysts are not identified in the sources and the 12-month horizon is undocumented, so the weighted target is not used. The roughly $172 average implies ~30x my base EPS or ~$6.9 EPS at 25x, a gap that rests on a richer multiple; all targets are 3 months old. Morgan Stanley later cut to $166 on 2026-11-16, after the reference close.",
+ "analyst_notes": "Updated at the Dec 4 review to include the Nov 18 Q3 report. See the implied-by-close line for named targets on file.",
  "sources": [
   {
    "label": "MarketBeat TJX analyst actions (Nov 16 2026)",
@@ -249,6 +249,11 @@
    "label": "StockAnalysis TJX analyst forecast (Nov 2026)",
    "url": "https://stockanalysis.com/stocks/tjx/forecast/",
    "supports": "dated named analyst ratings and price targets"
+  },
+  {
+   "label": "TJX Q3 FY2027 release",
+   "url": "https://www.sec.gov/Archives/edgar/data/109198/000010919826000058/tjxq3fy27earningspressrele.htm",
+   "supports": "Q3 results and FY2027 outlook"
   }
  ]
 }

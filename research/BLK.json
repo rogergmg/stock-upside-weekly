@@ -1,10 +1,10 @@
 {
  "issuer_id": "BlackRock, Inc.",
  "symbol": "BLK",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 1222.91,
-  "close_date": "2026-11-13"
+  "close": 1144.7,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-14T08:30:00-04:00",
@@ -103,7 +103,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E on the NYSE USD common-stock listing, per share. Base and bull use FY2027 as-adjusted diluted EPS viewed at the 12-month target date (Nov 2027); bear uses FY2027 EPS cut to near the FY2026 level. Fee-based asset manager, so P/E is the primary method. Share count basis: 154,423,421 common shares outstanding at 2026-10-31 per the Q3 2026 10-Q cover (162.0m fully diluted incl. subco units; EPS basis to be reconciled). FY2026 EPS of about $56 and FY2027 of about $64 are consensus snapshots from secondary aggregators (not dated to a pre-cutoff day) and are used only as cross-checks, not as sourced inputs. Q3 2026 as-adjusted EPS of $15.93 comes from the release summary and beat consensus of $14.32; the 10-Q excerpt reviewed did not show the as-adjusted line, so it is not independently verified here.",
+  "method": "Forward EPS x P/E on the NYSE USD common-stock listing, per share. Base and bull use FY2027 as-adjusted diluted EPS viewed at the 12-month target date (Nov 2027); bear uses FY2027 EPS cut to near the FY2026 level. Fee-based asset manager, so P/E is the primary method. Share count basis: 154,423,421 common shares outstanding at 2026-10-31 per the Q3 2026 10-Q cover (162.0m fully diluted incl. subco units; EPS basis to be reconciled). FY2026 EPS of about $56 and FY2027 of about $64 are consensus snapshots from secondary aggregators (not dated to a pre-cutoff day) and are used only as cross-checks, not as sourced inputs. Q3 2026 as-adjusted EPS of $15.93 comes from the release summary and beat consensus of $14.32; the 10-Q excerpt reviewed did not show the as-adjusted line, so it is not independently verified here. Review 2026-12-04: the BlackRock-led consortium completed the AES acquisition in early December, a fund investment without a change to BlackRock guidance. Targets kept.",
   "bear": 928.0,
   "base": 1280.0,
   "bull": 1496.0,
@@ -124,8 +124,8 @@
     "target": 1496.0
    }
   },
-  "implied_by_close": "At base EPS of $64 the close of $1,222.91 implies 19.1x FY2027 EPS. The published aggregate mean target of $1,361 (17 analysts, pipeline aggregate) implies about 21.3x base EPS, or about $68 of EPS at 20x; the gap is mostly a higher EPS path and a higher multiple than our base case.",
-  "sensitivity": "One turn of P/E moves the base target by $64 (5.0% of the target, about 5.2 pp of price return). A $2 change in FY2027 EPS moves it by $40 (about 3.3 pp).",
+  "implied_by_close": "At base FY2027 EPS of $64.00 the $1,144.70 close implies 17.9x, against 20x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-10-29) is $1,400.00, which needs 21.9x on the same EPS and sits +10.5 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $64.00 (5.6 pp of the $1,144.70 close); a 5% change in base FY2027 EPS moves it by $64.00 (5.6 pp).",
   "watch_metric": "Organic base fee growth and the adjusted operating margin in the Q4 2026 and FY2026 results; sustaining at or above the 6-8% range with margin expansion supports the base case, while a fall toward low single digits would move the case toward bear.",
   "next_disclosure": "Q4 and FY2026 earnings release, expected around late January 2027 (date not confirmed in sources reviewed)."
  },

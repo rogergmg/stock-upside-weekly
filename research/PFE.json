@@ -1,10 +1,10 @@
 {
  "issuer_id": "Pfizer Inc.",
  "symbol": "PFE",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 28.89,
-  "close_date": "2026-11-13"
+  "close": 28.86,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-03T05:45:00-05:00",
@@ -175,7 +175,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. Each case uses FY2027 adjusted diluted EPS, the year an investor at the November 2027 target date would be pricing, times a P/E. Anchor: FY2026 adjusted EPS guidance $2.95-$3.05 (midpoint $3.00, raised from $2.80-$3.00 on 2026-11-03), which absorbs about $0.10 per share from the $650M Innovent acquired IPR&D charge; underlying FY2026 is about $3.10. Scenario EPS is that base less stated loss-of-exclusivity erosion, offset by the $2.5B of net productivity savings Pfizer plans for 2027-2029. Per-share figures are on the USD listing of the ordinary share (no ADR conversion). Targets are price-only; dividend shown separately.",
+  "method": "Forward EPS x P/E. Each case uses FY2027 adjusted diluted EPS, the year an investor at the November 2027 target date would be pricing, times a P/E. Anchor: FY2026 adjusted EPS guidance $2.95-$3.05 (midpoint $3.00, raised from $2.80-$3.00 on 2026-11-03), which absorbs about $0.10 per share from the $650M Innovent acquired IPR&D charge; underlying FY2026 is about $3.10. Scenario EPS is that base less stated loss-of-exclusivity erosion, offset by the $2.5B of net productivity savings Pfizer plans for 2027-2029. Per-share figures are on the USD listing of the ordinary share (no ADR conversion). Targets are price-only; dividend shown separately. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 27.0,
   "base": 33.0,
   "bull": 39.0,
@@ -196,8 +196,8 @@
     "target": 39.0
    }
   },
-  "implied_by_close": "The $28.89 close implies 9.6x the FY2026 guided midpoint of $3.00 and 9.6x base FY2027 EPS of $3.00. The Yahoo aggregate mean of $30.22 (26 analysts, weekly aggregate) implies 10.1x $3.00. The five named targets with a dated call through 2026-11-13 average $31.60 (median $33), or 10.5x $3.00. Those named targets carry no 12-month horizon disclosure, so they are not weighted into this model.",
-  "sensitivity": "One turn of P/E on base EPS $3.00 moves the base target by $3.00 (about 10.4 pp of price return). A $0.10 change in FY2027 EPS at 11x moves it by $1.10 (about 3.8 pp).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $3.00 the $28.86 close implies 9.6x, against 11x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-06) is $33.00, which needs 11.0x on the same EPS and sits +0.0 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $3.00 (10.4 pp of the $28.86 close); a 5% change in base FY2027 adjusted EPS moves it by $1.65 (5.7 pp).",
   "watch_metric": "FY2027 adjusted EPS guidance (expected to be issued with the Q4 and FY2026 results, timing not stated in sources reviewed) versus the $3.00 base, together with revenue growth excluding Comirnaty and Paxlovid (7% operational in Q3 2026) and delivery of the $2.5B 2027-2029 productivity savings.",
   "next_disclosure": "Q4 and full-year 2026 earnings release (date not in the sources reviewed). Pfizer said on 2026-11-04 it expects nearly all of the $7.2B net savings by end-2026; the FY2027 outlook has not been published as of 2026-11-13."
  },

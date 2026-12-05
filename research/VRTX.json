@@ -1,10 +1,10 @@
 {
   "issuer_id": "Vertex Pharmaceuticals Incorporated",
   "symbol": "VRTX",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 538.6,
-    "close_date": "2026-11-13"
+    "close": 547.34,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-02T16:05:00-05:00",
@@ -156,7 +156,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward non-GAAP EPS x P/E: FY2027 EPS viewed at the 12-month target date (Nov 2027). Native USD listing, no ADR conversion. Build: 2026 revenue guide $13.15-13.25B, non-GAAP opex about $6.0B (incl. Crinetics), non-GAAP tax 19.5-20.5%, 255.2M diluted shares in Q3 (Q3 non-GAAP EPS $4.76); FY2027 revenue assumed about $14.6B, ~12% COGS, opex ~$6.4B, $4.5B term loan interest, ~252M shares. EPS and multiples are analyst-style estimates, not company guidance.",
+    "method": "Forward non-GAAP EPS x P/E: FY2027 EPS viewed at the 12-month target date (Nov 2027). Native USD listing, no ADR conversion. Build: 2026 revenue guide $13.15-13.25B, non-GAAP opex about $6.0B (incl. Crinetics), non-GAAP tax 19.5-20.5%, 255.2M diluted shares in Q3 (Q3 non-GAAP EPS $4.76); FY2027 revenue assumed about $14.6B, ~12% COGS, opex ~$6.4B, $4.5B term loan interest, ~252M shares. EPS and multiples are analyst-style estimates, not company guidance. Review 2026-12-04: on Nov 25 the FDA extended its povetacicept review by up to three months, moving the decision to about February 2027. This delays launch revenue by a quarter at most and the FY2027 EPS inputs are kept.",
     "bear": 425.5,
     "base": 560.0,
     "bull": 660.0,
@@ -177,10 +177,10 @@
         "target": 660.0
       }
     },
-    "implied_by_close": "At base EPS $20.00 the close of $538.60 implies 26.9x; the sampled analyst targets (about $442-$598) imply 22x-30x on the same EPS.",
-    "sensitivity": "One turn of P/E moves the base target by $20 (3.7 pp of the close)",
+    "implied_by_close": "At base FY2027 EPS of $20.00 the $547.34 close implies 27.4x, against 28x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-12-02) is $591.50, which needs 29.6x on the same EPS and sits +5.8 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $20.00 (3.7 pp of the $547.34 close); a 5% change in base FY2027 EPS moves it by $28.00 (5.1 pp).",
     "watch_metric": "Povetacicept FDA decision (PDUFA Nov 30, 2026) and Alyftrek/CF revenue trend vs Trikafta decline",
-    "next_disclosure": "FDA decision on povetacicept by Nov 30, 2026; Q4 2026 earnings around late Feb 2027"
+    "next_disclosure": "FDA povetacicept decision (extended to about February 2027) and Q4 2026 results"
   },
   "dividend_per_share": null,
   "analyst_notes": "Only a small sample of dated calls could be verified; several November 2026 target raises were reported in headlines (to about $600-$650) but could not be opened, so they are excluded. Sampled targets are $442 to $598 and are stale relative to the Q3 report. Canaccord is the lone Hold; spread reflects multiple (22x-30x) more than EPS.",

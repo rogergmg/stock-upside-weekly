@@ -1,10 +1,10 @@
 {
   "issuer_id": "Shopify Inc.",
   "symbol": "SHOP",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 147.09,
-    "close_date": "2026-11-13"
+    "close": 141.67,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-03T08:30:00-05:00",
@@ -53,7 +53,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward diluted EPS x P/E, with EPS viewed at the 12-month target date (about FY2027, non-GAAP basis, the basis the market uses for SHOP). Listing is the US common line (USD), so no ADR or FX conversion is needed. Starting point: Q3 2026 revenue $3.742B (+32%), non-GAAP diluted EPS $0.49 and GAAP EPS $0.36 on 1,290.7M diluted weighted shares, free cash flow $816M (22% margin). Q4 2026 guidance: revenue growth in the low-thirties percent, gross profit growth in the high-twenties percent, opex 29-30% of revenue, FCF margin about the Q4 2025 level. The FY2027 EPS anchor of about $2.47 is a third-party figure implied by a 57x multiple at $140.80 in a November 3 2026 analysis; it is not company guidance. Scenario EPS and multiples are model assumptions.",
+    "method": "Forward diluted EPS x P/E, with EPS viewed at the 12-month target date (about FY2027, non-GAAP basis, the basis the market uses for SHOP). Listing is the US common line (USD), so no ADR or FX conversion is needed. Starting point: Q3 2026 revenue $3.742B (+32%), non-GAAP diluted EPS $0.49 and GAAP EPS $0.36 on 1,290.7M diluted weighted shares, free cash flow $816M (22% margin). Q4 2026 guidance: revenue growth in the low-thirties percent, gross profit growth in the high-twenties percent, opex 29-30% of revenue, FCF margin about the Q4 2025 level. The FY2027 EPS anchor of about $2.47 is a third-party figure implied by a 57x multiple at $140.80 in a November 3 2026 analysis; it is not company guidance. Scenario EPS and multiples are model assumptions. Review 2026-12-04: the Dec 1 8-K is a Regulation FD item on holiday-weekend trading; no financial guidance change. Targets kept.",
     "bear": 99.0,
     "base": 153.0,
     "bull": 203.0,
@@ -74,8 +74,8 @@
         "target": 203.0
       }
     },
-    "implied_by_close": "At base EPS $2.55 the $147.09 close implies 57.7x; a 12-month target of $185 (the one named call in the sample, National Bank) implies 72.5x at base EPS, or EPS about $3.08 at 60x (about 21% above the model)",
-    "sensitivity": "One turn of P/E moves the base target by $2.55 (1.7 pp of the close); $0.10 of FY2027 EPS moves the base target by about $6 at 60x",
+    "implied_by_close": "At base FY2027 non-GAAP EPS of $2.55 the $141.67 close implies 55.6x, against 60x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-11-05) is $185.00, which needs 72.5x on the same EPS and sits +22.6 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $2.55 (1.8 pp of the $141.67 close); a 5% change in base FY2027 non-GAAP EPS moves it by $7.65 (5.4 pp).",
     "watch_metric": "Revenue growth against the low-thirties Q4 guide, paired with opex as a share of revenue (guided 29-30%) and FCF margin (Q3 22%, Q4 guided to about the prior-year level). A slip in growth below the high-twenties, or margin falling below the guide, would weaken the base case",
     "next_disclosure": "Q4 and full-year 2026 results, expected in February 2027 (date not confirmed in sources reviewed)"
   },
@@ -106,6 +106,11 @@
       "label": "MarketScreener, Shopify consensus page",
       "url": "https://www.marketscreener.com/quote/stock/SHOPIFY-INC-22283351/consensus/",
       "supports": "Dated November 4 2026 individual target changes (BMO, UBS) cited as firm-only, not used as event rows"
+    },
+    {
+      "label": "Shopify 8-K, Dec 1, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/1594805/000159480526000075/shop-20261201.htm",
+      "supports": "Holiday-weekend disclosure"
     }
   ]
 }

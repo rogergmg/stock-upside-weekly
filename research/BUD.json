@@ -1,10 +1,10 @@
 {
   "issuer_id": "Anheuser-Busch InBev SA/NV",
   "symbol": "BUD",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 84.81,
-    "close_date": "2026-11-13"
+    "close": 78.1,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-29T07:00:00+01:00",
@@ -63,7 +63,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2027 underlying EPS viewed at the 12-month target date (Nov 2027), times a justified P/E, in USD per share. Listing is an ADR: the depositary (BNY Mellon) states each ADS represents one ordinary share (424B7 prospectus supplement, 2024; FY2025 20-F reiterates the 1:1 ratio), so the ADR ratio is 1:1 and per-share figures carry over without scaling. AB InBev reports in USD, so the valuation needs no FX conversion. FX is used only for EUR-quoted items: EUR/USD 1.1052 (Banque de France daily reference rate, 13 Nov 2026) converts the EUR 0.40 FY2026 interim dividend ($0.44) and the EUR-quoted Barclays target (EUR 82 and EUR 95 shown as $90.63 and $104.99; same rate applied to both, not the July 27 rate). Anchor: FY2025 underlying EPS $3.73; 9M26 underlying EPS $3.40 (vs $2.78 in 9M25, +22.2%, of which about 8 points FX per the constant-currency comparison); FY2026E about $4.45 = 9M actual plus an assumed Q4 of about $1.05 (Q4 2025 was $0.95 grown by roughly the 9M FX-inclusive rate; my estimate, not company guidance). Company guidance: EBITDA to grow in line with the 4-8% medium-term outlook; net capex $3.5-4.0bn; no EPS guidance. FY2027E EPS is my own assumption: no 2027 outlook was issued, and no sourced post-Q3 2027 consensus was found. Diluted share count taken from the 1,973M weighted average in 3Q26.",
+    "method": "Forward EPS x P/E: FY2027 underlying EPS viewed at the 12-month target date (Nov 2027), times a justified P/E, in USD per share. Listing is an ADR: the depositary (BNY Mellon) states each ADS represents one ordinary share (424B7 prospectus supplement, 2024; FY2025 20-F reiterates the 1:1 ratio), so the ADR ratio is 1:1 and per-share figures carry over without scaling. AB InBev reports in USD, so the valuation needs no FX conversion. FX is used only for EUR-quoted items: EUR/USD 1.1052 (Banque de France daily reference rate, 13 Nov 2026) converts the EUR 0.40 FY2026 interim dividend ($0.44) and the EUR-quoted Barclays target (EUR 82 and EUR 95 shown as $90.63 and $104.99; same rate applied to both, not the July 27 rate). Anchor: FY2025 underlying EPS $3.73; 9M26 underlying EPS $3.40 (vs $2.78 in 9M25, +22.2%, of which about 8 points FX per the constant-currency comparison); FY2026E about $4.45 = 9M actual plus an assumed Q4 of about $1.05 (Q4 2025 was $0.95 grown by roughly the 9M FX-inclusive rate; my estimate, not company guidance). Company guidance: EBITDA to grow in line with the 4-8% medium-term outlook; net capex $3.5-4.0bn; no EPS guidance. FY2027E EPS is my own assumption: no 2027 outlook was issued, and no sourced post-Q3 2027 consensus was found. Diluted share count taken from the 1,973M weighted average in 3Q26. Review 2026-12-04: no company results or guidance since the last review; an Altria move involving Imperial that could affect its AB InBev stake was reported on Nov 27 and is a possible share overhang. Targets kept.",
     "bear": 63.75,
     "base": 84.6,
     "bull": 102.0,
@@ -84,8 +84,8 @@
         "target": 102.0
       }
     },
-    "implied_by_close": "At base FY2027 EPS of $4.70 the $84.81 close implies 18.0x (19.1x on FY2026E of $4.45). The MarketBeat consensus target of $87.83 (25 Oct 2026, 12 Buy and 4 Hold) implies 18.7x on $4.70, or about $4.97 of EPS at 18x.",
-    "sensitivity": "One turn of P/E moves the base target by $4.70 (about 5.5 pp of the close); a $0.10 change in FY2027 EPS moves it by $1.80 (about 2.1 pp).",
+    "implied_by_close": "At base FY2027 EPS of $4.70 the $78.10 close implies 16.6x, against 18x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-07-27) is $90.63, which needs 19.3x on the same EPS and sits +7.7 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $4.70 (6.0 pp of the $78.10 close); a 5% change in base FY2027 EPS moves it by $4.23 (5.4 pp).",
     "watch_metric": "Normalised EBITDA growth against the 4-8% range (9M26 was +5.0% at $17,332M), together with the company's initial 2027 EPS or EBITDA framing and the Brazil sin tax impact on volumes and pricing.",
     "next_disclosure": "FY2026 results with initial 2027 outlook, expected around mid-February 2027 (date not confirmed; FY2025 results were released 12 Feb 2026)."
   },

@@ -1,10 +1,10 @@
 {
  "issuer_id": "UBS Group AG",
  "symbol": "UBS",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 48.31,
-  "close_date": "2026-11-13"
+  "close": 44.39,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": null,
@@ -62,7 +62,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E on the NYSE listing. The NYSE-listed security is the UBS Group AG ordinary share (ADR ratio 1:1, no ratio conversion), and UBS reports in USD, so no FX conversion is needed. A bank, so P/TBV is the cross-check: tangible book value per share was $27.00 at 30 Sept 2026 (3Q26 release). EPS basis: 9M26 diluted EPS of $2.66 (3Q26 $0.85, net profit $2,690m, implying about 3.16bn diluted shares, our arithmetic) plus an assumed 4Q26 of about $0.85 gives FY26 about $3.50 (our estimate). Targets use FY2027 EPS viewed at the 12-month target date (Nov 2027).",
+  "method": "Forward EPS x P/E on the NYSE listing. The NYSE-listed security is the UBS Group AG ordinary share (ADR ratio 1:1, no ratio conversion), and UBS reports in USD, so no FX conversion is needed. A bank, so P/TBV is the cross-check: tangible book value per share was $27.00 at 30 Sept 2026 (3Q26 release). EPS basis: 9M26 diluted EPS of $2.66 (3Q26 $0.85, net profit $2,690m, implying about 3.16bn diluted shares, our arithmetic) plus an assumed 4Q26 of about $0.85 gives FY26 about $3.50 (our estimate). Targets use FY2027 EPS viewed at the 12-month target date (Nov 2027). Review 2026-12-04: no results since the last review. Parliament's work on tougher capital backing for foreign units (the upper house backed a 90% CET1 plan) remains the main risk and a final decision is expected in 2027. Targets kept; an adverse outcome fits the bear case.",
   "bear": 36.3,
   "base": 50.7,
   "bull": 65.25,
@@ -83,8 +83,8 @@
     "target": 65.25
    }
   },
-  "implied_by_close": "At base EPS of $3.90 the close of $48.31 implies about 12.4x FY2027 EPS, or about 1.8x reported TBV of $27.00. The few aggregator consensus snapshots found (Yahoo Finance average about $55 on Oct 22; MarketBeat $60.30 in May, possibly stale) imply about 14x to 15.5x our base EPS or EPS of about $4.2 to $4.6 at 13x.",
-  "sensitivity": "One turn of P/E moves the base target by $3.90 (about 8.1 percentage points of price return on the close). A $0.10 change in FY2027 EPS moves it by $1.30 (about 2.7 pp).",
+  "implied_by_close": "At base FY2027 EPS of $3.90 the $44.39 close implies 11.4x, against 13x in the base case. No named analyst target from the last 12 months is on file.",
+  "sensitivity": "One turn of the multiple moves the base target by $3.90 (8.8 pp of the $44.39 close); a 5% change in base FY2027 EPS moves it by $2.54 (5.7 pp).",
   "watch_metric": "Underlying RoCET1 versus the ~15% exit-rate target and the CET1 ratio versus ~14%, together with the Swiss Parliament outcome on capitalising foreign subsidiaries, which sets buyback capacity.",
   "next_disclosure": "4Q26 and FY2026 results in February 2027 (exact date not confirmed in sources reviewed), where UBS will give its 2027 capital return ambitions."
  },
@@ -120,6 +120,11 @@
    "label": "StockAnalysis: UBS analyst ratings and forecast",
    "url": "https://stockanalysis.com/stocks/ubs/forecast/",
    "supports": "Named analyst rating actions (RBC Capital, J.P. Morgan, Bank of America Securities, Goldman Sachs)"
+  },
+  {
+   "label": "Swissinfo: UBS setback after lawmakers' capital vote",
+   "url": "https://www.swissinfo.ch/eng/ubs-suffers-setback-as-lawmakers-vote-for-higher-capital-rule/92104139",
+   "supports": "Capital rule status"
   }
  ]
 }

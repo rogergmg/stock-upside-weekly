@@ -1,13 +1,13 @@
 {
  "issuer_id": "Deere & Company",
  "symbol": "DE",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 673.54,
-  "close_date": "2026-11-13"
+  "close": 670.16,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-20T06:30:00-04:00",
+ "earnings_at": "2026-11-25T08:30:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -85,34 +85,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x justified P/E. FY2027 diluted EPS (fiscal year ending about 31 Oct 2027), the period an investor at the Nov 2027 target date prices, multiplied by a P/E. USD listing, NYSE common stock, no FX conversion needed. Anchors: FY2026 net income guidance $4.75-5.00B (raised low end, Q3 release 20 Aug 2026) on about 269.6M shares, which is roughly $17.6-18.5 per share; Q3 FY2026 EPS $5.10 on net income $1.379B and net sales $12.61B; management says 2026 marks the bottom of the current ag equipment cycle. Share count 269,625,412 used for the market cap bounds. Dividend $6.48 annual rate per the aggregate row.",
-  "bear": 324.0,
-  "base": 528.0,
-  "bull": 700.0,
+  "method": "Forward EPS x justified P/E. FY2027 diluted EPS (fiscal year ending about 31 Oct 2027), the period an investor at the Nov 2027 target date prices, multiplied by a P/E. USD listing, NYSE common stock, no FX conversion needed. Anchors: FY2026 net income guidance $4.75-5.00B (raised low end, Q3 release 20 Aug 2026) on about 269.6M shares, which is roughly $17.6-18.5 per share; Q3 FY2026 EPS $5.10 on net income $1.379B and net sales $12.61B; management says 2026 marks the bottom of the current ag equipment cycle. Share count 269,625,412 used for the market cap bounds. Dividend $6.48 annual rate per the aggregate row. Review 2026-12-04: the Nov 25 report gave FY2026 EPS of $17.95 and FY2027 net income guidance of $4.50-5.25bn, including a $0.25-0.40bn non-cash pension settlement charge (midpoint roughly $18 per share, about $19 before the charge). The earlier $22 FY2027 base is far above this. With FY2027 largely complete at the target date, the valuation now uses FY2028 recovery earnings: $19 bear, $23.50 base, $28 bull, on lower multiples than before because recovery years are priced.",
+  "bear": 361.0,
+  "base": 517.0,
+  "bull": 672.0,
   "cases": {
    "bear": {
-    "driver": "Ag cycle trough extends into FY2027; North American large-equipment sales fall further (guided down 15-20% in FY2026 outlook) and South America and Europe stay weak",
-    "assumption": "EPS $18.00 (flat to FY2026 trough) x 18x mid-cycle P/E",
-    "target": 324.0
+    "driver": "The farm recovery stalls and FY2028 EPS stays near the FY2027 level excluding the pension charge",
+    "assumption": "FY2028 EPS $19.00 at 19x",
+    "target": 361.0
    },
    "base": {
-    "driver": "Gradual recovery from the FY2026 trough with tariff refunds not repeated; consensus FY2027 EPS of about $22.19 trimmed toward JPMorgan's $20.49 cut",
-    "assumption": "EPS $22.00 x 24x",
-    "target": 528.0
+    "driver": "Large-ag demand recovers (FY2027 guide: U.S. and Canada large ag up 5-15%) and FY2028 EPS rises about 22% on roughly $19",
+    "assumption": "FY2028 EPS $23.50 at 22x",
+    "target": 517.0
    },
    "bull": {
-    "driver": "Faster replacement and precision-ag recovery plus buybacks (about $20B 2027 program cited in coverage); Baird's about $25 FY2027 EPS view",
-    "assumption": "EPS $25.00 x 28x",
-    "target": 700.0
+    "driver": "A strong replacement cycle lifts FY2028 EPS toward $28",
+    "assumption": "FY2028 EPS $28.00 at 24x",
+    "target": 672.0
    }
   },
-  "implied_by_close": "At base EPS of $22.00 the close of $673.54 implies 30.6x FY2027 EPS. The aggregate analyst mean of $694.01 (median $728) implies about 28-31x on base EPS, or about $28.70 EPS at 24x, roughly 30% above base EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $22.00 (3.3 pp of the $673.54 close). A $1.00 change in FY2027 EPS moves the base target by $24.00 (3.6 pp).",
-  "watch_metric": "North American large-equipment order and production trend and FY2027 net income guidance; a clear FY2027 EPS step-up toward $25 supports the bull case, while a further cut toward $20 supports the bear case",
-  "next_disclosure": "Q4 and full-year FY2026 earnings release scheduled 2026-11-25 (08:30 ET per the aggregate row), which includes FY2027 outlook commentary"
+  "implied_by_close": "At base FY2028 EPS of $23.50 the $670.16 close implies 28.5x, against 22x in the base case. The median of 3 named targets on file (latest per analyst, newest 2026-08-31) is $685.00, which needs 29.1x on the same EPS and sits +25.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $23.50 (3.5 pp of the $670.16 close); a 5% change in base FY2028 EPS moves it by $25.85 (3.9 pp).",
+  "watch_metric": "Order books and large-ag industry sales against the 5-15% U.S./Canada outlook; FY2027 net income against $4.50-5.25bn",
+  "next_disclosure": "Q1 FY2027 results, expected February 2027"
  },
  "dividend_per_share": 6.48,
- "analyst_notes": "Named coverage found for this window is thin: Baird (Mircea Dobre) raised its target to $800 from $640 with an Outperform rating on 31 Aug 2026 and cites about $25 FY2027 EPS, while Jefferies moved to Hold with a $550 target (dated 8 Apr 2026 from a 'Wednesday' reference) and DA Davidson's $685 target on 22 May 2026 is a cut with an unknown prior. JPMorgan (Tami Zakaria, Hold) cut FY2027 EPS to $20.49 from $22.81 after Q3, which is the main gap to our base EPS of $22.00 (about 10% lower EPS would take the target to about $475 at 24x). The aggregate mean of $694 is above the close, but it is a broad provider aggregate of 23 analysts (not used in the weighted calculation) and is not reconciled to dated named calls. Several post-Q3 target moves reported by aggregators (Oppenheimer, Citi, Evercore) lacked verifiable dates and are excluded.",
+ "analyst_notes": "Rebuilt at the Dec 4 review on the Nov 25 FY2027 guidance, which came in below the earlier model. The shares held up after the release, so the market is looking past FY2027. See the implied-by-close line for named targets on file.",
  "sources": [
   {
    "label": "Deere Q3 FY2026 news release (quarter ended 2 Aug 2026)",
@@ -143,6 +143,11 @@
    "label": "MarketBeat: DA Davidson cuts Deere target to $685 (22 May 2026)",
    "url": "https://www.marketbeat.com/instant-alerts/deere-company-nysede-price-target-cut-to-68500-by-analysts-at-da-davidson-2026-05-22/",
    "supports": "DA Davidson target $685 on 2026-05-22"
+  },
+  {
+   "label": "Deere Q4 FY2026 earnings release",
+   "url": "https://www.sec.gov/Archives/edgar/data/315189/000110465926131741/de-ex99d1.htm",
+   "supports": "FY2026 EPS, FY2027 net income guidance and industry outlook"
   }
  ]
 }

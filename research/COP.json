@@ -1,10 +1,10 @@
 {
  "issuer_id": "ConocoPhillips",
  "symbol": "COP",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 142.28,
-  "close_date": "2026-11-13"
+  "close": 137.33,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-05T08:30:00-05:00",
@@ -64,7 +64,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, November 2027). Common-share USD listing, no ADR conversion. FY2026 anchor: 9M 2026 adjusted EPS of about $8.40 (Q1 about $1.89 derived as six-month $5.13 less Q2 $3.24; Q2 $3.24; Q3 $3.27) plus a Q4 implied by the Chartmill FY2026 estimate of $11.31 (as of 2026-11-07). Scenario EPS and multiples are our stated assumptions; the sourced oil and gas strip for 2027 was not located, so the EPS range is a judgement, not a sourced forecast.",
+  "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, November 2027). Common-share USD listing, no ADR conversion. FY2026 anchor: 9M 2026 adjusted EPS of about $8.40 (Q1 about $1.89 derived as six-month $5.13 less Q2 $3.24; Q2 $3.24; Q3 $3.27) plus a Q4 implied by the Chartmill FY2026 estimate of $11.31 (as of 2026-11-07). Scenario EPS and multiples are our stated assumptions; the sourced oil and gas strip for 2027 was not located, so the EPS range is a judgement, not a sourced forecast. Review 2026-12-04: on Nov 23 ConocoPhillips agreed to sell its Norway business and Teesside stake to Var Energi (reported value up to $4.4bn). It is not closed; the lost earnings and the proceeds are treated as roughly offsetting per share. Targets kept.",
   "bear": 104.0,
   "base": 147.9,
   "bull": 185.6,
@@ -85,8 +85,8 @@
     "target": 185.6
    }
   },
-  "implied_by_close": "At base EPS of $10.20 the close of $142.28 implies 13.9x; the published 27-analyst mean target of $152.96 (Yahoo via yfinance aggregate) implies about 15.0x on the same EPS. Both are alternative explanations for the gap; we have not attributed the gap to any named broker.",
-  "sensitivity": "One turn of P/E moves the base target by about $10.20 (6.9% of base target); a $1.00 change in FY2027 EPS at 14.5x moves it by $14.50 (about 10%).",
+  "implied_by_close": "At base FY2027 EPS of $10.20 the $137.33 close implies 13.5x, against 14.5x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-04-12) is $160.00, which needs 15.7x on the same EPS and sits +8.8 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $10.20 (7.4 pp of the $137.33 close); a 5% change in base FY2027 EPS moves it by $7.40 (5.4 pp).",
   "watch_metric": "Realized oil and gas price per BOE against the assumed strip, and FY2027 production and adjusted operating cost guidance (not yet issued); a Q4 2026 realized price well below the Q3 level of $61.40/BOE, or a FY2027 capex or cost outlook that cuts the cash return, would weaken the base case.",
   "next_disclosure": "Q4 and FY2026 results and FY2027 outlook, expected early February 2027 per the company's cadence (date not confirmed in sources)."
  },

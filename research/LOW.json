@@ -1,13 +1,13 @@
 {
  "issuer_id": "Lowe's Companies, Inc.",
  "symbol": "LOW",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 227.73,
-  "close_date": "2026-11-13"
+  "close": 239.53,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-19T06:30:00-04:00",
+ "earnings_at": "2026-11-18T06:00:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -147,7 +147,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS (fiscal year ending Jan 2028) viewed at the 12-month target date (Nov 2027), using only information public by the 2026-11-13 close. Anchored on FY2026 guidance (Q2 release 2026-08-19) of adjusted EPS about $12.25, sales about $92B, flat comps; Q2 adjusted EPS $4.40 incl. $0.11 tariff refund benefit, comps +0.2%. USD US listing, no ADR conversion. Q3 release after the close is excluded. Multiples are judgment-based, not sourced.",
+  "method": "Forward EPS x P/E: FY2027 adjusted diluted EPS (fiscal year ending Jan 2028) viewed at the 12-month target date (Nov 2027), using only information public by the 2026-11-13 close. Anchored on FY2026 guidance (Q2 release 2026-08-19) of adjusted EPS about $12.25, sales about $92B, flat comps; Q2 adjusted EPS $4.40 incl. $0.11 tariff refund benefit, comps +0.2%. USD US listing, no ADR conversion. Q3 release after the close is excluded. Multiples are judgment-based, not sourced. Review 2026-12-04: this review adds the Nov 18 Q3 release, excluded last time: FY2026 outlook now sales of about $92.5bn, comps about +0.5%, adjusted operating margin about 11.5% (from 11.6%) and adjusted EPS of about $12.25, unchanged. Targets kept.",
   "bear": 192.0,
   "base": 264.0,
   "bull": 314.6,
@@ -168,13 +168,13 @@
     "target": 314.6
    }
   },
-  "implied_by_close": "At base EPS $13.20 the close implies 17.3x; the average of the five named targets (about $236) implies 17.9x on base EPS, or about $11.8 EPS at 20x",
-  "sensitivity": "One turn of P/E moves the base target by $13.20 (5.8 pp of the close)",
-  "watch_metric": "Comparable sales and operating margin, with FY2026 guide of flat comps and adjusted EPS about $12.25",
-  "next_disclosure": "Q3 FY2026 results, 2026-11-19 (approx.); Q4 and fiscal 2026 results expected February 2027"
+  "implied_by_close": "At base FY2027 adjusted EPS of $13.20 the $239.53 close implies 18.1x, against 20x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-12) is $235.00, which needs 17.8x on the same EPS and sits -12.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $13.20 (5.5 pp of the $239.53 close); a 5% change in base FY2027 adjusted EPS moves it by $13.20 (5.5 pp).",
+  "watch_metric": "Dec 9 investor conference targets and comparable sales against about +0.5%",
+  "next_disclosure": "Investor conference on Dec 9; Q4 results in February 2027"
  },
  "dividend_per_share": null,
- "analyst_notes": "Named calls are sparse and dated mostly to the Q2 release: Mizuho cut to $250 from $280 while KeyBanc ($275), RBC ($231) and TD Cowen ($235) held. Stifel downgraded to Sell at $190 ahead of Q3. The spread of $190-$275 is wide; the base case sits near the middle, requiring about 8% EPS growth at 20x. Targets have no documented 12-month horizon and the Stifel date is inferred from a Thursday reference, so none is weighted.",
+ "analyst_notes": "Updated at the Dec 4 review to include the Nov 18 Q3 report. See the implied-by-close line for named targets on file.",
  "sources": [
   {
    "label": "Benzinga via Tiger: analyst revisions after Q2",
@@ -195,6 +195,11 @@
    "label": "Chain Store Age: Lowe's Q2",
    "url": "https://chainstoreage.com/pro-online-sales-drive-lowes-q2-revenue-increase",
    "supports": "Q2 sales and comps"
+  },
+  {
+   "label": "Lowe's Q3 2026 release",
+   "url": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000126/exhibit991-10302026.htm",
+   "supports": "Q3 results and FY2026 outlook"
   }
  ]
 }

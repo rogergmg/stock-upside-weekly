@@ -1,10 +1,10 @@
 {
  "issuer_id": "Northrop Grumman Corporation",
  "symbol": "NOC",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 550.43,
-  "close_date": "2026-11-13"
+  "close": 586.8,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-20T06:06:00-04:00",
@@ -179,7 +179,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 MTM-adjusted EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027 MTM-adjusted EPS viewed at the 12-month target date) Review 2026-12-04: the Nov 30 8-K covers a board or officer change. Targets kept.",
   "bear": 470.25,
   "base": 600.0,
   "bull": 693.0,
@@ -200,8 +200,8 @@
     "target": 693.0
    }
   },
-  "implied_by_close": "At $30.00 base FY2027 EPS, the $550.43 close implies 18.3x; at 20.0x, the close implies $27.52 EPS. The ~$635-$643 Street consensus target implies 21.2x-21.4x base EPS or ~$31.75-$32.15 EPS at 20.0x.",
-  "sensitivity": "One turn of P/E moves the base target by $30.00 (5.4 percentage points of upside).",
+  "implied_by_close": "At base FY2027 EPS of $30.00 the $586.80 close implies 19.6x, against 20x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-10-30) is $590.00, which needs 19.7x on the same EPS and sits -1.7 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $30.00 (5.1 pp of the $586.80 close); a 5% change in base FY2027 EPS moves it by $30.00 (5.1 pp).",
   "watch_metric": "Segment operating margin (FY2026 guidance $4.94B-$5.04B) and B-21 / Space Systems fixed-price program EAC adjustments.",
   "next_disclosure": "Q4 2026 and full-year 2026 earnings release (expected late January 2027)."
  },

@@ -1,10 +1,10 @@
 {
   "issuer_id": "Canadian Pacific Kansas City Limited",
   "symbol": "CP",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 94.15,
-    "close_date": "2026-11-13"
+    "close": 96.13,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-28T16:05:00-04:00",
@@ -168,7 +168,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS in USD viewed at the 12-month target date; CAD results converted at 0.7008 USD/CAD as of 2026-11-13)",
+    "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS in USD viewed at the 12-month target date; CAD results converted at 0.7008 USD/CAD as of 2026-11-13) Review 2026-12-04: the Dec 3 8-K is a financing agreement; no guidance change. The Canadian dollar rate moved about 0.4% since the last review, which is immaterial here. Targets kept.",
     "bear": 80.0,
     "base": 99.0,
     "bull": 116.38,
@@ -189,8 +189,8 @@
         "target": 116.38
       }
     },
-    "implied_by_close": "At base FY2027 EPS of $4.40, the $94.15 close implies 21.4x; recent post-Q3 broker targets ($99-$106) imply 22.5x-24.1x (or $4.40-$4.71 EPS at 22.5x).",
-    "sensitivity": "One turn of P/E moves the base target by $4.40 (4.7 pp).",
+    "implied_by_close": "At base FY2027 adjusted EPS of $4.40 the $96.13 close implies 21.8x, against 22.5x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-10-30) is $104.50, which needs 23.7x on the same EPS and sits +5.7 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $4.40 (4.6 pp of the $96.13 close); a 5% change in base FY2027 adjusted EPS moves it by $4.95 (5.1 pp).",
     "watch_metric": "Core adjusted operating ratio (61.9% in Q3 2026) and cross-border intermodal/grain revenue ton-miles",
     "next_disclosure": "Q4 2026 / FY2026 earnings release (expected late January 2027)"
   },

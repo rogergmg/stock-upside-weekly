@@ -1,10 +1,10 @@
 {
  "issuer_id": "Freeport-McMoRan Inc.",
  "symbol": "FCX",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 59.24,
-  "close_date": "2026-11-13"
+  "close": 54.06,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-27T08:00:00-04:00",
@@ -200,7 +200,7 @@
   }
  ],
  "valuation": {
-  "method": "EV/EBITDA (FY2027E EBITDA viewed at the 12-month target date, less Q3 2026 net debt of $5.06B [$9.40B total debt - $4.34B cash] and divided by 1,443.0M diluted shares)",
+  "method": "EV/EBITDA (FY2027E EBITDA viewed at the 12-month target date, less Q3 2026 net debt of $5.06B [$9.40B total debt - $4.34B cash] and divided by 1,443.0M diluted shares) Review 2026-12-04: 8-Ks on Nov 16-24 cover a $750m PT Freeport Indonesia note issue to refinance debt. The shares fell with copper; no company guidance change, so EBITDA and multiples are kept, with a lower copper price the main bear-case risk.",
   "bear": 47.43,
   "base": 67.12,
   "bull": 90.05,
@@ -221,7 +221,7 @@
     "target": 90.05
    }
   },
-  "implied_by_close": "At the $59.24 close, equity value is $85.48B ($90.54B EV), implying 7.1x base FY2027E EBITDA of $12.74B; at 8.0x, the close implies $11.32B EBITDA. Street consensus targets (~$76-$78) imply ~9.0x-9.2x base EBITDA.",
+  "implied_by_close": "At $54.06, 1,443m shares and $5.06bn net debt the enterprise value is about $83.1bn, 6.5x base FY2027 EBITDA of $12.74bn against 8x in the base case. The median of 8 named targets on file (newest 2026-11-02) is $81.50, +26.6 pp from the base-case return.",
   "sensitivity": "One turn of EV/EBITDA moves the base target by $8.83 (+13.2%, or +14.9 pp of return at the $59.24 close).",
   "watch_metric": "Grasberg block cave underground ramp-up toward ~80% capacity by mid-2027 and consolidated unit net cash costs (guided ~$1.90/lb).",
   "next_disclosure": "Q4 2026 earnings release (expected late January 2027)"
@@ -253,6 +253,11 @@
    "label": "StockAnalysis FCX Forecast",
    "url": "https://stockanalysis.com/stocks/fcx/forecast/",
    "supports": "Named analyst targets and ratings for JPMorgan and Scotiabank"
+  },
+  {
+   "label": "FCX 8-K, Nov 24, 2026",
+   "url": "https://www.sec.gov/Archives/edgar/data/831259/000083125926000055/fcx-20261124.htm",
+   "supports": "PTFI note issue"
   }
  ]
 }

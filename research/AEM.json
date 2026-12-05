@@ -1,10 +1,10 @@
 {
   "issuer_id": "Agnico Eagle Mines Limited",
   "symbol": "AEM",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 178.45,
-    "close_date": "2026-11-13"
+    "close": 182.71,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-28T17:00:00-04:00",
@@ -186,7 +186,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027E EPS viewed at the 12-month target date), cross-checked against net cash of $3,416M ($3,613M cash less $197M debt as of Q3 2026)",
+    "method": "Forward EPS x P/E (FY2027E EPS viewed at the 12-month target date), cross-checked against net cash of $3,416M ($3,613M cash less $197M debt as of Q3 2026) Review 2026-12-04: at its Nov 18-19 capital markets day Agnico outlined 20-30% gold output growth over the next decade, roughly flat output of 3.3-3.5m oz for 2026-2028 and heavier project spending. FY2027 inputs unchanged. Targets kept.",
     "bear": 152.0,
     "base": 216.0,
     "bull": 270.0,
@@ -207,8 +207,8 @@
         "target": 270.0
       }
     },
-    "implied_by_close": "At base FY2027E EPS of $12.00, the $178.45 close implies 14.9x P/E; the ~$227 equal-weight named-analyst target implies 18.9x P/E or $12.61 EPS at 18.0x.",
-    "sensitivity": "One turn of P/E moves the base target by $12.00 (6.7 pp of return at the $178.45 close).",
+    "implied_by_close": "At base FY2027 EPS of $12.00 the $182.71 close implies 15.2x, against 18x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-02) is $229.00, which needs 19.1x on the same EPS and sits +7.1 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $12.00 (6.6 pp of the $182.71 close); a 5% change in base FY2027 EPS moves it by $10.80 (5.9 pp).",
     "watch_metric": "Quarterly payable gold production (oz) and all-in sustaining costs (AISC $/oz) relative to full-year guidance, alongside realized gold price.",
     "next_disclosure": "Q4 2026 / Full-Year 2026 earnings release (expected February 2027)"
   },
@@ -234,6 +234,11 @@
       "label": "AEM analyst rating history",
       "url": "https://stockanalysis.com/stocks/aem/ratings/",
       "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    },
+    {
+      "label": "Kitco: Agnico Eagle growth targets",
+      "url": "https://www.kitco.com/news/video/2026-11-26/agnico-eagle-targets-up-to-30-gold-production-growth-as-four-major-projects-advance",
+      "supports": "Long-term production outlook"
     }
   ]
 }

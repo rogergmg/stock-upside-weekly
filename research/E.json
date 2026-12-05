@@ -1,10 +1,10 @@
 {
  "issuer_id": "Eni S.p.A.",
  "symbol": "E",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 57.58,
-  "close_date": "2026-11-13"
+  "close": 53.9,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-23T12:00:00+02:00",
@@ -253,34 +253,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027E EPS viewed at the 12-month target date). Ordinary-share EUR figures converted to NYSE ADR (1 ADR = 2 ordinary shares) at the 2026-11-13 ECB EUR/USD rate of 1.1052.",
-  "bear": 47.5,
-  "base": 63.25,
-  "bull": 80.88,
+  "method": "Forward EPS x P/E (FY2027E EPS viewed at the 12-month target date). Ordinary-share EUR figures converted to NYSE ADR (1 ADR = 2 ordinary shares) at the 2026-11-13 ECB EUR/USD rate of 1.1052. Review 2026-12-04: 6-Ks since the last review report buybacks; no guidance change. EUR assumptions kept (2 ordinary shares per ADR); USD restated at 1.0801 (1.1052 before).",
+  "bear": 46.44,
+  "base": 61.78,
+  "bull": 79.06,
   "cases": {
    "bear": {
     "driver": "Softer Brent/gas realizations and refining margins compress upstream/G&P earnings despite 6-7% FY2026 production growth and €3.8B buyback",
-    "assumption": "FY2027E EPS $4.75/ADR (€2.15/ord) at 10.0x P/E",
-    "target": 47.5
+    "assumption": "FY2027 EPS per ADR EUR 4.30 at 10x = EUR 43.00, x 1.0801 USD/EUR",
+    "target": 46.44
    },
    "base": {
     "driver": "Steady upstream volume growth (1.83 mboe/d in Q3 2026), €16.5B FY2026 CFFO, and 9% pro-forma gearing support sustained buybacks and transition-business monetization",
-    "assumption": "FY2027E EPS $5.75/ADR (€2.60/ord) at 11.0x P/E",
-    "target": 63.25
+    "assumption": "FY2027 EPS per ADR EUR 5.20 at 11x = EUR 57.20, x 1.0801 USD/EUR",
+    "target": 61.78
    },
    "bull": {
     "driver": "Stronger LNG/upstream realizations and faster Plenitude/Enilive value crystallization drive multiple re-rating",
-    "assumption": "FY2027E EPS $6.74/ADR (€3.05/ord) at 12.0x P/E",
-    "target": 80.88
+    "assumption": "FY2027 EPS per ADR EUR 6.10 at 12x = EUR 73.20, x 1.0801 USD/EUR",
+    "target": 79.06
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $5.75/ADR, the $57.58 close implies 10.0x P/E; the €28.50-€29.13 ($63.00-$64.39/ADR) Street consensus implies ~11.0x-11.2x base EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $5.75 (+10.0 pp).",
+  "implied_by_close": "At base FY2027 EPS per ADR of EUR 5.20 the $53.90 close implies 9.6x, against 11x in the base case. The median of 11 named targets on file (latest per analyst, newest 2026-11-11) is $64.10, which needs 11.4x on the same EPS and sits +4.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $5.62 (10.4 pp of the $53.90 close); a 5% change in base FY2027 EPS per ADR moves it by $3.09 (5.7 pp).",
   "watch_metric": "Quarterly adjusted net profit, CFFO vs €16.5B FY2026 guidance, and upstream production growth vs 6-7% target",
   "next_disclosure": "Q4 & Full-Year 2026 results (expected February 2027)"
  },
  "dividend_per_share": 2.32,
- "analyst_notes": "Following Eni's Q3 2026 results on Oct 23 (adjusted net profit €1.3B, CFFO guidance raised to €16.5B, buyback expanded to €3.8B, plus €0.46/ord extraordinary dividend), 7 of the 11 named analysts in this panel updated their calls between Oct 26 and Nov 11, with Buy-rated brokers (Jefferies, Equita, Goldman Sachs, Banca Akros) clustering at €29-€32/ord ($64.10-$70.73/ADR) while Hold-rated brokers (HSBC, BofA, Exane BNP Paribas) sit near €26-€27/ord ($57.47-$59.68/ADR). All 11 EUR ordinary-share targets are converted to USD ADRs at 2 ordinary shares per ADR and 1.1052 EUR/USD; horizon_months is left null because Eni's analyst coverage table does not state individual broker target horizons.",
+ "analyst_notes": "Base target moved from $63.25 to $61.78 at the 2026-12-04 review. Earlier commentary, written against the old base: Following Eni's Q3 2026 results on Oct 23 (adjusted net profit €1.3B, CFFO guidance raised to €16.5B, buyback expanded to €3.8B, plus €0.46/ord extraordinary dividend), 7 of the 11 named analysts in this panel updated their calls between Oct 26 and Nov 11, with Buy-rated brokers (Jefferies, Equita, Goldman Sachs, Banca Akros) clustering at €29-€32/ord ($64.10-$70.73/ADR) while Hold-rated brokers (HSBC, BofA, Exane BNP Paribas) sit near €26-€27/ord ($57.47-$59.68/ADR). All 11 EUR ordinary-share targets are converted to USD ADRs at 2 ordinary shares per ADR and 1.1052 EUR/USD; horizon_months is left null because Eni's analyst coverage table does not state individual broker target horizons.",
  "sources": [
   {
    "label": "Eni Q3 2026 Results Press Release",
@@ -301,6 +301,11 @@
    "label": "Eni ADR Program Information (1 ADR = 2 ordinary shares)",
    "url": "https://www.eni.com/en-IT/investors/stock-shareholder-remuneration-policy/adr-program.html",
    "supports": "1:2 ADR-to-ordinary-share ratio"
+  },
+  {
+   "label": "ECB euro reference rates",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+   "supports": "USD per EUR on 2026-12-04"
   }
  ]
 }

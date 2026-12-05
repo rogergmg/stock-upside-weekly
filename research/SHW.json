@@ -1,10 +1,10 @@
 {
  "issuer_id": "The Sherwin-Williams Company",
  "symbol": "SHW",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 349.89,
-  "close_date": "2026-11-13"
+  "close": 362.5,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-27T07:00:00-04:00",
@@ -126,7 +126,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS viewed at the 12-month target date) Review 2026-12-04: the Nov 30 8-K is a financing agreement; guidance unchanged. Targets kept.",
   "bear": 300.0,
   "base": 353.78,
   "bull": 411.8,
@@ -147,8 +147,8 @@
     "target": 411.8
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $13.35, the $349.89 close implies 26.2x; at 26.5x, the close implies $13.20 EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $13.35 (3.8 pp).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $13.35 the $362.50 close implies 27.2x, against 26.5x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-10-29) is $372.50, which needs 27.9x on the same EPS and sits +5.2 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $13.35 (3.7 pp of the $362.50 close); a 5% change in base FY2027 adjusted EPS moves it by $17.69 (4.9 pp).",
   "watch_metric": "Paint Stores Group same-store sales growth (3.9% YoY in Q3 2026) and segment profit margin (24.3% in Q3 2026).",
   "next_disclosure": "Q4 2026 earnings release (projected late January 2027)."
  },

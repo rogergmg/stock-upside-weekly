@@ -1,10 +1,10 @@
 {
   "issuer_id": "Suncor Energy Inc.",
   "symbol": "SU",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 69.92,
-    "close_date": "2026-11-13"
+    "close": 67.87,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-03T19:00:00-05:00",
@@ -164,30 +164,30 @@
     }
   ],
   "valuation": {
-    "method": "Forward Adjusted Funds From Operations (AFFO) per share x justified P/AFFO multiple at the 12-month target date, converted from CAD to USD at 0.7008 USD/CAD (2026-11-13).",
-    "bear": 54.67,
-    "base": 75.67,
-    "bull": 94.58,
+    "method": "Forward Adjusted Funds From Operations (AFFO) per share x justified P/AFFO multiple at the 12-month target date, converted from CAD to USD at 0.7008 USD/CAD (2026-11-13). Review 2026-12-04: on Dec 2 Suncor guided 2027 output of 840-870k bbl/d, capital spending of C$5.8-6.0bn and about C$12bn of buybacks. That supports the base per-share cash flow; CAD assumptions kept and USD restated at the Bank of Canada Dec 4 rate of 1.4213.",
+    "bear": 54.88,
+    "base": 75.99,
+    "bull": 94.98,
     "cases": {
       "bear": {
         "driver": "WTI $55/bbl, narrower refining crack spreads, and slower buyback pace.",
-        "assumption": "2027E AFFO C$12.00/sh (US$8.41/sh) at 6.5x P/AFFO",
-        "target": 54.67
+        "assumption": "2027 AFFO per share C$12.00 at 6.5x = C$78.00, / 1.4213 CAD per USD",
+        "target": 54.88
       },
       "base": {
         "driver": "Mid-cycle WTI $70/bbl, normalized refining margins, and ~1,130M diluted shares reflecting $750M/mo NCIB buybacks.",
-        "assumption": "2027E AFFO C$15.00/sh (US$10.51/sh) at 7.2x P/AFFO",
-        "target": 75.67
+        "assumption": "2027 AFFO per share C$15.00 at 7.2x = C$108.00, / 1.4213 CAD per USD",
+        "target": 75.99
       },
       "bull": {
         "driver": "WTI $85/bbl, strong downstream refining cracks, and ~1,100M diluted shares.",
-        "assumption": "2027E AFFO C$18.00/sh (US$12.61/sh) at 7.5x P/AFFO",
-        "target": 94.58
+        "assumption": "2027 AFFO per share C$18.00 at 7.5x = C$135.00, / 1.4213 CAD per USD",
+        "target": 94.98
       }
     },
-    "implied_by_close": "At base 2027E AFFO of US$10.51/sh, the US$69.92 close implies 6.65x P/AFFO.",
-    "sensitivity": "One turn of P/AFFO multiple moves the base target by US$10.51 (15.0 pp).",
-    "watch_metric": "Upstream oil sands production (2026 guidance 785-810 kbbl/d) and downstream refinery throughput (460-475 kbbl/d), alongside WTI-WCS differentials.",
+    "implied_by_close": "At base 2027 AFFO per share of C$15.00 the $67.87 close implies 6.4x, against 7.2x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-12) is $80.50, which needs 7.6x on the same EPS and sits +6.6 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $10.55 (15.5 pp of the $67.87 close); a 5% change in base 2027 AFFO per share moves it by $3.80 (5.6 pp).",
+    "watch_metric": "2027 production against 840-870k bbl/d and the pace of C$1bn monthly buybacks",
     "next_disclosure": "Q4 2026 and full-year 2026 earnings release (expected February 2027)"
   },
   "dividend_per_share": 1.85,
@@ -212,6 +212,16 @@
       "label": "SU analyst rating history",
       "url": "https://stockanalysis.com/stocks/su/ratings/",
       "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    },
+    {
+      "label": "Suncor 2027 guidance",
+      "url": "https://boereport.com/2026/12/02/suncor-energy-announces-2027-guidance-including-12-billion-of-share-repurchases/amp/",
+      "supports": "Production, capital, buybacks"
+    },
+    {
+      "label": "Bank of Canada Valet USD/CAD",
+      "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+      "supports": "FX rate on 2026-12-04"
     }
   ]
 }

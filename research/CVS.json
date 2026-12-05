@@ -146,34 +146,34 @@
   }
  ],
  "valuation": {
-  "method": "Managed care/pharmacy: forward adjusted EPS x P/E. FY2026 adjusted EPS guidance raised to at least $8.20 (Q3 adj EPS $2.09, revenue $108.4B). FY2027 EPS is my assumption (not company guidance), viewed at the Nov-2027 target date. US listing in USD, no ADR conversion. Review 2026-12-04: the Nov 4 Q3 call gave a 2027 floor of at least $8.65 adjusted EPS (about 13% growth), with formal guidance due on the Q4 call. The $9.00 base is 4% above that floor and the $8.00 bear sits 8% below it. Targets kept.",
-  "bear": 72.0,
-  "base": 103.5,
-  "bull": 127.4,
+  "method": "Managed care/pharmacy: forward adjusted EPS x P/E. FY2026 adjusted EPS guidance raised to at least $8.20 (Q3 adj EPS $2.09, revenue $108.4B). FY2027 EPS is my assumption (not company guidance), viewed at the Nov-2027 target date. US listing in USD, no ADR conversion. Review 2026-12-04: the Nov 4 Q3 call gave a 2027 floor of at least $8.65 adjusted EPS (about 13% growth), with formal guidance due on the Q4 call; the $9.00 base is 4% above it. On Nov 16 CMS proposed the CRUSH rule with broader retrospective Medicare Advantage audits, which also applies to Aetna; half a turn is taken off each multiple (bear 8.5x, base 11x, bull 12.5x).",
+  "bear": 68.0,
+  "base": 99.0,
+  "bull": 122.5,
   "cases": {
    "bear": {
     "driver": "Elevated medical cost trend and 340B/Caremark client losses push 2027 EPS below the $8.65 floor",
-    "assumption": "EPS $8.00 at 9.0x",
-    "target": 72.0
+    "assumption": "FY2027 adjusted EPS $8.00 at 8.5x",
+    "target": 68.0
    },
    "base": {
     "driver": "Delivery modestly above the 'at least $8.65' 2027 floor on Health Care Benefits recovery and pharmacy growth",
-    "assumption": "EPS $9.00 at 11.5x",
-    "target": 103.5
+    "assumption": "FY2027 adjusted EPS $9.00 at 11x",
+    "target": 99.0
    },
    "bull": {
     "driver": "Faster margin repair in Aetna and pharmacy lifts EPS and the multiple",
-    "assumption": "EPS $9.80 at 13.0x",
-    "target": 127.4
+    "assumption": "FY2027 adjusted EPS $9.80 at 12.5x",
+    "target": 122.5
    }
   },
-  "implied_by_close": "At base FY2027 adjusted EPS of $9.00 the $86.05 close implies 9.6x, against 11.5x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-12) is $105.50, which needs 11.7x on the same EPS and sits +2.3 pp from the base-case return.",
-  "sensitivity": "One turn of the multiple moves the base target by $9.00 (10.5 pp of the $86.05 close); a 5% change in base FY2027 adjusted EPS moves it by $5.18 (6.0 pp).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $9.00 the $86.05 close implies 9.6x, against 11x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-12) is $105.50, which needs 11.7x on the same EPS and sits +7.6 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $9.00 (10.5 pp of the $86.05 close); a 5% change in base FY2027 adjusted EPS moves it by $4.95 (5.8 pp).",
   "watch_metric": "Formal 2027 adjusted EPS guidance versus the $8.65 floor and the $9.00 base; Health Care Benefits medical benefit ratio",
   "next_disclosure": "Q4 and FY2026 results, expected early 2027 (10-K follows)"
  },
  "dividend_per_share": null,
- "analyst_notes": "Since the Nov 4 print (adj EPS $2.09 vs $1.65 consensus, guidance raised), named brokers mostly trimmed targets (Wells 123 to 112, UBS 118 to 107, Leerink 112 to 104) while keeping Buy-equivalent ratings; the stock fell to about $80 then recovered to $89. Targets sit about 15-20% above the close, implying roughly 11.7x on $9 EPS versus my 11.5x base, so the gap is mostly multiple. Names of individual analysts were not published in the sources and horizons are undocumented; only 6 firms found.",
+ "analyst_notes": "Base target moved from $103.50 to $99.00 at the 2026-12-04 review. Earlier commentary, written against the old base: Since the Nov 4 print (adj EPS $2.09 vs $1.65 consensus, guidance raised), named brokers mostly trimmed targets (Wells 123 to 112, UBS 118 to 107, Leerink 112 to 104) while keeping Buy-equivalent ratings; the stock fell to about $80 then recovered to $89. Targets sit about 15-20% above the close, implying roughly 11.7x on $9 EPS versus my 11.5x base, so the gap is mostly multiple. Names of individual analysts were not published in the sources and horizons are undocumented; only 6 firms found.",
  "sources": [
   {
    "label": "8-K Q3 2026 results",
@@ -204,6 +204,11 @@
    "label": "CVS Q3 2026 earnings call transcript",
    "url": "https://s206.q4cdn.com/752775519/files/content_files/Q3-2026-Transcript.pdf",
    "supports": "2027 adjusted EPS of at least $8.65"
+  },
+  {
+   "label": "StockAnalysis: CMS Medicare Advantage audit rule",
+   "url": "https://stockanalysis.com/news/unitedhealth-humana-fall-cms-medicare-advantage-audit-rule/",
+   "supports": "CMS CRUSH proposal and sector reaction"
   }
  ]
 }

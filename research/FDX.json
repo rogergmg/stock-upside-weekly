@@ -1,10 +1,10 @@
 {
  "issuer_id": "FedEx Corporation",
  "symbol": "FDX",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 324.14,
-  "close_date": "2026-11-13"
+  "close": 324.28,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T16:15:00-04:00",
@@ -166,7 +166,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (CY2027E adjusted diluted EPS viewed at the 12-month target date, anchored to CY2026 adjusted EPS guidance of $18.00-$18.60 and post-FedEx Freight spin-off margin and buyback trajectory)",
+  "method": "Forward EPS x P/E (CY2027E adjusted diluted EPS viewed at the 12-month target date, anchored to CY2026 adjusted EPS guidance of $18.00-$18.60 and post-FedEx Freight spin-off margin and buyback trajectory) Review 2026-12-04: on Dec 4 FedEx gave notice to redeem its EUR 1.25bn 2027 notes in January; no guidance change. Targets kept.",
   "bear": 255.0,
   "base": 341.0,
   "bull": 418.0,
@@ -187,8 +187,8 @@
     "target": 418.0
    }
   },
-  "implied_by_close": "At base CY2027E EPS of $20.65, the $324.14 close implies 15.7x; a $370-$377 consensus target implies 17.9x-18.3x at base EPS or $22.42-$22.85 EPS at 16.5x.",
-  "sensitivity": "One turn of P/E moves the base target by $20.65 (6.4 pp)",
+  "implied_by_close": "At base CY2027 EPS of $20.65 the $324.28 close implies 15.7x, against 16.5x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-02) is $372.00, which needs 18.0x on the same EPS and sits +9.6 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $20.65 (6.4 pp of the $324.28 close); a 5% change in base CY2027 EPS moves it by $17.05 (5.3 pp).",
   "watch_metric": "Adjusted operating income margin and Network 2.0 / DRIVE cost savings realization",
   "next_disclosure": "Q4 CY2026 earnings release scheduled for February 2, 2027"
  },

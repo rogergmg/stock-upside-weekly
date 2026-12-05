@@ -1,10 +1,10 @@
 {
   "issuer_id": "Illinois Tool Works Inc.",
   "symbol": "ITW",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 287.52,
-    "close_date": "2026-11-13"
+    "close": 288.23,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-27T08:00:00-04:00",
@@ -148,7 +148,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027E GAAP EPS viewed at the 12-month target date of November 2027, anchored to FY2026E guidance midpoint of $11.50)",
+    "method": "Forward EPS x P/E (FY2027E GAAP EPS viewed at the 12-month target date of November 2027, anchored to FY2026E guidance midpoint of $11.50) Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
     "bear": 253.0,
     "base": 300.0,
     "bull": 351.0,
@@ -169,8 +169,8 @@
         "target": 351.0
       }
     },
-    "implied_by_close": "At base FY2027E EPS of $12.50, the $287.52 close implies 23.0x forward P/E; at 24.0x, the close implies $11.98 EPS.",
-    "sensitivity": "One turn of P/E moves the base target by $12.50 (4.3 pp of price return).",
+    "implied_by_close": "At base FY2027 EPS of $12.50 the $288.23 close implies 23.1x, against 24x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-10) is $296.50, which needs 23.7x on the same EPS and sits -1.2 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $12.50 (4.3 pp of the $288.23 close); a 5% change in base FY2027 EPS moves it by $15.00 (5.2 pp).",
     "watch_metric": "Organic revenue growth (3%-4% FY2026 guidance) and operating margin (26.5%-27.5% FY2026 guidance)",
     "next_disclosure": "Q4 2026 earnings release (estimated February 2, 2027)"
   },

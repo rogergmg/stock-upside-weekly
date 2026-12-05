@@ -1,10 +1,10 @@
 {
   "issuer_id": "Synopsys, Inc.",
   "symbol": "SNPS",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 455.2,
-    "close_date": "2026-11-13"
+    "close": 406.45,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-08-26T16:05:00-04:00",
@@ -231,7 +231,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward Non-GAAP EPS x P/E (FY2027E non-GAAP EPS viewed at the 12-month target date)",
+    "method": "Forward Non-GAAP EPS x P/E (FY2027E non-GAAP EPS viewed at the 12-month target date) Review 2026-12-04: fiscal Q4 results and the FY2027 outlook are due Dec 8, after the cutoff. Targets kept pending that release.",
     "bear": 402.5,
     "base": 515.16,
     "bull": 615.0,
@@ -252,10 +252,10 @@
         "target": 615.0
       }
     },
-    "implied_by_close": "At base FY2027E EPS of $19.08, the $455.20 close implies 23.9x; a ~$590-$600 Street target implies ~30.9x-31.4x on base EPS (or ~27.0x on ~$21.85-$22.22 EPS).",
-    "sensitivity": "One turn of P/E on base FY2027E EPS ($19.08) moves the base target by $19.08 (4.2 pp of price return at the $455.20 close).",
+    "implied_by_close": "At base FY2027 non-GAAP EPS of $19.08 the $406.45 close implies 21.3x, against 27x in the base case. The median of 9 named targets on file (latest per analyst, newest 2026-11-06) is $605.00, which needs 31.7x on the same EPS and sits +22.1 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $19.08 (4.7 pp of the $406.45 close); a 5% change in base FY2027 non-GAAP EPS moves it by $25.76 (6.3 pp).",
     "watch_metric": "FY2027 non-GAAP EPS guidance and Design Automation / Ansys revenue growth",
-    "next_disclosure": "Q4 FY2026 earnings release on December 8, 2026"
+    "next_disclosure": "Q4 FY2026 results on December 8, 2026"
   },
   "dividend_per_share": null,
   "analyst_notes": "The November 27 review added 3 dated ratings. Earlier research notes (2026-11-23). All 9 named analysts updated or initiated coverage after the August 26, 2026 Q3 earnings release, with 8 of 9 raising targets or initiating at Buy/Overweight (HSBC lifted to $700, Barclays initiated at $640, Needham and Rosenblatt at $620) and only Mizuho trimming to $550. The Street's ~$590-$600 average target sits ~17-19 pp above the $515.16 base case, reflecting higher assumed multiples (~31x vs. 27x) or longer-dated FY2030 FCF discounting. Explicit 12-month horizon documentation was not verified in the public summary sources, so horizon_months is set to null.",

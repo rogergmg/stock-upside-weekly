@@ -1,10 +1,10 @@
 {
  "issuer_id": "Wheaton Precious Metals Corp.",
  "symbol": "WPM",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 131.45,
-  "close_date": "2026-11-13"
+  "close": 139.29,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-05T17:00:00-05:00",
@@ -125,7 +125,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027E EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027E EPS viewed at the 12-month target date) Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 96.0,
   "base": 134.4,
   "bull": 172.8,
@@ -146,8 +146,8 @@
     "target": 172.8
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $4.80, the $131.45 close implies 27.4x forward P/E; at 28x P/E, the ~$160-$172 Street consensus target implies $5.71-$6.14 EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $4.80 (3.7 pp).",
+  "implied_by_close": "At base FY2027 EPS of $4.80 the $139.29 close implies 29.0x, against 28x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-06) is $160.00, which needs 33.3x on the same EPS and sits +18.4 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $4.80 (3.4 pp of the $139.29 close); a 5% change in base FY2027 EPS moves it by $6.72 (4.8 pp).",
   "watch_metric": "Attributable Gold Equivalent Ounces (GEO) production vs. 2026 guidance of 860,000-940,000 GEOs and realized gold/silver prices",
   "next_disclosure": "Q4 & Full-Year 2026 earnings release (expected February 2027)"
  },

@@ -1,10 +1,10 @@
 {
  "issuer_id": "Robinhood Markets, Inc.",
  "symbol": "HOOD",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 77.86,
-  "close_date": "2026-11-13"
+  "close": 69.06,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-27T16:05:00-04:00",
@@ -181,7 +181,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 diluted EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027 diluted EPS viewed at the 12-month target date) Review 2026-12-04: no results or guidance change; Kalshi's move toward stock trading adds competitive pressure and Robinhood announced weekend trading plans. Targets kept.",
   "bear": 56.4,
   "base": 90.0,
   "bull": 122.4,
@@ -202,8 +202,8 @@
     "target": 122.4
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $3.00, the $77.86 close implies 26.0x; the ~$120-$130 Street target range implies 40.0x-43.3x or EPS of $4.00-$4.33 at 30x",
-  "sensitivity": "One turn of P/E moves the base target by $3.00 (3.9 pp of return)",
+  "implied_by_close": "At base FY2027 EPS of $3.00 the $69.06 close implies 23.0x, against 30x in the base case. The median of 9 named targets on file (latest per analyst, newest 2026-11-12) is $120.00, which needs 40.0x on the same EPS and sits +43.4 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $3.00 (4.3 pp of the $69.06 close); a 5% change in base FY2027 EPS moves it by $4.50 (6.5 pp).",
   "watch_metric": "Monthly net deposits, Robinhood Gold subscriber count, and crypto/options transaction-based revenue",
   "next_disclosure": "Q4 2026 earnings release (expected February 2027) and monthly operating metrics"
  },

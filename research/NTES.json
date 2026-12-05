@@ -1,13 +1,13 @@
 {
  "issuer_id": "NetEase, Inc.",
  "symbol": "NTES",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 122.18,
-  "close_date": "2026-11-13"
+  "close": 104.29,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-20T08:00:00-04:00",
+ "earnings_at": "2026-11-19T05:00:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -127,34 +127,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027E non-GAAP diluted EPS per ADS in USD viewed at the 12-month target date; 1 ADS = 5 ordinary shares)",
-  "bear": 120.0,
-  "base": 161.0,
-  "bull": 193.75,
+  "method": "Forward EPS x P/E (FY2027E non-GAAP diluted EPS per ADS in USD viewed at the 12-month target date; 1 ADS = 5 ordinary shares) Review 2026-12-04: the Nov 19 Q3 report disappointed: net revenue fell 1.8% to RMB27.9bn and non-GAAP EPS per ADS was $2.13 (Q2 $1.80, a year earlier $2.22). That run rate does not support the earlier $12.00 FY2027 base, so EPS is lowered (bear $9.00, base $10.00, bull $11.50); multiples unchanged.",
+  "bear": 90.0,
+  "base": 115.0,
+  "bull": 143.75,
   "cases": {
    "bear": {
-    "driver": "Gaming revenue softness, domestic competition, and slower pipeline monetization",
-    "assumption": "FY2027E EPS $12.00 per ADS at 10.0x P/E",
-    "target": 120.0
+    "driver": "Game revenue keeps slipping and FY2027 EPS is near the recent run rate",
+    "assumption": "FY2027 non-GAAP EPS per ADS $9.00 at 10x",
+    "target": 90.0
    },
    "base": {
-    "driver": "Steady core franchise performance, Where Winds Meet global contribution, and 2027 pipeline launches",
-    "assumption": "FY2027E EPS $14.00 per ADS at 11.5x P/E",
-    "target": 161.0
+    "driver": "New releases restore modest growth",
+    "assumption": "FY2027 non-GAAP EPS per ADS $10.00 at 11.5x",
+    "target": 115.0
    },
    "bull": {
-    "driver": "Stronger-than-expected global game launches (e.g., Ananta), margin expansion, and ongoing buybacks",
-    "assumption": "FY2027E EPS $15.50 per ADS at 12.5x P/E",
-    "target": 193.75
+    "driver": "A stronger launch cycle lifts EPS about 30% on the recent run rate",
+    "assumption": "FY2027 non-GAAP EPS per ADS $11.50 at 12.5x",
+    "target": 143.75
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $14.00, the $122.18 close implies 8.7x P/E; the 5-analyst weighted target (~$161.18) implies 11.5x P/E at base EPS (or $14.02 EPS at 11.5x).",
-  "sensitivity": "One turn of P/E moves the base target by $14.00 (11.5 pp of upside).",
-  "watch_metric": "Online games net revenue growth and deferred revenue balance",
-  "next_disclosure": "Q3 2026 earnings release (scheduled November 19, 2026)"
+  "implied_by_close": "At base FY2027 non-GAAP EPS per ADS of $10.00 the $104.29 close implies 10.4x, against 11.5x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-09-28) is $163.00, which needs 16.3x on the same EPS and sits +46.0 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $10.00 (9.6 pp of the $104.29 close); a 5% change in base FY2027 non-GAAP EPS per ADS moves it by $5.75 (5.5 pp).",
+  "watch_metric": "Games and related services revenue (Q3 RMB22.9bn) and non-GAAP EPS per ADS",
+  "next_disclosure": "Q4 2026 results, expected February 2027"
  },
  "dividend_per_share": null,
- "analyst_notes": "Following Q2 2026 earnings on August 20, 2026, 4 of the 5 tracked named analysts updated or reiterated their views in late August (J.P. Morgan at $180, Goldman Sachs at $168 from $169, CMB International at $160 from $155, Barclays at $132), and Morgan Stanley reiterated Overweight at $163 on September 28, 2026. The 5-analyst sample is skewed toward Buy (4 Buy, 1 Hold) and sits closely in line with the $161.00 base case (~0.1 pp gap), with Barclays' $132 Hold target reflecting a more conservative stance on near-term entertainment spending.",
+ "analyst_notes": "Base target moved from $161.00 to $115.00 at the 2026-12-04 review. Earlier commentary, written against the old base: Following Q2 2026 earnings on August 20, 2026, 4 of the 5 tracked named analysts updated or reiterated their views in late August (J.P. Morgan at $180, Goldman Sachs at $168 from $169, CMB International at $160 from $155, Barclays at $132), and Morgan Stanley reiterated Overweight at $163 on September 28, 2026. The 5-analyst sample is skewed toward Buy (4 Buy, 1 Hold) and sits closely in line with the $161.00 base case (~0.1 pp gap), with Barclays' $132 Hold target reflecting a more conservative stance on near-term entertainment spending.",
  "sources": [
   {
    "label": "NetEase Q2 2026 Unaudited Financial Results (Aug 20, 2026)",
@@ -170,6 +170,11 @@
    "label": "TipRanks NTES Analyst Ratings",
    "url": "https://www.tipranks.com/stocks/ntes/forecast",
    "supports": "Analyst names, firms, and 12-month target horizon"
+  },
+  {
+   "label": "NetEase Q3 2026 results (6-K exhibit)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001110646/000110465926129894/tm2630023d1_ex99-1.htm",
+   "supports": "Q3 revenue and EPS per ADS"
   }
  ]
 }

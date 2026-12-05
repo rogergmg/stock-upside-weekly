@@ -1,10 +1,10 @@
 {
  "issuer_id": "Nasdaq, Inc.",
  "symbol": "NDAQ",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 108.47,
-  "close_date": "2026-11-13"
+  "close": 111.24,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-22T07:00:00-04:00",
@@ -137,7 +137,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward Non-GAAP Diluted EPS x P/E (FY2027 EPS viewed at the 12-month target date)",
+  "method": "Forward Non-GAAP Diluted EPS x P/E (FY2027 EPS viewed at the 12-month target date) Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 89.0,
   "base": 115.2,
   "bull": 137.8,
@@ -158,8 +158,8 @@
     "target": 137.8
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $4.80, the $108.47 close implies 22.6x; the $111-$135 recent analyst targets imply 23.1x-28.1x or $4.63-$5.63 EPS at 24.0x.",
-  "sensitivity": "One turn of P/E moves the base target by $4.80 (4.4 pp).",
+  "implied_by_close": "At base FY2027 non-GAAP EPS of $4.80 the $111.24 close implies 23.2x, against 24x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-03) is $120.00, which needs 25.0x on the same EPS and sits +4.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $4.80 (4.3 pp of the $111.24 close); a 5% change in base FY2027 non-GAAP EPS moves it by $5.76 (5.2 pp).",
   "watch_metric": "Annualized Recurring Revenue (ARR) growth and Solutions revenue organic growth",
   "next_disclosure": "Q4 2026 earnings release (expected late January 2027)"
  },

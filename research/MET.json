@@ -1,10 +1,10 @@
 {
   "issuer_id": "MetLife, Inc.",
   "symbol": "MET",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 102.65,
-    "close_date": "2026-11-13"
+    "close": 99.53,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-04T16:15:00-05:00",
@@ -187,7 +187,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward Adjusted EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, cross-checked against Adjusted BVPS of $59.41 and Q3 2026 adjusted ROE of 19.2%)",
+    "method": "Forward Adjusted EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, cross-checked against Adjusted BVPS of $59.41 and Q3 2026 adjusted ROE of 19.2%) Review 2026-12-04: MetLife said its growth plan is ahead of schedule; the Nov 16 8-K is an other-events filing. Targets kept.",
     "bear": 87.13,
     "base": 111.8,
     "bull": 129.8,
@@ -208,8 +208,8 @@
         "target": 129.8
       }
     },
-    "implied_by_close": "At base FY2027 adjusted EPS of $11.18, the $102.65 close implies 9.18x; the ~$113.53 consensus target implies 10.15x (or $11.35 EPS at 10.0x).",
-    "sensitivity": "One turn of P/E moves the base target by $11.18 (10.9 pp).",
+    "implied_by_close": "At base FY2027 adjusted EPS of $11.18 the $99.53 close implies 8.9x, against 10x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-12) is $112.50, which needs 10.1x on the same EPS and sits +0.7 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $11.18 (11.2 pp of the $99.53 close); a 5% change in base FY2027 adjusted EPS moves it by $5.59 (5.6 pp).",
     "watch_metric": "Adjusted ROE (19.2% in Q3 2026) and U.S. Group Benefits / Retirement & Income Solutions adjusted earnings",
     "next_disclosure": "Q4 2026 earnings release (expected early February 2027)"
   },

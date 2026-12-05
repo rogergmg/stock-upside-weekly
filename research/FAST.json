@@ -1,10 +1,10 @@
 {
   "issuer_id": "Fastenal Company",
   "symbol": "FAST",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 55.19,
-    "close_date": "2026-11-13"
+    "close": 54.33,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-14T07:00:00-04:00",
@@ -168,7 +168,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 diluted EPS viewed at the 12-month target date)",
+    "method": "Forward EPS x P/E (FY2027 diluted EPS viewed at the 12-month target date) Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
     "bear": 42.24,
     "base": 54.99,
     "bull": 63.0,
@@ -189,8 +189,8 @@
         "target": 63.0
       }
     },
-    "implied_by_close": "At base FY2027 EPS of $1.41, the $55.19 close implies 39.1x forward P/E; at 39x, the close implies $1.42 EPS.",
-    "sensitivity": "One turn of P/E moves the base target by $1.41 (2.6 pp of upside).",
+    "implied_by_close": "At base FY2027 EPS of $1.41 the $54.33 close implies 38.5x, against 39x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-12-04) is $54.00, which needs 38.3x on the same EPS and sits -1.8 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $1.41 (2.6 pp of the $54.33 close); a 5% change in base FY2027 EPS moves it by $2.75 (5.1 pp).",
     "watch_metric": "Daily sales growth rate and operating margin (21.5% in Q3 2026)",
     "next_disclosure": "Q4 2026 earnings release on 2027-01-19"
   },

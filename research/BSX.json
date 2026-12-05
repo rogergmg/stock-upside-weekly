@@ -1,10 +1,10 @@
 {
   "issuer_id": "Boston Scientific Corporation",
   "symbol": "BSX",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 44.34,
-    "close_date": "2026-11-13"
+    "close": 44.97,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-28T08:00:00-04:00",
@@ -230,7 +230,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward Adjusted EPS x P/E (FY2027E Adjusted EPS viewed at the 12-month target date)",
+    "method": "Forward Adjusted EPS x P/E (FY2027E Adjusted EPS viewed at the 12-month target date) Review 2026-12-04: the Nov 17-Dec 1 8-Ks cover the 2027 bonus plan and note offerings to fund the Penumbra acquisition; the cyberattack-related guidance cut dates from October. Targets kept.",
     "bear": 40.0,
     "base": 49.01,
     "bull": 59.4,
@@ -251,8 +251,8 @@
         "target": 59.4
       }
     },
-    "implied_by_close": "At base FY2027E EPS of $3.38, the $44.34 close implies 13.1x; the 90-day weighted analyst target (~$48.38) implies 14.3x or $3.34 EPS at 14.5x.",
-    "sensitivity": "One turn of P/E moves the base target by $3.38 (7.6 pp).",
+    "implied_by_close": "At base FY2027 adjusted EPS of $3.38 the $44.97 close implies 13.3x, against 14.5x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-10-30) is $47.00, which needs 13.9x on the same EPS and sits -4.5 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $3.38 (7.5 pp of the $44.97 close); a 5% change in base FY2027 adjusted EPS moves it by $2.45 (5.4 pp).",
     "watch_metric": "Organic sales growth in Electrophysiology (EP) and WATCHMAN, plus gross margin recovery from the Q3 2026 cybersecurity disruption.",
     "next_disclosure": "Q4 2026 earnings release and FY2027 guidance (expected late January / early February 2027)."
   },
@@ -278,6 +278,11 @@
       "label": "BSX analyst rating history",
       "url": "https://stockanalysis.com/stocks/bsx/ratings/",
       "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    },
+    {
+      "label": "Boston Scientific 8-K, Dec 1, 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/bsx-20261201.htm",
+      "supports": "Note offerings"
     }
   ]
 }

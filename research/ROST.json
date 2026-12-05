@@ -1,13 +1,13 @@
 {
  "issuer_id": "Ross Stores, Inc.",
  "symbol": "ROST",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 231.68,
-  "close_date": "2026-11-13"
+  "close": 205.03,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-20T16:00:00-04:00",
+ "earnings_at": "2026-11-19T16:00:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -74,7 +74,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date) Review 2026-12-04: this review adds the Nov 19 Q3 report: sales +12%, Q4 comps guided up 4-5% with EPS of $2.16-2.25, and FY2026 EPS of $8.75-8.84 including about $0.60 of tariff refunds. The shares fell on the holiday outlook. The $8.75 FY2027 base is about 7% above FY2026 without refunds. Targets kept.",
   "bear": 190.8,
   "base": 245.0,
   "bull": 285.18,
@@ -95,10 +95,10 @@
     "target": 285.18
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $8.75, the $231.68 close implies 26.5x P/E; the $278.00 equal-weight post-Q2 named target implies 31.8x P/E or $9.93 EPS at 28.0x.",
-  "sensitivity": "One turn of P/E moves the base target by $8.75 (3.8 pp of price return).",
-  "watch_metric": "Comparable store sales growth and merchandise margin ex-tariff-refunds",
-  "next_disclosure": "Q3 FY2026 earnings release (scheduled November 19, 2026)"
+  "implied_by_close": "At base FY2027 EPS of $8.75 the $205.03 close implies 23.4x, against 28x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-08-21) is $278.00, which needs 31.8x on the same EPS and sits +16.1 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $8.75 (4.3 pp of the $205.03 close); a 5% change in base FY2027 EPS moves it by $12.25 (6.0 pp).",
+  "watch_metric": "Q4 comparable sales against 4-5% and EPS of $2.16-2.25",
+  "next_disclosure": "Q4 FY2026 results, expected March 2027"
  },
  "dividend_per_share": 1.78,
  "analyst_notes": "Following Ross Stores' Q2 FY2026 earnings beat on August 20, 2026 (EPS $2.66 including ~$0.60/sh one-time IEEPA tariff refund; FY2026 guidance raised to $8.61-$8.77), Evercore ISI (Michael Binetti) raised its target to $276 from $265 and Telsey Advisory Group (Dana Telsey) raised its target to $280 from $265, both maintaining Outperform. Broad Street consensus prior to Q3 sat around $270-$279, above our $245.00 base case, reflecting higher assumed FY2027E earnings or a ~31-32x multiple versus our 28.0x base multiple.",
@@ -122,6 +122,11 @@
    "label": "Ross Stores Dividend History",
    "url": "https://investors.rossstores.com/stock-information/dividend-history",
    "supports": "Quarterly dividend of $0.445/share ($1.78 annualized)"
+  },
+  {
+   "label": "Ross Stores Q3 2026 release",
+   "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000047/q326exhibit991.htm",
+   "supports": "Q3 results and outlook"
   }
  ]
 }

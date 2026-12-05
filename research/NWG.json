@@ -1,10 +1,10 @@
 {
   "issuer_id": "NatWest Group plc",
   "symbol": "NWG",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 15.83,
-    "close_date": "2026-11-13"
+    "close": 15.17,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-30T07:00:00+00:00",
@@ -114,29 +114,29 @@
     }
   ],
   "valuation": {
-    "method": "Forward Tangible Net Asset Value (TNAV) per ADR x P/TBV (12-month horizon). Q3 2026 TNAV of 359p per ordinary share converted at 1 ADR = 2 ordinary shares and GBP/USD 1.3212 (2026-11-13 close) equals $9.49 per ADR.",
-    "bear": 13.26,
-    "base": 18.55,
-    "bull": 21.8,
+    "method": "Forward Tangible Net Asset Value (TNAV) per ADR x P/TBV (12-month horizon). Q3 2026 TNAV of 359p per ordinary share converted at 1 ADR = 2 ordinary shares and GBP/USD 1.3212 (2026-11-13 close) equals $9.49 per ADR. Review 2026-12-04: 6-Ks since the last review include a new CFO appointment; no results or guidance. GBP tangible book and multiples kept (2 shares per ADR); USD restated at 1.2949 per GBP from ECB Dec 4 rates (1.3212 before).",
+    "bear": 13.0,
+    "base": 18.18,
+    "bull": 21.37,
     "cases": {
       "bear": {
         "driver": "NIM compression from deposit competition and loan impairment rate rising above 25 bps",
-        "assumption": "Forward TNAV $10.20 at 1.30x P/TBV (RoTE compressing toward 14-15%)",
-        "target": 13.26
+        "assumption": "forward tangible book per ADR GBP 7.72 at 1.3x = GBP 10.04, x 1.2949 USD/GBP",
+        "target": 13.0
       },
       "base": {
         "driver": "Sustained ~19% RoTE per FY2026 guidance (£17.9bn income, £8.5bn costs, >240 bps capital generation)",
-        "assumption": "Forward TNAV $10.60 at 1.75x P/TBV",
-        "target": 18.55
+        "assumption": "forward tangible book per ADR GBP 8.02 at 1.75x = GBP 14.04, x 1.2949 USD/GBP",
+        "target": 18.18
       },
       "bull": {
         "driver": "Resilient >20% RoTE into 2027 with continued share buybacks and Evelyn Partners accretion",
-        "assumption": "Forward TNAV $10.90 at 2.00x P/TBV",
-        "target": 21.8
+        "assumption": "forward tangible book per ADR GBP 8.25 at 2x = GBP 16.50, x 1.2949 USD/GBP",
+        "target": 21.37
       }
     },
-    "implied_by_close": "At Q3 2026 TNAV of $9.49 per ADR, the $15.83 close implies 1.67x trailing P/TBV (1.49x base forward TNAV of $10.60). The $21.15 USD consensus target implies 2.00x base forward TNAV.",
-    "sensitivity": "A 0.25x turn in P/TBV moves the base target by $2.65 (16.7 pp).",
+    "implied_by_close": "At base forward tangible book per ADR of GBP 8.02 the $15.17 close implies 1.5x, against 1.75x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-02) is $20.48, which needs 2.0x on the same EPS and sits +15.2 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $10.39 (68.5 pp of the $15.17 close); a 5% change in base forward tangible book per ADR moves it by $0.91 (6.0 pp).",
     "watch_metric": "Full-year 2026 RoTE (guidance >19%), NIM trajectory into 2027, and loan impairment rate (<25 bps)",
     "next_disclosure": "FY2026 Annual Results on 2027-02-12"
   },
@@ -172,6 +172,11 @@
       "label": "NWG analyst rating history",
       "url": "https://www.tipranks.com/stocks/nwg/forecast",
       "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    },
+    {
+      "label": "ECB euro reference rates (GBP and USD)",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+      "supports": "Cross rate of 1.2949 USD per GBP on 2026-12-04"
     }
   ]
 }

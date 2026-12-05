@@ -1,10 +1,10 @@
 {
  "issuer_id": "Aflac Incorporated",
  "symbol": "AFL",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 127.61,
-  "close_date": "2026-11-13"
+  "close": 123.9,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-04T16:15:00-05:00",
@@ -22,7 +22,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward Adjusted EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date), cross-checked against Adjusted Book Value ($54.21/share at Q3 2026)",
+  "method": "Forward Adjusted EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date), cross-checked against Adjusted Book Value ($54.21/share at Q3 2026) Review 2026-12-04: Aflac held its investor day on Dec 4; no change to the FY2027 earnings inputs was identified from the coverage available. Targets kept.",
   "bear": 100.1,
   "base": 124.0,
   "bull": 147.0,
@@ -43,8 +43,8 @@
     "target": 147.0
    }
   },
-  "implied_by_close": "At base FY2027 adj. EPS of $7.75, the $127.61 close implies 16.5x forward P/E (and 2.35x Q3 2026 adjusted book value of $54.21/sh); at 16.0x, the close implies $7.98 EPS.",
-  "sensitivity": "One turn of P/E on $7.75 base EPS moves the base target by $7.75 (6.1 pp of price return).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $7.75 the $123.90 close implies 16.0x, against 16x in the base case. No named analyst target from the last 12 months is on file.",
+  "sensitivity": "One turn of the multiple moves the base target by $7.75 (6.3 pp of the $123.90 close); a 5% change in base FY2027 adjusted EPS moves it by $6.20 (5.0 pp).",
   "watch_metric": "Aflac Japan net earned premiums (ex-FX) and U.S. benefit ratio",
   "next_disclosure": "Q4 2026 / FY2026 earnings release (expected February 2027)"
  },

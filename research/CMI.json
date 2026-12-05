@@ -1,10 +1,10 @@
 {
  "issuer_id": "Cummins Inc.",
  "symbol": "CMI",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 452.18,
-  "close_date": "2026-11-13"
+  "close": 444.05,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-05T07:30:00-05:00",
@@ -137,7 +137,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date)",
+  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date) Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
   "bear": 392.0,
   "base": 498.75,
   "bull": 608.0,
@@ -158,8 +158,8 @@
     "target": 608.0
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $28.50, the $452.18 close implies 15.9x P/E; the 5 named post-Q3 analyst targets (unweighted average $549.40, undocumented horizon) imply 19.3x at base EPS or $31.39 EPS at 17.5x.",
-  "sensitivity": "One turn of P/E moves the base target by $28.50 (6.3 pp)",
+  "implied_by_close": "At base FY2027 EPS of $28.50 the $444.05 close implies 15.6x, against 17.5x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-09) is $525.00, which needs 18.4x on the same EPS and sits +5.9 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $28.50 (6.4 pp of the $444.05 close); a 5% change in base FY2027 EPS moves it by $24.94 (5.6 pp).",
   "watch_metric": "Power Systems and Engine segment EBITDA margins and full-year 2027 revenue/margin guidance",
   "next_disclosure": "Q4 & FY2026 earnings release (expected February 2027)"
  },

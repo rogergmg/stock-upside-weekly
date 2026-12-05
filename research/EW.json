@@ -1,10 +1,10 @@
 {
   "issuer_id": "Edwards Lifesciences Corporation",
   "symbol": "EW",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 107.15,
-    "close_date": "2026-11-13"
+    "close": 107.67,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-04T16:05:00-05:00",
@@ -261,34 +261,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027E adjusted diluted EPS viewed at the 12-month target date)",
-    "bear": 91.0,
-    "base": 115.5,
-    "bull": 133.2,
+    "method": "Forward EPS x P/E (FY2027E adjusted diluted EPS viewed at the 12-month target date) Review 2026-12-04: at its Dec 4 investor conference Edwards guided 2027 adjusted EPS of $3.35-3.45 (about 13% growth) and sales of $7.15-7.55bn (8.5-10.5% constant currency), and reaffirmed 2026. Base lowered from $3.50 to the top of the range ($3.45), bear $3.30, bull $3.55; multiples unchanged.",
+    "bear": 92.4,
+    "base": 113.85,
+    "bull": 127.8,
     "cases": {
       "bear": {
-        "driver": "TAVR growth decelerates to 6-7% on competitive pressure and slower TMTT ramp",
-        "assumption": "FY2027E adjusted EPS $3.25 at 28.0x P/E",
-        "target": 91.0
+        "driver": "Delivery slightly below the 2027 range",
+        "assumption": "FY2027 adjusted EPS $3.30 at 28x",
+        "target": 92.4
       },
       "base": {
-        "driver": "TAVR sustains ~9% growth and TMTT scales past $1B, supporting ~16% EPS growth",
-        "assumption": "FY2027E adjusted EPS $3.50 at 33.0x P/E",
-        "target": 115.5
+        "driver": "Top of the guided range",
+        "assumption": "FY2027 adjusted EPS $3.45 at 33x",
+        "target": 113.85
       },
       "bull": {
         "driver": "TAVR accelerates >10% with asymptomatic/moderate AS expansion and TMTT outperformance",
-        "assumption": "FY2027E adjusted EPS $3.70 at 36.0x P/E",
-        "target": 133.2
+        "assumption": "FY2027 adjusted EPS $3.55 at 36x",
+        "target": 127.8
       }
     },
-    "implied_by_close": "At base FY2027E EPS of $3.50, the $107.15 close implies 30.6x; the analyst-target cluster ($115-$121) implies 32.9x-34.6x.",
-    "sensitivity": "One turn of P/E on base EPS ($3.50) moves the base target by $3.50 (3.3 pp).",
-    "watch_metric": "TAVR constant-currency sales growth (FY2026 guidance 9.0%-9.5%) and TMTT revenue ($780M-$790M FY2026 guidance)",
-    "next_disclosure": "Annual Investor Conference on December 4, 2026 (initial FY2027 guidance)"
+    "implied_by_close": "At base FY2027 adjusted EPS of $3.45 the $107.67 close implies 31.2x, against 33x in the base case. The median of 9 named targets on file (latest per analyst, newest 2026-11-05) is $118.00, which needs 34.2x on the same EPS and sits +3.9 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $3.45 (3.2 pp of the $107.67 close); a 5% change in base FY2027 adjusted EPS moves it by $5.69 (5.3 pp).",
+    "watch_metric": "TAVR sales against $5.05-5.35bn for 2027",
+    "next_disclosure": "Q4 2026 results, expected February 2027"
   },
   "dividend_per_share": 0.0,
-  "analyst_notes": "The November 27 review added 6 dated ratings. Earlier research notes (2026-11-23). Following Q3 2026 earnings on November 4, 2026 (adjusted EPS $0.80, +19% YoY; FY2026 adjusted EPS guidance raised to $2.97-$3.05), 8 of 9 tracked analysts raised price targets on November 5, 2026, including a Truist upgrade from Hold to Buy. Targets cluster tightly between $115 and $121 (with Bernstein at $106 Market Perform), broadly aligned with our $115.50 base case (+7.8% upside).",
+  "analyst_notes": "Base target moved from $115.50 to $113.85 at the 2026-12-04 review. Earlier commentary, written against the old base: The November 27 review added 6 dated ratings. Earlier research notes (2026-11-23). Following Q3 2026 earnings on November 4, 2026 (adjusted EPS $0.80, +19% YoY; FY2026 adjusted EPS guidance raised to $2.97-$3.05), 8 of 9 tracked analysts raised price targets on November 5, 2026, including a Truist upgrade from Hold to Buy. Targets cluster tightly between $115 and $121 (with Bernstein at $106 Market Perform), broadly aligned with our $115.50 base case (+7.8% upside).",
   "sources": [
     {
       "label": "Edwards Lifesciences Q3 2026 Earnings Release",
@@ -314,6 +314,11 @@
       "label": "EW analyst rating history",
       "url": "https://stockanalysis.com/stocks/ew/ratings/",
       "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    },
+    {
+      "label": "Edwards 2027 guidance (Investing.com)",
+      "url": "https://www.investing.com/news/company-news/edwards-lifesciences-sets-2027-sales-target-of-715755-billion-93CH-5067093",
+      "supports": "2027 EPS and sales guidance"
     }
   ]
 }

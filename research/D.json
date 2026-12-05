@@ -1,10 +1,10 @@
 {
   "issuer_id": "Dominion Energy, Inc.",
   "symbol": "D",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 67.66,
-    "close_date": "2026-11-13"
+    "close": 69.17,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-30T07:00:00-04:00",
@@ -168,7 +168,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward Operating EPS x P/E (FY2027E operating EPS viewed at the 12-month target date)",
+    "method": "Forward Operating EPS x P/E (FY2027E operating EPS viewed at the 12-month target date) Review 2026-12-04: the DOJ closed its antitrust review of the NextEra acquisition (reported Nov 20). The cases are unchanged.",
     "bear": 60.0,
     "base": 69.3,
     "bull": 79.0,
@@ -189,8 +189,8 @@
         "target": 79.0
       }
     },
-    "implied_by_close": "At base FY2027E operating EPS of $3.85, the $67.66 close implies 17.6x forward P/E; the $68-$70 Street consensus range implies 17.7x-18.2x.",
-    "sensitivity": "One turn of P/E moves the base target by $3.85 (5.7 pp of price return vs. $67.66).",
+    "implied_by_close": "At base FY2027 operating EPS of $3.85 the $69.17 close implies 18.0x, against 18x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-02) is $69.50, which needs 18.1x on the same EPS and sits +0.3 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $3.85 (5.6 pp of the $69.17 close); a 5% change in base FY2027 operating EPS moves it by $3.46 (5.0 pp).",
     "watch_metric": "Coastal Virginia Offshore Wind (CVOW) turbine installation/budget progress and active data center ESA capacity (12 GW contracted as of Q3 2026).",
     "next_disclosure": "Q4 2026 / FY2026 earnings release and formal FY2027 operating EPS guidance (expected February 2027)."
   },

@@ -1,10 +1,10 @@
 {
  "issuer_id": "Cardinal Health, Inc.",
  "symbol": "CAH",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 281.1,
-  "close_date": "2026-11-13"
+  "close": 270.11,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-05T07:00:00-05:00",
@@ -126,7 +126,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward non-GAAP EPS x P/E (FY2028E non-GAAP diluted EPS viewed at the 12-month target date in November 2027)",
+  "method": "Forward non-GAAP EPS x P/E (FY2028E non-GAAP diluted EPS viewed at the 12-month target date in November 2027) Review 2026-12-04: on Dec 1 management said pharmaceutical segment profit growth will moderate from the first quarter's 17% over the rest of the fiscal year, and the shares fell about 6% that day. No formal guidance change. Targets kept.",
   "bear": 247.0,
   "base": 301.0,
   "bull": 345.0,
@@ -147,8 +147,8 @@
     "target": 345.0
    }
   },
-  "implied_by_close": "At base FY2028E EPS of $14.34, the $281.10 close implies 19.6x; at 21.0x, the close implies $13.39 EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $14.34 (5.1 pp of return).",
+  "implied_by_close": "At base FY2028 non-GAAP EPS of $14.34 the $270.11 close implies 18.8x, against 21x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-11-09) is $295.00, which needs 20.6x on the same EPS and sits -2.2 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $14.34 (5.3 pp of the $270.11 close); a 5% change in base FY2028 non-GAAP EPS moves it by $15.05 (5.6 pp).",
   "watch_metric": "Pharmaceutical and Specialty Solutions segment profit growth and FY2027 non-GAAP diluted EPS ($12.80-$13.00 guidance)",
   "next_disclosure": "Q2 FY2027 earnings release (expected February 2027)"
  },
@@ -169,6 +169,11 @@
    "label": "Benzinga CAH Analyst Ratings",
    "url": "https://www.benzinga.com/quote/CAH/analyst-ratings",
    "supports": "TD Cowen, Evercore ISI, JPMorgan, Morgan Stanley ratings and price targets"
+  },
+  {
+   "label": "CNBC: Cardinal Health's worst day of 2026",
+   "url": "https://www.cnbc.com/investingclub/2026/12/01/amazon-showcases-its-ai-prowess-plus-why-cardinal-health-is-having-its-worst-day-of-2026.html",
+   "supports": "CFO comments on segment growth"
   }
  ]
 }

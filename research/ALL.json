@@ -1,10 +1,10 @@
 {
   "issuer_id": "The Allstate Corporation",
   "symbol": "ALL",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 267.64,
-    "close_date": "2026-11-13"
+    "close": 267.39,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-04T16:15:00-05:00",
@@ -207,7 +207,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS viewed at the 12-month target date)",
+    "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS viewed at the 12-month target date) Review 2026-12-04: the Nov 19 8-K is a monthly catastrophe-loss disclosure; no guidance change. Targets kept.",
     "bear": 237.5,
     "base": 285.0,
     "bull": 336.0,
@@ -228,8 +228,8 @@
         "target": 336.0
       }
     },
-    "implied_by_close": "At base FY2027 EPS of $28.50, the $267.64 close implies 9.39x forward P/E; the Street consensus target (~$273.06) implies 9.58x at base EPS (or $27.31 EPS at 10.0x).",
-    "sensitivity": "One turn of P/E moves the base target by $28.50 (10.6 pp of price return).",
+    "implied_by_close": "At base FY2027 EPS of $28.50 the $267.39 close implies 9.4x, against 10x in the base case. The median of 6 named targets on file (latest per analyst, newest 2026-11-09) is $292.50, which needs 10.3x on the same EPS and sits +2.8 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $28.50 (10.7 pp of the $267.39 close); a 5% change in base FY2027 EPS moves it by $14.25 (5.3 pp).",
     "watch_metric": "Property-Liability recorded combined ratio (86.6% in Q3 2026) and auto underlying combined ratio (91.4% in Q3 2026)",
     "next_disclosure": "Q4 2026 earnings release (estimated February 3, 2027)"
   },

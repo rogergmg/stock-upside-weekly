@@ -1,10 +1,10 @@
 {
  "issuer_id": "CRH plc",
  "symbol": "CRH",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 93.16,
-  "close_date": "2026-11-13"
+  "close": 96.07,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T07:00:00-04:00",
@@ -179,7 +179,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS viewed at the 12-month target date of November 2027, anchored to FY2026 guidance of $5.37-$5.59 and ~670.5M diluted shares)",
+  "method": "Forward EPS x P/E (FY2027 adjusted diluted EPS viewed at the 12-month target date of November 2027, anchored to FY2026 guidance of $5.37-$5.59 and ~670.5M diluted shares) Review 2026-12-04: the Nov 16-19 8-Ks are other-events filings; no change to company guidance was found. Targets kept.",
   "bear": 84.0,
   "base": 111.6,
   "bull": 137.35,
@@ -200,8 +200,8 @@
     "target": 137.35
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $6.20, the $93.16 close implies 15.0x forward P/E.",
-  "sensitivity": "One turn of P/E moves the base target by $6.20 (6.7 pp of price return).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $6.20 the $96.07 close implies 15.5x, against 18x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-02) is $115.00, which needs 18.5x on the same EPS and sits +3.5 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $6.20 (6.5 pp of the $96.07 close); a 5% change in base FY2027 adjusted EPS moves it by $5.58 (5.8 pp).",
   "watch_metric": "North American aggregates pricing and Adjusted EBITDA margin (23.5% in Q3 2026) alongside Arcosa integration contribution",
   "next_disclosure": "Q4 and FY2026 earnings release (expected February 17, 2027)"
  },

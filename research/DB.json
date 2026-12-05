@@ -1,10 +1,10 @@
 {
  "issuer_id": "Deutsche Bank Aktiengesellschaft",
  "symbol": "DB",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 36.62,
-  "close_date": "2026-11-13"
+  "close": 32.52,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T07:00:00+01:00",
@@ -145,34 +145,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward Tangible Book Value per share (TBV/share) x justified P/TBV at the 12-month horizon (Nov 2027). NYSE: DB trades as Global Registered Shares (1:1 with Frankfurt ordinary shares). Q3 2026 TBV/share of EUR 31.87 and forward EUR TBV/share estimates are converted to USD at the 2026-11-13 EUR/USD rate of 1.1023.",
-  "bear": 31.11,
-  "base": 41.83,
-  "bull": 48.91,
+  "method": "Forward Tangible Book Value per share (TBV/share) x justified P/TBV at the 12-month horizon (Nov 2027). NYSE: DB trades as Global Registered Shares (1:1 with Frankfurt ordinary shares). Q3 2026 TBV/share of EUR 31.87 and forward EUR TBV/share estimates are converted to USD at the 2026-11-13 EUR/USD rate of 1.1023. Review 2026-12-04: from Nov 17 the shares fell on reports of links to Epstein and Russia, with investor law firms opening inquiries. The base P/TBV is cut from 1.10x to 1.05x for that conduct risk; EUR tangible book kept and USD restated at 1.0801 (1.1023 before).",
+  "bear": 30.48,
+  "base": 39.13,
+  "bull": 47.93,
   "cases": {
    "bear": {
     "driver": "Macro slowdown, higher credit provisions, and RoTE slipping to ~9.0%",
-    "assumption": "Forward TBV/share EUR 33.20 ($36.60) at 0.85x P/TBV",
-    "target": 31.11
+    "assumption": "forward tangible book per share EUR 33.20 at 0.85x = EUR 28.22, x 1.0801 USD/EUR",
+    "target": 30.48
    },
    "base": {
     "driver": "Steady execution toward >13% 2028 RoTE target (11.5%-12.0% RoTE) with 60% total payout",
-    "assumption": "Forward TBV/share EUR 34.50 ($38.03) at 1.10x P/TBV",
-    "target": 41.83
+    "assumption": "forward tangible book per share EUR 34.50 at 1.05x = EUR 36.23, x 1.0801 USD/EUR",
+    "target": 39.13
    },
    "bull": {
     "driver": "Accelerated RoTE expansion to ~13.0%+ with strong IB/corporate banking and buybacks",
-    "assumption": "Forward TBV/share EUR 35.50 ($39.13) at 1.25x P/TBV",
-    "target": 48.91
+    "assumption": "forward tangible book per share EUR 35.50 at 1.25x = EUR 44.38, x 1.0801 USD/EUR",
+    "target": 47.93
    }
   },
-  "implied_by_close": "At Q3 2026 TBV/share of $35.13 (EUR 31.87), the $36.62 close implies 1.04x trailing P/TBV (or 0.96x base forward TBV/share of $38.03); the $43.00 consensus USD target implies 1.13x base forward TBV/share.",
-  "sensitivity": "A 0.10x change in P/TBV on base forward TBV/share ($38.03) moves the base target by $3.80 (10.4 pp).",
+  "implied_by_close": "At base forward tangible book per share of EUR 34.50 the $32.52 close implies 0.9x, against 1.05x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-02) is $42.44, which needs 1.1x on the same EPS and sits +10.2 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $37.26 (114.6 pp of the $32.52 close); a 5% change in base forward tangible book per share moves it by $1.96 (6.0 pp).",
   "watch_metric": "Post-tax RoTE (10.6% in Q3 2026; 11.5% in 9M 2026) and CET1 ratio (14.0% in Q3 2026 vs. 13.5%-14.0% target range)",
   "next_disclosure": "FY 2026 preliminary/annual results (expected late January / early February 2027)"
  },
  "dividend_per_share": 1.1,
- "analyst_notes": "The November 27 review added 3 dated ratings. Earlier research notes (2026-11-23). Following Q3 2026 results on Oct 28, 2026 (10.6% post-tax RoTE, EUR 31.87 TBV/share, 14.0% CET1), Goldman Sachs, UBS, and Morgan Stanley raised their EUR targets (converted at 1.1023 EUR/USD) on stronger operating leverage and capital return visibility, while JPMorgan maintained Overweight and Citigroup stayed at Hold. Most named targets cluster in the $41.89-$45.19 range, closely aligned with our $41.83 base case (+14.2%), though Goldman Sachs sits higher at $52.63 (implying ~1.38x base forward TBV/share). Note: EUR targets were converted at the 2026-11-13 FX rate of 1.1023, and horizon_months is left null where the broker's 12-month horizon was not directly verified.",
+ "analyst_notes": "Base target moved from $41.83 to $39.13 at the 2026-12-04 review. Earlier commentary, written against the old base: The November 27 review added 3 dated ratings. Earlier research notes (2026-11-23). Following Q3 2026 results on Oct 28, 2026 (10.6% post-tax RoTE, EUR 31.87 TBV/share, 14.0% CET1), Goldman Sachs, UBS, and Morgan Stanley raised their EUR targets (converted at 1.1023 EUR/USD) on stronger operating leverage and capital return visibility, while JPMorgan maintained Overweight and Citigroup stayed at Hold. Most named targets cluster in the $41.89-$45.19 range, closely aligned with our $41.83 base case (+14.2%), though Goldman Sachs sits higher at $52.63 (implying ~1.38x base forward TBV/share). Note: EUR targets were converted at the 2026-11-13 FX rate of 1.1023, and horizon_months is left null where the broker's 12-month horizon was not directly verified.",
  "sources": [
   {
    "label": "Deutsche Bank Q3 2026 Results",
@@ -198,6 +198,11 @@
    "label": "DB analyst rating history",
    "url": "https://stockanalysis.com/stocks/db/ratings/",
    "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+  },
+  {
+   "label": "ECB euro reference rates",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+   "supports": "USD per EUR on 2026-12-04"
   }
  ]
 }

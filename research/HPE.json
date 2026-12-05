@@ -1,13 +1,13 @@
 {
  "issuer_id": "Hewlett Packard Enterprise Company",
  "symbol": "HPE",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 48.29,
-  "close_date": "2026-11-13"
+  "close": 46.22,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-09-02T16:05:00-04:00",
+ "earnings_at": "2026-11-23T16:05:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -240,34 +240,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward Non-GAAP Diluted EPS x P/E (FY2027E EPS viewed at the 12-month target date)",
-  "bear": 42.0,
-  "base": 56.25,
-  "bull": 70.33,
+  "method": "Forward Non-GAAP Diluted EPS x P/E (FY2027E EPS viewed at the 12-month target date) Review 2026-12-04: the Nov 23 fiscal Q4 report raised FY2027 non-GAAP EPS guidance to $5.05-5.35, well above the earlier $4.50 base, with Q1 guided to $1.30-1.40. Cases reset around the new range (bear $4.90, base $5.20, bull $5.50); multiples unchanged.",
+  "bear": 49.0,
+  "base": 65.0,
+  "bull": 79.75,
   "cases": {
    "bear": {
-    "driver": "AI server margin compression and slower Juniper Networks synergy realization (~10.5% EPS growth off $3.80 FY2026E midpoint)",
-    "assumption": "FY2027E Non-GAAP EPS $4.20 at 10.0x P/E",
-    "target": 42.0
+    "driver": "AI server margins or demand slip and EPS misses the bottom of guidance",
+    "assumption": "FY2027 non-GAAP EPS $4.90 at 10x",
+    "target": 49.0
    },
    "base": {
-    "driver": "In-line execution on management's FY2027 outlook (13%-17% revenue growth, 16%-20% non-GAAP EPS growth off $3.80 FY2026E midpoint)",
-    "assumption": "FY2027E Non-GAAP EPS $4.50 at 12.5x P/E",
-    "target": 56.25
+    "driver": "Delivery at the middle of the raised guidance",
+    "assumption": "FY2027 non-GAAP EPS $5.20 at 12.5x",
+    "target": 65.0
    },
    "bull": {
-    "driver": "Accelerated AI server backlog conversion and stronger-than-guided networking operating leverage",
-    "assumption": "FY2027E Non-GAAP EPS $4.85 at 14.5x P/E",
-    "target": 70.33
+    "driver": "Execution above the top of guidance",
+    "assumption": "FY2027 non-GAAP EPS $5.50 at 14.5x",
+    "target": 79.75
    }
   },
-  "implied_by_close": "At Base FY2027E EPS of $4.50, the $48.29 close implies 10.7x forward P/E; at 12.5x, $48.29 implies $3.86 EPS.",
-  "sensitivity": "One turn of P/E on Base FY2027E EPS ($4.50) moves the base target by $4.50 (9.3 pp of price return).",
-  "watch_metric": "AI server backlog conversion, networking segment operating margin, and FY2027 non-GAAP EPS & free cash flow guidance",
-  "next_disclosure": "Q4 FY2026 earnings release scheduled for November 23, 2026 (after market close)"
+  "implied_by_close": "At base FY2027 non-GAAP EPS of $5.20 the $46.22 close implies 8.9x, against 12.5x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-10-14) is $75.00, which needs 14.4x on the same EPS and sits +21.6 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $5.20 (11.3 pp of the $46.22 close); a 5% change in base FY2027 non-GAAP EPS moves it by $3.25 (7.0 pp).",
+  "watch_metric": "Q1 non-GAAP EPS against $1.30-1.40",
+  "next_disclosure": "Fiscal Q1 2027 results, expected early March 2027"
  },
  "dividend_per_share": 0.57,
- "analyst_notes": "Updated through 2026-11-27: ahead of and following Q4 FY2026 earnings (Nov 23), Citigroup cut its target to  (Nov 16), Morgan Stanley cut to  (Nov 16), UBS cut to  (Nov 20), Wells Fargo cut to  (Nov 24), and Evercore ISI cut to  (Nov 24), while BofA Securities reaffirmed Buy with an  target (Nov 24).",
+ "analyst_notes": "Base target moved from $56.25 to $65.00 at the 2026-12-04 review. Earlier commentary, written against the old base: Updated through 2026-11-27: ahead of and following Q4 FY2026 earnings (Nov 23), Citigroup cut its target to  (Nov 16), Morgan Stanley cut to  (Nov 16), UBS cut to  (Nov 20), Wells Fargo cut to  (Nov 24), and Evercore ISI cut to  (Nov 24), while BofA Securities reaffirmed Buy with an  target (Nov 24).",
  "sources": [
   {
    "label": "HPE Q3 FY2026 Earnings Release (Sep 2, 2026)",
@@ -283,6 +283,11 @@
    "label": "Benzinga / TipRanks / Investing.com Analyst Coverage",
    "url": "https://www.benzinga.com/",
    "supports": "Dated analyst ratings and price target revisions through 2026-11-13"
+  },
+  {
+   "label": "HPE fiscal 2026 Q4 release",
+   "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm",
+   "supports": "FY2027 guidance"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "issuer_id": "Takeda Pharmaceutical Company Limited",
  "symbol": "TAK",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 21.43,
-  "close_date": "2026-11-13"
+  "close": 23.12,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T15:00:00+09:00",
@@ -32,29 +32,29 @@
   }
  ],
  "valuation": {
-  "method": "Forward Core EPS x P/E (FY2027E Core EPS viewed at the 12-month target date). Ordinary-share JPY figures are converted to TAK ADR (USD) using the 1 ADR = 0.5 ordinary share ratio (2 ADRs = 1 ordinary share) and the 2026-11-13 USD/JPY close of 159.90.",
-  "bear": 18.2,
-  "base": 23.2,
-  "bull": 28.8,
+  "method": "Forward Core EPS x P/E (FY2027E Core EPS viewed at the 12-month target date). Ordinary-share JPY figures are converted to TAK ADR (USD) using the 1 ADR = 0.5 ordinary share ratio (2 ADRs = 1 ordinary share) and the 2026-11-13 USD/JPY close of 159.90. Review 2026-12-04: no guidance change; recent 6-Ks are routine. Per-ADR earnings assumptions kept in JPY and restated at 161.05 JPY per USD from ECB Dec 4 rates (159.9 before).",
+  "bear": 18.07,
+  "base": 23.03,
+  "bull": 28.59,
   "cases": {
    "bear": {
     "driver": "Generic erosion (e.g., Vyvanse) and slower new-launch ramp weigh on CER revenue and margins",
-    "assumption": "Core EPS $1.40 per ADR at 13.0x P/E",
-    "target": 18.2
+    "assumption": "core EPS per ADR JPY 223.86 at 13x = JPY 2,910.18, / 161.05 JPY per USD",
+    "target": 18.07
    },
    "base": {
     "driver": "FY2026 Core EPS guidance (JPY 482/share = $1.51/ADR) grows ~6% in FY2027 on Orzeyful/Mimrylo launches and cost discipline",
-    "assumption": "Core EPS $1.60 per ADR at 14.5x P/E",
-    "target": 23.2
+    "assumption": "core EPS per ADR JPY 255.84 at 14.5x = JPY 3,709.68, / 161.05 JPY per USD",
+    "target": 23.03
    },
    "bull": {
     "driver": "Faster commercial uptake of Orzeyful and Mimrylo plus operating leverage from restructuring",
-    "assumption": "Core EPS $1.80 per ADR at 16.0x P/E",
-    "target": 28.8
+    "assumption": "core EPS per ADR JPY 287.82 at 16x = JPY 4,605.12, / 161.05 JPY per USD",
+    "target": 28.59
    }
   },
-  "implied_by_close": "At base FY2027E Core EPS ($1.60/ADR), the $21.43 close implies 13.4x forward P/E (and 14.2x FY2026 guidance of $1.51/ADR).",
-  "sensitivity": "One turn of P/E moves the base target by $1.60 (7.5 pp).",
+  "implied_by_close": "At base core EPS per ADR of JPY 255.84 the $23.12 close implies 14.6x, against 14.5x in the base case. No named analyst target from the last 12 months is on file.",
+  "sensitivity": "One turn of the multiple moves the base target by $1.59 (6.9 pp of the $23.12 close); a 5% change in base core EPS per ADR moves it by $1.15 (5.0 pp).",
   "watch_metric": "Constant-exchange-rate (CER) revenue growth and commercial ramp of Orzeyful and Mimrylo",
   "next_disclosure": "Q3 FY2026 earnings release scheduled for 2027-01-28"
  },
@@ -80,6 +80,11 @@
    "label": "USD/JPY Historical Exchange Rate (2026-11-13)",
    "url": "https://www.investing.com/currencies/usd-jpy-historical-data",
    "supports": "2026-11-13 USD/JPY close (~159.90)"
+  },
+  {
+   "label": "ECB euro reference rates (JPY and USD)",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+JPY.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+   "supports": "Cross rate of 161.05 JPY per USD on 2026-12-04"
   }
  ]
 }

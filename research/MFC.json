@@ -1,10 +1,10 @@
 {
  "issuer_id": "Manulife Financial Corporation",
  "symbol": "MFC",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 44.06,
-  "close_date": "2026-11-13"
+  "close": 42.14,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-04T17:00:00-05:00",
@@ -43,29 +43,29 @@
   }
  ],
  "valuation": {
-  "method": "Forward Core EPS x justified P/E (FY2027 Core EPS viewed at the 12-month target date), converted from CAD reporting currency at the 2026-11-13 USD/CAD close of 1.4271 (1 CAD = 0.7007 USD), cross-checked against 3Q26 Adjusted BVPS of C$41.78 (US$29.28) and 17.8% Core ROE.",
-  "bear": 37.03,
-  "base": 46.02,
-  "bull": 55.39,
+  "method": "Forward Core EPS x justified P/E (FY2027 Core EPS viewed at the 12-month target date), converted from CAD reporting currency at the 2026-11-13 USD/CAD close of 1.4271 (1 CAD = 0.7007 USD), cross-checked against 3Q26 Adjusted BVPS of C$41.78 (US$29.28) and 17.8% Core ROE. Review 2026-12-04: no results or guidance change since Q3. CAD core EPS and multiples kept; USD restated at the Bank of Canada Dec 4 rate of 1.4213 (1.4271 before).",
+  "bear": 37.22,
+  "base": 46.19,
+  "bull": 55.6,
   "cases": {
    "bear": {
     "driver": "ALDA return headwinds, slower Asia growth, or persistent Global WAM net outflows",
-    "assumption": "FY2027 Core EPS US$3.22 (C$4.60) at 11.5x P/E",
-    "target": 37.03
+    "assumption": "FY2027 core EPS C$4.60 at 11.5x = C$52.90, / 1.4213 CAD per USD",
+    "target": 37.22
    },
    "base": {
     "driver": "Steady Asia & North America insurance growth, Core ROE ~18%, disciplined capital return",
-    "assumption": "FY2027 Core EPS US$3.54 (C$5.05) at 13.0x P/E",
-    "target": 46.02
+    "assumption": "FY2027 core EPS C$5.05 at 13x = C$65.65, / 1.4213 CAD per USD",
+    "target": 46.19
    },
    "bull": {
     "driver": "Core ROE exceeds 18%+ target, Global WAM returns to net inflows, multiple expansion",
-    "assumption": "FY2027 Core EPS US$3.82 (C$5.45) at 14.5x P/E",
-    "target": 55.39
+    "assumption": "FY2027 core EPS C$5.45 at 14.5x = C$79.03, / 1.4213 CAD per USD",
+    "target": 55.6
    }
   },
-  "implied_by_close": "At base FY2027 Core EPS of US$3.54 (C$5.05), the $44.06 close implies 12.4x forward Core P/E; RBC's $46.95 USD (C$67.00) target implies 13.3x base Core EPS or US$3.61 EPS at 13.0x.",
-  "sensitivity": "One turn of P/E moves the base target by $3.54 (8.0 pp at the $44.06 close).",
+  "implied_by_close": "At base FY2027 core EPS of C$5.05 the $42.14 close implies 11.9x, against 13x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-08-07) is $46.95, which needs 13.2x on the same EPS and sits +1.8 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $3.55 (8.4 pp of the $42.14 close); a 5% change in base FY2027 core EPS moves it by $2.31 (5.5 pp).",
   "watch_metric": "Core ROE (17.8% in 3Q26 vs. 18%+ 2027 target) and Global WAM net flows (-$3.6B in 3Q26 vs. -$6.2B in 3Q25)",
   "next_disclosure": "Q4 2026 earnings release (expected mid-February 2027)"
  },
@@ -91,6 +91,11 @@
    "label": "Investing.com USD/CAD Historical Data",
    "url": "https://www.investing.com/currencies/usd-cad-historical-data",
    "supports": "USD/CAD exchange rate of 1.4271 on 2026-11-13"
+  },
+  {
+   "label": "Bank of Canada Valet USD/CAD",
+   "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?start_date=2026-12-04&end_date=2026-12-04",
+   "supports": "FX rate on 2026-12-04"
   }
  ]
 }

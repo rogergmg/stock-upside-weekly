@@ -1,10 +1,10 @@
 {
  "issuer_id": "Aon plc",
  "symbol": "AON",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 338.31,
-  "close_date": "2026-11-13"
+  "close": 333.37,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T06:00:00-04:00",
@@ -189,7 +189,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward Adjusted EPS x P/E (FY2027E Adjusted EPS viewed at the 12-month target date)",
+  "method": "Forward Adjusted EPS x P/E (FY2027E Adjusted EPS viewed at the 12-month target date) Review 2026-12-04: Aon completed the $17bn USI acquisition on Nov 16, as expected. Targets kept.",
   "bear": 302.4,
   "base": 366.3,
   "bull": 430.0,
@@ -210,8 +210,8 @@
     "target": 430.0
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $20.35, the $338.31 close implies 16.6x; the ~$367-$374 Street consensus target implies 18.0x-18.4x or $20.39-$20.78 EPS at 18.0x.",
-  "sensitivity": "One turn of P/E moves the base target by $20.35 (6.0 pp).",
+  "implied_by_close": "At base FY2027 adjusted EPS of $20.35 the $333.37 close implies 16.4x, against 18x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-13) is $375.50, which needs 18.5x on the same EPS and sits +2.8 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $20.35 (6.1 pp of the $333.37 close); a 5% change in base FY2027 adjusted EPS moves it by $18.32 (5.5 pp).",
   "watch_metric": "Organic revenue growth (6% in Q3 2026), adjusted operating margin (27.0% in Q3 2026), and USI acquisition closing/deleveraging toward 2.8x-3.0x.",
   "next_disclosure": "Q4 2026 earnings release (expected January 29, 2027)"
  },

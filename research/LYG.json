@@ -1,10 +1,10 @@
 {
   "issuer_id": "Lloyds Banking Group plc",
   "symbol": "LYG",
-  "researched_at": "2026-11-23",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 5.21,
-    "close_date": "2026-11-13"
+    "close": 4.9,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-29T07:00:00+00:00",
@@ -180,29 +180,29 @@
     }
   ],
   "valuation": {
-    "method": "Forward Tangible Net Asset Value (TNAV) per ADR x P/TBV (12-month horizon). Converted from GBP ordinary shares using the 1:4 ADR ratio (1 LYG ADR = 4 LLOY ordinary shares) and GBP/USD = 1.3212 on 2026-11-13 (Q3 2026 TNAV of 55.4p/share = $2.93/ADR).",
-    "bear": 4.58,
-    "base": 5.85,
-    "bull": 6.9,
+    "method": "Forward Tangible Net Asset Value (TNAV) per ADR x P/TBV (12-month horizon). Converted from GBP ordinary shares using the 1:4 ADR ratio (1 LYG ADR = 4 LLOY ordinary shares) and GBP/USD = 1.3212 on 2026-11-13 (Q3 2026 TNAV of 55.4p/share = $2.93/ADR). Review 2026-12-04: 6-Ks since the last review are routine; no results or guidance. GBP tangible book and multiples kept (4 shares per ADR); USD restated at 1.2949 per GBP from ECB Dec 4 rates (1.3212 before).",
+    "bear": 4.48,
+    "base": 5.73,
+    "bull": 6.76,
     "cases": {
       "bear": {
         "driver": "UK deposit competition, motor finance remediation, or UK bank tax headwinds compress RoTE toward 13-14%",
-        "assumption": "Forward TNAV $3.05/ADR at 1.50x P/TBV",
-        "target": 4.58
+        "assumption": "forward tangible book per ADR GBP 2.31 at 1.5x = GBP 3.46, x 1.2949 USD/GBP",
+        "target": 4.48
       },
       "base": {
         "driver": "Sustained >16% RoTE supported by structural hedge tailwinds, 3.21%+ NIM, and ongoing buybacks",
-        "assumption": "Forward TNAV $3.25/ADR at 1.80x P/TBV",
-        "target": 5.85
+        "assumption": "forward tangible book per ADR GBP 2.46 at 1.8x = GBP 4.43, x 1.2949 USD/GBP",
+        "target": 5.73
       },
       "bull": {
         "driver": "18%+ RoTE, benign credit losses, and accelerated capital returns",
-        "assumption": "Forward TNAV $3.45/ADR at 2.00x P/TBV",
-        "target": 6.9
+        "assumption": "forward tangible book per ADR GBP 2.61 at 2x = GBP 5.22, x 1.2949 USD/GBP",
+        "target": 6.76
       }
     },
-    "implied_by_close": "At base forward TNAV of $3.25 per ADR, the $5.21 close implies 1.60x P/TBV; the broker target range of $6.08-$7.40 implies 1.87x-2.28x P/TBV.",
-    "sensitivity": "A 0.10x turn of P/TBV moves the base target by $0.33 (6.2 pp).",
+    "implied_by_close": "At base forward tangible book per ADR of GBP 2.46 the $4.90 close implies 1.5x, against 1.8x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-11-05) is $6.61, which needs 2.1x on the same EPS and sits +18.0 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $3.19 (65.0 pp of the $4.90 close); a 5% change in base forward tangible book per ADR moves it by $0.29 (5.8 pp).",
     "watch_metric": "Full-year 2026 RoTE (guided >16%), banking NIM (3.21% 9M 2026), and TNAV per share (55.4p at Q3 2026).",
     "next_disclosure": "Full-Year 2026 Preliminary Results on 2027-01-28."
   },
@@ -243,6 +243,11 @@
       "label": "StockAnalysis LYG Forecast",
       "url": "https://stockanalysis.com/stocks/lyg/forecast/",
       "supports": "Bank of America rating and price target"
+    },
+    {
+      "label": "ECB euro reference rates (GBP and USD)",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+      "supports": "Cross rate of 1.2949 USD per GBP on 2026-12-04"
     }
   ]
 }

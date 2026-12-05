@@ -1,10 +1,10 @@
 {
  "issuer_id": "Ferrari N.V.",
  "symbol": "RACE",
- "researched_at": "2026-11-23",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 411.13,
-  "close_date": "2026-11-13"
+  "close": 405.22,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-03T12:00:00+01:00",
@@ -146,34 +146,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date, converted from EUR to USD at 1.1023 EUR/USD as of 2026-11-13; NYSE RACE is a direct ordinary share listing, 1:1)",
-  "bear": 363.2,
-  "base": 448.81,
-  "bull": 511.6,
+  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date, converted from EUR to USD at 1.1023 EUR/USD as of 2026-11-13; NYSE RACE is a direct ordinary share listing, 1:1) Review 2026-12-04: 6-Ks since the last review report buybacks and routine items; no guidance change. EUR assumptions kept; USD restated at 1.0801 (1.1023 before).",
+  "bear": 356.0,
+  "base": 439.6,
+  "bull": 501.17,
   "cases": {
    "bear": {
     "driver": "Macro luxury slowdown, USD/EUR FX headwinds, and EV ramp-up D&A drag compressing multiples",
-    "assumption": "FY2027E EPS EUR 10.30 ($11.35 at 1.1023 EUR/USD) at 32.0x P/E",
-    "target": 363.2
+    "assumption": "FY2027 EPS EUR 10.30 at 32x = EUR 329.60, x 1.0801 USD/EUR",
+    "target": 356.0
    },
    "base": {
     "driver": "F80 supercar ramp, >21% personalization mix, and order book visibility into 2028",
-    "assumption": "FY2027E EPS EUR 11.00 ($12.13 at 1.1023 EUR/USD) at 37.0x P/E",
-    "target": 448.81
+    "assumption": "FY2027 EPS EUR 11.00 at 37x = EUR 407.00, x 1.0801 USD/EUR",
+    "target": 439.6
    },
    "bull": {
     "driver": "Accelerated F80/Special Series deliveries, >30% EBIT margin, and favorable FX",
-    "assumption": "FY2027E EPS EUR 11.60 ($12.79 at 1.1023 EUR/USD) at 40.0x P/E",
-    "target": 511.6
+    "assumption": "FY2027 EPS EUR 11.60 at 40x = EUR 464.00, x 1.0801 USD/EUR",
+    "target": 501.17
    }
   },
-  "implied_by_close": "At base FY2027E EPS of $12.13 (EUR 11.00), the $411.13 close implies 33.9x forward P/E; the Street consensus target range ($447-$460) implies 36.9x-37.9x.",
-  "sensitivity": "One turn of P/E moves the base target by $12.13 (3.0 pp of price return).",
+  "implied_by_close": "At base FY2027 EPS of EUR 11.00 the $405.22 close implies 34.1x, against 37x in the base case. The median of 4 named targets on file (latest per analyst, newest 2026-10-05) is $453.00, which needs 38.1x on the same EPS and sits +3.3 pp from the base-case return.",
+  "sensitivity": "One turn of the multiple moves the base target by $11.88 (2.9 pp of the $405.22 close); a 5% change in base FY2027 EPS moves it by $21.98 (5.4 pp).",
   "watch_metric": "Personalization share of cars and spare parts revenue (>21% in Q3 2026) and F80/Special Series delivery cadence",
   "next_disclosure": "Q4 & FY2026 earnings release (expected February 2027)"
  },
  "dividend_per_share": 3.98,
- "analyst_notes": "All four named analyst targets in this partial sample ($447 to $460, all Buy/Overweight) predate the November 3, 2026 Q3 earnings release, though Bank of America (Horst Schneider) also raised its target to $450 in November 2026. The Street sample clusters tightly around our $448.81 base case (+9.2% upside), reflecting shared confidence in Ferrari's order book into 2028 and pricing power, with minor differences driven by EUR/USD assumptions and luxury-peer multiple compression.",
+ "analyst_notes": "Base target moved from $448.81 to $439.60 at the 2026-12-04 review. Earlier commentary, written against the old base: All four named analyst targets in this partial sample ($447 to $460, all Buy/Overweight) predate the November 3, 2026 Q3 earnings release, though Bank of America (Horst Schneider) also raised its target to $450 in November 2026. The Street sample clusters tightly around our $448.81 base case (+9.2% upside), reflecting shared confidence in Ferrari's order book into 2028 and pricing power, with minor differences driven by EUR/USD assumptions and luxury-peer multiple compression.",
  "sources": [
   {
    "label": "Ferrari Q3 2026 Preliminary Results",
@@ -199,6 +199,11 @@
    "label": "Investing.com - UBS RACE note (2026-10-05)",
    "url": "https://www.investing.com/news/analyst-ratings/ubs-lowers-ferrari-stock-price-target-to-450-on-valuation-concerns-93CH-4271890",
    "supports": "Zuzanna Pusz Buy, $450 target"
+  },
+  {
+   "label": "ECB euro reference rates",
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
+   "supports": "USD per EUR on 2026-12-04"
   }
  ]
 }

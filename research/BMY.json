@@ -1,10 +1,10 @@
 {
  "issuer_id": "Bristol-Myers Squibb Company",
  "symbol": "BMY",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 63.43,
-  "close_date": "2026-11-13"
+  "close": 64.88,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-29T06:30:00-04:00",
@@ -135,34 +135,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 non-GAAP EPS viewed at the 12-month target date (Nov 2027). USD primary listing, no ADR or FX conversion. FY2026 guidance $6.35-6.55 (midpoint $6.45) includes $0.60 of acquired IPRD charges; FY2027 consensus about $6.70 used as base.",
+  "method": "Forward EPS x P/E: FY2027 non-GAAP EPS viewed at the 12-month target date (Dec 2027). USD primary listing, no ADR or FX conversion. FY2026 guidance $6.35-6.55 (midpoint $6.45) includes $0.60 of acquired IPRD charges; FY2027 consensus about $6.70 used as base.",
   "bear": 45.0,
   "base": 63.7,
   "bull": 85.0,
   "cases": {
    "bear": {
-    "driver": "Faster Eliquis/Opdivo loss of exclusivity erosion and pipeline setbacks (admilparant liver-safety questions)",
+    "driver": "Faster Eliquis/Opdivo loss of exclusivity erosion and pipeline setbacks (admilparant liver-safety questions, Sotyktu SLE-2 miss)",
     "assumption": "EPS $6.00 at 7.5x",
     "target": 45.0
    },
    "base": {
-    "driver": "Growth portfolio offsets legacy erosion; FY2027 EPS near consensus",
+    "driver": "Growth portfolio (Cobenfy, Reblozyl, Zenbexus) offsets legacy erosion; FY2027 EPS near consensus",
     "assumption": "EPS $6.70 at 9.5x",
     "target": 63.7
    },
    "bull": {
-    "driver": "Pipeline wins (Cobenfy, milvexian, admilparant) and cost cuts lift EPS and the multiple",
+    "driver": "Pipeline wins (Cobenfy, milvexian, admilparant, Zenbexus ramp) and cost cuts lift EPS and the multiple",
     "assumption": "EPS $7.40 at 11.5x",
     "target": 85.0
    }
   },
-  "implied_by_close": "At base EPS $6.70 the $63.43 close implies 9.5x; the analyst-weighted target is not computable because no 12-month-horizon targets were documented.",
-  "sensitivity": "One turn of P/E moves the base target by $6.70 (about 10.6 pp)",
-  "watch_metric": "Eliquis and Opdivo revenue erosion versus Cobenfy and Reblozyl growth, plus FY2027 EPS guidance",
+  "implied_by_close": "At base EPS $6.70 the $64.88 close implies 9.7x; the analyst-weighted target is not computable because no 12-month-horizon targets were documented.",
+  "sensitivity": "One turn of P/E moves the base target by $6.70 (about 10.3 pp)",
+  "watch_metric": "Eliquis and Opdivo revenue erosion versus Cobenfy, Reblozyl, and Zenbexus growth, Sotyktu SLE regulatory path, plus FY2027 EPS guidance",
   "next_disclosure": "Q4/FY2026 earnings, expected early February 2027"
  },
  "dividend_per_share": 2.52,
- "analyst_notes": "Only a small subset of named post-Q3 calls was found. Targets span $40 (Morgan Stanley, Underweight) to $67 (BofA), with Wells Fargo cutting to $60 on loss-of-exclusivity concerns. The base case sits at the high end of the Hold cluster; the bear view implies EPS near $6.00 or a multiple below 8x. All horizons are undocumented so none enter the weighted target.",
+ "analyst_notes": "Only a small subset of named post-Q3 calls was found. Targets span $40 (Morgan Stanley, Underweight) to $67 (BofA), with Wells Fargo cutting to $60 on loss-of-exclusivity concerns and Truist/Barclays maintaining Buy ratings in November. Mixed Phase 3 Sotyktu SLE readouts (POETYK SLE-1 met, SLE-2 missed) keep the base case at $63.70, near the Hold cluster; the bear view implies EPS near $6.00 or a multiple below 8x. All horizons are undocumented so none enter the weighted target.",
  "sources": [
   {
    "label": "8-K Q3 2026 earnings release",
@@ -188,6 +188,11 @@
    "label": "StockAnalysis BMY",
    "url": "https://stockanalysis.com/stocks/bmy/",
    "supports": "consensus, Wells Fargo"
+  },
+  {
+   "label": "BMY POETYK SLE Phase 3 update",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKGsSo7L2Go8knVbXv15KNFoLboHQChcwoGmMPgNsiKpDGC-RcmfMk9d5yFJ-W4B1526uffi7sSHIxXA7BGGNAcIhiwlHOb_KtHrPM9y65BYAktaGQD7Sfq-vfGCBPtcMdBdLvRHvLD8JA05Rll4-cK3-mumEXq8MfsYZE_YwpvP5H4R42_uAXR2k_DIUBdeRDfN4-9uQzqgWLSfKCpza8n_hG3Q-xAEHiQ8kp2sY505HBu33YZWTayfHLVMB2FMVCvIIakMtrOrwOsv3cNm4rapMA7x_Rdnlz4fcQV9DQqkE-Fy9LYqfHTX6ZXe6S9ICjLvCG38pGP-CNFoBz7F_hSXxPSRQ0hkHikUyddA2P9r5QSKrQEPkGX0Qz_lcW0hlCS1WaUkEm5UMw",
+   "supports": "Sotyktu POETYK SLE-1 met / SLE-2 missed"
   }
  ]
 }

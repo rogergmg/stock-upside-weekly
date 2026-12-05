@@ -1,13 +1,13 @@
 {
  "issuer_id": "Canadian Imperial Bank of Commerce",
  "symbol": "CM",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 115.8,
-  "close_date": "2026-11-13"
+  "close": 109.48,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-27T06:00:00-04:00",
+ "earnings_at": "2026-12-03T05:30:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -185,34 +185,34 @@
   }
  ],
  "valuation": {
-  "method": "Bank: forward P/E on FY2027 (year to Oct 2027) adjusted EPS viewed at Nov 2027, computed in CAD and converted once to USD. NYSE CM is the common share itself (ratio 1:1, no ADR conversion). FX: 1.4257 CAD per USD (Bank of Canada rate for 2026-11-13, as used for other Canadian banks in this set), held constant. Earnings base: nine-month FY2026 adjusted EPS C$8.03 plus Q4 at about C$2.75 gives about C$10.78; base FY2027 C$11.90 (+10%). Base C$11.90 x 14x = C$166.6 = US$116.85. Bear C$10.80 x 11.5x = C$124.2 = US$87.12. Bull C$13.00 x 15.5x = C$201.5 = US$141.34. P/E used because tangible book was not sourced.",
-  "bear": 87.12,
-  "base": 116.85,
-  "bull": 141.34,
+  "method": "Bank: forward P/E on FY2027 (year to Oct 2027) adjusted EPS viewed at Dec 2027, computed in CAD and converted once to USD. NYSE CM is the common share itself (ratio 1:1, no ADR conversion). FX: 1.4199 CAD per USD (Bank of Canada daily average rate for 2026-12-04), held constant. Earnings base: FY2026 actual adjusted diluted EPS C$10.61 (+23% YoY; Q4 FY2026 adjusted EPS C$2.58, adjusted ROE 15.9%, released Dec 3, 2026). Base FY2027 C$11.55 (+8.9%) x 14.0x = C$161.70 = US$113.88. Bear C$10.60 x 11.5x = C$121.90 = US$85.85. Bull C$12.40 x 15.5x = C$192.20 = US$135.36. P/E used because tangible book was not sourced.",
+  "bear": 85.85,
+  "base": 113.88,
+  "bull": 135.36,
   "cases": {
    "bear": {
-    "driver": "Credit losses and weaker capital markets hold FY2027 EPS flat on FY2026 and the multiple compresses.",
-    "assumption": "EPS C$10.80 at 11.5x = C$124.2 = US$87.12",
-    "target": 87.12
+    "driver": "Credit losses rise and capital markets normalize, holding FY2027 EPS flat on FY2026 C$10.61 and compressing the multiple.",
+    "assumption": "EPS C$10.60 at 11.5x = C$121.90 = US$85.85",
+    "target": 85.85
    },
    "base": {
-    "driver": "Fee and capital markets growth with controlled expenses lifts FY2027 EPS about 10%; multiple stays near today's level.",
-    "assumption": "EPS C$11.90 at 14x = C$166.6 = US$116.85",
-    "target": 116.85
+    "driver": "Wealth Management, Commercial Banking and Capital Markets growth with expense discipline lifts FY2027 EPS ~9% off C$10.61; multiple holds near 14.0x.",
+    "assumption": "EPS C$11.55 at 14.0x = C$161.70 = US$113.88",
+    "target": 113.88
    },
    "bull": {
-    "driver": "ROE near 17% sustained, EPS grows 20% and the multiple re-rates toward peers.",
-    "assumption": "EPS C$13.00 at 15.5x = C$201.5 = US$141.34",
-    "target": 141.34
+    "driver": "Adjusted ROE above 16% sustained with benign credit, EPS grows ~17% and multiple re-rates toward peers.",
+    "assumption": "EPS C$12.40 at 15.5x = C$192.20 = US$135.36",
+    "target": 135.36
    }
   },
-  "implied_by_close": "At base EPS C$11.90 the close (about C$165.1 at 1.4257) implies about 13.9x; the average named target of about US$119 implies about 14.2x or EPS about C$12.1 at 14x.",
-  "sensitivity": "One turn of P/E moves the base target by about US$8.35 (7.2 pp).",
-  "watch_metric": "Q4 FY2026 adjusted EPS versus about C$2.75, adjusted ROE and credit provisions.",
-  "next_disclosure": "Q4 FY2026 results, 2026-12-03."
+  "implied_by_close": "At base EPS C$11.55 the US$109.48 close (C$155.45 at 1.4199) implies 13.5x FY2027 EPS; the average named target of about US$119 (C$168.97) implies 14.6x or EPS about C$12.07 at 14.0x.",
+  "sensitivity": "One turn of P/E moves the base target by US$8.13 (7.4 pp of the close).",
+  "watch_metric": "Adjusted ROE (vs Q4 15.9%), credit provisions (PCL vs Q4 C$625M), and Wealth/Capital Markets fee growth.",
+  "next_disclosure": "Q1 FY2027 results (quarter ending Jan 31, 2027), expected late February 2027."
  },
- "dividend_per_share": null,
- "analyst_notes": "The November 27 review added 4 dated ratings. Earlier research notes (2026-11-18). Seven named analysts since the Aug 27 Q3 release, four Hold and three Buy; targets range US$108 to US$130 and cluster near the close, so analyst upside is small. TD Cowen and RBC raised after Q3 (adjusted EPS up 26%). Raymond James (Nov 17) is after the reference close and excluded. Horizons are undocumented, so targets stay out of the weighted target.",
+ "dividend_per_share": 3.58,
+ "analyst_notes": "CIBC reported Q4 FY2026 adjusted EPS of C$2.58 (full-year C$10.61) and raised its quarterly dividend 19% to C$1.27 (US$3.58 annualized at 1.4199 CAD/USD) on Dec 3, 2026. Prior to Q4, seven named analysts since Q3 (four Hold, three Buy) held targets from US$108 to US$130 (mean ~US$119), above the US$113.88 base by ~0.6 turns of P/E or C$0.52 of EPS. Late-November ratings from BofA (Buy), KBW (Hold), Scotiabank (Hold), and Raymond James (Hold) are preserved; horizons are undocumented so targets stay out of the weighted target.",
  "sources": [
   {
    "label": "CIBC Q3 2026 news release",
@@ -232,7 +232,17 @@
   {
    "label": "CIBC Q4 2026 date advisory",
    "url": "https://www.cantechletter.com/newswires/media-advisory-cibc-to-announce-fourth-quarter-2026-results-on-december-3-2026/",
-   "supports": "Next disclosure date"
+   "supports": "Q4 2026 release schedule"
+  },
+  {
+   "label": "CIBC Q4 and FY2026 financial results (Dec 3, 2026)",
+   "url": "https://www.cibc.com/en/about-cibc/investor-relations/quarterly-results.html",
+   "supports": "Q4 adj EPS C$2.58, FY26 adj EPS C$10.61, Q4 adj ROE 15.9%, dividend C$1.27/qtr"
+  },
+  {
+   "label": "Bank of Canada daily exchange rates (Dec 4, 2026)",
+   "url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
+   "supports": "USD/CAD 1.4199 on 2026-12-04"
   }
  ]
 }

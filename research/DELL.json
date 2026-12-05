@@ -1,13 +1,13 @@
 {
  "issuer_id": "Dell Technologies Inc.",
  "symbol": "DELL",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 344.53,
-  "close_date": "2026-11-13"
+  "close": 355.17,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-09-01T16:05:00-04:00",
+ "earnings_at": "2026-11-24T16:00:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -122,36 +122,40 @@
   }
  ],
  "valuation": {
-  "method": "Forward non-GAAP EPS x justified P/E, with the earnings base viewed at the 12-month target date (about Nov 2027). Only sourced earnings figure: FY27 (year ending Jan 2027) non-GAAP diluted EPS guidance of $25.50, raised from $17.90 with the Q2 FY27 report on 2026-09-01 (SEC 8-K). Dell gave no FY28 outlook, so the FY28 EPS used in each case is a model assumption, not company guidance. Listing is USD on NYSE, so no FX conversion applies. Scenario targets are per share of the USD listing.",
-  "bear": 260.0,
-  "base": 448.0,
-  "bull": 640.0,
+  "method": "Forward non-GAAP EPS x justified P/E, with the earnings base viewed at the 12-month target date (about Dec 2027). Anchor: FY27 (year ending Jan 2027) non-GAAP diluted EPS guidance of $29.68 (raised 16.4% from $25.50) on $202.0B revenue from the Q3 FY27 release on 2026-11-24. Dell gave no FY28 outlook, so the FY28 EPS used in each case is a model assumption, not company guidance. Listing is USD on NYSE, so no FX conversion applies. Scenario targets are per share of the USD listing.",
+  "bear": 300.0,
+  "base": 527.0,
+  "bull": 722.0,
   "cases": {
    "bear": {
-    "driver": "AI server margin compression and memory/component supply constraints (TD Cowen flagged memory constraints as a risk to 2027 upside) cut EPS growth sharply; the stock de-rates to a hardware-multiple range",
-    "assumption": "FY28 EPS $20.00 (about 22% below the FY27 guide) at 13x",
-    "target": 260.0
+    "driver": "AI server margin compression and memory/component supply constraints cut FY28 earnings below the FY27 peak; the stock de-rates to a hardware-multiple range",
+    "assumption": "FY28 EPS $24.00 (about 19% below the $29.68 FY27 guide) at 12.5x",
+    "target": 300.0
    },
    "base": {
-    "driver": "AI server backlog (record $95B at Jul 31, 2026) converts to revenue; ISG growth slows but margins hold; FY28 EPS grows about 10% on the FY27 guide",
-    "assumption": "FY28 EPS $28.00 at 16x",
-    "target": 448.0
+    "driver": "Record $132.3B AI server backlog (up from $95B) converts to revenue and the new $25B share repurchase authorization reduces share count; FY28 EPS grows about 14.6% on the $29.68 FY27 guide at 15.5x",
+    "assumption": "FY28 EPS $34.00 at 15.5x",
+    "target": 527.0
    },
    "bull": {
-    "driver": "AI orders ($60.9B booked in Q2 FY27) keep converting above the guide and the market pays a premium multiple for AI infrastructure growth",
-    "assumption": "FY28 EPS $32.00 at 20x",
-    "target": 640.0
+    "driver": "Q3 AI order momentum ($60.2B booked in Q3) keeps converting above guide with resilient ISG margins and aggressive buybacks, supporting a higher growth multiple",
+    "assumption": "FY28 EPS $38.00 at 19.0x",
+    "target": 722.0
    }
   },
-  "implied_by_close": "At the $25.50 FY27 non-GAAP EPS guide, the 344.53 close equals 13.5x. At the base FY28 EPS of $28.00 the close equals 12.3x. The aggregate Yahoo Finance mean target of $585.68 (25 analysts) equals about 23.0x FY27 guide EPS, or FY28 EPS of about $36.60 at 16x, so the aggregate sits above the base case and is not an independent check.",
-  "sensitivity": "One turn of P/E moves the base target by $28.00 (about 8.1 pp of the 344.53 close). A $1.00 change in FY28 EPS moves the base target by $16.00 (about 4.6 pp).",
-  "watch_metric": "AI-Optimized Servers revenue and non-GAAP operating margin in ISG; a sustained gross-margin decline or a sharp fall in the $95B AI backlog would weaken the base case, while FY28 guidance at or above about $28 EPS would support it.",
-  "next_disclosure": "Q3 FY27 results, expected 2026-11-24 after the close (Q3 guide: revenue about $49.0B, non-GAAP EPS $6.50), and the FY28 outlook when issued.",
-  "dividend_per_share": null
+  "implied_by_close": "At the $29.68 FY27 non-GAAP EPS guide, the Dec 4 close of $355.17 equals 12.0x. At the base FY28 EPS of $34.00 the close equals 10.4x. The aggregate Yahoo Finance mean target of $476.16 (25 analysts; median $500.00) equals 14.0x base FY28 EPS, or $30.72 EPS at 15.5x (about 10% below our base EPS).",
+  "sensitivity": "One turn of P/E moves the base target by $34.00 (about 9.6 pp of the $355.17 close). A $1.00 change in FY28 EPS moves the base target by $15.50 (about 4.4 pp).",
+  "watch_metric": "AI-Optimized Servers revenue ($78.0B FY27 guide), ISG non-GAAP operating margin, conversion of the $132.3B AI backlog, and pace of the $25B buyback.",
+  "next_disclosure": "Q4 and full-year FY27 results, expected late February 2027 (Q4 guide: revenue ~$56.3B, non-GAAP EPS ~$8.40), plus the initial FY28 outlook."
  },
- "dividend_per_share": null,
- "analyst_notes": "No named, dated analyst call could be verified from a primary source with a confirmed analyst name, date and pre-close public time. Aggregator pages (MarketBeat, Benzinga, Fintel, Walnut) report about 18 to 36 analysts with averages between about $502 and $585, but they conflict on dates and prices, and several list firm-only or unnamed actions (for example, a Barclays downgrade to Equal Weight on 2026-10-14 with the analyst unnamed, and a Goldman Sachs Buy with a $185 target dated 2025-11-26). Because those rows lack a verified name or date, they are excluded from the event list rather than estimated. The Yahoo Finance aggregate in data/aggregate (mean $585.68, median $600, 25 analysts) sits well above the base case, so the independent base case of $448 is about 23% below the aggregate mean of $585.68; the gap is best read as a multiple gap (about 23x FY27 guide EPS against the 16x base) rather than a verified analyst assumption.",
+ "dividend_per_share": 2.52,
+ "analyst_notes": "Following the Nov 24 Q3 FY27 beat ($54.9B revenue, $9.45 non-GAAP EPS, $132.3B AI backlog, raised $29.68 FY27 EPS guide), RBC, Susquehanna, Mizuho, Raymond James, and DBS reiterated Buy (Nov 25-26) while TD Cowen, Deutsche Bank, and UBS held Hold (Nov 25-27). Our $527.00 base target sits ~11% above the 25-analyst aggregate mean of $476.16 (median $500.00) and ~48% above the $355.17 close, reflecting the raised FY27 EPS base and $25B buyback authorization at 15.5x FY28 EPS.",
  "sources": [
+  {
+   "label": "Dell Q3 FY27 earnings release (Nov 24, 2026)",
+   "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results",
+   "supports": "Q3 FY27 revenue $54.9B (+103% YoY), non-GAAP EPS $9.45, ISG $42.0B, AI backlog $132.3B, raised FY27 revenue ($202.0B) and non-GAAP EPS ($29.68) guidance, Q4 guide (~$56.3B rev, ~$8.40 EPS), $25B buyback authorization"
+  },
   {
    "label": "Dell Q2 FY27 earnings release (Form 8-K exhibit 99.1), released 2026-09-01",
    "url": "https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000039/exhibit991earnings8kq2fy27.htm",

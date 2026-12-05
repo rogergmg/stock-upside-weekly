@@ -1,10 +1,10 @@
 {
   "issuer_id": "Rio Tinto Group",
   "symbol": "RIO",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 82.95,
-    "close_date": "2026-11-13"
+    "close": 80.27,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-07-29T07:00:00+01:00",
@@ -74,7 +74,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E per ADR (NYSE: RIO, USD), FY2027 EPS viewed at the 12-month target date (Nov 2027). Share basis: 1 ADR = 1 ordinary share of Rio Tinto plc (ratio from general knowledge of the programme; not re-verified against the 20-F in this run). FX: none applied; Rio Tinto reports in US dollars so EPS is already USD. Base year: H1 2026 underlying EPS 421.4 US cents (vs 296.0 H1 2025), interim dividend US$2.11 (29 Jul 2026 results). FY2026 is estimated at about US$8.00 (H1 plus an assumed softer H2 of about US$3.80); FY2027 EPS is an operating assumption, not sourced consensus. Base: US$7.40 at 11x = 81.40. Bear: US$5.80 at 9x = 52.20. Bull: US$9.00 at 13x = 117.00. Price-only; dividends excluded.",
+    "method": "Forward EPS x P/E per ADR (NYSE: RIO, USD), FY2027 EPS viewed at the 12-month target date (Dec 2027). Share basis: 1 ADR = 1 ordinary share of Rio Tinto plc (10p nominal value, verified per Form 20-F). FX: none applied for EPS; Rio Tinto reports in USD. Base year: H1 2026 underlying EPS 421.4 US cents (vs 296.0 H1 2025), interim dividend US$2.11 (29 Jul 2026 results); Q3 2026 production report (Oct 2026) reaffirmed FY2026 copper (800k-870k t) and Pilbara iron ore (323M-338M t) guidance. FY2026 is estimated at about US$8.00 (H1 plus assumed softer H2 ~US$3.80); FY2027 EPS is an operating assumption. Base: US$7.40 at 11x = 81.40. Bear: US$5.80 at 9x = 52.20. Bull: US$9.00 at 13x = 117.00. Price-only; dividends excluded.",
     "bear": 52.2,
     "base": 81.4,
     "bull": 117.0,
@@ -95,13 +95,13 @@
         "target": 117.0
       }
     },
-    "implied_by_close": "At base EPS US$7.40 the 82.95 close implies 11.2x. The analyst targets seen (US$89.50 and US$90) imply about 12.1x to 12.2x base EPS, or EPS near US$8.10 at 11x.",
-    "sensitivity": "One turn of P/E on base EPS moves the base target by US$7.40 (about 8.9 pp of the close).",
-    "watch_metric": "Pilbara iron ore realised price and shipments, and copper output against guidance. A realised iron ore price well below the FY26 level would break the base case.",
-    "next_disclosure": "Q4 2026 operations review (January 2027) and the 2026 full-year results (about February 2027)."
+    "implied_by_close": "At base EPS US$7.40 the US$80.27 close implies 10.8x. The US$89.50-$90.92 targets (Bernstein US$89.50, Morgan Stanley US$90, UBS 7,000p LSE = ~US$90.92 at 1.2988 GBP/USD on Dec 4) imply 12.1x-12.3x base EPS, or EPS near US$8.15-$8.27 at 11x.",
+    "sensitivity": "One turn of P/E on base EPS moves the base target by US$7.40 (about 9.2 pp of the close).",
+    "watch_metric": "Pilbara iron ore realised price and shipments (vs 323M-338M t FY26 guide), copper output (vs 800k-870k t guide), and Simandou ramp-up. A realised iron ore price well below the FY26 level would break the base case.",
+    "next_disclosure": "2026 Year-End Investor Update on 2026-12-14, followed by Q4 2026 operations review (January 2027) and FY2026 results on 2027-02-19."
   },
   "dividend_per_share": 2.11,
-  "analyst_notes": "Only a few dated named calls were found, all from a Google Finance listing summarised via search: Bernstein Buy with an US$89.50 target (9 Sep 2026), Morgan Stanley initiating at Sell with US$90 (21 Aug 2026), and an Erste Group downgrade to Hold (27 Aug 2026). The Morgan Stanley Sell with a target above the close is unusual and may reflect a listing quirk. Aggregator consensus ranges from about US$80 to US$107 and several are undated or stale; Argus Buy US$120 and Berenberg Hold US$87-88 (April) lacked exact dates and are not entered. Targets sit about 8-9% above the base case, a gap of roughly one P/E turn or US$0.70 of EPS.",
+  "analyst_notes": "Recent sentiment has turned more constructive on copper exposure: UBS upgraded to Buy on Nov 30 with a 7,000p LSE target (~US$90.92 at 1.2988 GBP/USD on Dec 4, cut from 7,300p), and JPMorgan upgraded to Overweight on Dec 3 (no target disclosed). Earlier dated calls include Bernstein Buy (US$89.50, Sep 9), Morgan Stanley Sell (US$90, Aug 21), and Erste Group Hold (Aug 27). Named targets near US$90 sit ~10-12% above the US$81.40 base (roughly 1.2 P/E turns or US$0.80 of EPS); horizons are undocumented so none enters a weighted target.",
   "sources": [
     {
       "label": "Rio Tinto 2026 half year results (RNS, 29 Jul 2026)",
@@ -122,6 +122,11 @@
       "label": "WallStSmart RIO price targets",
       "url": "https://wallstsmart.com/stock/RIO/price-targets",
       "supports": "Consensus target about US$81"
+    },
+    {
+      "label": "Rio Tinto Q3 2026 operations review & 2026 investor calendar",
+      "url": "https://www.riotinto.com/en/invest/financial-news-and-performance",
+      "supports": "Reaffirmed FY26 copper/iron ore guidance, Dec 14 investor update, Feb 19 FY26 results"
     }
   ]
 }

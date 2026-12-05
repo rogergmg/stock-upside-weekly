@@ -1,15 +1,26 @@
 {
  "issuer_id": "Amphenol Corporation",
  "symbol": "APH",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 78.23,
-  "close_date": "2026-11-13"
+  "close": 79.33,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-28T12:00:00-04:00",
  "coverage": "partial",
  "events": [
+  {
+   "analyst": "Luke Junk",
+   "firm": "Robert W. Baird",
+   "field": "target",
+   "value": 90,
+   "source_prior": 105,
+   "issued_at": "2026-11-25",
+   "public_at": "2026-11-25T23:59:59+01:00",
+   "horizon_months": null,
+   "source": "https://aktiencheck.de/artikel/amphenol-aktie-baird-senkt-kursziel-auf-90-dollar"
+  },
   {
    "analyst": "Asiya Merchant",
    "firm": "Citi",
@@ -92,7 +103,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. Company-reported non-GAAP (adjusted) diluted EPS: FY2026 guidance $2.82 to $2.84 (midpoint $2.83) and Q4 2026 guidance $0.81 to $0.83 from the Oct 28 2026 release. Q4 run-rate annualized is about $3.28. A 2-for-1 stock split was paid as a stock dividend with split-adjusted trading from Sep 3 2026, so all per-share figures here are on the post-split basis that matches the 78.23 close. At the 12-month target date (Nov 2027) an investor prices FY2028 EPS, so target = FY2028 EPS x P/E. USD listing, no FX or ADR conversion. Scenario EPS for FY2027 and FY2028 are model assumptions, not company guidance (the company gave no multi-year EPS outlook in the sources reviewed).",
+  "method": "Forward EPS x P/E. Company-reported non-GAAP (adjusted) diluted EPS: FY2026 guidance $2.82 to $2.84 (midpoint $2.83) and Q4 2026 guidance $0.81 to $0.83 from the Oct 28 2026 release. Q4 run-rate annualized is about $3.28. A 2-for-1 stock split was paid as a stock dividend with split-adjusted trading from Sep 3 2026, so all per-share figures here are on the post-split basis that matches the $79.33 close. At the 12-month target date (Dec 2027) an investor prices FY2028 EPS, so target = FY2028 EPS x P/E. USD listing, no FX or ADR conversion. Scenario EPS for FY2027 and FY2028 are model assumptions, not company guidance.",
   "bear": 68.0,
   "base": 98.4,
   "bull": 128.8,
@@ -113,13 +124,13 @@
     "target": 128.8
    }
   },
-  "implied_by_close": "At base FY2026 EPS $2.83 the close implies 27.6x; at base FY2027 EPS $3.50 it implies 22.4x. No analyst target was sourced with a 12-month horizon, so no analyst-weighted target is available. The aggregate published mean of $106.97 (19 analysts, Yahoo Finance via yfinance, 2026-11-13) implies 26.1x base FY2028 EPS, or about $4.46 EPS at 24.0x (about 9% above model).",
-  "sensitivity": "One turn of P/E moves the base target by $4.10 (about 5.2 pp of the close). A $0.10 change in FY2028 EPS moves the base target by $2.40 at 24.0x (about 3.1 pp).",
+  "implied_by_close": "At base FY2026 EPS $2.83 the $79.33 close implies 28.0x; at base FY2027 EPS $3.50 it implies 22.7x; at base FY2028 EPS $4.10 it implies 19.3x. The Yahoo Finance 19-analyst mean of $105.79 implies 25.8x base FY2028 EPS, or about $4.41 EPS at 24.0x (about 8% above model).",
+  "sensitivity": "One turn of P/E moves the base target by $4.10 (about 5.2 pp of the close). A $0.10 change in FY2028 EPS moves the base target by $2.40 at 24.0x (about 3.0 pp).",
   "watch_metric": "Adjusted EPS versus the Q4 2026 guide ($0.81 to $0.83) and the FY2027 growth rate, together with organic sales growth in the Q4 2026 and FY2027 disclosures. Management's FY2027 outlook would confirm or break the base-case path.",
-  "next_disclosure": "Q4 and full-year 2026 results with FY2027 outlook, expected late January 2027 (the Yahoo earnings timestamp is about 2027-01-27; the date is not confirmed in the sources reviewed)"
+  "next_disclosure": "Q4 and full-year 2026 results with FY2027 outlook, expected late January 2027 (about 2027-01-27)"
  },
  "dividend_per_share": 0.6,
- "analyst_notes": "No named individual analyst call dated within the last 12 months could be verified from the sources reviewed, so the events list is empty and coverage is unavailable. Secondary sources (MarketBeat, Nov 2 and Oct 28 2026 articles) list firm-level actions without analyst names: RBC $100 (Oct 26, rating not stated), UBS $105 to $111 Buy (Oct 29), JPMorgan $107 to $115 Overweight (Oct 29), Barclays $100 to $111 Overweight (Nov 2), and Goldman Sachs $102 to $116 Buy reiterated (Oct 6). These are unverified against the broker notes and are kept out of the weighted calculation. The consensus target sits around $99 to $108 across these sources, which is about 27% to 38% above the close and above the $98.40 base case by roughly $1 to $10, so the base case is more conservative than the Street. Earlier 2026 aggregates near $176 to $189 are pre-split and should not be used. Pre-split July 2026 targets (for example Truist $215 and Citigroup $210) equal about $107.50 and $105 post-split and are not used in the valuation either.",
+ "analyst_notes": "Preserved events include 8 named Buy ratings from late October through Nov 24, 2026 (Citi, Robert W. Baird, Truist, Evercore ISI, Bernstein, Bank of America, Barclays, Goldman Sachs), plus Baird's Nov 25 target reduction from $105 to $90 (Outperform). The Yahoo Finance 19-analyst mean target of $105.79 sits above our $98.40 base case (+24.0% vs $79.33 close), implying 25.8x FY2028 EPS versus 24.0x in the model.",
  "sources": [
   {
    "label": "Amphenol Reports Record Third Quarter 2026 Results and Announces Dividend Increase and New Stock Repurchase Program (Oct 28 2026)",
@@ -145,6 +156,11 @@
    "label": "Amphenol Q3 2026 earnings summary (Quartr)",
    "url": "https://quartr.com/events/amphenol-aph-q3-2026_3gbj4Pqv",
    "supports": "Q3 2026 earnings event date and summary cross-check"
+  },
+  {
+   "label": "AktienCheck: Baird lowers APH target to $90 (Nov 25 2026)",
+   "url": "https://aktiencheck.de/artikel/amphenol-aktie-baird-senkt-kursziel-auf-90-dollar",
+   "supports": "Robert W. Baird (Luke Junk) target cut to $90 from $105, Outperform"
   }
  ]
 }

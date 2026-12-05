@@ -1,13 +1,13 @@
 {
   "issuer_id": "Salesforce, Inc.",
   "symbol": "CRM",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 217.84,
-    "close_date": "2026-11-13"
+    "close": 180.23,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
-  "earnings_at": "2026-08-26T16:05:00-04:00",
+  "earnings_at": "2026-12-02T16:05:00-05:00",
   "coverage": "partial",
   "events": [
     {
@@ -386,34 +386,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x justified P/E, with the forward period viewed at the 12-month target date (Nov 2027) taken as FY2028 non-GAAP diluted EPS. Anchor: FY2027 non-GAAP EPS guidance of $16.67-$16.71 (midpoint $16.69, company guidance raised 26 Aug 2026) on about 838M guided diluted shares. Scenario FY2028 EPS = $16.69 x (1 + growth), growth assumed at 2% bear, 10% base and 18% bull. Revenue guidance of $46.1-$46.4B (+11-12%) is the reference for the base growth. Price targets are per share in USD on the NYSE listing; no FX or ADR conversion applies.",
-    "bear": 204.0,
-    "base": 275.0,
-    "bull": 354.0,
+    "method": "Forward EPS x justified P/E, with the forward period viewed at the 12-month target date (Dec 2027) taken as FY2028 non-GAAP diluted EPS. Anchor: FY2027 non-GAAP EPS guidance of $17.31-$17.33 (midpoint $17.32, raised 2 Dec 2026 alongside Q3 FY2027 results: revenue $11.63B +13% YoY including $470M Informatica, non-GAAP EPS $4.14 +27% YoY, non-GAAP operating margin 36.4%, cRPO $33.6B +14% YoY / +15% CC, and final settlement of the $25B ASR totaling 133M shares / 14% share reduction). Scenario FY2028 EPS = $17.32 x (1 + growth), growth assumed at 4% bear, 10% base and 16% bull, against FY2027 revenue guidance of $46.25-$46.40B (+11-12%) and Q4 FY2027 revenue guidance of $12.14-$12.29B (+8-10%). Price targets are per share in USD on the NYSE listing; no FX or ADR conversion applies. Quarterly dividend of $0.44/share ($1.76 annualised) is excluded from price targets.",
+    "bear": 180.0,
+    "base": 238.0,
+    "bull": 301.0,
     "cases": {
       "bear": {
-        "driver": "Growth stalls near the low end of the guided revenue range and the market keeps the stock at a SaaS trough multiple",
-        "assumption": "FY28 EPS $17.02 at 12x",
-        "target": 204.0
+        "driver": "Organic core growth slows further as Informatica laps and ~$100M FX headwinds persist; SaaS multiple remains compressed near trough levels",
+        "assumption": "FY28 EPS $18.01 (+4%) at 10.0x",
+        "target": 180.0
       },
       "base": {
-        "driver": "Revenue grows about 11-12% as guided, Agentforce and Data 360 add to subscription growth, and buybacks lower the share count",
-        "assumption": "FY28 EPS $18.36 at 15x",
-        "target": 275.0
+        "driver": "Revenue grows ~10% in line with Q4 FY27 guide (8-10%) and cRPO (+15% CC), Informatica integration and AI bookings (+180% YoY) support ~34%+ margins, and reduced share count drives 10% EPS growth; multiple settles at 12.5x",
+        "assumption": "FY28 EPS $19.05 (+10%) at 12.5x",
+        "target": 238.0
       },
       "bull": {
-        "driver": "AI and data ARR keeps compounding above 200%, operating margin expands and the multiple re-rates toward mature software peers",
-        "assumption": "FY28 EPS $19.70 at 18x",
-        "target": 354.0
+        "driver": "Agentic Work Units (7.2B in Q3) and AI bookings convert into re-accelerating double-digit organic subscription growth, margin expands above 35%, and multiple re-rates toward 15x",
+        "assumption": "FY28 EPS $20.09 (+16%) at 15.0x",
+        "target": 301.0
       }
     },
-    "implied_by_close": "At FY2027 guided EPS of $16.69 the close of $217.84 implies 13.1x; at base FY2028 EPS of $18.36 it implies 11.9x. The only named target in the sample (BofA $285) implies 15.5x base FY2028 EPS, or FY2028 EPS of $19.00 at 15x. A 12-month analyst-weighted target cannot be formed from the one dated call with a documented horizon.",
-    "sensitivity": "One turn of P/E moves the base target by $18.36 (about 6.7 pp of the $275 base). A 2-point change in FY2028 growth moves the base EPS by about $0.33 and the base target by about $5 at 15x.",
-    "watch_metric": "Non-GAAP operating margin together with subscription and support revenue growth in FY2027 Q3 and Q4 (Q3 revenue guidance $11.42-$11.50B, adjusted EPS guidance $3.42-$3.44); a stall in AI and data ARR growth would argue for the bear case.",
-    "next_disclosure": "FY2027 Q3 results (quarter ending October 2026) and FY2027 full-year guidance, as scheduled by the company; the release after the reference close is outside this research cut-off."
+    "implied_by_close": "At FY2027 guided EPS midpoint of $17.32 the $180.23 close implies 10.4x; at base FY2028 EPS of $19.05 it implies 9.5x. The 12 post-Q3 named targets from Nov 30-Dec 3 (mean ~$237, range $174-$300) imply 12.4x base FY2028 EPS, aligning closely with our $238 base case.",
+    "sensitivity": "One turn of P/E moves the base target by $19.05 (10.6 pp of the $180.23 close). A 2-point change in FY2028 EPS growth moves base EPS by ~$0.35 and the base target by ~$4.30 at 12.5x.",
+    "watch_metric": "Q4 FY2027 revenue growth against the $12.14-$12.29B (+8-10%) guide, organic cRPO growth ex-Informatica, and non-GAAP operating margin against the 34.3% full-year guide.",
+    "next_disclosure": "Q4 and full-year FY2027 results (quarter ending Jan 31, 2027), expected late February or early March 2027."
   },
   "dividend_per_share": 1.76,
-  "analyst_notes": "Stock Analysis records Erste Group's November 27 Hold downgrade under Stephan Lingnau. The publication time is unavailable, so the downgrade is excluded at the 1 p.m. Eastern close.",
+  "analyst_notes": "Following Q3 FY2027 earnings on Dec 2, 2026, 12 named analysts updated targets between Nov 30 and Dec 3: Goldman Sachs ($233 from $271, Buy), Freedom Capital ($230 from $295, Buy), Monness Crespi Hardt ($230 from $266, Buy), Deutsche Bank ($265 from $275, Buy), JPMorgan ($260 from $265, Overweight), Needham ($250 from $400, Buy), Jefferies ($230 from $300, Buy), Macquarie ($185 from $225, Neutral), Bernstein ($174 from $195, Underperform), Guggenheim ($300, Buy), Northland ($216 from $202, Hold), TD Cowen ($275 from $300, Buy), Truist ($275 from $300, Buy), and Wells Fargo ($215 from $250, Equal-Weight). Despite the Q3 EPS beat ($4.14 vs $3.45 est), targets were cut across the board on Q4 revenue deceleration (8-10% guide) and SaaS multiple compression. Our $238 base case sits right in line with the post-Q3 named target average (~$237). No named call has a documented 12-month horizon, so no weighted target is computed.",
   "sources": [
     {
       "label": "BofA upgrade to Buy, target $285 from $160 (Tal Liani), 12 Oct 2026",

@@ -1,13 +1,13 @@
 {
  "issuer_id": "PDD Holdings Inc.",
  "symbol": "PDD",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 78.97,
-  "close_date": "2026-11-13"
+  "close": 83.94,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
- "earnings_at": "2026-08-24T06:00:00-04:00",
+ "earnings_at": "2026-11-19T06:00:00-05:00",
  "coverage": "partial",
  "events": [
   {
@@ -170,34 +170,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward non-GAAP EPS x P/E, FY2027 EPS viewed at the Nov-2027 target date. Reported in RMB per ADS; 1 ADS = 4 ordinary shares; converted at an assumed USD/CNY 7.10 (approximate, not sourced from a dated print). Large net cash (reported above US$59bn at Q3 2025) supports a low operating multiple.",
-  "bear": 62.25,
-  "base": 87.89,
-  "bull": 117.75,
+  "method": "Forward non-GAAP EPS x P/E, FY2027 EPS per ADS viewed at the Dec-2027 target date. Reported in RMB per ADS; 1 ADS = 4 ordinary shares (Form 20-F / quarterly releases); converted at USD/CNY 6.665 (2026-12-04 closing rate; PBOC central parity 6.7050). Q3 2026 (released Nov 19) delivered RMB108.3bn revenue (flat YoY), RMB32.6bn non-GAAP operating profit (30% margin), RMB21.04 non-GAAP diluted EPS per ADS, and RMB455.4bn (US$67.9bn) cash and short-term investments, supporting a low operating multiple.",
+  "bear": 70.22,
+  "base": 100.83,
+  "bull": 133.98,
   "cases": {
    "bear": {
-    "driver": "Temu tariff/duty hit and domestic competition compress margins; heavy investment continues",
-    "assumption": "FY2027 non-GAAP EPS RMB68/ADS (US$9.58) at 6.5x",
-    "target": 62.25
+    "driver": "Temu cross-border tariff/regulatory headwinds deepen (Q3 transaction services -12% YoY) and domestic merchant subsidies compress margins",
+    "assumption": "FY2027 non-GAAP EPS RMB72.00/ADS (US$10.80 at 6.665) at 6.5x",
+    "target": 70.22
    },
    "base": {
-    "driver": "Revenue growth high single digit, margins stabilise near Q2 2026 non-GAAP operating profit of RMB29.1bn per quarter",
-    "assumption": "FY2027 non-GAAP EPS RMB78/ADS (US$10.99) at 8.0x",
-    "target": 87.89
+    "driver": "Domestic online marketing (+12% YoY in Q3) offsets soft Temu transaction services; non-GAAP operating profit stabilizes near RMB31-33bn/quarter",
+    "assumption": "FY2027 non-GAAP EPS RMB84.00/ADS (US$12.60 at 6.665) at 8.0x",
+    "target": 100.83
    },
    "bull": {
-    "driver": "Margins recover and buybacks/capital return start",
-    "assumption": "FY2027 non-GAAP EPS RMB88/ADS (US$12.39) at 9.5x",
-    "target": 117.75
+    "driver": "Temu stabilizes, marketing cost discipline holds, and buybacks/capital return start from the RMB455.4bn cash reserve",
+    "assumption": "FY2027 non-GAAP EPS RMB94.00/ADS (US$14.10 at 6.665) at 9.5x",
+    "target": 133.98
    }
   },
-  "implied_by_close": "At base EPS US$10.99 the close implies 7.2x; a US$105 target implies 9.6x or EPS about US$13.1.",
-  "sensitivity": "One turn of P/E moves the base target by about $11 (14 pp)",
-  "watch_metric": "Non-GAAP operating profit margin and any announced shareholder-return program",
-  "next_disclosure": "Q3 2026 results, expected 2026-11-19 (before US open)",
-  "dividend_per_share": null,
-  "analyst_notes": "Named views have turned more cautious since the Aug 24 results: Morgan Stanley cut to Equal-weight with a $90 target (from $129 per press) and JPMorgan cut to $95, while Deutsche Bank upgraded to Buy at $105. Goldman remains the high Buy at $134. Targets cluster near $90-117, above this base case partly via 9-10x multiples; EPS and FX are my estimates and no broker documents a 12-month horizon, so horizons are null."
+  "implied_by_close": "At base EPS US$12.60 (RMB84.00 at 6.665) the US$83.94 close implies 6.7x; Bernstein's US$110 target implies 8.7x or EPS about US$13.75 at 8.0x.",
+  "sensitivity": "One turn of P/E moves the base target by US$12.60 (15.0 pp of the close)",
+  "watch_metric": "Non-GAAP operating profit margin (vs Q3 30%), Transaction Services YoY trajectory, and any announced capital-return program",
+  "next_disclosure": "Q4 and FY2026 results, expected March 2027"
  },
+ "dividend_per_share": null,
+ "analyst_notes": "Following the Nov 19 Q3 2026 EPS beat (RMB21.04 non-GAAP/ADS vs flat revenue), Bernstein (Nov 23) and Macquarie (Nov 20) upgraded to Outperform with targets of $110 and $106 (from $98), while Citi raised to $143 (from $136) and Jefferies maintained Buy at $120. Earlier cautious calls include Morgan Stanley ($90 Equal-weight, Nov 9) and JPMorgan ($95 Neutral, Sep 10). Post-Q3 targets cluster around $106-$143, above our $100.83 base via 8.5-11x multiples; no broker documents a 12-month horizon so horizons remain null.",
  "sources": [
   {
    "label": "StockAnalysis PDD analyst ratings",
@@ -223,6 +223,16 @@
    "label": "Marketchameleon Q3 2025 results",
    "url": "https://marketchameleon.com/articles/b/2025/11/18/pdd-holdings-posts-record-q3-profit-cash-reserves-surge-past-59-billion",
    "supports": "net cash"
+  },
+  {
+   "label": "PDD Holdings Q3 2026 unaudited financial results (Nov 19, 2026)",
+   "url": "https://investor.pddholdings.com/news-releases/",
+   "supports": "Q3 2026 revenue RMB108.3bn, non-GAAP operating profit RMB32.6bn, non-GAAP EPS RMB21.04/ADS, cash RMB455.4bn"
+  },
+  {
+   "label": "Trading Economics USD/CNY rate (Dec 4, 2026)",
+   "url": "https://tradingeconomics.com/china/currency",
+   "supports": "USD/CNY ~6.665 on 2026-12-04"
   }
  ]
 }

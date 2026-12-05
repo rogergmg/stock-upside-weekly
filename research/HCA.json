@@ -1,10 +1,10 @@
 {
  "issuer_id": "HCA Healthcare, Inc.",
  "symbol": "HCA",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 499.05,
-  "close_date": "2026-11-13"
+  "close": 470.63,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-27T07:00:00-04:00",
@@ -158,34 +158,34 @@
   }
  ],
  "valuation": {
-  "method": "Hospital operator: forward EPS x P/E. FY2026 diluted EPS guidance $28.70-30.50 (July 14, 2026), with Q3 results saying full-year will land in the upper half; Q3 adjusted EPS $7.22. FY2027 EPS is my assumption (about 5-6% growth, near the ~$31.8 Street figure), viewed at the Nov-2027 target date. US listing in USD, no ADR conversion.",
-  "bear": 377.0,
-  "base": 493.0,
-  "bull": 595.0,
+  "method": "Hospital operator: forward EPS x P/E. FY2026 diluted EPS guidance $28.70-30.50 (July 14, 2026), with Q3 results saying full-year will land in the upper half; Q3 adjusted EPS $7.22. On the Q3 call (Oct 27, 2026), CEO Sam Hazen stated HCA expects 2027 earnings to be 'generally consistent' with 2026 levels due to a $550M-$650M reduction in net Medicaid supplemental payment benefits and ACA exchange headwinds, offset by 2-3% volume growth, cost resiliency, and buybacks. FY2027 EPS is viewed at the Dec-2027 target date. US listing in USD, no ADR conversion.",
+  "bear": 364.0,
+  "base": 469.0,
+  "bull": 568.75,
   "cases": {
    "bear": {
-    "driver": "Exchange payer-mix loss and uninsured volumes cut EPS; multiple compresses",
-    "assumption": "EPS $29.00 at 13.0x",
-    "target": 377.0
+    "driver": "Medicaid supplemental payment roll-off ($550M-$650M) and exchange/uninsured headwinds exceed cost offsets; multiple compresses",
+    "assumption": "EPS $28.00 at 13.0x",
+    "target": 364.0
    },
    "base": {
-    "driver": "Upper-half 2026 EPS of about $30 grows roughly 6% on volume and buybacks",
-    "assumption": "EPS $31.80 at 15.5x",
-    "target": 493.0
+    "driver": "2027 EPS stays generally consistent with upper-half 2026 guidance (~$30) as 2-3% volume growth, cost resiliency, and buybacks offset the Medicaid supplemental payment headwind",
+    "assumption": "EPS $30.25 at 15.5x",
+    "target": 469.0
    },
    "bull": {
-    "driver": "Margin recovery and Medicaid supplemental payments lift EPS and multiple",
-    "assumption": "EPS $34.00 at 17.5x",
-    "target": 595.0
+    "driver": "Volume growth, cost resiliency, and supplemental payment/exchange outcomes beat expectations, lifting EPS and multiple",
+    "assumption": "EPS $32.50 at 17.5x",
+    "target": 568.75
    }
   },
-  "implied_by_close": "At base EPS $31.80 the close implies 15.7x; the average named-analyst target of about $492 implies 15.5x or EPS $32.8 at 15x",
-  "sensitivity": "One turn of P/E moves the base target by $31.80 (6.4 pp of the close)",
-  "watch_metric": "Same-facility admissions growth and exchange payer-mix impact versus the $1.0-1.2B guided headwind",
-  "next_disclosure": "Q4 and FY2026 results with 2027 guidance, expected late January 2027"
+  "implied_by_close": "At base EPS $30.25 the $470.63 close implies 15.6x; the Yahoo Finance 22-analyst mean target of $485.68 implies 16.1x or EPS $31.33 at 15.5x",
+  "sensitivity": "One turn of P/E moves the base target by $30.25 (6.4 pp of the close)",
+  "watch_metric": "Same-facility admissions growth (guided 2-3% for 2027), exchange payer-mix impact, and net Medicaid supplemental payment roll-off ($550M-$650M)",
+  "next_disclosure": "Q4 and FY2026 results with formal 2027 guidance, expected late January 2027"
  },
  "dividend_per_share": 3.12,
- "analyst_notes": "Through late November 2026, Mizuho (495 to 570, Outperform), Truist (495 to 510, Buy), JPMorgan (425 to 475, Neutral), and Wells Fargo (381 to 468, Equal-Weight) raised targets following late-October raises by TD Cowen, KeyBanc, and RBC, while Argus Research downgraded HCA from Buy to Sell on Nov 25 citing valuation and margin/uncompensated-care risks.",
+ "analyst_notes": "Preserved events include Argus Research's Nov 25, 2026 downgrade to Sell (David Toung) alongside late-October and November calls from Mizuho (Outperform, $570 target), Truist (Buy), RBC ($521), KeyBanc ($490), TD Cowen ($486), Wells Fargo (Equal-Weight), and JPMorgan (Neutral). The $469.00 base case sits slightly below the $470.63 close (-0.3%) and the Yahoo Finance 22-analyst mean of $485.68 (+3.2%), reflecting management's commentary that 2027 earnings will be generally consistent with 2026 rather than growing ~6%.",
  "sources": [
   {
    "label": "Q3 2026 results",
@@ -206,6 +206,11 @@
    "label": "KeyBanc and RBC raises",
    "url": "https://www.dailypolitical.com/2026/10/31/hca-healthcare-nysehca-price-target-raised-to-490-00.html",
    "supports": "KeyBanc, RBC calls"
+  },
+  {
+   "label": "Becker's Hospital Review: HCA 2027 flat earnings outlook (Oct 27 2026)",
+   "url": "https://www.beckershospitalreview.com/finance/hca-expects-flat-2027-earnings-up-to-650m-less-in-medicaid-supplemental-payments/",
+   "supports": "CEO Sam Hazen 2027 earnings generally consistent with 2026; $550M-$650M Medicaid supplemental payment headwind; 2-3% volume growth"
   }
  ]
 }

@@ -1,10 +1,10 @@
 {
  "issuer_id": "Western Digital Corporation",
  "symbol": "WDC",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 295.65,
-  "close_date": "2026-11-13"
+  "close": 315.64,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-22T16:05:00-04:00",
@@ -226,10 +226,53 @@
    "issued_at": "2026-08-06",
    "public_at": "2026-08-06T23:59:59-04:00",
    "source": "https://www.marketbeat.com/instant-alerts/western-digital-nasdaqwdc-downgraded-to-hold-rating-by-summit-insights-2026-08-06/"
+  },
+  {
+   "analyst": "Amit Daryanani",
+   "firm": "Evercore ISI",
+   "field": "target",
+   "value": 400,
+   "source_prior": 575,
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://www.benzinga.com/quote/WDC/analyst-ratings"
+  },
+  {
+   "analyst": "Timothy Arcuri",
+   "firm": "UBS",
+   "field": "target",
+   "value": 300,
+   "source_prior": 435,
+   "issued_at": "2026-11-24",
+   "public_at": "2026-11-24T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/wdc/ratings/"
+  },
+  {
+   "analyst": "James Schneider",
+   "firm": "Goldman Sachs",
+   "field": "target",
+   "value": 400,
+   "source_prior": 540,
+   "issued_at": "2026-12-02",
+   "public_at": "2026-12-02T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/wdc/ratings/"
+  },
+  {
+   "analyst": "James Schneider",
+   "firm": "Goldman Sachs",
+   "field": "rating",
+   "value": "Hold",
+   "bucket": "Hold",
+   "issued_at": "2026-12-02",
+   "public_at": "2026-12-02T23:59:59-05:00",
+   "source": "https://stockanalysis.com/stocks/wdc/ratings/"
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2028 (Jul-2028) non-GAAP diluted EPS as priced at the Nov-2027 target date. Anchored on FQ1'27 non-GAAP EPS $4.64 and FQ2 guide $5.80 (~380M diluted shares); US common listing, no ADR conversion.",
+  "method": "Forward EPS x P/E: FY2028 (Jul-2028) non-GAAP diluted EPS as priced at the Dec-2027 target date. Anchored on FQ1'27 non-GAAP EPS $4.64 and FQ2 guide $5.80 (+/- $0.20) on $5.1B (+/- $100M) revenue and 60-61% non-GAAP gross margin (~380M diluted shares); US common listing, no ADR conversion.",
   "bear": 171.0,
   "base": 351.0,
   "bull": 495.0,
@@ -250,13 +293,13 @@
     "target": 495.0
    }
   },
-  "implied_by_close": "At base EPS $27 the close implies 10.9x; the ~$600 analyst-weighted target implies 22x or EPS about $46 at 13x",
-  "sensitivity": "One turn of P/E moves the base target by $27 (9.1 pp)",
+  "implied_by_close": "At base EPS $27 the close of $315.64 implies 11.7x; the recent Nov-Dec reset targets ($300-$400) imply 11.1x-14.8x on base EPS, while older Oct targets (~$600+) imply 22x or EPS about $46 at 13x.",
+  "sensitivity": "One turn of P/E moves the base target by $27 (7.7% of base, 8.6% of close).",
   "watch_metric": "Non-GAAP gross margin versus the 60-61% FQ2 guide, plus HDD price per terabyte",
   "next_disclosure": "Fiscal Q2 2027 results, expected late January 2027"
  },
  "dividend_per_share": 0.7,
- "analyst_notes": "Post-FQ1 targets were mixed: Baird raised to $900 while Cantor, Rosenblatt and TD Cowen cut. Most targets sit well above the base case; the gap equals roughly 9 turns of P/E or about 70% higher EPS. Individual dates are approximate (search-aggregated, date-only) and horizons are undocumented, so they stay out of the weighted target.",
+ "analyst_notes": "Late November and early December 2026 saw significant target resets: Evercore ISI (Amit Daryanani, Outperform) cut from $575 to $400 on Nov 24, UBS (Timothy Arcuri, Neutral) cut from $435 to $300 on Nov 24, and Goldman Sachs (James Schneider, Hold) cut from $540 to $400 on Dec 2. Our $351 base case (13x $27 FY28 EPS) sits squarely within this newly reset $300-$400 range, whereas older post-FQ1 targets ($625-$900) remain well above it. Horizons are undocumented so none enter the weighted target.",
  "sources": [
   {
    "label": "WD FQ1 2027 press release",

@@ -1,10 +1,10 @@
 {
  "issuer_id": "Parker-Hannifin Corporation",
  "symbol": "PH",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 955.68,
-  "close_date": "2026-11-13"
+  "close": 951.1,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-05T06:30:00-05:00",
@@ -179,7 +179,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2028 adjusted EPS (the year an investor pays for in Nov 2027) x justified multiple. Anchored on FY2027 adjusted EPS guidance of $36.45-$37.25 (midpoint $36.85) including Filtration Group; FY2028 grown from that base. Adjusted EPS excludes acquisition amortization, so multiple is on adjusted basis.",
+  "method": "Forward EPS x P/E: FY2028 adjusted EPS (the year an investor pays for in Dec 2027) x justified multiple. Anchored on FY2027 adjusted EPS guidance of $36.45-$37.25 (midpoint $36.85) including Filtration Group; FY2028 grown from that base. Adjusted EPS excludes acquisition amortization, so multiple is on adjusted basis. At the Dec 1, 2026 UBS Industrials Conference, management raised its long-term segment operating margin target to 30% by FY2031 (up from 27%).",
   "bear": 750.0,
   "base": 984.0,
   "bull": 1188.0,
@@ -190,8 +190,8 @@
     "target": 750.0
    },
    "base": {
-    "driver": "Guide met, ~11% organic growth moderating, Filtration synergies, margin expansion toward 30% FY31 target",
-    "assumption": "FY2028 adj EPS $41.00 (+11% on $36.85) at 24x",
+    "driver": "Guide met, ~9% FY27 organic growth moderating, Filtration synergies ($40M), margin expansion toward new 30% FY31 target",
+    "assumption": "FY2028 adj EPS $41.00 (+11.3% on $36.85) at 24x",
     "target": 984.0
    },
    "bull": {
@@ -200,13 +200,13 @@
     "target": 1188.0
    }
   },
-  "implied_by_close": "At base FY2028 EPS $41.00 the close implies 23.3x; the roughly $1,147 consensus-style target implies 28x or EPS about $48.",
-  "sensitivity": "One turn of P/E moves the base target by $41 (4.3 pp)",
-  "watch_metric": "Segment operating margin and organic growth versus the FY2027 adjusted EPS guide",
+  "implied_by_close": "At base FY2028 EPS $41.00 the Dec 4, 2026 close of $951.10 implies 23.2x; consensus targets (~$1,141-$1,146) imply 27.8x-28.0x or EPS about $47.70 at 24x.",
+  "sensitivity": "One turn of P/E moves the base target by $41 (4.3 pp of the $951.10 close)",
+  "watch_metric": "Segment operating margin (toward 27.7%-28.1% FY27 guide and 30% FY31 target) and organic growth versus the FY2027 adjusted EPS guide",
   "next_disclosure": "Q2 FY2027 earnings, expected early February 2027 (company guided Q2 adjusted EPS about $8.82)"
  },
- "dividend_per_share": null,
- "analyst_notes": "Named targets were raised broadly in August after the FY2026 results, then Oct targets are mixed: TD Cowen lifted to $950 from $850, JPMorgan trimmed to $1,131, Citi and BNP held above $1,230. Dates found are mostly before the Nov 5 results, so post-earnings revisions are thinly sampled. Most targets (about $950 to $1,270) imply 26-31x FY2027 EPS or higher EPS than the base; the base uses 24x FY2028, so the gap is mainly multiple. Horizons are undocumented so none enter the weighted target.",
+ "dividend_per_share": 8.0,
+ "analyst_notes": "Late-Nov and early-Dec 2026 reiterations remain supportive after Q1 FY2027 results and the Dec 1 margin target raise to 30% by FY31: Bank of America ($1,200 Buy, Dec 4), BMO Capital ($1,073 Buy, Dec 4), Susquehanna ($1,250 Buy, Nov 25), and Morgan Stanley ($1,050 Hold, Nov 17). Consensus (~$1,141-$1,146) sits ~16% above our $984 base (+3.5% vs $951.10 close), driven mainly by a higher multiple (~28x vs 24x FY2028 EPS). Horizons in the event panel are undocumented so none enter the weighted target.",
  "sources": [
   {
    "label": "Q1 FY2027 8-K exhibit 99.1",

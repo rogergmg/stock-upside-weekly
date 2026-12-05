@@ -1,10 +1,10 @@
 {
   "issuer_id": "GE Vernova Inc.",
   "symbol": "GEV",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 803.13,
-    "close_date": "2026-11-13"
+    "close": 785.17,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-28T23:59:59-04:00",
@@ -186,34 +186,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E (FY2027 normalized EPS viewed at the 12-month target date, Nov 2027). FY2026 normalized EPS consensus about $15.62-$15.68 (TIKR and Evercore); FY2027 normalized EPS from Evercore ISI $25.86, which I haircut to $25.50 in base. Q3 2026 GAAP diluted EPS $4.81; no company adjusted EPS or full-year EPS guidance was found in the sources, so the EPS figures are estimates. Revenue, EBITDA margin and FCF guidance were raised on 2026-10-28. Prices are USD per GEV share, US listing, no ADR conversion.",
+    "method": "Forward EPS x P/E (FY2027 normalized EPS viewed at the 12-month target date, Dec 2027). FY2026 normalized EPS consensus about $15.62-$15.68 (TIKR and Evercore); FY2027 normalized EPS from Evercore ISI $25.86, haircut to $25.50 in base. Q3 2026 GAAP diluted EPS $4.81; no company adjusted EPS or full-year EPS guidance was found in the sources, so the EPS figures are estimates. Revenue, EBITDA margin and FCF guidance were raised on 2026-10-28, and on 2026-12-03 CEO Scott Strazik projected >=$250B total backlog and >=150 GW gas power under contract by end-2027. Prices are USD per GEV share, US listing, no ADR conversion.",
     "bear": 602.0,
     "base": 867.0,
     "bull": 1120.0,
     "cases": {
       "bear": {
-        "driver": "Gas turbine orders and slot reservations slow after the 2026 surge, wind and electrification margins disappoint, and the multiple compresses from today's 2027 level",
+        "driver": "Gas turbine orders and slot reservations slow after the 2026 surge (consistent with oversupply concerns into the 2030s), wind and electrification margins disappoint, and the multiple compresses",
         "assumption": "EPS $21.50 at 28x",
         "target": 602.0
       },
       "base": {
-        "driver": "Gas Power backlog and slot reservations reach 130 GW+ and convert to revenue; EBITDA margin holds within the raised 13.5%-14.5% guide; buybacks ($20B authorization) add to per-share growth",
+        "driver": "Gas Power backlog and slot reservations reach 130 GW+ by year-end 2026 and trend toward 150 GW / $250B+ total backlog in 2027; EBITDA margin holds within the raised 13.5%-14.5% guide; buybacks ($20B authorization) add to per-share growth",
         "assumption": "EPS $25.50 at 34x",
         "target": 867.0
       },
       "bull": {
-        "driver": "Backlog passes $200B and converts faster, services and grid margins expand above guidance, and the market keeps a premium multiple for AI-power demand",
+        "driver": "Backlog passes $250B ahead of schedule and converts faster, services and grid margins expand above guidance, and the market keeps a premium multiple for AI-power demand",
         "assumption": "EPS $28.00 at 40x",
         "target": 1120.0
       }
     },
-    "implied_by_close": "At base EPS $25.50 the $803.13 close implies 31.5x FY2027 EPS, versus 34x in base. The nine-event analyst mean of about $1,265 (named calls) implies 49.6x base EPS, or EPS about $37 at 34x; the gap is mostly multiple, not 2027 EPS, since Evercore's $25.86 sits close to base.",
-    "sensitivity": "One turn of P/E moves the base target by $25.50 (about 3.2 pp of the close); a $1 change in FY2027 EPS moves it by $34 (about 4.2 pp)",
-    "watch_metric": "Gas Power equipment backlog plus slot reservations (122 GW at Q3; company expects at least 130 GW by year-end 2026) and adjusted EBITDA margin versus the 13.5%-14.5% 2026 guide",
+    "implied_by_close": "At base EPS $25.50 the $785.17 close implies 30.8x FY2027 EPS, versus 34x in base. The named-analyst mean (including Rothschild's Dec 4 $590 target alongside the $1,125-$1,400 cluster) is about $1,163, implying 45.6x base EPS or EPS near $34.20 at 34x.",
+    "sensitivity": "One turn of P/E moves the base target by $25.50 (about 3.2 pp of the close); a $1 change in FY2027 EPS moves it by $34 (about 4.3 pp)",
+    "watch_metric": "Gas Power equipment backlog plus slot reservations (122 GW at Q3; >=130 GW expected year-end 2026; >=150 GW and >=$250B total backlog targeted by end-2027) and adjusted EBITDA margin versus the 13.5%-14.5% 2026 guide",
     "next_disclosure": "Q4/FY2026 earnings release, date not confirmed in the sources (expected around late January 2027)"
   },
   "dividend_per_share": 2.0,
-  "analyst_notes": "Named Buy-equivalent calls (Morgan Stanley and Evercore at $1,350, Guggenheim at $1,400, TD Cowen at $1,125) cluster well above the $867 base after the late-October and early-November cuts; Jefferies cut to $1,100 from $1,185 but is firm-only in the sources. The named targets imply about 50x base FY2027 EPS, while our base assumes 34x, so the gap is mostly the multiple and whether targets capitalize FY2028 earnings, which I could not verify. Only four analysts are named with dated calls; horizons are undocumented, so no target enters a weighted average.",
+  "analyst_notes": "Views diverged sharply on Dec 4, 2026 when Rothschild & Co Redburn (Simon Toyne) downgraded GEV to Neutral and cut its target from $1,200 to $590 on 2030s gas-turbine oversupply and AI power-demand skepticism, sitting near our $602 bear case. Earlier post-Q3 Buy-equivalent targets (Morgan Stanley and Evercore at $1,350, Guggenheim at $1,400, TD Cowen at $1,125) remain well above the $867 base and imply ~44-55x base FY2027 EPS versus our 34x assumption. Horizons are undocumented, so no target enters a weighted average.",
   "sources": [
     {
       "label": "GE Vernova Q3 2026 earnings release (8-K exhibit, filed 2026-10-28)",
@@ -249,6 +249,16 @@
       "label": "Stocktwits: TD Cowen Buy kept at $1,125",
       "url": "https://stocktwits.com/news-articles/markets/equity/gev-stock-in-focus-amid-mixed-analyst-views-hsbc-upgrades-ge-vernova-to-buy-says-wind-business-is-past-the-worst/cZUhARNR9T9",
       "supports": "TD Cowen rating Buy"
+    },
+    {
+      "label": "Goldman Sachs Industrials & Materials Conference (Dec 3, 2026)",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNKAxuSf7yAiKoeaMC4X8NAXfobALwZ-xhASQvn-_UFWmnGHjBovDeS3GG-H5No96IOaP_RxMvCTrnfQ7gRI7u-wtMjuKlR9jgrd_Rrh_dmuR4WEAJDMRLjO_qkYHkmlahQoJ2wXdlSU9f9RewwFtzcKU43aIHzVWKw62M-yBmfhGWYdn9L3bfT3-UwHBLyslBIr3XDzCWshgyZJ_vxfHJ560wbzM=",
+      "supports": "2027 targets of >=$250B total backlog and >=150 GW gas power under contract"
+    },
+    {
+      "label": "Rothschild & Co Redburn downgrade to Neutral, $590 PT (Dec 4, 2026)",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEr7BNzsY9r08oO6EHbVQi5z1lXUBDyBOfIuYviZ_cKqsXZE9caSchCbowXeaz9NSh7L2fmlCUGV_rwuutqnNxojuIOmKGcM31_D5XsIPHlpSMdgLM5poNCsHtHodWRUBTX_b3xoDOcMcNEbWTm4kLMAL-anojJGffPV-GSSTyLPQ3S5QW_ulnUhhScZ-Jqr0rNYoJYAhdRMXvrHSBr7c=",
+      "supports": "Simon Toyne Neutral rating and $590 target (prior $1,200)"
     }
   ]
 }

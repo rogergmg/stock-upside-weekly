@@ -1,13 +1,13 @@
 {
   "issuer_id": "CrowdStrike Holdings, Inc.",
   "symbol": "CRWD",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 226.61,
-    "close_date": "2026-11-13"
+    "close": 267.31,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
-  "earnings_at": "2026-08-26T16:05:00-04:00",
+  "earnings_at": "2026-11-23T08:30:00-05:00",
   "coverage": "partial",
   "events": [
     {
@@ -186,35 +186,40 @@
     }
   ],
   "valuation": {
-    "method": "Forward non-GAAP EPS x justified P/E at the 12-month target date (about 2027-11-18). At that date the forward twelve months are mostly fiscal 2028 (year ending January 2028). FY2027 (year ending 31 January 2027) non-GAAP diluted EPS guidance is $1.25 to $1.26 (midpoint $1.255) from the Q2 FY2027 release of 26 August 2026, with a 21.0% non-GAAP tax rate. The scenario EPS values for FY2028 are model assumptions, not company guidance: bear $1.40, base $1.60, bull $1.80. Non-GAAP EPS excludes stock-based compensation; GAAP net income for Q2 FY2027 was only $5.3 million. Listing is USD on NASDAQ, so no FX conversion applies and targets are per share of the same listing.",
-    "bear": 154.0,
-    "base": 240.0,
-    "bull": 324.0,
+    "method": "Forward non-GAAP EPS x justified P/E at the 12-month target date (about 2027-12-04). At that date the forward twelve months are mostly fiscal 2028 (year ending January 2028). FY2027 (year ending 31 January 2027) non-GAAP diluted EPS guidance is $1.28 (raised from $1.25-$1.26) on revenue of $6.078B-$6.084B from the Q3 FY2027 release of 23 November 2026 (standalone, prior to closing the announced all-stock Zscaler acquisition). The scenario EPS values for FY2028 are model assumptions, not company guidance: bear $1.45, base $1.70, bull $1.90. Non-GAAP EPS excludes stock-based compensation. Listing is USD on NASDAQ, so no FX conversion applies and targets are per share of the same listing.",
+    "bear": 174.0,
+    "base": 263.5,
+    "bull": 332.5,
     "cases": {
       "bear": {
-        "driver": "Growth decelerates after the FY2027 net new ARR peak and the multiple compresses as the stock is priced for perfection",
-        "assumption": "FY2028 EPS $1.40 at 110x",
-        "target": 154.0
+        "driver": "Zscaler all-stock integration complexity or macro slowdown cools net new ARR growth after the FY2027 surge, compressing the multiple",
+        "assumption": "FY2028 EPS $1.45 at 120x",
+        "target": 174.0
       },
       "base": {
-        "driver": "Revenue growth near the mid-20s percent holds with operating leverage; non-GAAP EPS compounds from the FY2027 midpoint",
-        "assumption": "FY2028 EPS $1.60 at 150x",
-        "target": 240.0
+        "driver": "Q3 FY2027 momentum (revenue +28% YoY to $1.58B, record $419.2M net new ARR, raised 45% FY27 net new ARR growth outlook) sustains mid-20s revenue growth and operating leverage into FY2028",
+        "assumption": "FY2028 EPS $1.70 at 155x",
+        "target": 263.5
       },
       "bull": {
-        "driver": "Net new ARR keeps accelerating on AI security demand and the market keeps a premium multiple for the growth",
-        "assumption": "FY2028 EPS $1.80 at 180x",
-        "target": 324.0
+        "driver": "Falcon Flex adoption and Zscaler network-security cross-sell accelerate ARR and expand operating margin, supporting a premium growth multiple",
+        "assumption": "FY2028 EPS $1.90 at 175x",
+        "target": 332.5
       }
     },
-    "implied_by_close": "At base EPS $1.60 the close of $226.61 implies 142x; on FY2027 guidance midpoint $1.255 it implies 181x. The Street-weighted target of about $250 (aggregator mean, 50 analysts) implies 156x base EPS, or $1.67 EPS at 150x (about 4% above the base EPS).",
-    "sensitivity": "One turn of P/E moves the base target by $1.60 (0.7 pp of the close). A $0.10 change in FY2028 EPS moves it by $15.00 (6.6 pp of the close).",
-    "watch_metric": "Net new ARR and the FY2027 non-GAAP EPS path: the Q2 net new ARR of $332.8 million and the raised net new ARR growth outlook must keep compounding for EPS to reach $1.60 in FY2028",
-    "next_disclosure": "Q3 FY2027 results, expected around 1 to 2 December 2026 (aggregator date 2026-12-01 is not confirmed by the company)"
+    "implied_by_close": "At base EPS $1.70 the Dec 4 close of $267.31 implies 157.2x; on FY2027 guidance of $1.28 it implies 208.8x. The aggregate mean target of $250.42 (47 analysts, Yahoo Finance) implies 147.3x base EPS, or $1.62 EPS at 155x (about 5% below our base EPS).",
+    "sensitivity": "One turn of P/E moves the base target by $1.70 (0.6 pp of the Dec 4 close). A $0.10 change in FY2028 EPS moves it by $15.50 (5.8 pp of the close).",
+    "watch_metric": "Net new ARR against the raised 45% YoY FY2027 growth outlook, Q4 FY2027 non-GAAP EPS ($0.36 guide), and Zscaler acquisition closing/integration",
+    "next_disclosure": "Q4 and full-year FY2027 results, expected March 2027 (Q4 guide: revenue $1,638.1-1,644.1M, non-GAAP diluted EPS $0.36 on ~1,056M diluted shares)"
   },
   "dividend_per_share": null,
-  "analyst_notes": "Named views dated before the reference close are sparse: only four analysts (Deutsche Bank upgraded to Buy with a $300 target from $240 on 2 November 2026; Jefferies raised to $240 from $230 after Q2; Goldman Sachs kept Buy at $230; Bernstein kept Hold and lifted to $177 from $132 on 9 November). Most post-Q2 targets sit in a $230 to $310 band, and the aggregator mean of about $250 is above our $240 base, a gap of roughly 4% in target, or about $0.07 of FY2028 EPS at 150x. Calls dated 13 November or later (for example Morgan Stanley $254, Rosenblatt $275, Wells Fargo $300, TD Cowen $280) are after the reference close and are excluded from the events list and the weighted target; the unnamed firm-level figures in the 6 November roundup (UBS $310, Citigroup $295, Bank of America Hold $290, Mizuho $275) have no analyst names and are not counted.",
+  "analyst_notes": "Following the Nov 23 Q3 FY27 beat ($0.34 non-GAAP EPS, record $419.2M net new ARR) and Zscaler acquisition announcement, KeyBanc's Eric Heath reiterated Overweight on Dec 4 and raised his target to $290 from $265, while BMO, UBS, RBC, Mizuho, Roth MKM, and Argus reiterated Buy (Nov 24-25) and Bank of America and Canaccord held Hold. Earlier pre-Q3 named calls include Deutsche Bank ($300, Buy), Jefferies ($240), Goldman Sachs ($230, Buy), and Bernstein ($177, Hold). Our $263.50 base target sits ~5% above the 47-analyst aggregate mean of $250.42 (median $250.00) and ~1.4% below the $267.31 close, reflecting the raised FY27 ARR and EPS trajectory.",
   "sources": [
+    {
+      "label": "Q3 FY2027 results release (CrowdStrike IR, 23 Nov 2026)",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHToxgDDMic0D5jeeHCDTSZQ3FlKiEQLtxHQ5TPl-WHvx2Etl6Z74SfU1f895FXm3tx6AnGQ98NDPTHPGwOY-DuyY_-RJqFYvIYA9pyLu6RKZra71y5z-5tatBacfpsTZrhLWXGNlHYrmQLWQA7CdA3lNznPqYp-TBuOQ6mzyFmRnoQgZLSXR08DOSgCw-vdU_Qy75n9Rs43i_cEkhRy-irrPncpB6M-SQJTkoyqRo9",
+      "supports": "Q3 revenue $1.58B (+28% YoY), ending ARR $6.26B, net new ARR $419.2M, non-GAAP EPS $0.34, FCF $474.4M, Zscaler acquisition, raised FY27 revenue ($6.078-6.084B), EPS ($1.28), and net new ARR (+45% YoY) guidance, Q4 FY27 guidance"
+    },
     {
       "label": "Q2 FY2027 results release (Business Wire, 26 Aug 2026), copy",
       "url": "https://www.01net.it/crowdstrike-reports-second-quarter-fiscal-year-2027-financial-results/",

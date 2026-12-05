@@ -1,10 +1,10 @@
 {
  "issuer_id": "QUALCOMM Incorporated",
  "symbol": "QCOM",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 172.47,
-  "close_date": "2026-11-13"
+  "close": 161.97,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-04T16:00:00-05:00",
@@ -151,10 +151,31 @@
    "issued_at": "2026-11-05",
    "public_at": "2026-11-05T23:59:59-05:00",
    "source": "https://stockanalysis.com/stocks/qcom/ratings/"
+  },
+  {
+   "analyst": "Stacy Rasgon",
+   "firm": "Bernstein",
+   "field": "target",
+   "value": 155,
+   "issued_at": "2026-11-30",
+   "public_at": "2026-11-30T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/qcom/ratings/"
+  },
+  {
+   "analyst": "Tristan Gerra",
+   "firm": "Robert W. Baird",
+   "field": "target",
+   "value": 300,
+   "source_prior": 320,
+   "issued_at": "2026-11-18",
+   "public_at": "2026-11-18T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://stockanalysis.com/stocks/qcom/ratings/"
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E at the 12-month target date (Nov 2027). In Nov 2027 investors price the fiscal year ending Sep 2028 (FY2028) non-GAAP diluted EPS, because QCOM's fiscal year ends in late September. Listing is the US common stock in USD; no ADR or FX conversion applies. Reported starting points: FY2026 non-GAAP diluted EPS $10.54 (down 12%); Q4 FY2026 non-GAAP diluted EPS $2.17 on revenue $10.44B, reported 4 Nov 2026; Q1 FY2027 guidance non-GAAP EPS $2.15-$2.35 on revenue $10.4-$11.2B (QCT $9.0-9.6B, QTL $1.3-1.5B); FY2026 handset revenue $24.07B (down 13%), automotive $6.00B (up 52%); shares outstanding 1,072M at fiscal year end. Street reference points, not inputs: FY2027 EPS consensus $9.59 and FY2028 $12.21 (tikr, 13 Nov 2026). Scenario EPS values are this model's operating assumptions, not company guidance. Share count and net cash were not verified from the filing tables. The $0.92 quarterly dividend is the Q4 FY26 rate, annualised to $3.68.",
+  "method": "Forward EPS x P/E at the 12-month target date (Dec 2027). In Dec 2027 investors price the fiscal year ending Sep 2028 (FY2028) non-GAAP diluted EPS, because QCOM's fiscal year ends in late September. Listing is the US common stock in USD; no ADR or FX conversion applies. Reported starting points from the FY2026 Form 10-K and Q4 release (4 Nov 2026): FY2026 GAAP revenue $43.12B, non-GAAP revenue $43.24B, non-GAAP diluted EPS $10.54 (down 12%; GAAP EPS $12.70 aided by a $5.7B tax benefit); Q4 FY2026 non-GAAP diluted EPS $2.17 on revenue $10.44B; Q1 FY2027 guidance non-GAAP EPS $2.15-$2.35 on revenue $10.4-$11.2B (QCT $9.0-9.6B, QTL $1.3-1.5B, data center >$650M); FY2026 handset revenue $24.07B (down 13%), automotive $6.00B (up 52%); shares outstanding 1,072M at fiscal year end. Street reference points, not inputs: FY2027 EPS consensus $9.59 and FY2028 $12.21 (tikr, 13 Nov 2026). Scenario EPS values are this model's operating assumptions, not company guidance. The $0.92 quarterly dividend (ex-div 3 Dec 2026, payable 17 Dec 2026) is annualised to $3.68.",
   "bear": 117.0,
   "base": 165.0,
   "bull": 212.5,
@@ -165,7 +186,7 @@
     "target": 117.0
    },
    "base": {
-    "driver": "FY2027 EPS is near the $9.59 consensus. Automotive keeps growing and the data-center target of $5B in FY2027 is broadly delivered. Price increases recover part of the gross margin lost to memory costs, lifting FY2028 EPS about 15%. The multiple settles at 15x, below the current forward multiple of about 18x, because handset exposure keeps the stock at a discount.",
+    "driver": "FY2027 EPS is near the $9.59 consensus. Automotive keeps growing and the data-center target of $5B in FY2027 is broadly delivered. Price increases recover part of the gross margin lost to memory costs, lifting FY2028 EPS about 15%. The multiple settles at 15x, below the current forward multiple of about 17x, because handset exposure keeps the stock at a discount.",
     "assumption": "EPS $11.00 x 15x = $165",
     "target": 165.0
    },
@@ -175,13 +196,13 @@
     "target": 212.5
    }
   },
-  "implied_by_close": "At the FY2027 consensus EPS of $9.59 the $172.47 close implies 18.0x. At this model's base FY2028 EPS of $11.00 it implies 15.7x. The aggregate mean target of $185.96 (28 analysts, Yahoo Finance via yfinance) implies about 16.9x on base EPS, or about $12.40 EPS at 15x, which is about 13% above the base EPS.",
-  "sensitivity": "One turn of P/E moves the base target by $11.00 (6.4 pp of the close). A $1 change in FY2028 EPS moves the base target by $15 (8.7 pp). The base return is about -4% and turns positive only if the multiple holds near 16x or FY2028 EPS reaches about $11.50.",
-  "watch_metric": "Handset chip revenue against the Q1 FY2027 guide (QCT $9.0-9.6B), together with non-GAAP gross margin after price increases, and the data-center revenue run rate against the $5B FY2027 target.",
+  "implied_by_close": "At the FY2027 consensus EPS of $9.59 the $161.97 close implies 16.9x. At this model's base FY2028 EPS of $11.00 it implies 14.7x. The aggregate mean target of ~$185-$192 (StockAnalysis / Benzinga, early Dec 2026) implies about 16.8x-17.5x on base EPS, or about $12.33-$12.80 EPS at 15x.",
+  "sensitivity": "One turn of P/E moves the base target by $11.00 (6.8 pp of the $161.97 close). A $1 change in FY2028 EPS moves the base target by $15 (9.3 pp). The base case implies +1.9% price upside (+4.1% total return including the $3.68 annual dividend).",
+  "watch_metric": "Handset chip revenue against the Q1 FY2027 guide (QCT $9.0-9.6B), together with non-GAAP gross margin after price increases, and the data-center revenue run rate against the >$650M Q1 and $5B FY2027 targets.",
   "next_disclosure": "Q1 FY2027 earnings, expected around early February 2027 (date not confirmed in the sources used)."
  },
  "dividend_per_share": 3.68,
- "analyst_notes": "The November 27 review added 6 dated ratings. Earlier research notes (2026-11-18). Only two named analysts with dated calls on or before the 13 Nov 2026 close could be verified: Egor Tolmachev at Freedom Capital Markets (9 Nov 2026) cut the target from $200 to $185 and moved to Hold, and Vijay Rakesh at Mizuho (25 Jan 2026) cut from $175 to $160 and kept Neutral. Freedom's note is attributed to Tolmachev in the cited article, not confirmed from the note. Both recent calls sit at or below the 13 Nov close of $172.47 on a Hold basis, so the named views are not above the close. The 30 July 2026 post-earnings round (Rosenblatt $265 to $235 Buy, TD Cowen $225 to $175 Buy, Morgan Stanley $231 to $220 Equal Weight, UBS $190 to $170 Neutral, Cantor $200 to $165, Susquehanna, Benchmark) and the Nov 2026 actions reported by aggregators (Rosenblatt 235 to 205 on 5 Nov, Bank of America) are not in the events list: the analysts were unnamed, or the dates and analyst identity could not be confirmed from opened sources. A Cantor cut on 2 Feb 2026 ($185 to $160, Neutral) has no named analyst. The aggregate consensus is Hold: mean $185.96 and median $175 across 28 analysts (yfinance); other aggregators show $185 to $204, so the aggregate is unstable. The base case of $165 sits about 11% below the aggregate mean. Closing that gap needs about $1.40 more FY2028 EPS at 15x, or a multiple of about 16.9x on base EPS. With no documented 12-month horizon for any named call, no event enters a weighted target. Analyst coverage here is thin, so the named-analyst sample is too small to weight.",
+ "analyst_notes": "Updated Dec 4, 2026: Bernstein (Stacy Rasgon) maintained Hold with a $155 target on Nov 30, 2026, and Baird (Tristan Gerra) trimmed its Outperform target from $320 to $300 on Nov 18, 2026. Earlier named calls include Freedom Capital Markets (Egor Tolmachev, Nov 9, Hold, $185 from $200) and Mizuho (Vijay Rakesh, Jan 25, Neutral, $160 from $175). Named targets span $155 to $300 with consensus clustered in Hold/Neutral ($185-$192 mean). Our $165 base case sits near Bernstein's $155 and Mizuho's $160, and about 11% below the aggregate mean; closing that gap requires ~$1.35-$1.80 higher FY2028 EPS at 15x or ~17x on base EPS. No named call has a documented 12-month horizon, so no weighted target is computed.",
  "sources": [
   {
    "label": "StockTitan: Qualcomm Q4 fiscal 2026 earnings summary (4 Nov 2026)",

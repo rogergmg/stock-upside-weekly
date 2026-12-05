@@ -1,10 +1,10 @@
 {
   "issuer_id": "Fortinet, Inc.",
   "symbol": "FTNT",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 127.22,
-    "close_date": "2026-11-13"
+    "close": 178.25,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-28T16:05:00-04:00",
@@ -94,34 +94,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E. FY2026 non-GAAP diluted EPS guidance $3.54-$3.58 (midpoint $3.56, 18% tax rate, 741-743M diluted shares) from the Q3 2026 release of Oct 28 2026 is the starting base. At the Nov 2027 12-month target date the market prices FY2028 EPS, so the multiple is applied to FY2028 EPS. USD ordinary share listing, no ADR or FX conversion. FY2027 and FY2028 growth rates are our own assumptions, not company guidance.",
-    "bear": 86.1,
-    "base": 124.2,
-    "bull": 158.4,
+    "method": "Forward EPS x P/E. FY2026 non-GAAP diluted EPS guidance $3.54-$3.58 (midpoint $3.56, 18% tax rate, 741-743M diluted shares) and Q3 billings of $2.34B (+29% y/y, 38.2% non-GAAP operating margin) from the Q3 2026 release of Oct 28 2026 form the starting base. At the Dec 2027 12-month target date the market prices FY2028 EPS, so the multiple is applied to FY2028 EPS. Refreshed from Nov 18 ($124.20 base) to reflect the late-Nov AWS re:Invent launch of FortiAIGate-as-a-Service / expanded FortiSASE and the Dec 4 NSA post-quantum cryptography (PQC) upgrade-cycle catalyst benefiting Fortinet's custom FortiASIC hardware. USD ordinary share listing, no ADR or FX conversion. FY2027 and FY2028 growth rates are our own assumptions, not company guidance.",
+    "bear": 92.4,
+    "base": 148.8,
+    "bull": 189.0,
     "cases": {
       "bear": {
-        "driver": "Service revenue growth keeps disappointing as the firewall refresh cycle fades, revenue growth slows to high single digits and operating margin slips below the 36.5-37.5% FY26 range.",
-        "assumption": "FY2028 EPS $4.10 (about 7% a year on $3.56) at 21x = $86.10 (-32.3% price return)",
-        "target": 86.1
+        "driver": "Service revenue growth keeps disappointing as the firewall refresh cycle fades and PQC upgrades are delayed, revenue growth slows to high single digits and operating margin slips below the 36.5-37.5% FY26 range.",
+        "assumption": "FY2028 EPS $4.20 (about 8.6% a year on $3.56) at 22x = $92.40 (-48.2% price return)",
+        "target": 92.4
       },
       "base": {
-        "driver": "Revenue growth moderates from 20% toward low-teens, non-GAAP operating margin holds near 37%, buybacks keep shares near 740M and EPS compounds about 13% a year.",
-        "assumption": "FY2028 EPS $4.60 at 27x = $124.20 (-2.4% price return)",
-        "target": 124.2
+        "driver": "Strong 29% Q3 billings growth, FortiAIGate/SASE adoption, and early PQC hardware refresh keep revenue growth in the mid-teens, non-GAAP operating margin holds ~37-38%, and EPS compounds ~16% a year.",
+        "assumption": "FY2028 EPS $4.80 at 31x = $148.80 (-16.5% price return)",
+        "target": 148.8
       },
       "bull": {
-        "driver": "Product and SASE/secure-networking demand keeps revenue growth in the high teens, service revenue reaccelerates and margins expand, with EPS compounding about 18% a year.",
-        "assumption": "FY2028 EPS $4.95 at 32x = $158.40 (+24.5% price return)",
-        "target": 158.4
+        "driver": "NSA-driven PQC security stack refresh and FortiAIGate/SASE demand drive a multi-year FortiASIC hardware and subscription upcycle, with EPS compounding ~21% a year.",
+        "assumption": "FY2028 EPS $5.25 at 36x = $189.00 (+6.0% price return)",
+        "target": 189.0
       }
     },
-    "implied_by_close": "At base FY2028 EPS $4.60 the close of $127.22 implies 27.7x. No individually weighted analyst target is available; the close is 35.7x FY2026 guided EPS of $3.56.",
-    "sensitivity": "One turn of P/E moves the base target by $4.60 (3.6 pp of price return). $0.10 of FY2028 EPS moves it by $2.70 (2.1 pp).",
-    "watch_metric": "Service revenue growth (guided $5.150-5.170bn for FY26) and non-GAAP operating margin against the 35.5-37.5% Q4 guide; both must hold for FY28 EPS near $4.60.",
+    "implied_by_close": "At base FY2028 EPS $4.80 the Dec 4 close of $178.25 (+40.1% since Nov 13) implies 37.1x, and is 50.1x FY2026 guided EPS of $3.56, pricing in near-bull-case execution.",
+    "sensitivity": "One turn of P/E moves the base target by $4.80 (2.7 pp of price return). $0.10 of FY2028 EPS moves it by $3.10 (1.7 pp).",
+    "watch_metric": "Service revenue growth (guided $5.150-5.170bn for FY26), billings growth (+29% y/y in Q3), and non-GAAP operating margin against the 35.5-37.5% Q4 guide, plus PQC/FortiAIGate hardware demand.",
     "next_disclosure": "Q4 and full-year 2026 results with FY2027 guidance, expected in February 2027 (date not confirmed in sources read)."
   },
   "dividend_per_share": null,
-  "analyst_notes": "Added post-Q3 2026 dated, named analyst rating events from Oct 29-30, 2026 (Wells Fargo Underweight, BTIG Buy, Rosenblatt Buy, Barclays Equal-Weight); consensus rating across ~41-43 analysts is Hold with average targets around $145-$150 following post-earnings target cuts.",
+  "analyst_notes": "Preserved all post-Q3 rating events (Oct 29-30) plus the Dec 4, 2026 target/rating updates from Scotiabank (Patrick Colville, Sector Outperform, $240 from $140) and BTIG (Gray Powell, Buy, $199 from $186) following the NSA post-quantum cryptography (PQC) catalyst. Shares surged 40.1% from $127.22 to $178.25 through Dec 4, moving ~20% above our refreshed $148.80 base case (which assumes ~16% EPS CAGR to $4.80 at 31x) and approaching our $189.00 bull case.",
   "sources": [
     {
       "label": "Fortinet Q3 2026 results release (Oct 28 2026)",
@@ -142,6 +142,11 @@
       "label": "Zacks: Fortinet Q3 earnings beat",
       "url": "https://www.zacks.com/stock/news/3018782/fortinet-q3-earnings-revenues-beat-estimates-increase-yy",
       "supports": "Q3 EPS $0.911 and FY26 EPS guide $3.54-3.58"
+    },
+    {
+      "label": "StockTitan: Fortinet AWS re:Invent 2026 FortiAIGate-as-a-Service and FortiSASE",
+      "url": "https://www.stocktitan.net/news/FTNT/fortinet-unveils-forti-ai-gate-as-a-service-and-expands-aws-security-at-reinvent-2026.html",
+      "supports": "Late-Nov 2026 AI security and SASE product launches"
     }
   ]
 }

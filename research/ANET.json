@@ -1,10 +1,10 @@
 {
  "issuer_id": "Arista Networks, Inc.",
  "symbol": "ANET",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 197.29,
-  "close_date": "2026-11-13"
+  "close": 196.05,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-03T16:00:00-05:00",
@@ -209,7 +209,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 non-GAAP diluted EPS viewed at the 12-month target date (Nov 2027), using only information public by the 2026-11-13 close. FY2026 non-GAAP EPS is estimated at $4.37 (nine-month actual $3.09 plus Q4 guidance midpoint $1.28). Calendar 2026 revenue guidance is $13.3B (raised with Q3 results). Initial FY2027 guidance is 38-40% revenue growth (UBS summary of the Nov 3 call; guidance midpoint about $18.5B). Base EPS scales FY2026 EPS by the revenue ratio at a flat non-GAAP operating margin of about 49%. US listing, USD, no ADR conversion. The Q3 release of 2026-11-03 is before the reference close and is used.",
+  "method": "Forward EPS x P/E: FY2027 non-GAAP diluted EPS viewed at the 12-month target date (Dec 2027). FY2026 non-GAAP EPS is estimated at $4.37 (nine-month actual $3.09 plus Q4 guidance midpoint $1.28). Calendar 2026 revenue guidance is ~$13.3B (raised with Q3 results on 2026-11-03). Initial FY2027 guidance of 38-40% revenue growth (~$18.5B midpoint), ~$7B AI fabrics revenue, 62-64% gross margin, and ~49% operating margin was reaffirmed by management at the UBS Global AI and Technology Conference on 2026-12-01. Base EPS scales FY2026 EPS by the revenue ratio at a flat ~49% non-GAAP operating margin. US listing, USD, no ADR conversion.",
   "bear": 152.6,
   "base": 212.8,
   "bull": 262.8,
@@ -220,7 +220,7 @@
     "target": 152.6
    },
    "base": {
-    "driver": "Management's initial FY2027 guide (38-40% growth, about $18.5B revenue) delivered at a steady 49% non-GAAP operating margin",
+    "driver": "Management's reaffirmed FY2027 guide (38-40% growth, about $18.5B revenue, ~$7B AI fabrics) delivered at a steady 49% non-GAAP operating margin",
     "assumption": "EPS $6.08 at 35x",
     "target": 212.8
    },
@@ -230,14 +230,19 @@
     "target": 262.8
    }
   },
-  "implied_by_close": "At base EPS $6.08 the close of $197.29 implies 32.4x. The Street-level target of about $250 (mean of the published consensus) implies 41x base EPS, or about $7.14 EPS at 35x, 17% above the base case.",
-  "sensitivity": "One turn of P/E moves the base target by $6.08 (about 3.1 pp of the close). A 10% change in FY2027 EPS moves the base target by about $21 (about 11 pp).",
-  "watch_metric": "FY2027 revenue growth against the 38-40% guide and non-GAAP operating margin against about 49% (gross margin guided at 62-64%)",
+  "implied_by_close": "At base EPS $6.08 the Dec 4 close of $196.05 implies 32.2x. The aggregate mean target of $248.61 (29 analysts, Yahoo Finance; median $245.00) implies 40.9x base EPS, or about $7.10 EPS at 35x, 16.8% above the base case.",
+  "sensitivity": "One turn of P/E moves the base target by $6.08 (about 3.1 pp of the Dec 4 close). A 10% change in FY2027 EPS moves the base target by about $21 (about 11 pp).",
+  "watch_metric": "FY2027 revenue growth against the 38-40% guide (~$7B AI fabrics) and non-GAAP operating margin against about 49% (gross margin guided at 62-64%)",
   "next_disclosure": "Q4 and full-year 2026 results, expected February 2027, which should include the FY2027 guidance update"
  },
  "dividend_per_share": null,
- "analyst_notes": "Named broker calls cluster after the Nov 3 Q3 release: UBS (259 to 291), Truist (234 to 240), Morgan Stanley (220 to 230), Piper Sandler (240 to 261) and Needham (260) raised or held Buy, while Wells Fargo cut to 245 from 255. Targets of $230-$291 sit 17-48% above the close against a 7.9% base case, a gap of about 3 P/E turns on the $6.08 base EPS, or roughly 17% more 2027 EPS at 35x. No call carries a verified 12-month horizon, so all rows stay in the timeline and none enter a weighted target. The Rosenblatt, TD Cowen and Needham July-August rows were taken from search summaries because the MarketBeat pages returned HTTP 403 when fetched; the Melius $305 target and published consensus (about $250, 28-30 analysts) are undated aggregates and are not in the events.",
+ "analyst_notes": "Broker calls cluster after the Nov 3 Q3 release: UBS (259 to 291), Truist (234 to 240), Morgan Stanley (220 to 230), Piper Sandler (240 to 261) and Needham (260) raised or held Buy, while Wells Fargo cut to 245 from 255. Targets of $230-$291 sit 17-48% above the Dec 4 close ($196.05) against an 8.5% base-case upside ($212.80), and the 29-analyst aggregate mean of $248.61 implies 40.9x base EPS versus our 35x base (or ~17% higher 2027 EPS at 35x). No call carries a verified 12-month horizon, so all rows stay in the timeline and none enter a weighted target.",
  "sources": [
+  {
+   "label": "UBS Global AI and Technology Conference (2026-12-01, Investing.com)",
+   "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGozSr58vjBwk7WDoVqKtdVKY3-LgH0UVSJR-yP9eDLhyexbQ99M7F2yYvccO4MtTtedW6dhyk-l7LTZy6eOJBeNk1T7adDydaZ5FxtLx-qDPFxn_74jVu2GJpj2rja9pXD68k14FtfqrtDVpmDCFdH0QlgS8GE-vsC3PLXIag57ntv10WpXBLnLHKer6VESOIYfbBkaJGYVrkPfum4niRfMWwYgvvJLi6Q12leck0=",
+   "supports": "Reaffirmed 2027 outlook of 38-40% revenue growth ($18.5B midpoint), $7B AI fabrics, 62-64% gross margin, ~49% operating margin, $220B TAM"
+  },
   {
    "label": "Arista Q3 2026 earnings release (2026-11-03)",
    "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx",

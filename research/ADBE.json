@@ -1,13 +1,13 @@
 {
   "issuer_id": "Adobe Inc.",
   "symbol": "ADBE",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 243.08,
-    "close_date": "2026-11-13"
+    "close": 218.6,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
-  "earnings_at": null,
+  "earnings_at": "2026-09-10T16:05:00-04:00",
   "coverage": "partial",
   "events": [
     {
@@ -169,34 +169,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E, with the forward period viewed at the 12-month target date (Nov 2027) taken as FY2028 non-GAAP diluted EPS. Anchor: FY2026 non-GAAP EPS guidance of $24.45-$24.50 (raised with Q3 results, about 400M diluted shares, about 45% non-GAAP operating margin); Street FY2027 EPS about $27.43. Scenario FY2028 EPS is my own assumption: bear $25.50 (growth stalls, AI disruption of seat-based creative software), base $28.50, bull $31.00 (buybacks plus AI-first ARR growth). Per share of the USD Nasdaq listing; no ADR or FX conversion applies.",
-    "bear": 191.0,
-    "base": 271.0,
-    "bull": 372.0,
+    "method": "Forward EPS x P/E, with the forward period viewed at the 12-month target date (Dec 2027) taken as FY2028 non-GAAP diluted EPS. Anchor: Q3 FY2026 non-GAAP EPS $6.13 on $6.76B revenue; FY2026 non-GAAP EPS guidance $24.45-$24.50 (Q4 guide $6.30-$6.35 on ~$6.83B revenue, ~400M diluted shares); Street FY2027 EPS about $27.43. Scenario FY2028 EPS: bear $25.50, base $28.50, bull $31.00; multiples trimmed by 0.5x across scenarios (to 7.0x/9.0x/11.5x) to reflect Enterprise SaaS peer multiple contraction. Per share of the USD Nasdaq listing; no ADR or FX conversion applies.",
+    "bear": 178.5,
+    "base": 256.5,
+    "bull": 356.5,
     "cases": {
       "bear": {
         "driver": "Revenue growth fades and AI-native competitors compress pricing, so the market keeps a trough multiple",
-        "assumption": "FY28 EPS $25.50 at 7.5x",
-        "target": 191.0
+        "assumption": "FY28 EPS $25.50 at 7.0x",
+        "target": 178.5
       },
       "base": {
-        "driver": "Revenue grows about 10-11% as guided (Q3 revenue $6.76B, +13%), margin holds near 45%, buybacks offset dilution",
-        "assumption": "FY28 EPS $28.50 at 9.5x",
-        "target": 271.0
+        "driver": "Revenue grows about 10-11% as guided (Q3 revenue $6.76B, +13%), margin holds near 45%, buybacks offset dilution; multiple reflects SaaS peer compression",
+        "assumption": "FY28 EPS $28.50 at 9.0x",
+        "target": 256.5
       },
       "bull": {
-        "driver": "AI-first ARR (up 150%) scales, new CEO from 1 Dec keeps margins and the multiple re-rates toward large-cap software",
-        "assumption": "FY28 EPS $31.00 at 12x",
-        "target": 372.0
+        "driver": "AI-first ARR (up 150%) scales, new CEO Anil Chakravarthy (started Dec 1, 2026) keeps margins and the multiple re-rates",
+        "assumption": "FY28 EPS $31.00 at 11.5x",
+        "target": 356.5
       }
     },
-    "implied_by_close": "At FY2026 guided EPS of about $24.48 the close of $243.08 implies 9.9x; at base FY2028 EPS of $28.50 it implies 8.5x. The Oct-Nov named targets average about $229 (range $200-$267), which is 8.0x base FY2028 EPS, or EPS of $24.1 at 9.5x.",
-    "sensitivity": "One turn of P/E moves the base target by $28.50 (10.5% of the $271 base, 11.7% of the close).",
+    "implied_by_close": "At FY2026 guided EPS of about $24.48 the close of $218.60 implies 8.9x; at base FY2028 EPS of $28.50 it implies 7.7x. Recent Dec 2-3 targets from Barclays ($255) and RBC ($280) imply 8.9x-9.8x base FY2028 EPS.",
+    "sensitivity": "One turn of P/E moves the base target by $28.50 (11.1% of the $256.50 base, 13.0% of the close).",
     "watch_metric": "Total Adobe ARR growth and non-GAAP operating margin against the 44% Q4 guide, plus FY2027 EPS guidance versus the Street $27.43.",
-    "next_disclosure": "Q4 FY2026 results and FY2027 guidance, expected in December 2026."
+    "next_disclosure": "Q4 FY2026 results and FY2027 guidance, scheduled for December 9, 2026 after market close."
   },
   "dividend_per_share": null,
-  "analyst_notes": "Named-firm targets reset lower in Oct-Nov 2026: Goldman $200 (Sell), Wells Fargo $225 from $270 (downgrade to Sell), HSBC $267 from $310 (downgrade to Hold), TD Cowen $245 and Citi $207 from $250. Only Goldman's analyst (Gabriela Borges) is named in found sources; others are labeled by firm and none has a documented 12-month horizon, so none enters the weighted target. These targets sit about 15% below the base case, equivalent to base EPS near $24 at 9.5x rather than $28.50; the gap is mainly a multiple and growth-durability disagreement. The sample is thin and partly from an aggregator.",
+  "analyst_notes": "Ahead of Q4 FY2026 earnings (Dec 9), Barclays (Saket Kalia, Equal-Weight) cut its target from $295 to $255 on Dec 2 and RBC Capital (Matthew Swanson, Outperform) cut from $315 to $280 on Dec 3, both citing Enterprise SaaS peer multiple contraction. Earlier Oct-Nov calls ranged from $200 (Goldman, Sell) to $267 (HSBC, Hold). Our base target moved from $271.00 to $256.50 (-0.5x multiple trim to 9.0x FY28 EPS) in line with sector multiple compression; horizons are undocumented so none enter the weighted target.",
   "sources": [
     {
       "label": "TIKR Adobe analyst price targets, Oct-Nov 2026",

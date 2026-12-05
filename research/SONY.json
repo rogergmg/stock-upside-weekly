@@ -1,10 +1,10 @@
 {
   "issuer_id": "Sony Group Corporation",
   "symbol": "SONY",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 27.07,
-    "close_date": "2026-11-13"
+    "close": 26.27,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": null,
@@ -53,34 +53,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E on the Tokyo ordinary share (ADR ratio 1 ADR = 1 ordinary share). FY2027 (year to Mar 2028) EPS viewed at the Nov 2027 target date, converted at 160 JPY/USD (USD/JPY about 160 on 13 Nov 2026 per MUFG Research). Shares about 5.84B (roic.ai, 30 Sep 2026); FY2026 guided net income JPY 1.33T gives EPS about JPY 228. Net income and share count for FY2027 are my assumptions, not company guidance.",
-    "bear": 18.75,
-    "base": 29.93,
-    "bull": 39.19,
+    "method": "Forward EPS x P/E on the Tokyo ordinary share (ADR ratio 1 ADR = 1 ordinary share). FY2027 (year to Mar 2028) EPS viewed at the Dec 2027 target date, converted at 160.70 JPY/USD (USD/JPY close on 4 Dec 2026 per Investing.com). Shares about 5.815B (pipeline shares_used, reflecting Nov 2026 buybacks of 13.55M shares for JPY 58.21B under the 230M-share / JPY 500B May 2026 authorization, per Dec 3, 2026 Form 6-K); FY2026 guided net income JPY 1.33T gives EPS about JPY 229. Net income and share count for FY2027 (assumed ~5.73B shares after ongoing buybacks) are my assumptions, not company guidance.",
+    "bear": 18.67,
+    "base": 29.91,
+    "bull": 39.43,
     "cases": {
       "bear": {
         "driver": "Yen strengthens, gaming margin and sensor demand soften, net income about JPY 1.15T",
-        "assumption": "EPS JPY 200 at 15x = JPY 3,000 at 160 JPY/USD",
-        "target": 18.75
+        "assumption": "EPS JPY 200 at 15.0x = JPY 3,000 at 160.70 JPY/USD",
+        "target": 18.67
       },
       "base": {
-        "driver": "Gaming OI about JPY 700B and Pictures JPY 200B sustained, FY2026 net income guide JPY 1.33T grows to about JPY 1.45T with buybacks",
-        "assumption": "EPS JPY 252 at 19x = JPY 4,788 at 160 JPY/USD",
-        "target": 29.93
+        "driver": "Gaming OI about JPY 700B and Pictures/Music/I&SS momentum hold; FY2026 net income guide JPY 1.33T grows ~9% to JPY 1.45T with buybacks",
+        "assumption": "EPS JPY 253 at 19.0x = JPY 4,807 at 160.70 JPY/USD",
+        "target": 29.91
       },
       "bull": {
         "driver": "Record sensor and gaming profit, weak yen, net income about JPY 1.65T",
-        "assumption": "EPS JPY 285 at 22x = JPY 6,270 at 160 JPY/USD",
-        "target": 39.19
+        "assumption": "EPS JPY 288 at 22.0x = JPY 6,336 at 160.70 JPY/USD",
+        "target": 39.43
       }
     },
-    "implied_by_close": "At base EPS JPY 252 the close ($27.07 = JPY 4,331) implies 17.2x; the Bernstein target of $26 implies 16.5x or EPS about JPY 228 at 19x",
-    "sensitivity": "One turn of P/E moves the base target by $1.58 (5.8 pp); 10 JPY of USD/JPY moves it by about $1.8",
+    "implied_by_close": "At base EPS JPY 253 the $26.27 close (= JPY 4,222 at 160.70 JPY/USD) implies 16.7x; Bernstein's $26 target implies 16.5x, and the Yahoo Finance 4-analyst mean of $31.75 (= JPY 5,102) implies 20.2x or EPS about JPY 269 at 19.0x",
+    "sensitivity": "One turn of P/E moves the base target by $1.57 (6.0 pp of the close); 10 JPY of USD/JPY moves it by about $1.86",
     "watch_metric": "Game & Network Services and Imaging & Sensing operating income against the JPY 700B gaming full-year outlook, plus USD/JPY",
     "next_disclosure": "Q3 FY2026 earnings, early February 2027"
   },
   "dividend_per_share": 0.22,
-  "analyst_notes": "The November 27 review added 2 dated ratings. Earlier research notes (2026-11-18). Only one named analyst with a dated, sourced call was found (Bernstein, David Dai, Market Perform, target raised to $26 from $23 on 5 Nov 2026 after the profit forecast raise); the sample is not representative. Published consensus is Hold with about $26 per MarketBeat, below the base case mainly through a lower multiple (about 16.5x vs 19x) at similar EPS. Targets for other brokers were undated or unverifiable and were left out.",
+  "analyst_notes": "Preserved events include Bernstein's David Dai (Market Perform, target raised to $26 from $23 on Nov 5, 2026 after the FY2026 profit forecast raise) plus Buy ratings from Bank of America Securities (Nov 6) and TD Cowen (Jul 22). No new dated analyst calls were added through Dec 4, 2026. The Yahoo Finance 4-analyst mean target of $31.75 sits above the $29.91 base case (implying ~20.2x FY2027 EPS vs 19.0x in the model), while Bernstein's $26 target sits below it on a lower ~16.5x multiple.",
   "sources": [
     {
       "label": "Bernstein target raise to $26",
@@ -111,6 +111,16 @@
       "label": "SONY analyst rating history",
       "url": "https://www.tipranks.com/stocks/sony/forecast",
       "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    },
+    {
+      "label": "Sony share buyback status Form 6-K (Dec 3 2026)",
+      "url": "https://www.nasdaq.com/articles/sony-group-corporation-announces-status-repurchase-shares-common-stock",
+      "supports": "13.55M shares repurchased in Nov 2026 for JPY 58.21B; 99.61M cumulative shares under May 2026 authorization"
+    },
+    {
+      "label": "Investing.com USD/JPY historical data (Dec 4 2026)",
+      "url": "https://www.investing.com/currencies/usd-jpy-historical-data",
+      "supports": "USD/JPY close at 160.70 on 4 Dec 2026"
     }
   ]
 }

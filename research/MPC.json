@@ -1,10 +1,10 @@
 {
   "issuer_id": "Marathon Petroleum Corporation",
   "symbol": "MPC",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 414.65,
-    "close_date": "2026-11-13"
+    "close": 376.21,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-11-03T16:30:00-05:00",
@@ -96,34 +96,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the Nov 2027 target date, USD per share of the US common listing (no ADR conversion). Q3 2026 adjusted EPS was $26.93 on an R&M margin of $45.70/bbl, a cyclical peak (about 278M diluted shares implied by $7.4B net income / $26.59). Cases assume margins normalize from the peak; EPS and multiples are my assumptions, not company guidance.",
-    "bear": 165.0,
-    "base": 336.0,
-    "bull": 456.0,
+    "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the Dec 2027 target date, USD per share of the US common listing (no ADR conversion). Q3 2026 adjusted EPS was $26.93 on an R&M margin of $45.70/bbl, a cyclical peak (272.3M shares in the Dec 2026 aggregate after $3.3B Q3 capital returns, down from ~278M diluted in Q3). Management projects enhanced mid-cycle margins through at least mid-2027, Q4 throughput of 2.8M bpd (~95% utilization), $4.2B Mid-Con asset divestitures for Gulf Coast reinvestment, and ~$3.1B annual MPLX distributions. Cases assume margins normalize from the Q3 peak; EPS and multiples are model assumptions, not company guidance.",
+    "bear": 170.5,
+    "base": 342.0,
+    "bull": 462.0,
     "cases": {
       "bear": {
-        "driver": "Refining margins revert to mid-cycle, Q4 utilization 95%",
-        "assumption": "EPS $15 at 11x",
-        "target": 165.0
+        "driver": "Refining margins revert faster to mid-cycle, Q4 utilization 95%",
+        "assumption": "EPS $15.50 at 11x",
+        "target": 170.5
       },
       "base": {
-        "driver": "Margins stay elevated but ease, buybacks and asset sales ($4.2B) support per-share earnings",
-        "assumption": "EPS $28 at 12x",
-        "target": 336.0
+        "driver": "Margins ease from the Q3 peak but hold in an enhanced mid-cycle through mid-2027; buybacks on the 272M share base, $4.2B asset sales, and $3.1B MPLX distributions support EPS",
+        "assumption": "EPS $28.50 at 12x",
+        "target": 342.0
       },
       "bull": {
         "driver": "Tight product markets persist, near-peak margins",
-        "assumption": "EPS $38 at 12x",
-        "target": 456.0
+        "assumption": "EPS $38.50 at 12x",
+        "target": 462.0
       }
     },
-    "implied_by_close": "At base EPS $28 the close of $414.65 implies 14.8x; the published consensus target near $385 implies 13.7x on base EPS or EPS about $32 at 12x",
-    "sensitivity": "One turn of P/E moves the base target by $28 (6.8 pp of the close)",
-    "watch_metric": "R&M margin per barrel and crude utilization versus the Q3 level of $45.70/bbl and 100%",
+    "implied_by_close": "At base EPS $28.50 the close of $376.21 implies 13.2x; the Dec 4 Yahoo Finance aggregate mean target of $440.82 (17 analysts) implies 15.5x on base EPS or EPS about $36.74 at 12x.",
+    "sensitivity": "One turn of P/E moves the base target by $28.50 (7.6 pp of the close).",
+    "watch_metric": "R&M margin per barrel and crude utilization versus the Q3 level of $45.70/bbl and 100% (Q4 guide ~95%)",
     "next_disclosure": "Q4 2026 results, expected early February 2027"
   },
-  "dividend_per_share": null,
-  "analyst_notes": "Only three named calls were verified (Jefferies, Goldman, TD Cowen, all raises in Jul-Aug 2026), none after the Nov 3 earnings; horizons are undocumented so they carry no weight. Benzinga showed a consensus target near $385 (Nov 6). The base case sits below that mainly because it assumes margins and EPS fall from the Q3 peak.",
+  "dividend_per_share": 4.4,
+  "analyst_notes": "Goldman Sachs' Neil Mehta downgraded MPC to Neutral and cut his target from $510 to $415 on Dec 2, 2026, citing how much of the refining cycle is priced in. Earlier Q4 calls include Mizuho (Nitin Kumar, Neutral, Nov 13), Piper Sandler (John Royall, Overweight, Nov 5), and TD Cowen (Jason Gabelman, Buy, Oct 22), alongside Jul-Aug 2026 targets from TD Cowen ($375), Goldman ($376 prior to the later $510/$415 sequence), and Jefferies ($335); horizons are undocumented so none enter a weighted target. The Dec 4 Yahoo Finance aggregate mean of $440.82 (+17.2% vs $376.21 close) sits well above our $342.00 base case (-9.1%) because our model assumes refining margins normalize from the $45.70/bbl Q3 peak.",
   "sources": [
     {
       "label": "Finviz: MPC Q3 2026 results",

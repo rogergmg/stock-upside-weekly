@@ -1,10 +1,10 @@
 {
  "issuer_id": "Oracle Corporation",
  "symbol": "ORCL",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 125.35,
-  "close_date": "2026-11-13"
+  "close": 97.52,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-09-10T16:05:00-04:00",
@@ -181,34 +181,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E. At the 12-month target date (Nov 2027) an investor prices next-twelve-month non-GAAP EPS, about half FY2028 (May-2028 year end) plus half FY2029. Inputs: Q1 FY2027 non-GAAP EPS $1.92, FY2027 guidance $8.10 (consensus about $8.15), FY2028 consensus about $11.05; FY2029 and the NTM blend are model assumptions, haircut for dilution (diluted shares 3.0B in Q1, up 3% y/y, plus a $20B equity program) and interest cost on about $125B of borrowings. USD NYSE listing, no ADR conversion. Quarterly dividend $0.50 ($2.00 a year) is shown separately and is not in the targets.",
-  "bear": 95.0,
-  "base": 168.0,
-  "bull": 252.0,
+  "method": "Forward EPS x P/E. At the 12-month target date (Dec 2027) an investor prices next-twelve-month non-GAAP EPS, about half FY2028 (May-2028 year end) plus half FY2029. Inputs: Q1 FY2027 non-GAAP EPS $1.92, Q2 FY2027 guidance $1.85-$1.93 (consensus $1.89-$1.93 on $21.3-$21.75B revenue), FY2027 guidance $8.10 (consensus about $8.15), FY2028 consensus about $11.05; FY2029 and the NTM blend are model assumptions, haircut for dilution (diluted shares 3.0B in Q1, up 3% y/y, plus a $20B equity/notes program) and higher interest cost on >$115-$125B of long-term debt (S&P BBB-, CDS spreads at record highs in early Dec 2026). USD NYSE listing, no ADR conversion. Quarterly dividend $0.50 ($2.00 a year) is shown separately and is not in the targets.",
+  "bear": 81.0,
+  "base": 138.0,
+  "bull": 216.0,
   "cases": {
    "bear": {
-    "driver": "AI capacity delivery slips and counterparties (OpenAI is about half of the $664B RPO per S&P) cut or cancel contracts; financing costs and dilution absorb the growth; credit rating pressure persists",
-    "assumption": "NTM EPS $9.50 at 10x",
-    "target": 95.0
+    "driver": "AI capacity delivery slips and counterparties (OpenAI is ~$300B / ~half of the $664B RPO, with WSJ reporting OpenAI's Nov annualized revenue ~20% below its Q4 target) cut or delay contracts; higher interest and dilution absorb growth; credit rating pressure persists",
+    "assumption": "NTM EPS $9.00 at 9x",
+    "target": 81.0
    },
    "base": {
-    "driver": "RPO converts roughly half within 36 months, revenue at least $90B in FY2027, cloud infrastructure growth continues; free cash flow turns positive in H2 FY2028 as management states; dilution trims EPS vs consensus",
-    "assumption": "NTM EPS $12.00 at 14x",
-    "target": 168.0
+    "driver": "RPO converts with modest timing delays, FY2027 revenue reaches at least $90B and cloud infrastructure growth continues; free cash flow turns positive in H2 FY2028 as management states; higher debt-servicing costs and dilution trim NTM EPS to $11.50 and leverage keeps multiple at 12x",
+    "assumption": "NTM EPS $11.50 at 12x",
+    "target": 138.0
    },
    "bull": {
-    "driver": "Backlog converts on schedule with better margins, funding needs stay inside the $20B cap, and the market re-rates toward the 5-year average multiple",
-    "assumption": "NTM EPS $14.00 at 18x",
-    "target": 252.0
+    "driver": "Backlog converts on schedule with better margins, funding needs stay inside the $20B cap, credit spreads normalize, and the market re-rates to 16x",
+    "assumption": "NTM EPS $13.50 at 16x",
+    "target": 216.0
    }
   },
-  "implied_by_close": "At base NTM EPS $12.00 the $125.35 close implies 10.4x; the mean of the nine most recent named targets ($233) implies 19.4x on that EPS, or EPS of about $16.7 at 14x.",
-  "sensitivity": "One turn of P/E moves the base target by $12 (9.6 pp of the close); $1 of NTM EPS moves it by $14 (11 pp)",
-  "watch_metric": "Free cash flow and capex against the $90-95B FY2027 capex guide (no more than $70B net cash), plus RPO conversion and customer concentration",
-  "next_disclosure": "Fiscal Q2 2027 earnings, expected mid-December 2026"
+  "implied_by_close": "At base NTM EPS $11.50 the $97.52 close implies 8.5x (vs 12.0x at FY2027 guided $8.10 EPS); the mean of the nine earlier named targets ($233) implies 20.3x on base NTM EPS, or EPS of about $19.4 at 12x.",
+  "sensitivity": "One turn of P/E moves the base target by $11.50 (11.8 pp of the $97.52 close); $1 of NTM EPS moves it by $12 (12.3 pp).",
+  "watch_metric": "Free cash flow and capex against the $90-95B FY2027 capex guide (no more than $70B net cash), RPO conversion, OpenAI counterparty health, and credit/CDS spreads.",
+  "next_disclosure": "Fiscal Q2 2027 earnings on Monday, December 14, 2026 (after market close)."
  },
  "dividend_per_share": 2.0,
- "analyst_notes": "Named calls since the Sept 10 earnings are split: UBS and Barclays raised slightly, while BMO, RBC and Stifel cut by $15-25; in November DBS cut to $290 and Stephens upgraded to Overweight at $213, with Bernstein holding $325. The nine latest targets average about $233 (range $165-$325), roughly 86% above the close, a gap of about 52 pp to the base case; it needs either about $16.7 of NTM EPS at 14x or about 19x on $12. Evidence is concentrated in a few names, many analysts are unnamed in the sources, and horizons are not documented so no target is weighted. Bernstein's analyst name is given as Moerdler by one source and Mohler by another. Three named ratings were added from article text: J.P. Morgan (Chatterjee, Buy, Nov 23), UBS (Keirstead, Buy, Nov 5) and Oppenheimer (Schwartz, Outperform, Oct 29), all reiterations. The UBS date is Nov 5 in the Barchart article and Nov 4 in two ratings tables; the UBS rating appears under Keirstead while the earlier UBS target row is unnamed. No target rows were added for these notes.",
+ "analyst_notes": "Updated Dec 4, 2026: ORCL fell to $97.52 amid WSJ reports that OpenAI's November annualized revenue run rate (~$50B) trailed its Q4 target by ~20% and record-high CDS spreads on Oracle's BBB- debt load. Earlier named post-Q1 targets average ~$233 (range $165-$325), while Goldman Sachs (Sell, $206) and Morgan Stanley (Underweight/Equal-weight, ~$207-$213) flagged GPUaaS funding and FCF risks. The ~$233 average sits well above our $138 base case, which applies a 12x multiple and $11.50 NTM EPS haircut for financing costs and counterparty concentration. No named target has a documented 12-month horizon, so no weighted target is computed.",
  "sources": [
   {
    "label": "Oracle Q1 FY2027 press release",

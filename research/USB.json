@@ -1,10 +1,10 @@
 {
  "issuer_id": "U.S. Bancorp",
  "symbol": "USB",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 60.99,
-  "close_date": "2026-11-13"
+  "close": 56.72,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-15T06:30:00-04:00",
@@ -178,7 +178,7 @@
   }
  ],
  "valuation": {
-  "method": "Bank: forward P/E on FY2027 EPS viewed at Nov 2027, cross-checked to P/TBV. NYSE USB is the common share (no ADR, USD, no FX). Q3 2026 diluted EPS $1.34, ROTCE 18.5%, TBVPS $29.34. FY2026 EPS approx $5.20 (Q3 run-rate); FY2027 base $5.80 (+11%) on stable NII and fee growth. Inputs are approximations from Q3 release coverage; FY estimates are my own assumptions.",
+  "method": "Bank: forward P/E on FY2027 EPS viewed at Dec 2027, cross-checked to P/TBV. NYSE USB is the common share (no ADR, USD, no FX). Q3 2026 diluted EPS $1.34, ROTCE 18.5%, TBVPS $29.34, with FY2026 revenue growth guided to 8%-9% and ~300 bps positive operating leverage. FY2026 EPS approx $5.20 (Q3 run-rate); FY2027 base $5.80 (+11%) on stable NII and fee growth (including BTIG). Quarterly dividend raised to $0.54 ($2.16 annualized) in Sep 2026.",
   "bear": 49.4,
   "base": 66.7,
   "bull": 81.9,
@@ -199,13 +199,13 @@
     "target": 81.9
    }
   },
-  "implied_by_close": "At base EPS $5.80 the close implies 10.5x; the analyst targets (about $65-75) imply roughly 11-13x or EPS about $6.2-6.4 at 11.5x",
-  "sensitivity": "One turn of P/E moves the base target by $5.80 (9.5 pp)",
-  "watch_metric": "Net interest income trend and ROTCE versus 18.5%",
+  "implied_by_close": "At base EPS $5.80 the Dec 4, 2026 close of $56.72 implies 9.8x; the analyst targets (about $65-75) imply roughly 11.2-12.9x or EPS about $6.2-6.4 at 11.5x.",
+  "sensitivity": "One turn of P/E moves the base target by $5.80 (10.2 pp of the $56.72 close).",
+  "watch_metric": "Net interest income trend (Q4 guided +6%-7% YoY) and ROTCE versus 18.5%",
   "next_disclosure": "Q4 2026 earnings, mid-January 2027"
  },
- "dividend_per_share": 2.08,
- "analyst_notes": "Eight named views since Oct 16 cluster at $65-75, with three Buy and five Hold. Citi and RBC trimmed targets after Q3 while UBS, JPM, BAC and MS raised. Targets sit above the close mainly through a higher multiple (about 11-12x) rather than higher EPS. Horizons undocumented so none enter the weighted target.",
+ "dividend_per_share": 2.16,
+ "analyst_notes": "Eight named views since Oct 16 cluster at $65-75, with three Buy and five Hold (and Morgan Stanley reportedly lifting its target to $70 from $68 in early Dec while keeping Equal Weight). Consensus (~$69) sits slightly above our $66.70 base (+17.6% vs $56.72 close) mainly through a slightly higher multiple (~11.9x vs 11.5x). Horizons are undocumented so none enter the weighted target.",
  "sources": [
   {
    "label": "Analyst ratings",

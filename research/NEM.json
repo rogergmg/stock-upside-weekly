@@ -1,10 +1,10 @@
 {
  "issuer_id": "Newmont Corporation",
  "symbol": "NEM",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 113.14,
-  "close_date": "2026-11-13"
+  "close": 114.43,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-22T16:05:00-04:00",
@@ -188,34 +188,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2027 EPS (attributable gold ~5.4 Moz, realized gold price less by-product AISC, ~$1.9bn DD&A, ~30% tax, ~1,045M shares) at a 11-14x multiple. US-listed ordinary shares, no ADR conversion. Operating inputs from Q3 2026 release (realized $4,317/oz, AISC $1,454, 2026 guide 5.26 Moz, AISC $1,520); 2027 AISC and DD&A are my estimates because 2027 guidance is only qualitative (production up low-to-mid single digit, costs higher).",
-  "bear": 55.0,
-  "base": 116.0,
-  "bull": 156.0,
+  "method": "Forward EPS x P/E: FY2027 EPS (attributable gold ~5.4 Moz, realized gold price less by-product AISC, ~$1.9bn DD&A, ~30% tax, ~1,045M shares) at an 11-14x multiple. US-listed ordinary shares, no ADR conversion. Operating inputs from Q3 2026 release (realized $4,317/oz, AISC $1,454, 2026 guide 5.3 Moz, AISC $1,520, CAS $925); 2027 gold price deck lowered from $4,300/oz to $3,900/oz to reflect spot gold pulling back to ~$3,630-$3,755/oz by December 4, 2026 while allowing partial recovery.",
+  "bear": 46.2,
+  "base": 98.0,
+  "bull": 135.8,
   "cases": {
    "bear": {
-    "driver": "Gold falls to $3,500/oz, AISC $1,750 on inflation",
-    "assumption": "EPS $5.0 at 11x",
-    "target": 55.0
+    "driver": "Gold falls to $3,200/oz, AISC $1,750 on inflation",
+    "assumption": "EPS $4.20 at 11x",
+    "target": 46.2
    },
    "base": {
-    "driver": "Gold $4,300/oz, 5.4 Moz, AISC $1,650",
-    "assumption": "EPS $8.3 at 14x",
-    "target": 116.0
+    "driver": "Gold $3,900/oz, 5.4 Moz, AISC $1,650",
+    "assumption": "EPS $7.00 at 14x",
+    "target": 98.0
    },
    "bull": {
-    "driver": "Gold $5,000/oz, 5.5 Moz, AISC $1,650",
-    "assumption": "EPS $11.1 at 14x",
-    "target": 156.0
+    "driver": "Gold $4,600/oz, 5.5 Moz, AISC $1,650",
+    "assumption": "EPS $9.70 at 14x",
+    "target": 135.8
    }
   },
-  "implied_by_close": "At base EPS $8.3 the close implies 13.6x; the analyst average target (~$140) implies about 16.9x or EPS of about $10.0 at 14x",
-  "sensitivity": "One turn of P/E moves the base target by $8.3 (7.3 pp); each $100/oz of gold moves EPS about $0.35",
-  "watch_metric": "Realized gold price and 2027 AISC guidance versus the $1,650/oz assumption",
+  "implied_by_close": "At base EPS $7.00 the close of $114.43 implies 16.3x; the Street average target (~$134-$137) implies about 19.3x on our $3,900/oz deck or EPS near $9.60-$9.80 at 14x (consistent with ~$4,600/oz gold).",
+  "sensitivity": "One turn of P/E moves the base target by $7.00 (7.1% of base, 6.1% of close); each $100/oz of gold moves pre-tax cash flow ~$505M and EPS about $0.34-$0.35.",
+  "watch_metric": "Realized gold price versus the $3,900/oz deck and 2027 AISC guidance versus the $1,650/oz assumption",
   "next_disclosure": "Q4 and full-year 2026 results with 2027 guidance (expected February 2027; date not confirmed)"
  },
  "dividend_per_share": 1.04,
- "analyst_notes": "The November 27 review added 1 dated rating. Earlier research notes (2026-11-18). All eight named calls are dated October 22-29 after Q3 results; most trimmed targets by $1-5 while Argus raised $110 to $123 and Goldman nudged $119 to $120. Targets span $115 (Freedom, Hold) to $165 (Stifel), seven of eight Buy. Targets are mostly above my base $116, implying about 16-17x on my EPS or EPS near $10, i.e. a higher gold price deck. Horizons are undocumented so none enter the weighted target; coverage is a subset from one aggregator.",
+ "analyst_notes": "Preserved all eight October post-Q3 named calls and Jefferies's Nov 19 Buy rating; Street targets span $115 (Freedom, Hold) to $165 (Stifel, Buy), averaging ~$134-$137. Our base target moved from $116 to $98 because spot gold pulled back from ~$4,300/oz to ~$3,700/oz by Dec 4, prompting a lower $3,900/oz FY2027 gold deck. Horizons are undocumented so none enter the weighted target; Q3 dividend of $0.26/share ($1.04 annualized) is payable Dec 21, 2026.",
  "sources": [
   {
    "label": "Newmont Q3 2026 earnings release (8-K)",

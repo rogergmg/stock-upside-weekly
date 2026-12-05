@@ -1,10 +1,10 @@
 {
   "issuer_id": "Stryker Corporation",
   "symbol": "SYK",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 309.64,
-    "close_date": "2026-11-13"
+    "close": 316.29,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
   "earnings_at": "2026-10-29T16:05:00-04:00",
@@ -293,7 +293,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date, built from FY2026 adjusted EPS guidance of $14.80-$14.90 (Q3 2026 release, 29 Oct 2026) grown by stated organic growth and margin assumptions. US-listed common shares, USD, no ADR conversion.",
+    "method": "Forward EPS x P/E: FY2027 adjusted EPS viewed at the 12-month target date (Dec 2027), built from FY2026 adjusted EPS guidance of $14.80-$14.90 (Q3 2026 release, 29 Oct 2026; multi-year margin/FCF framework reaffirmed in Nov 2026) grown by stated organic growth and margin assumptions. US-listed common shares, USD, no ADR conversion.",
     "bear": 262.0,
     "base": 324.0,
     "bull": 391.0,
@@ -314,13 +314,13 @@
         "target": 391.0
       }
     },
-    "implied_by_close": "At base EPS $16.20 the $309.64 close implies 19.1x; at 20x the close implies EPS of about $15.50, near the bear-to-base boundary.",
-    "sensitivity": "One turn of P/E moves the base target by $16.20 (5.2 pp of the close)",
+    "implied_by_close": "At base EPS $16.20 the $316.29 close implies 19.5x; at 20x the close implies EPS of about $15.81, between bear and base.",
+    "sensitivity": "One turn of P/E moves the base target by $16.20 (5.1 pp of the close)",
     "watch_metric": "Quarterly orthopaedics (Knee/Hip) organic growth and adjusted EPS vs the $14.80-$14.90 guide",
-    "next_disclosure": "Q4 and FY2026 results with FY2027 guidance, expected late January 2026-27 (about 27-29 Jan 2027)"
+    "next_disclosure": "Q4 and FY2026 results with FY2027 guidance, expected late January 2027 (about 27-29 Jan 2027)"
   },
-  "dividend_per_share": null,
-  "analyst_notes": "The November 27 review added 4 dated ratings. Earlier research notes (2026-11-18). After the 29-30 Oct guidance cut, most named targets fell $10-85 (Canaccord to Hold at $300, RBC $420 to $375, Needham $418 to $359), while Piper Sandler raised to $350 on 9 Nov. Named targets cluster around $300-375, a median near $340, above the $324 base: the gap is roughly 0.8 turns of P/E or about $0.80 of EPS. Targets carry no documented 12-month horizon so none enters the weighted target; Truist, TD Cowen and Canaccord sit at Hold.",
+  "dividend_per_share": 3.52,
+  "analyst_notes": "After the 29-30 Oct guidance cut, most named targets fell $10-85 (Canaccord to Hold at $300, RBC $420 to $375, Needham $418 to $359), while Piper Sandler raised to $350 on 9 Nov. In early December, Wolfe Research downgraded to Underperform ($265 target, Dec 1) and Citizens trimmed its target to $375 from $390 (Dec 3). Named targets cluster around $300-375 (consensus average ~$338), above the $324 base by roughly 0.9 turns of P/E or about $0.70 of EPS. Targets carry no documented 12-month horizon so none enters the weighted target; Truist, TD Cowen and Canaccord sit at Hold.",
   "sources": [
     {
       "label": "Analyst actions SYK",
@@ -346,6 +346,11 @@
       "label": "SYK analyst rating history",
       "url": "https://stockanalysis.com/stocks/syk/ratings/",
       "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    },
+    {
+      "label": "Stryker dividend history",
+      "url": "https://www.stryker.com/us/en/about/investors/dividend-history.html",
+      "supports": "Quarterly dividend $0.88 per share ($3.52 annualized)"
     }
   ]
 }

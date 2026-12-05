@@ -1,13 +1,13 @@
 {
   "issuer_id": "Snowflake Inc.",
   "symbol": "SNOW",
-  "researched_at": "2026-11-18",
+  "researched_at": "2026-12-04",
   "research_close": {
-    "close": 291.0,
-    "close_date": "2026-11-13"
+    "close": 293.19,
+    "close_date": "2026-12-04"
   },
   "currency": "USD",
-  "earnings_at": "2026-09-02T16:05:00-04:00",
+  "earnings_at": "2026-12-02T16:05:00-05:00",
   "coverage": "partial",
   "events": [
     {
@@ -423,34 +423,34 @@
     }
   ],
   "valuation": {
-    "method": "EV / forward revenue. Forward period viewed at the 12-month target date (Nov 2027) is FY2028 (year to Jan 2028) total revenue. Anchor: FY2027 product revenue guidance $6,070M (+36%, raised 2 Sep 2026); product is about 96% of total, so FY2027 total revenue is about $6.3B (estimate, no total guide). Scenario FY2028 revenue = $6.3B x (1+growth): 24% bear, 30% base, 36% bull. Equity value = EV + about $2.05B net cash (cash and investments $4.33B less $2.28B convertible notes, 31 Jul 2026) over 380M non-GAAP diluted shares (company guide). Per share in USD on the NYSE listing; no FX or ADR conversion.",
+    "method": "EV / forward revenue. Forward period viewed at the 12-month target date (Dec 2027) is FY2028 (year to Jan 2028) total revenue. Anchor: Q3 FY2027 product revenue $1,681.7M (+45% YoY), total revenue $1.74B (+43% YoY), NRR 129%, and raised FY2027 product revenue guidance of $6,232M (+39% YoY, raised Dec 2, 2026); product is ~96% of total, so FY2027 total revenue is ~$6.49B (estimate, no total guide). Scenario FY2028 revenue = $6.49B x (1+growth): 25% bear, 32% base, 38% bull. Equity value = EV + ~$1.29B net cash ($7.56B cash and investments less ~$6.27B convertible notes carrying value at Oct 31, 2026) over 391M Q4 FY27 guided non-GAAP diluted shares. Per share in USD on the NYSE listing; no FX or ADR conversion.",
     "bear": 211.0,
-    "base": 307.0,
-    "bull": 411.0,
+    "base": 310.0,
+    "bull": 416.0,
     "cases": {
       "bear": {
-        "driver": "Consumption growth fades toward the mid-20s as AI workloads disappoint and the multiple compresses",
-        "assumption": "FY28 revenue $7.81B at 10x EV/revenue",
+        "driver": "Consumption growth fades toward the mid-20s as AI workloads normalize and the multiple compresses",
+        "assumption": "FY28 revenue $8.11B at 10x EV/revenue",
         "target": 211.0
       },
       "base": {
-        "driver": "Product growth decelerates from 36-38% to about 30% on a larger base with AI-driven consumption continuing; margin per FY27 guide of 14.5%",
-        "assumption": "FY28 revenue $8.19B at 14x EV/revenue",
-        "target": 307.0
+        "driver": "Product growth decelerates from Q3's 45% (and Q4's 40-41% guide) to ~32% on a larger base as CoWork and AI workloads scale; non-GAAP operating margin per raised FY27 guide of 15.0%",
+        "assumption": "FY28 revenue $8.57B at 14x EV/revenue",
+        "target": 310.0
       },
       "bull": {
-        "driver": "Growth stays in the mid-30s as the Q3 guide of 37-38% persists and AI products scale",
-        "assumption": "FY28 revenue $8.57B at 18x EV/revenue",
-        "target": 411.0
+        "driver": "Growth stays in the high-30s as Q3/Q4 momentum and Microsoft/Oracle partnerships drive sustained AI consumption",
+        "assumption": "FY28 revenue $8.96B at 18x EV/revenue",
+        "target": 416.0
       }
     },
-    "implied_by_close": "At $291 the market cap is about $110.6B (380M shares) and EV about $108.5B: 17.2x FY2027 estimated revenue and 13.2x base FY2028 revenue. The named-analyst targets ($430-$490) imply about 20-22x base FY2028 revenue, or FY2028 revenue near $12B at 14x.",
-    "sensitivity": "One turn of EV/revenue moves the base target by $21.6 (about 7.0 pp of the $307 base). Each 5 pp of FY2028 growth moves base revenue by $0.32B and the target by about $12 at 14x.",
-    "watch_metric": "Product revenue growth versus the 37-38% Q3 guide, and net revenue retention, with non-GAAP product gross margin against the 74% guide.",
-    "next_disclosure": "Q3 FY2027 results, expected 2 Dec 2026 after the close (outside this research cutoff)."
+    "implied_by_close": "At $293.19 the market cap is ~$114.6B (391M shares) and EV ~$113.3B: 17.5x FY2027 estimated revenue ($6.49B) and 13.2x base FY2028 revenue ($8.57B). The Dec 3 post-Q3 analyst targets ($354-$500) imply roughly 16-23x base FY2028 revenue.",
+    "sensitivity": "One turn of EV/revenue moves the base target by $21.9 (about 7.5 pp of the $293.19 close). Each 5 pp of FY2028 growth moves base revenue by $0.32B and the target by ~$11.60 at 14x.",
+    "watch_metric": "Product revenue growth versus the 40-41% Q4 FY27 guide ($1,719M-$1,724M), net revenue retention (129% in Q3), and non-GAAP product gross margin against the 73.5% guide.",
+    "next_disclosure": "Q4 and FY2027 results, expected late February or early March 2027."
   },
   "dividend_per_share": null,
-  "analyst_notes": "Named targets moved sharply up after the 2 Sep release (Morgan Stanley $300 to $470, Citi $395 to $490, BofA $395 to $470) and Evercore raised again to $430 on 12 Nov while the stock slid to $291, so named targets sit 48-68% above the close and 40-60% above the $307 base. The gap is mostly multiple: $430-$490 needs roughly 20-22x EV/revenue on base FY2028 revenue or about $12B of revenue at 14x. Horizons are undocumented so none enter the weighted target; post-report dates are the Sep 3 publication date, and Webull and Schaeffer's are secondary sources.",
+  "analyst_notes": "Following the Dec 2 Q3 FY2027 beat and raised FY2027 guide ($6,232M product revenue), Street analysts raised targets across the board on Dec 3 (Citi $470 to $500, Mizuho $425 to $460, Goldman $436 to $450, Truist $425 to $450, Rosenblatt $370 to $390, Barclays $332 to $354), with Oppenheimer at $475 and UBS/TD Cowen/Piper at $450. Those targets sit 21-71% above the $293.19 close and 14-61% above our $310 base, reflecting higher assumed EV/revenue multiples (16-23x vs our 14x base). Horizons are undocumented so none enter a weighted target.",
   "sources": [
     {
       "label": "Snowflake Q2 FY2027 results release",
@@ -476,6 +476,16 @@
       "label": "Schaeffer's post-earnings coverage",
       "url": "https://www.schaeffersresearch.com/content/news/2026/09/03/snowflake-shares-soar-as-earnings-revenue-top-estimates",
       "supports": "Morgan Stanley, BofA targets"
+    },
+    {
+      "label": "Snowflake Q3 FY2027 results release (Dec 2, 2026)",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECN0regcqTzxP47oJqolXhsIfskho8lmcKoF7tnkp3unybibYV-7xwOrhO_q0XbQCW5kOv7F-vf4egS1YLjPGv8EkA-IgvYPG96pw6YBzjQfWB6D9jqVGAm6DKeu6XPXmHXvJlZnnN9ifYUS-TZpwB3KxOG3eeDObX-bJ6olcxCdFbS_ZaY5_H7ssqwLjI54_4s4QDkh3sgU2ap8egA5KhDXh8srFWND_uZOwUUib4WXin-Xx8EE0=",
+      "supports": "Q3 FY27 revenue $1.74B, product revenue $1.68B (+45% YoY), NRR 129%, raised FY27 guidance"
+    },
+    {
+      "label": "Snowflake Q3 FY2027 balance sheet & share count",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAcasMuHPfVqTcSStZcnhhiS0qw8GvJh-TJIN48t0XCIZDXntm6-XzKgSQbTZQTL59Ihi1KXlF1_s2GkWS3N1eMRw2zkzTA23sWvemeikm1yLVr6fhIjyhelDYQf11I2ue8v7rDi7QzG9k9IGYhMlSsN2nxV8IDbtlIyjSzrvftPfs41bAFMJY5iRd_e5grcI=",
+      "supports": "$7.56B cash/investments, ~$6.27B convertible notes, 391M Q4 diluted share guide"
     }
   ]
 }

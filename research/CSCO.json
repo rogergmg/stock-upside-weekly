@@ -1,10 +1,10 @@
 {
  "issuer_id": "Cisco Systems, Inc.",
  "symbol": "CSCO",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 95.64,
-  "close_date": "2026-11-13"
+  "close": 109.46,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-11-12T16:05:00-05:00",
@@ -204,7 +204,7 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E: FY2028 (year to July 2028) non-GAAP EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing, no ADR conversion. Anchor: FY2027 non-GAAP EPS guidance $5.47-$5.53 (midpoint $5.50, raised Nov 12 2026), Q1 FY27 non-GAAP EPS $1.40 on revenue $18.5B, FY27 revenue guide $74.8-75.8B, non-GAAP tax about 18.5%, diluted shares 3,978M. FY2028 EPS is my own assumption (no company guidance).",
+  "method": "Forward EPS x P/E: FY2028 (year to July 2028) non-GAAP EPS viewed at the 12-month target date (Dec 2027), times a justified P/E. USD listing, no ADR conversion. Anchor: FY2027 non-GAAP EPS guidance $5.47-$5.53 (midpoint $5.50, raised Nov 12 2026), Q1 FY27 non-GAAP EPS $1.40 on revenue $18.52B, FY27 revenue guide $74.8-75.8B, non-GAAP tax about 18.5%, diluted shares 3,978M. FY2028 EPS is my own assumption (no company guidance).",
   "bear": 76.3,
   "base": 108.5,
   "bull": 136.0,
@@ -215,7 +215,7 @@
     "target": 76.3
    },
    "base": {
-    "driver": "FY27 EPS at the $5.50 midpoint, then about 12.7% growth from AI infrastructure revenue, Splunk and security attach, buybacks of about $2B per quarter and stable margins; multiple stays at about 17.5x, below the 5-year premium after the post-earnings sell-off.",
+    "driver": "FY27 EPS at the $5.50 midpoint, then about 12.7% growth from AI infrastructure revenue, Splunk and security attach, buybacks of about $2B per quarter and stable margins; multiple holds at 17.5x.",
     "assumption": "FY2028 non-GAAP EPS $6.20 at 17.5x",
     "target": 108.5
    },
@@ -225,13 +225,13 @@
     "target": 136.0
    }
   },
-  "implied_by_close": "At base FY2028 EPS of $6.20 the $95.64 close implies 15.4x (17.4x FY2027 guidance midpoint); the sampled analyst targets (about $120-$150, roughly $131 average) imply 21x at $6.20 or about $7.50 EPS at 17.5x.",
-  "sensitivity": "One turn of P/E moves the base target by $6.20 (6.5 pp of the close); $0.30 of FY2028 EPS moves it by $5.25",
+  "implied_by_close": "At base FY2028 EPS of $6.20 the Dec 4 close of $109.46 implies 17.7x (19.9x FY2027 guidance midpoint $5.50); the aggregate mean target of $129.04 (24 analysts, Yahoo Finance; median $130.00) implies 20.8x at $6.20 or about $7.37 EPS at 17.5x.",
+  "sensitivity": "One turn of P/E moves the base target by $6.20 (5.7 pp of the Dec 4 close); $0.30 of FY2028 EPS moves it by $5.25",
   "watch_metric": "Hyperscaler AI infrastructure revenue progress toward the $9B FY27 target and non-GAAP gross margin",
-  "next_disclosure": "Q2 FY2027 earnings, expected February 2027; guide Q2 revenue $18.0-18.2B, non-GAAP EPS $1.34-1.36"
+  "next_disclosure": "Q2 FY2027 earnings, expected 2027-02-10 after the close; guide Q2 revenue $18.0-18.2B, non-GAAP EPS $1.34-1.36"
  },
  "dividend_per_share": 1.68,
- "analyst_notes": "Seven named analysts (Evercore, Truist, KeyBanc, Goldman, UBS, Citi, Bernstein) are sampled, six of them the day after the Nov 12 release; only Truist and Citi cut targets (to $127 from $140 and $120 from $139), while Evercore sits highest at $150. Their roughly $131 average implies about 21x my base EPS versus my 17.5x, or EPS near $7.50 at my multiple; the gap is mostly multiple, since the Q1 beat and guide raise support my EPS. Morgan Stanley (downgrade to Equal-weight, target $120 from $135, Nov 2026), HSBC and DZ Bank calls are not included because the analyst is unnamed or they came after the reference close. Target horizons are undocumented so none enter the weighted target.",
+ "analyst_notes": "Seven named analysts with targets (Evercore $150, UBS $138, KeyBanc $135, Truist $127 from $140, Goldman $125, Citi $120 from $139, Bernstein $110) are sampled alongside post-Q1 ratings from Barclays, Bernstein, HSBC, DZ Bank, and Rosenblatt. After rallying 14.5% since Nov 13 to $109.46, the stock now trades right at our unchanged $108.50 base case (17.7x base FY28 EPS), while the 24-analyst aggregate mean of $129.04 (median $130.00) implies 20.8x base EPS or ~$7.37 EPS at 17.5x. Target horizons are undocumented so none enter the weighted target.",
  "sources": [
   {
    "label": "Cisco Q1 FY2027 earnings release (Nov 12, 2026)",

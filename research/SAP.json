@@ -1,10 +1,10 @@
 {
  "issuer_id": "SAP SE",
  "symbol": "SAP",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 234.9,
-  "close_date": "2026-11-13"
+  "close": 204.46,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-21T07:00:00+02:00",
@@ -145,34 +145,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E per ADR, price-only. Reported in EUR; 1 ADR = 1 ordinary share (ratio 1:1 per SAP investor relations ADR page; depositary Deutsche Bank Trust Company Americas per SAP 20-F FY2024). EUR converted at USD 1.1052 per EUR (ECB euro reference rate for 13 Nov 2026, Banca d'Italia publication). Model: FY2027 non-IFRS operating profit x 0.75 (tax and financial items; calibrated to Q3 2026 net income EUR 2,269m / non-IFRS operating profit EUR 3,030m = 0.75) = net income; / diluted shares (Q3 2026 diluted 1,157m, reduced for the EUR 10bn buyback through 2027 of which EUR 4.2bn was done by 30 Sep 2026) = EUR EPS per ADR; x 1.1052 = USD EPS per ADR; x P/E applied to FY2027 EPS at the Nov-2027 target date. Dividends excluded.",
-  "bear": 182.06,
-  "base": 250.9,
-  "bull": 303.18,
+  "method": "Forward EPS x P/E per ADR, price-only. Reported in EUR; 1 ADR = 1 ordinary share (ratio 1:1 per SAP investor relations ADR page; depositary Deutsche Bank Trust Company Americas per SAP 20-F FY2024). EUR converted at USD 1.0801 per EUR (ECB euro reference rate for 4 Dec 2026). Model: FY2027 non-IFRS operating profit x 0.75 (tax and financial items; calibrated to Q3 2026 net income EUR 2,269m / non-IFRS operating profit EUR 3,030m = 0.75) = net income; / diluted shares (Q3 2026 diluted 1,157m, reduced for the EUR 10bn buyback through 2027 of which EUR 4.2bn was done by 30 Sep 2026) = EUR EPS per ADR; x 1.0801 = USD EPS per ADR; x P/E applied to FY2027 EPS at the Dec-2027 target date. Dividends excluded.",
+  "bear": 178.0,
+  "base": 245.18,
+  "bull": 296.38,
   "cases": {
    "bear": {
     "driver": "Cloud deceleration from slow agentic-AI rollout (UBS thesis): FY2027 non-IFRS operating profit EUR 12.3bn, roughly +2.5% on the FY2026 guide midpoint of EUR 12.0bn; buyback slows",
-    "assumption": "EPS EUR 8.24 = USD 9.10 per ADR at 20x; 1,120m shares",
-    "target": 182.06
+    "assumption": "EPS EUR 8.24 = USD 8.90 per ADR at 20x (FX 1.0801); 1,120m shares",
+    "target": 178.0
    },
    "base": {
     "driver": "FY2026 guide held (cloud revenue upper end of EUR 25.8-26.2bn cc; non-IFRS operating profit EUR 11.8-12.2bn) and carried forward to EUR 13.5bn in FY2027 (+12.5%)",
-    "assumption": "EPS EUR 9.08 = USD 10.04 per ADR at 25x; 1,115m shares",
-    "target": 250.9
+    "assumption": "EPS EUR 9.08 = USD 9.81 per ADR at 25x (FX 1.0801); 1,115m shares",
+    "target": 245.18
    },
    "bull": {
     "driver": "Current cloud backlog (EUR 24.1bn, +26% cc at Q3) converts faster; non-IFRS operating profit EUR 14.5bn in FY2027 (+21%)",
-    "assumption": "EPS EUR 9.80 = USD 10.83 per ADR at 28x; 1,110m shares",
-    "target": 303.18
+    "assumption": "EPS EUR 9.80 = USD 10.58 per ADR at 28x (FX 1.0801); 1,110m shares",
+    "target": 296.38
    }
   },
-  "implied_by_close": "At base EPS of USD 10.04 the close of USD 234.9 (EUR 212.6) implies 23.4x. The provider's published mean target of USD 284.5 implies 28.3x base EPS, or about USD 11.38 EPS (EUR 10.30, roughly 13% above the model) at 25x. The mean of the three dated named targets (USD 270.4) implies about 26.9x, about two turns above the base multiple.",
-  "sensitivity": "One turn of P/E moves the base target by USD 10.04 (4.3 pp of the close). EUR 1bn of FY2027 non-IFRS operating profit moves EPS about EUR 0.67 and the base target about USD 19 at 25x (about 8 pp of the close)",
+  "implied_by_close": "At base EPS of USD 9.81 the Dec 4, 2026 close of USD 204.46 (EUR 189.30 at 1.0801) implies 20.8x. Consensus ADR targets (~USD 254-256) imply 25.9x-26.1x base EPS, or about USD 10.20 EPS at 25x. The mean of the three dated named targets (USD 270.4 at prior FX) implies about 27.6x.",
+  "sensitivity": "One turn of P/E moves the base target by USD 9.81 (4.8 pp of the USD 204.46 close). EUR 1bn of FY2027 non-IFRS operating profit moves EPS about EUR 0.67 and the base target about USD 18.1 at 25x (about 8.8 pp of the close). A 1% move in EUR/USD shifts the base target by USD 2.45.",
   "watch_metric": "Current cloud backlog growth (Q3 2026: +26% cc, guided to slightly decelerate) and cloud revenue growth into FY2027; base case needs non-IFRS operating profit near EUR 13.5bn, i.e. roughly 12-13% growth on the FY2026 guide midpoint",
   "next_disclosure": "FY2026 results and FY2027 outlook, scheduled for 28 Jan 2027 per secondary calendar sources (not verified against SAP's own calendar); Q1 2027 results in April 2027"
  },
  "dividend_per_share": null,
- "analyst_notes": "Named coverage is thin: three dated, named calls (JPMorgan upgrade to Overweight, target EUR 175 to 275, published 10 Nov; Goldman Sachs Buy, EUR 230 to 258, 23 Oct; UBS downgrade to Neutral with target EUR 164 to 201, 26 Aug). Kepler (EUR 235, 26 Oct), Jefferies (EUR 250, 22 Oct), Barclays (EUR 250, undated), Bank of America (EUR 226) and Berenberg (EUR 205) lack a verifiable analyst name or date and are excluded from events. The three named targets average USD 270, about 8% above the USD 251 base case; the gap is the market paying for a faster AI-led cloud ramp than the base case assumes. None of the named horizons is documented as 12 months, so all targets stay out of the weighted consensus.",
+ "analyst_notes": "Named coverage in events includes three dated, named calls (JPMorgan upgrade to Overweight, target EUR 175 to 275, published 10 Nov; Goldman Sachs Buy, EUR 230 to 258, 23 Oct; UBS downgrade to Neutral with target EUR 164 to 201, 26 Aug). Recent aggregator updates through Dec 2 show Jefferies reiterating Buy with a $280 / EUR 250 target, Bank of America lifting its target from EUR 226 to EUR 244 (Buy) in mid-Nov, and UBS at EUR 215 (Hold) in late Nov. Consensus ADR targets (~$254-$256) sit slightly above our USD 245.18 base case (+19.9% vs the $204.46 close), reflecting a ~1 turn higher multiple. None of the named horizons is documented as 12 months, so all targets stay out of the weighted consensus.",
  "sources": [
   {
    "label": "SAP Q3 2026 results, Form 6-K exhibit 99.1",
@@ -180,9 +180,9 @@
    "supports": "Q3 2026 revenue, cloud revenue, current cloud backlog, non-IFRS and IFRS operating profit, net income, diluted shares and EPS, FY2026 outlook, buyback progress"
   },
   {
-   "label": "Banca d'Italia euro reference rates, 13 Nov 2026",
-   "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261113",
-   "supports": "USD 1.1052 per EUR ECB reference rate used for all EUR-to-USD conversions"
+   "label": "Banca d'Italia / ECB euro reference rates, 4 Dec 2026",
+   "url": "https://tassidicambio.bancaditalia.it/",
+   "supports": "USD 1.0801 per EUR ECB reference rate for 4 Dec 2026 used for all EUR-to-USD conversions"
   },
   {
    "label": "SAP investor relations ADR page",

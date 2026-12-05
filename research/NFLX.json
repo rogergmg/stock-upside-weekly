@@ -1,10 +1,10 @@
 {
  "issuer_id": "Netflix, Inc.",
  "symbol": "NFLX",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 62.15,
-  "close_date": "2026-11-13"
+  "close": 57.98,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-20T16:00:00-04:00",
@@ -267,34 +267,34 @@
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 diluted EPS viewed at the 12-month target date, Nov 2027). FY2026 EPS is derived, not reported: FY2026 guidance of $51.1B revenue at a 31.5% operating margin gives about $16.1B operating income; Q3 2026 net income per operating dollar (about 0.82, from $0.87 EPS x 4.195B diluted shares over 34.6% margin on $12.87B revenue) converts it to about $13.2B net income, or about $3.14 per diluted share on 4.195B shares. Scenario EPS is built from revenue growth, operating margin, the same 0.82 conversion and diluted shares. Price is for the NFLX US listing in USD; no ADR or FX conversion needed.",
-  "bear": 48.48,
-  "base": 71.6,
-  "bull": 96.0,
+  "method": "Forward EPS x P/E (FY2027 diluted EPS viewed at the 12-month target date, Dec 2027). FY2026 EPS is derived, not reported: FY2026 guidance of $51.1B revenue at a 31.5% operating margin gives about $16.1B operating income; Q3 2026 net income per operating dollar (about 0.82, from $0.87 EPS x 4.195B diluted shares over 34.6% margin on $12.87B revenue) converts it to about $13.2B net income, or about $3.14 per diluted share on 4.195B shares. Scenario EPS is built from revenue growth, operating margin, the same 0.82 conversion and diluted shares (starting from ~4.11B shares in the Dec 2026 aggregate). Price is for the NFLX US listing in USD; no ADR or FX conversion needed.",
+  "bear": 48.8,
+  "base": 72.6,
+  "bull": 97.2,
   "cases": {
    "bear": {
     "driver": "Ad revenue shortfall continues (FY2026 ad outlook already cut to about $2.7B from about $3B); the Q4 2026 headcount-reduction margin drag persists into 2027, holding operating margin near 28%; growth slows to about 7%",
-    "assumption": "FY2027 revenue about $54.7B at a 28% operating margin, 0.82 conversion, about 4.15B shares: EPS $3.03 x 16x",
-    "target": 48.48
+    "assumption": "FY2027 revenue about $54.7B at a 28% operating margin, 0.82 conversion, about 4.12B shares: EPS $3.05 x 16x",
+    "target": 48.8
    },
    "base": {
-    "driver": "Revenue growth moderates from 13% to about 11%; operating margin recovers to about 32% after the Q4 2026 headcount drag; buybacks offset dilution",
-    "assumption": "FY2027 revenue about $56.7B at a 32% operating margin, 0.82 conversion, about 4.15B shares: EPS $3.58 x 20x",
-    "target": 71.6
+    "driver": "Revenue growth moderates from 13% to about 11%; operating margin recovers to about 32% after the Q4 2026 headcount drag; buybacks funded by ~$12B FCF reduce shares to ~4.10B",
+    "assumption": "FY2027 revenue about $56.7B at a 32% operating margin, 0.82 conversion, about 4.10B shares: EPS $3.63 x 20x",
+    "target": 72.6
    },
    "bull": {
     "driver": "Pricing and ad tier lift growth to about 15%; margin reaches 34%; multiple re-rates toward growth-stock levels",
-    "assumption": "FY2027 revenue about $58.8B at a 34% operating margin, 0.82 conversion, about 4.10B shares: EPS $4.00 x 24x",
-    "target": 96.0
+    "assumption": "FY2027 revenue about $58.8B at a 34% operating margin, 0.82 conversion, about 4.05B shares: EPS $4.05 x 24x",
+    "target": 97.2
    }
   },
-  "implied_by_close": "At base FY2027 EPS of $3.58, the $62.15 close implies 17.4x; the close is 19.8x derived FY2026 EPS of $3.14. The provider mean target of $84.76 (43 analysts, Yahoo Finance via yfinance, pipeline aggregate) implies 23.7x base EPS, or about $4.24 EPS at 20x. The unweighted mean of the seven named targets in the events ($84.43, +35.8% vs close) implies 23.6x base EPS, or about $4.22 EPS at 20x. None of the named targets enter the base case.",
-  "sensitivity": "One turn of P/E moves the base target by $3.58 (5.8 pp of the close). A $0.10 change in FY2027 base EPS moves the base target by $2.00 (3.2 pp).",
+  "implied_by_close": "At base FY2027 EPS of $3.63, the $57.98 close implies 16.0x; the close is 18.5x derived FY2026 EPS of $3.14. The provider mean target of $84.55 (43 analysts, Yahoo Finance via yfinance, pipeline aggregate) implies 23.3x base EPS, or about $4.23 EPS at 20x. The unweighted mean of the seven named targets in the events ($84.43, +45.6% vs close) implies 23.3x base EPS, or about $4.22 EPS at 20x. None of the named targets enter the base case.",
+  "sensitivity": "One turn of P/E moves the base target by $3.63 (6.3 pp of the close). A $0.10 change in FY2027 base EPS moves the base target by $2.00 (3.4 pp).",
   "watch_metric": "FY2027 operating margin trajectory (base 32%) and advertising revenue versus the cut FY2026 outlook of about $2.7B; a margin that stays near Q4 2026 guidance of 26% would break the base case.",
   "next_disclosure": "Q4 2026 and FY2026 results with FY2027 commentary (next earnings release; date not confirmed in the sources reviewed, expected January 2027)."
  },
  "dividend_per_share": null,
- "analyst_notes": "Eighteen named analysts have dated rating calls since Sept 2026 (thirteen Buy, four Hold or Peer Perform, one Underweight). The first nine: six Buy-rated (UBS $110 from $115, Guggenheim $78 from $80, Seaport $85 from $90, Jefferies $85, TD Cowen $100, William Blair Outperform with no target), one Hold with no target (Needham), one Hold (HSBC, $76 from $96, Sept 22) and one Underweight/Sell (Wells Fargo, $57 from $80, about Sept 18). Five of the seven targets are Oct 21 post-earnings actions. Targets are only partly dated: Jefferies' and TD Cowen's prior targets are not stated, so they carry unknown prior. No named target has a documented 12-month horizon, so none enter a weighted target. The unweighted named-target mean of $84.43 is +35.8% from the close, 20.6 pp above the base case (+15.2%). Reaching that mean at base EPS needs about 23.6x, so analysts are assuming either margin recovery above our 32% or a higher multiple than the 20x base. The sample skews bullish in target terms, with the Sept HSBC and Wells Fargo cuts and the Oct 21-22 Needham, Monness and Wolfe calls the only Hold or Sell ratings; the provider's 43-analyst mean of $84.76 is a published aggregate, not individual calls. Two unresolved points: the Needham analyst name (Laura Martin) comes from a Stocktwits search excerpt and a German outlet, and a Benzinga roundup says a $120 Needham target was withdrawn while Stocktwits and Goldesel say no target was issued, so no Needham target row is recorded. The Wells Fargo date (Sept 18) comes from search summaries; TheWrap confirms only that the action came less than a week before HSBC's Sept 22 note. Nine rating events were added as of the Nov 27 close, ratings only, with no new target rows. Laurent Yoon (Bernstein, Nov 20), Helena Wang (Phillip Securities), Joseph Bonner (Argus), Markus Leistner (DZ Bank), Saken Ismailov (Freedom Capital Markets) and Brian White (Monness) come from the StockAnalysis ratings table (TipRanks data), which shows only Buy or Hold, so those labels are the provider's and not necessarily the broker's own. Justin Patterson (KeyBanc) and Mark Mahaney (Evercore ISI) each 'affirmed' or 'reaffirmed' a Buy rating in a TipRanks article published Oct 21 that gives no action date, so the article date is used. Peter Supino (Wolfe Research) moved to Peer Perform from Outperform on Thursday Oct 22 per Tokenpost, which also says he withdrew his $95 target; that withdrawal is not entered as a target row. Investing.com reported Bernstein SocGen reiterating Outperform with an $80 target on Nov 20 without naming an analyst, so Yoon's 'Buy' is the table's wording. Gaps: Investing.com items for Evercore ISI (Outperform, $90, Nov 23) and Jefferies (Buy, $85, Nov 27, relayed by Blockchain.News) name no analyst and are not events. StockAnalysis dates TD Cowen's Blackledge Oct 22 while TheWrap and MarketBeat give Oct 21, so the existing event stands. MarketBeat lists Seaport lowering to neutral on July 20 while TheWrap has Seaport at Buy on Oct 21; this is unresolved and the existing Joyce rows are unchanged. Analyst names for BofA, Morgan Stanley, Rosenblatt, Barclays, Pivotal and Huber could not be confirmed on a page that opened.",
+ "analyst_notes": "Eighteen named analysts have dated rating calls since Sept 2026 (thirteen Buy, four Hold or Peer Perform, one Underweight). The first nine: six Buy-rated (UBS $110 from $115, Guggenheim $78 from $80, Seaport $85 from $90, Jefferies $85, TD Cowen $100, William Blair Outperform with no target), one Hold with no target (Needham), one Hold (HSBC, $76 from $96, Sept 22) and one Underweight/Sell (Wells Fargo, $57 from $80, about Sept 18). Five of the seven targets are Oct 21 post-earnings actions. Targets are only partly dated: Jefferies' and TD Cowen's prior targets are not stated, so they carry unknown prior. No named target has a documented 12-month horizon, so none enter a weighted target. The unweighted named-target mean of $84.43 is +45.6% from the $57.98 close, 20.4 pp above the base case (+25.2%). Reaching that mean at base EPS needs about 23.3x, so analysts are assuming either margin recovery above our 32% or a higher multiple than the 20x base. The sample skews bullish in target terms, with the Sept HSBC and Wells Fargo cuts and the Oct 21-22 Needham, Monness and Wolfe calls the only Hold or Sell ratings; the provider's 43-analyst mean of $84.55 as of Dec 4 is a published aggregate, not individual calls. Two unresolved points: the Needham analyst name (Laura Martin) comes from a Stocktwits search excerpt and a German outlet, and a Benzinga roundup says a $120 Needham target was withdrawn while Stocktwits and Goldesel say no target was issued, so no Needham target row is recorded. The Wells Fargo date (Sept 18) comes from search summaries; TheWrap confirms only that the action came less than a week before HSBC's Sept 22 note. Nine rating events were added as of the Nov 27 close, ratings only, with no new target rows. Laurent Yoon (Bernstein, Nov 20), Helena Wang (Phillip Securities), Joseph Bonner (Argus), Markus Leistner (DZ Bank), Saken Ismailov (Freedom Capital Markets) and Brian White (Monness) come from the StockAnalysis ratings table (TipRanks data), which shows only Buy or Hold, so those labels are the provider's and not necessarily the broker's own. Justin Patterson (KeyBanc) and Mark Mahaney (Evercore ISI) each 'affirmed' or 'reaffirmed' a Buy rating in a TipRanks article published Oct 21 that gives no action date, so the article date is used. Peter Supino (Wolfe Research) moved to Peer Perform from Outperform on Thursday Oct 22 per Tokenpost, which also says he withdrew his $95 target; that withdrawal is not entered as a target row. Investing.com reported Bernstein SocGen reiterating Outperform with an $80 target on Nov 20 without naming an analyst, so Yoon's 'Buy' is the table's wording. Gaps: Investing.com items for Evercore ISI (Outperform, $90, Nov 23) and Jefferies (Buy, $85, Nov 27, relayed by Blockchain.News) name no analyst and are not events. StockAnalysis dates TD Cowen's Blackledge Oct 22 while TheWrap and MarketBeat give Oct 21, so the existing event stands. MarketBeat lists Seaport lowering to neutral on July 20 while TheWrap has Seaport at Buy on Oct 21; this is unresolved and the existing Joyce rows are unchanged. Analyst names for BofA, Morgan Stanley, Rosenblatt, Barclays, Pivotal and Huber could not be confirmed on a page that opened.",
  "sources": [
   {
    "label": "Netflix Q3 2026 earnings release (8-K Exhibit 99.1)",

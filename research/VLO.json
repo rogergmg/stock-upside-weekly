@@ -1,10 +1,10 @@
 {
  "issuer_id": "Valero Energy Corporation",
  "symbol": "VLO",
- "researched_at": "2026-11-18",
+ "researched_at": "2026-12-04",
  "research_close": {
-  "close": 379.83,
-  "close_date": "2026-11-13"
+  "close": 356.38,
+  "close_date": "2026-12-04"
  },
  "currency": "USD",
  "earnings_at": "2026-10-22T07:00:00-05:00",
@@ -215,21 +215,42 @@
    "issued_at": "2026-11-02",
    "public_at": "2026-11-02T23:59:59-05:00",
    "source": "https://www.benzinga.com/quote/VLO/analyst-ratings"
+  },
+  {
+   "analyst": "Neil Mehta",
+   "firm": "Goldman Sachs",
+   "field": "target",
+   "value": 384,
+   "source_prior": 496,
+   "issued_at": "2026-12-02",
+   "public_at": "2026-12-02T23:59:59-05:00",
+   "horizon_months": null,
+   "source": "https://www.tipranks.com/news/the-fly/goldman-sachs-lowers-valero-energy-price-target-to-384-from-496-keeps-buy"
+  },
+  {
+   "analyst": "Neil Mehta",
+   "firm": "Goldman Sachs",
+   "field": "rating",
+   "value": "Buy",
+   "bucket": "Buy",
+   "issued_at": "2026-12-02",
+   "public_at": "2026-12-02T23:59:59-05:00",
+   "source": "https://www.tipranks.com/news/the-fly/goldman-sachs-lowers-valero-energy-price-target-to-384-from-496-keeps-buy"
   }
  ],
  "valuation": {
-  "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, November 2027). Common-share USD listing, no ADR conversion. FY2026 anchor: adjusted EPS Q1 $4.22 (Zacks-reported; release shows net income $4.22/share), Q2 $12.54, Q3 $23.90, nine months about $40.66; Q4 not yet reported. Scenario EPS and multiples are our stated assumptions; a sourced FY2027 consensus was not located, and the release time of day is an assumption (date 2026-10-22 sourced).",
+  "method": "Forward EPS x P/E (FY2027 adjusted EPS viewed at the 12-month target date, December 2027). Common-share USD listing, no ADR conversion. FY2026 anchor: adjusted EPS Q1 $4.22, Q2 $12.54, Q3 $23.90, nine months about $40.66; Q4 refining cash operating costs guided at ~$4.85/bbl and FY2026 capex at ~$2.0B ($1.7B sustaining). Scenario EPS and multiples are our stated assumptions.",
   "bear": 180.0,
   "base": 384.0,
   "bull": 525.0,
   "cases": {
    "bear": {
-    "driver": "Refining crack spreads that tripled in Q3 (Brent near $114 on Middle East supply risk) mean-revert to mid-cycle levels; throughput stays near 2.97 mb/d.",
+    "driver": "Refining crack spreads that tripled in Q3 mean-revert to mid-cycle levels; throughput stays near 2.97 mb/d.",
     "assumption": "FY2027 EPS $20.00 at 9x",
     "target": 180.0
    },
    "base": {
-    "driver": "Cracks stay well above 2025 levels but ease from the Q3 peak; Diamond Green Diesel remains profitable; cash returns about 50-60% of adjusted operating cash flow (Q3 52%).",
+    "driver": "Cracks stay well above 2025 levels on tight global refining capacity and wider heavy/sour crude differentials, easing from the Q3 peak; Diamond Green Diesel remains profitable; cash returns about 50-60% of adjusted operating cash flow (Q3 52%).",
     "assumption": "FY2027 EPS $32.00 at 12x",
     "target": 384.0
    },
@@ -239,13 +260,13 @@
     "target": 525.0
    }
   },
-  "implied_by_close": "At base EPS of $32.00 the close of $379.83 implies 11.9x; the dated named targets (mostly set in July, mean about $336) would imply about 10.5x on the same EPS, but they predate the Q3 beat and are stale.",
-  "sensitivity": "One turn of P/E moves the base target by $32 (8.3%); a $1.00 change in FY2027 EPS at 12x moves it by $12 (3.1%).",
-  "watch_metric": "Refining margin capture and Gulf Coast crack spreads versus the assumed mid-peak level, plus Q4 throughput; cracks falling back toward 2025 levels would break the base case.",
-  "next_disclosure": "Q4 and FY2026 results, expected late January 2027 per the company's cadence (date not confirmed in sources)."
+  "implied_by_close": "At base EPS of $32.00 the close of $356.38 implies 11.1x; Goldman Sachs's Dec 2 target of $384 matches our 12.0x base case, while older July targets (mean about $336) predate Q3 earnings.",
+  "sensitivity": "One turn of P/E moves the base target by $32 (8.3% of base, 9.0% of close); a $1.00 change in FY2027 EPS at 12x moves it by $12 (3.1%).",
+  "watch_metric": "Refining margin capture, Gulf Coast crack spreads, and heavy/sour crude differentials versus the assumed mid-peak level, plus Q4 throughput and cash costs vs. $4.85/bbl guide.",
+  "next_disclosure": "Q4 and FY2026 results, scheduled for January 28, 2027."
  },
- "dividend_per_share": null,
- "analyst_notes": "Six named-firm calls from July-August 2026 were verified via MarketBeat/FMP notes; all moved targets up by $11-71 after Q2 and have undisclosed horizons so none enter the weighted target. All predate the Q3 beat ($23.90 vs about $21 consensus) and the $379.83 close sits above all six targets, so they are stale. A Jefferies $401 target on 2026-09-21 and October raises were reported but not verifiable to a primary source and are excluded; individual analyst names beyond Lloyd Byrne were not given in the sources.",
+ "dividend_per_share": 4.8,
+ "analyst_notes": "On December 2, 2026, Goldman Sachs (Neil Mehta) lowered its target from $496 to $384 while keeping a Buy rating, aligning with our $384 base case. Earlier July-August calls ($300-$357) predate the Q3 beat ($23.90 adjusted EPS) and have undocumented horizons, so none enter the weighted target. Valero also declared a $1.20/share quarterly dividend ($4.80 annualized) payable December 21, 2026.",
  "sources": [
   {
    "label": "Valero 10-Q Q3 2026",

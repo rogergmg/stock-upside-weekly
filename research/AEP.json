@@ -1,115 +1,135 @@
 {
- "issuer_id": "American Electric Power Company, Inc.",
- "symbol": "AEP",
- "researched_at": "2026-12-04",
- "research_close": {
-  "close": 129.68,
-  "close_date": "2026-12-04"
- },
- "currency": "USD",
- "earnings_at": "2026-10-28T07:01:00-04:00",
- "coverage": "partial",
- "events": [
-  {
-   "analyst": "Jeremy Tonet",
-   "firm": "J.P. Morgan",
-   "field": "rating",
-   "value": "Hold",
-   "bucket": "Hold",
-   "issued_at": "2026-11-24",
-   "public_at": "2026-11-24T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/aep/ratings/"
+  "issuer_id": "American Electric Power Company, Inc.",
+  "symbol": "AEP",
+  "researched_at": "2026-12-04",
+  "research_close": {
+    "close": 129.68,
+    "close_date": "2026-12-04"
   },
-  {
-   "analyst": "David Arcaro",
-   "firm": "Morgan Stanley",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-23",
-   "public_at": "2026-11-23T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/aep/ratings/"
+  "currency": "USD",
+  "earnings_at": "2026-10-28T07:01:00-04:00",
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Jeremy Tonet",
+      "firm": "J.P. Morgan",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-24",
+      "public_at": "2026-11-24T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/aep/ratings/"
+    },
+    {
+      "analyst": "David Arcaro",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/aep/ratings/"
+    },
+    {
+      "analyst": "Paul Fremont",
+      "firm": "Ladenburg Thalmann & Co.",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-05",
+      "public_at": "2026-11-05T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/aep/ratings/"
+    },
+    {
+      "analyst": "Carly Davenport",
+      "firm": "Goldman Sachs",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-02",
+      "public_at": "2026-11-02T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/aep/ratings/"
+    },
+    {
+      "analyst": "Michael Lonegan",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-11-02",
+      "public_at": "2026-11-02T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/aep/ratings/"
+    },
+    {
+      "analyst": "Ladenburg Thalmann Research",
+      "firm": "Ladenburg Thalmann",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-12-10",
+      "public_at": "2026-12-10T13:14:44Z",
+      "source": "https://finance.yahoo.com/quote/AEP/analysis/"
+    },
+    {
+      "analyst": "Ladenburg Thalmann Research",
+      "firm": "Ladenburg Thalmann",
+      "field": "target",
+      "value": 126,
+      "issued_at": "2026-12-10",
+      "public_at": "2026-12-10T13:14:44Z",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/quote/AEP/analysis/"
+    }
+  ],
+  "valuation": {
+    "method": "Forward Operating EPS x Justified P/E (FY2027 operating EPS viewed at the 12-month target date) Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
+    "bear": 118.13,
+    "base": 134.55,
+    "bull": 151.58,
+    "cases": {
+      "bear": {
+        "driver": "Regulatory lag or slower data-center load ramp compresses valuation multiple and keeps earnings at the low end of guidance",
+        "assumption": "FY2027 operating EPS $6.75 at 17.5x P/E",
+        "target": 118.13
+      },
+      "base": {
+        "driver": "Midpoint FY2027 operating EPS execution supported by 9%-11% long-term growth outlook (2027-2031) and transmission/data-center capex",
+        "assumption": "FY2027 operating EPS $6.90 at 19.5x P/E",
+        "target": 134.55
+      },
+      "bull": {
+        "driver": "Accelerated hyperscaler load commitments and constructive rate-case outcomes support top-end earnings and a premium regulated-utility multiple",
+        "assumption": "FY2027 operating EPS $7.05 at 21.5x P/E",
+        "target": 151.58
+      }
+    },
+    "implied_by_close": "At base FY2027 operating EPS of $6.90 the $129.68 close implies 18.8x, against 19.5x in the base case. No named analyst target from the last 12 months is on file.",
+    "sensitivity": "One turn of the multiple moves the base target by $6.90 (5.3 pp of the $129.68 close); a 5% change in base FY2027 operating EPS moves it by $6.73 (5.2 pp).",
+    "watch_metric": "Data-center and commercial load commitments (GW pipeline) and regulatory rate-case / capital-plan execution",
+    "next_disclosure": "Q4 / FY2026 earnings release and FY2026 Form 10-K (expected February 2027)"
   },
-  {
-   "analyst": "Paul Fremont",
-   "firm": "Ladenburg Thalmann & Co.",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-05",
-   "public_at": "2026-11-05T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/aep/ratings/"
-  },
-  {
-   "analyst": "Carly Davenport",
-   "firm": "Goldman Sachs",
-   "field": "rating",
-   "value": "Hold",
-   "bucket": "Hold",
-   "issued_at": "2026-11-02",
-   "public_at": "2026-11-02T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/aep/ratings/"
-  },
-  {
-   "analyst": "Michael Lonegan",
-   "firm": "Barclays",
-   "field": "rating",
-   "value": "Hold",
-   "bucket": "Hold",
-   "issued_at": "2026-11-02",
-   "public_at": "2026-11-02T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/aep/ratings/"
-  }
- ],
- "valuation": {
-  "method": "Forward Operating EPS x Justified P/E (FY2027 operating EPS viewed at the 12-month target date) Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
-  "bear": 118.13,
-  "base": 134.55,
-  "bull": 151.58,
-  "cases": {
-   "bear": {
-    "driver": "Regulatory lag or slower data-center load ramp compresses valuation multiple and keeps earnings at the low end of guidance",
-    "assumption": "FY2027 operating EPS $6.75 at 17.5x P/E",
-    "target": 118.13
-   },
-   "base": {
-    "driver": "Midpoint FY2027 operating EPS execution supported by 9%-11% long-term growth outlook (2027-2031) and transmission/data-center capex",
-    "assumption": "FY2027 operating EPS $6.90 at 19.5x P/E",
-    "target": 134.55
-   },
-   "bull": {
-    "driver": "Accelerated hyperscaler load commitments and constructive rate-case outcomes support top-end earnings and a premium regulated-utility multiple",
-    "assumption": "FY2027 operating EPS $7.05 at 21.5x P/E",
-    "target": 151.58
-   }
-  },
-  "implied_by_close": "At base FY2027 operating EPS of $6.90 the $129.68 close implies 18.8x, against 19.5x in the base case. No named analyst target from the last 12 months is on file.",
-  "sensitivity": "One turn of the multiple moves the base target by $6.90 (5.3 pp of the $129.68 close); a 5% change in base FY2027 operating EPS moves it by $6.73 (5.2 pp).",
-  "watch_metric": "Data-center and commercial load commitments (GW pipeline) and regulatory rate-case / capital-plan execution",
-  "next_disclosure": "Q4 / FY2026 earnings release and FY2026 Form 10-K (expected February 2027)"
- },
- "dividend_per_share": 3.88,
- "analyst_notes": "The November 27 review added 5 dated ratings. Earlier research notes (2026-11-23). Published consensus (StockAnalysis / MarketBeat) shows a Moderate Buy / Buy rating (roughly 16 Buy/Strong Buy, 8 Hold, 0 Sell) with an average price target of ~.25-.02 (+10.6% to +11.2% vs. the 2026-11-27 reference close of .67). Recent dated 2026 broker actions include J.P. Morgan (Jeremy Tonet, Nov 24, Hold, ), Morgan Stanley (David Arcaro, Nov 23, Buy/Overweight,  from ), Evercore ISI (Nick Amicucci, mid-Nov, Buy/Outperform,  from ), Ladenburg Thalmann (Paul Fremont, early Nov, Buy,  from ), Goldman Sachs (Carly Davenport, early Nov, Hold,  from ), Barclays (early Nov, Hold/Equal-Weight,  from ), Wells Fargo (Shahriar Pourreza, late Oct, Buy/Overweight, ), BTIG (Oct 28, Buy, ), and HSBC (Oct 20, Buy). Individual events are omitted (aggregate_only) because exact issue timestamps for each note were not verified from primary broker filings.",
- "sources": [
-  {
-   "label": "AEP Q3 2026 Earnings Release (Oct 28, 2026)",
-   "url": "https://www.aep.com/news/releases/read/11270",
-   "supports": "Q3 2026 operating EPS ($2.23), FY2026 ($6.25-$6.55) and FY2027 ($6.75-$7.05) operating EPS guidance, 9%-11% long-term growth rate"
-  },
-  {
-   "label": "AEP Q4 2026 Dividend Declaration (Oct 20, 2026)",
-   "url": "https://www.aep.com/news/releases/read/11260",
-   "supports": "Quarterly dividend increase to $0.97/share ($3.88 annualized)"
-  },
-  {
-   "label": "MarketBeat AEP Analyst Consensus & Price Targets",
-   "url": "https://www.marketbeat.com/stocks/NASDAQ/AEP/forecast/",
-   "supports": "Consensus Moderate Buy rating, ~$139.83 average price target, and broker target range"
-  },
-  {
-   "label": "AEP analyst rating history",
-   "url": "https://stockanalysis.com/stocks/aep/ratings/",
-   "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
-  }
- ]
+  "dividend_per_share": 3.88,
+  "analyst_notes": "The November 27 review added 5 dated ratings. Earlier research notes (2026-11-23). Published consensus (StockAnalysis / MarketBeat) shows a Moderate Buy / Buy rating (roughly 16 Buy/Strong Buy, 8 Hold, 0 Sell) with an average price target of ~.25-.02 (+10.6% to +11.2% vs. the 2026-11-27 reference close of .67). Recent dated 2026 broker actions include J.P. Morgan (Jeremy Tonet, Nov 24, Hold, ), Morgan Stanley (David Arcaro, Nov 23, Buy/Overweight,  from ), Evercore ISI (Nick Amicucci, mid-Nov, Buy/Outperform,  from ), Ladenburg Thalmann (Paul Fremont, early Nov, Buy,  from ), Goldman Sachs (Carly Davenport, early Nov, Hold,  from ), Barclays (early Nov, Hold/Equal-Weight,  from ), Wells Fargo (Shahriar Pourreza, late Oct, Buy/Overweight, ), BTIG (Oct 28, Buy, ), and HSBC (Oct 20, Buy). Individual events are omitted (aggregate_only) because exact issue timestamps for each note were not verified from primary broker filings.",
+  "sources": [
+    {
+      "label": "AEP Q3 2026 Earnings Release (Oct 28, 2026)",
+      "url": "https://www.aep.com/news/releases/read/11270",
+      "supports": "Q3 2026 operating EPS ($2.23), FY2026 ($6.25-$6.55) and FY2027 ($6.75-$7.05) operating EPS guidance, 9%-11% long-term growth rate"
+    },
+    {
+      "label": "AEP Q4 2026 Dividend Declaration (Oct 20, 2026)",
+      "url": "https://www.aep.com/news/releases/read/11260",
+      "supports": "Quarterly dividend increase to $0.97/share ($3.88 annualized)"
+    },
+    {
+      "label": "MarketBeat AEP Analyst Consensus & Price Targets",
+      "url": "https://www.marketbeat.com/stocks/NASDAQ/AEP/forecast/",
+      "supports": "Consensus Moderate Buy rating, ~$139.83 average price target, and broker target range"
+    },
+    {
+      "label": "AEP analyst rating history",
+      "url": "https://stockanalysis.com/stocks/aep/ratings/",
+      "supports": "Dated ratings by analyst and firm on the provider's Buy, Hold and Sell scale."
+    }
+  ]
 }

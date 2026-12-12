@@ -1,132 +1,153 @@
 {
- "issuer_id": "Ross Stores, Inc.",
- "symbol": "ROST",
- "researched_at": "2026-12-04",
- "research_close": {
-  "close": 205.03,
-  "close_date": "2026-12-04"
- },
- "currency": "USD",
- "earnings_at": "2026-11-19T16:00:00-05:00",
- "coverage": "partial",
- "events": [
-  {
-   "analyst": "Michael Binetti",
-   "firm": "Evercore ISI Group",
-   "field": "target",
-   "value": 276,
-   "source_prior": 265,
-   "issued_at": "2026-08-21",
-   "public_at": "2026-08-21T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts"
+  "issuer_id": "Ross Stores, Inc.",
+  "symbol": "ROST",
+  "researched_at": "2026-12-04",
+  "research_close": {
+    "close": 205.03,
+    "close_date": "2026-12-04"
   },
-  {
-   "analyst": "Michael Binetti",
-   "firm": "Evercore ISI Group",
-   "field": "rating",
-   "value": "Outperform",
-   "bucket": "Buy",
-   "issued_at": "2026-08-21",
-   "public_at": "2026-08-21T23:59:59-04:00",
-   "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts"
+  "currency": "USD",
+  "earnings_at": "2026-11-19T16:00:00-05:00",
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Michael Binetti",
+      "firm": "Evercore ISI Group",
+      "field": "target",
+      "value": 276,
+      "source_prior": 265,
+      "issued_at": "2026-08-21",
+      "public_at": "2026-08-21T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts"
+    },
+    {
+      "analyst": "Michael Binetti",
+      "firm": "Evercore ISI Group",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-08-21",
+      "public_at": "2026-08-21T23:59:59-04:00",
+      "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts"
+    },
+    {
+      "analyst": "Dana Telsey",
+      "firm": "Telsey Advisory Group",
+      "field": "target",
+      "value": 280,
+      "source_prior": 265,
+      "issued_at": "2026-08-21",
+      "public_at": "2026-08-21T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts"
+    },
+    {
+      "analyst": "Dana Telsey",
+      "firm": "Telsey Advisory Group",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-08-21",
+      "public_at": "2026-08-21T23:59:59-04:00",
+      "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts"
+    },
+    {
+      "analyst": "Joseph Civello",
+      "firm": "Truist Securities",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://www.marketbeat.com/stocks/NASDAQ/ROST/forecast/"
+    },
+    {
+      "analyst": "Michael Binetti",
+      "firm": "Evercore ISI Group",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://www.benzinga.com/analyst-stock-ratings"
+    },
+    {
+      "analyst": "Wells Fargo Research",
+      "firm": "Wells Fargo",
+      "field": "rating",
+      "value": "Equal-Weight",
+      "bucket": "Hold",
+      "issued_at": "2026-12-07",
+      "public_at": "2026-12-07T20:04:10Z",
+      "source": "https://finance.yahoo.com/quote/ROST/analysis/"
+    },
+    {
+      "analyst": "Wells Fargo Research",
+      "firm": "Wells Fargo",
+      "field": "target",
+      "value": 210,
+      "issued_at": "2026-12-07",
+      "public_at": "2026-12-07T20:04:10Z",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/quote/ROST/analysis/",
+      "source_prior": 215
+    }
+  ],
+  "valuation": {
+    "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date) Review 2026-12-04: this review adds the Nov 19 Q3 report: sales +12%, Q4 comps guided up 4-5% with EPS of $2.16-2.25, and FY2026 EPS of $8.75-8.84 including about $0.60 of tariff refunds. The shares fell on the holiday outlook. The $8.75 FY2027 base is about 7% above FY2026 without refunds. Targets kept.",
+    "bear": 190.8,
+    "base": 245.0,
+    "bull": 285.18,
+    "cases": {
+      "bear": {
+        "driver": "Macro slowdown, softer comp store sales, and freight/tariff cost pressure",
+        "assumption": "FY2027E EPS $7.95 at 24.0x P/E",
+        "target": 190.8
+      },
+      "base": {
+        "driver": "Steady mid-single-digit comp growth, stable merchandise margins, and ongoing share repurchases (~319.5M diluted shares)",
+        "assumption": "FY2027E EPS $8.75 at 28.0x P/E",
+        "target": 245.0
+      },
+      "bull": {
+        "driver": "Sustained high-single-digit comps, operating leverage, and off-price market share gains",
+        "assumption": "FY2027E EPS $9.35 at 30.5x P/E",
+        "target": 285.18
+      }
+    },
+    "implied_by_close": "At base FY2027 EPS of $8.75 the $205.03 close implies 23.4x, against 28x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-08-21) is $278.00, which needs 31.8x on the same EPS and sits +16.1 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $8.75 (4.3 pp of the $205.03 close); a 5% change in base FY2027 EPS moves it by $12.25 (6.0 pp).",
+    "watch_metric": "Q4 comparable sales against 4-5% and EPS of $2.16-2.25",
+    "next_disclosure": "Q4 FY2026 results, expected March 2027"
   },
-  {
-   "analyst": "Dana Telsey",
-   "firm": "Telsey Advisory Group",
-   "field": "target",
-   "value": 280,
-   "source_prior": 265,
-   "issued_at": "2026-08-21",
-   "public_at": "2026-08-21T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts"
-  },
-  {
-   "analyst": "Dana Telsey",
-   "firm": "Telsey Advisory Group",
-   "field": "rating",
-   "value": "Outperform",
-   "bucket": "Buy",
-   "issued_at": "2026-08-21",
-   "public_at": "2026-08-21T23:59:59-04:00",
-   "source": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts"
-  },
-  {
-   "analyst": "Joseph Civello",
-   "firm": "Truist Securities",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-20",
-   "public_at": "2026-11-20T23:59:59-05:00",
-   "source": "https://www.marketbeat.com/stocks/NASDAQ/ROST/forecast/"
-  },
-  {
-   "analyst": "Michael Binetti",
-   "firm": "Evercore ISI Group",
-   "field": "rating",
-   "value": "Outperform",
-   "bucket": "Buy",
-   "issued_at": "2026-11-20",
-   "public_at": "2026-11-20T23:59:59-05:00",
-   "source": "https://www.benzinga.com/analyst-stock-ratings"
-  }
- ],
- "valuation": {
-  "method": "Forward EPS x P/E (FY2027E diluted EPS viewed at the 12-month target date) Review 2026-12-04: this review adds the Nov 19 Q3 report: sales +12%, Q4 comps guided up 4-5% with EPS of $2.16-2.25, and FY2026 EPS of $8.75-8.84 including about $0.60 of tariff refunds. The shares fell on the holiday outlook. The $8.75 FY2027 base is about 7% above FY2026 without refunds. Targets kept.",
-  "bear": 190.8,
-  "base": 245.0,
-  "bull": 285.18,
-  "cases": {
-   "bear": {
-    "driver": "Macro slowdown, softer comp store sales, and freight/tariff cost pressure",
-    "assumption": "FY2027E EPS $7.95 at 24.0x P/E",
-    "target": 190.8
-   },
-   "base": {
-    "driver": "Steady mid-single-digit comp growth, stable merchandise margins, and ongoing share repurchases (~319.5M diluted shares)",
-    "assumption": "FY2027E EPS $8.75 at 28.0x P/E",
-    "target": 245.0
-   },
-   "bull": {
-    "driver": "Sustained high-single-digit comps, operating leverage, and off-price market share gains",
-    "assumption": "FY2027E EPS $9.35 at 30.5x P/E",
-    "target": 285.18
-   }
-  },
-  "implied_by_close": "At base FY2027 EPS of $8.75 the $205.03 close implies 23.4x, against 28x in the base case. The median of 2 named targets on file (latest per analyst, newest 2026-08-21) is $278.00, which needs 31.8x on the same EPS and sits +16.1 pp from the base-case return.",
-  "sensitivity": "One turn of the multiple moves the base target by $8.75 (4.3 pp of the $205.03 close); a 5% change in base FY2027 EPS moves it by $12.25 (6.0 pp).",
-  "watch_metric": "Q4 comparable sales against 4-5% and EPS of $2.16-2.25",
-  "next_disclosure": "Q4 FY2026 results, expected March 2027"
- },
- "dividend_per_share": 1.78,
- "analyst_notes": "Following Ross Stores' Q2 FY2026 earnings beat on August 20, 2026 (EPS $2.66 including ~$0.60/sh one-time IEEPA tariff refund; FY2026 guidance raised to $8.61-$8.77), Evercore ISI (Michael Binetti) raised its target to $276 from $265 and Telsey Advisory Group (Dana Telsey) raised its target to $280 from $265, both maintaining Outperform. Broad Street consensus prior to Q3 sat around $270-$279, above our $245.00 base case, reflecting higher assumed FY2027E earnings or a ~31-32x multiple versus our 28.0x base multiple.",
- "sources": [
-  {
-   "label": "Ross Stores Q2 FY2026 Earnings Release (Aug 20, 2026)",
-   "url": "https://investors.rossstores.com/news-releases",
-   "supports": "Q2 FY2026 EPS $2.66, ~$0.60 IEEPA tariff refund benefit, FY2026 EPS guidance $8.61-$8.77"
-  },
-  {
-   "label": "Ross Stores Q2 FY2026 Form 10-Q",
-   "url": "https://investors.rossstores.com/financial-information/sec-filings",
-   "supports": "Weighted-average diluted shares outstanding (~319.45M)"
-  },
-  {
-   "label": "Benzinga Analyst Ratings Recap (Aug 2026)",
-   "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts",
-   "supports": "Evercore ISI and Telsey Advisory Group post-Q2 price target raises and ratings"
-  },
-  {
-   "label": "Ross Stores Dividend History",
-   "url": "https://investors.rossstores.com/stock-information/dividend-history",
-   "supports": "Quarterly dividend of $0.445/share ($1.78 annualized)"
-  },
-  {
-   "label": "Ross Stores Q3 2026 release",
-   "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000047/q326exhibit991.htm",
-   "supports": "Q3 results and outlook"
-  }
- ]
+  "dividend_per_share": 1.78,
+  "analyst_notes": "Following Ross Stores' Q2 FY2026 earnings beat on August 20, 2026 (EPS $2.66 including ~$0.60/sh one-time IEEPA tariff refund; FY2026 guidance raised to $8.61-$8.77), Evercore ISI (Michael Binetti) raised its target to $276 from $265 and Telsey Advisory Group (Dana Telsey) raised its target to $280 from $265, both maintaining Outperform. Broad Street consensus prior to Q3 sat around $270-$279, above our $245.00 base case, reflecting higher assumed FY2027E earnings or a ~31-32x multiple versus our 28.0x base multiple.",
+  "sources": [
+    {
+      "label": "Ross Stores Q2 FY2026 Earnings Release (Aug 20, 2026)",
+      "url": "https://investors.rossstores.com/news-releases",
+      "supports": "Q2 FY2026 EPS $2.66, ~$0.60 IEEPA tariff refund benefit, FY2026 EPS guidance $8.61-$8.77"
+    },
+    {
+      "label": "Ross Stores Q2 FY2026 Form 10-Q",
+      "url": "https://investors.rossstores.com/financial-information/sec-filings",
+      "supports": "Weighted-average diluted shares outstanding (~319.45M)"
+    },
+    {
+      "label": "Benzinga Analyst Ratings Recap (Aug 2026)",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/08/ross-stores-q2-earnings-analysts",
+      "supports": "Evercore ISI and Telsey Advisory Group post-Q2 price target raises and ratings"
+    },
+    {
+      "label": "Ross Stores Dividend History",
+      "url": "https://investors.rossstores.com/stock-information/dividend-history",
+      "supports": "Quarterly dividend of $0.445/share ($1.78 annualized)"
+    },
+    {
+      "label": "Ross Stores Q3 2026 release",
+      "url": "https://www.sec.gov/Archives/edgar/data/745732/000074573226000047/q326exhibit991.htm",
+      "supports": "Q3 results and outlook"
+    }
+  ]
 }

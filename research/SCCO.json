@@ -1,151 +1,172 @@
 {
- "issuer_id": "Southern Copper Corporation",
- "symbol": "SCCO",
- "researched_at": "2026-12-04",
- "research_close": {
-  "close": 152.71,
-  "close_date": "2026-12-04"
- },
- "currency": "USD",
- "earnings_at": null,
- "coverage": "partial",
- "events": [
-  {
-   "analyst": "Timna Tanners",
-   "firm": "Wells Fargo",
-   "field": "target",
-   "value": 186,
-   "source_prior": 192,
-   "issued_at": "2026-04-15",
-   "public_at": "2026-04-15T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://finance.yahoo.com/markets/commodities/articles/wells-fargo-cuts-southern-copper-071047230.html"
+  "issuer_id": "Southern Copper Corporation",
+  "symbol": "SCCO",
+  "researched_at": "2026-12-04",
+  "research_close": {
+    "close": 152.71,
+    "close_date": "2026-12-04"
   },
-  {
-   "analyst": "Timna Tanners",
-   "firm": "Wells Fargo",
-   "field": "rating",
-   "value": "Equal Weight",
-   "bucket": "Hold",
-   "issued_at": "2026-04-15",
-   "public_at": "2026-04-15T23:59:59-04:00",
-   "source": "https://finance.yahoo.com/markets/commodities/articles/wells-fargo-cuts-southern-copper-071047230.html"
+  "currency": "USD",
+  "earnings_at": null,
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Timna Tanners",
+      "firm": "Wells Fargo",
+      "field": "target",
+      "value": 186,
+      "source_prior": 192,
+      "issued_at": "2026-04-15",
+      "public_at": "2026-04-15T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/markets/commodities/articles/wells-fargo-cuts-southern-copper-071047230.html"
+    },
+    {
+      "analyst": "Timna Tanners",
+      "firm": "Wells Fargo",
+      "field": "rating",
+      "value": "Equal Weight",
+      "bucket": "Hold",
+      "issued_at": "2026-04-15",
+      "public_at": "2026-04-15T23:59:59-04:00",
+      "source": "https://finance.yahoo.com/markets/commodities/articles/wells-fargo-cuts-southern-copper-071047230.html"
+    },
+    {
+      "analyst": "Myles Allsop",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-11-10",
+      "public_at": "2026-11-10T23:59:59-05:00",
+      "source": "https://www.streetinsider.com/"
+    },
+    {
+      "analyst": "Richard Garchitorena",
+      "firm": "Barclays",
+      "field": "rating",
+      "value": "Underweight",
+      "bucket": "Sell",
+      "issued_at": "2026-10-26",
+      "public_at": "2026-10-26T23:59:59-04:00",
+      "source": "https://stockanalysis.com/stocks/scco/forecast/"
+    },
+    {
+      "analyst": "Timna Tanners",
+      "firm": "Wells Fargo",
+      "field": "rating",
+      "value": "Equal Weight",
+      "bucket": "Hold",
+      "issued_at": "2026-10-23",
+      "public_at": "2026-10-23T23:59:59-04:00",
+      "source": "https://stockanalysis.com/stocks/scco/forecast/"
+    },
+    {
+      "analyst": "Caio Ribeiro",
+      "firm": "Bank of America Securities",
+      "field": "rating",
+      "value": "Sell",
+      "bucket": "Sell",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T23:59:59-04:00",
+      "source": "https://stockanalysis.com/stocks/scco/forecast/"
+    },
+    {
+      "analyst": "Alfonso Salazar",
+      "firm": "Scotiabank",
+      "field": "rating",
+      "value": "Sector Underperform",
+      "bucket": "Sell",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T23:59:59-04:00",
+      "source": "https://stockanalysis.com/stocks/scco/forecast/"
+    },
+    {
+      "analyst": "Carlos De Alba",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Underweight",
+      "bucket": "Sell",
+      "issued_at": "2026-10-07",
+      "public_at": "2026-10-07T23:59:59-04:00",
+      "source": "https://www.marketbeat.com/stocks/NYSE/SCCO/forecast/"
+    },
+    {
+      "analyst": "Myles Allsop",
+      "firm": "UBS",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-12-11",
+      "public_at": "2026-12-11T19:40:40Z",
+      "source": "https://finance.yahoo.com/quote/SCCO/analysis/"
+    },
+    {
+      "analyst": "Myles Allsop",
+      "firm": "UBS",
+      "field": "target",
+      "value": 160,
+      "issued_at": "2026-12-11",
+      "public_at": "2026-12-11T19:40:40Z",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/quote/SCCO/analysis/",
+      "source_prior": 180
+    }
+  ],
+  "valuation": {
+    "method": "Forward EPS x P/E (FY2027 EPS viewed at the 12-month target date, Nov 2027). US common-share listing, no ADR conversion. Anchor: Q3 2026 EPS $2.15 (record; net income about $1.8B, sales $4.7B), annualized near $8. Management gives 2027 production and capex guidance only with FY2026 results. EPS and multiples are my assumptions, not sourced forecasts; copper price strip for 2027 not sourced. Review 2026-12-04: no new company guidance found. Tia Maria start is now expected in the first half of 2028, which falls outside the earnings year valued here. A dated early-December copper price was not retrieved, so the Q3-level copper assumption is unverified for the move since Nov 13. Targets kept.",
+    "bear": 102.0,
+    "base": 160.0,
+    "bull": 220.0,
+    "cases": {
+      "bear": {
+        "driver": "Copper falls well below current levels and Peru grades keep output falling.",
+        "assumption": "EPS $6.00 at 17x",
+        "target": 102.0
+      },
+      "base": {
+        "driver": "Copper holds near Q3 levels, output about flat (Q3 mined copper 232,396 t, down 1.1%).",
+        "assumption": "EPS $8.00 at 20x",
+        "target": 160.0
+      },
+      "bull": {
+        "driver": "Copper strength persists and Mexico growth offsets Peru, supporting a premium multiple.",
+        "assumption": "EPS $10.00 at 22x",
+        "target": 220.0
+      }
+    },
+    "implied_by_close": "At base FY2027 EPS of $8.00 the $152.71 close implies 19.1x, against 20x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-04-15) is $184.16, which needs 23.0x on the same EPS and sits +15.8 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $8.00 (5.2 pp of the $152.71 close); a 5% change in base FY2027 EPS moves it by $8.00 (5.2 pp).",
+    "watch_metric": "Realized copper price and mined copper volume against the assumed $8 EPS run rate, plus 2027 production and capex guidance.",
+    "next_disclosure": "Q4 and FY2026 results with 2027 guidance, expected around late January 2027 (date not confirmed)."
   },
-  {
-   "analyst": "Myles Allsop",
-   "firm": "UBS",
-   "field": "rating",
-   "value": "Neutral",
-   "bucket": "Hold",
-   "issued_at": "2026-11-10",
-   "public_at": "2026-11-10T23:59:59-05:00",
-   "source": "https://www.streetinsider.com/"
-  },
-  {
-   "analyst": "Richard Garchitorena",
-   "firm": "Barclays",
-   "field": "rating",
-   "value": "Underweight",
-   "bucket": "Sell",
-   "issued_at": "2026-10-26",
-   "public_at": "2026-10-26T23:59:59-04:00",
-   "source": "https://stockanalysis.com/stocks/scco/forecast/"
-  },
-  {
-   "analyst": "Timna Tanners",
-   "firm": "Wells Fargo",
-   "field": "rating",
-   "value": "Equal Weight",
-   "bucket": "Hold",
-   "issued_at": "2026-10-23",
-   "public_at": "2026-10-23T23:59:59-04:00",
-   "source": "https://stockanalysis.com/stocks/scco/forecast/"
-  },
-  {
-   "analyst": "Caio Ribeiro",
-   "firm": "Bank of America Securities",
-   "field": "rating",
-   "value": "Sell",
-   "bucket": "Sell",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://stockanalysis.com/stocks/scco/forecast/"
-  },
-  {
-   "analyst": "Alfonso Salazar",
-   "firm": "Scotiabank",
-   "field": "rating",
-   "value": "Sector Underperform",
-   "bucket": "Sell",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://stockanalysis.com/stocks/scco/forecast/"
-  },
-  {
-   "analyst": "Carlos De Alba",
-   "firm": "Morgan Stanley",
-   "field": "rating",
-   "value": "Underweight",
-   "bucket": "Sell",
-   "issued_at": "2026-10-07",
-   "public_at": "2026-10-07T23:59:59-04:00",
-   "source": "https://www.marketbeat.com/stocks/NYSE/SCCO/forecast/"
-  }
- ],
- "valuation": {
-  "method": "Forward EPS x P/E (FY2027 EPS viewed at the 12-month target date, Nov 2027). US common-share listing, no ADR conversion. Anchor: Q3 2026 EPS $2.15 (record; net income about $1.8B, sales $4.7B), annualized near $8. Management gives 2027 production and capex guidance only with FY2026 results. EPS and multiples are my assumptions, not sourced forecasts; copper price strip for 2027 not sourced. Review 2026-12-04: no new company guidance found. Tia Maria start is now expected in the first half of 2028, which falls outside the earnings year valued here. A dated early-December copper price was not retrieved, so the Q3-level copper assumption is unverified for the move since Nov 13. Targets kept.",
-  "bear": 102.0,
-  "base": 160.0,
-  "bull": 220.0,
-  "cases": {
-   "bear": {
-    "driver": "Copper falls well below current levels and Peru grades keep output falling.",
-    "assumption": "EPS $6.00 at 17x",
-    "target": 102.0
-   },
-   "base": {
-    "driver": "Copper holds near Q3 levels, output about flat (Q3 mined copper 232,396 t, down 1.1%).",
-    "assumption": "EPS $8.00 at 20x",
-    "target": 160.0
-   },
-   "bull": {
-    "driver": "Copper strength persists and Mexico growth offsets Peru, supporting a premium multiple.",
-    "assumption": "EPS $10.00 at 22x",
-    "target": 220.0
-   }
-  },
-  "implied_by_close": "At base FY2027 EPS of $8.00 the $152.71 close implies 19.1x, against 20x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-04-15) is $184.16, which needs 23.0x on the same EPS and sits +15.8 pp from the base-case return.",
-  "sensitivity": "One turn of the multiple moves the base target by $8.00 (5.2 pp of the $152.71 close); a 5% change in base FY2027 EPS moves it by $8.00 (5.2 pp).",
-  "watch_metric": "Realized copper price and mined copper volume against the assumed $8 EPS run rate, plus 2027 production and capex guidance.",
-  "next_disclosure": "Q4 and FY2026 results with 2027 guidance, expected around late January 2027 (date not confirmed)."
- },
- "dividend_per_share": null,
- "analyst_notes": "Six named, dated analyst calls verified through Nov 2026: UBS (Myles Allsop) upgraded to Neutral with  PT on 2026-11-10; Barclays (Richard Garchitorena) maintained Underweight with  PT on 2026-10-26; Wells Fargo (Timna Tanners) maintained Equal Weight with  PT on 2026-10-23 (prior verified call  on 2026-04-15); Bank of America (Caio Ribeiro) maintained Sell with  PT on 2026-10-21; Scotiabank (Alfonso Salazar) maintained Sector Underperform/Sell with  PT on 2026-10-21; Morgan Stanley (Carlos De Alba) maintained Underweight with .22 PT on 2026-10-07. Consensus skews Sell/Reduce with average 12-month targets around -.",
- "sources": [
-  {
-   "label": "Wells Fargo cuts SCCO target",
-   "url": "https://finance.yahoo.com/markets/commodities/articles/wells-fargo-cuts-southern-copper-071047230.html",
-   "supports": "Wells Fargo target and rating"
-  },
-  {
-   "label": "SCCO Q3 2026 earnings",
-   "url": "https://www.allinvestview.com/earnings/SCCO/q3-2026/",
-   "supports": "Q3 EPS $2.15, revenue"
-  },
-  {
-   "label": "SCCO Q3 2026 net income",
-   "url": "https://capital.com/en-ae/news/southern-copper-3q26-net-income-jumps-63-year-over-year",
-   "supports": "net income growth"
-  },
-  {
-   "label": "SCCO forecast",
-   "url": "https://stockanalysis.com/stocks/scco/forecast/",
-   "supports": "consensus target range"
-  },
-  {
-   "label": "Southern Copper record quarterly profit",
-   "url": "https://www.valuethemarkets.com/news/southern-copper-nyse-scco-posts-record-quarterly-profit",
-   "supports": "Q3 result and Tia Maria timing"
-  }
- ]
+  "dividend_per_share": null,
+  "analyst_notes": "Six named, dated analyst calls verified through Nov 2026: UBS (Myles Allsop) upgraded to Neutral with  PT on 2026-11-10; Barclays (Richard Garchitorena) maintained Underweight with  PT on 2026-10-26; Wells Fargo (Timna Tanners) maintained Equal Weight with  PT on 2026-10-23 (prior verified call  on 2026-04-15); Bank of America (Caio Ribeiro) maintained Sell with  PT on 2026-10-21; Scotiabank (Alfonso Salazar) maintained Sector Underperform/Sell with  PT on 2026-10-21; Morgan Stanley (Carlos De Alba) maintained Underweight with .22 PT on 2026-10-07. Consensus skews Sell/Reduce with average 12-month targets around -.",
+  "sources": [
+    {
+      "label": "Wells Fargo cuts SCCO target",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/wells-fargo-cuts-southern-copper-071047230.html",
+      "supports": "Wells Fargo target and rating"
+    },
+    {
+      "label": "SCCO Q3 2026 earnings",
+      "url": "https://www.allinvestview.com/earnings/SCCO/q3-2026/",
+      "supports": "Q3 EPS $2.15, revenue"
+    },
+    {
+      "label": "SCCO Q3 2026 net income",
+      "url": "https://capital.com/en-ae/news/southern-copper-3q26-net-income-jumps-63-year-over-year",
+      "supports": "net income growth"
+    },
+    {
+      "label": "SCCO forecast",
+      "url": "https://stockanalysis.com/stocks/scco/forecast/",
+      "supports": "consensus target range"
+    },
+    {
+      "label": "Southern Copper record quarterly profit",
+      "url": "https://www.valuethemarkets.com/news/southern-copper-nyse-scco-posts-record-quarterly-profit",
+      "supports": "Q3 result and Tia Maria timing"
+    }
+  ]
 }

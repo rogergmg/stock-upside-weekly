@@ -1,101 +1,143 @@
 {
- "issuer_id": "The Southern Company",
- "symbol": "SO",
- "researched_at": "2026-12-04",
- "research_close": {
-  "close": 95.82,
-  "close_date": "2026-12-04"
- },
- "currency": "USD",
- "earnings_at": "2026-11-05T07:30:00-05:00",
- "coverage": "partial",
- "events": [
-  {
-   "analyst": "Shelby Tucker",
-   "firm": "TD Cowen",
-   "field": "target",
-   "value": 112,
-   "source_prior": 108,
-   "issued_at": "2026-03-06",
-   "public_at": "2026-03-06T23:59:59-05:00",
-   "horizon_months": null,
-   "source": "https://finance.yahoo.com/news/southern-company-price-target-raised-173612455.html"
+  "issuer_id": "The Southern Company",
+  "symbol": "SO",
+  "researched_at": "2026-12-04",
+  "research_close": {
+    "close": 95.82,
+    "close_date": "2026-12-04"
   },
-  {
-   "analyst": "Shelby Tucker",
-   "firm": "TD Cowen",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-03-06",
-   "public_at": "2026-03-06T23:59:59-05:00",
-   "source": "https://finance.yahoo.com/news/southern-company-price-target-raised-173612455.html"
+  "currency": "USD",
+  "earnings_at": "2026-11-05T07:30:00-05:00",
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Shelby Tucker",
+      "firm": "TD Cowen",
+      "field": "target",
+      "value": 112,
+      "source_prior": 108,
+      "issued_at": "2026-03-06",
+      "public_at": "2026-03-06T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/news/southern-company-price-target-raised-173612455.html"
+    },
+    {
+      "analyst": "Shelby Tucker",
+      "firm": "TD Cowen",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-03-06",
+      "public_at": "2026-03-06T23:59:59-05:00",
+      "source": "https://finance.yahoo.com/news/southern-company-price-target-raised-173612455.html"
+    },
+    {
+      "analyst": "James Thalacker",
+      "firm": "BMO Capital",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-09",
+      "public_at": "2026-11-09T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/so/forecast/"
+    },
+    {
+      "analyst": "Keybanc Research",
+      "firm": "Keybanc",
+      "field": "rating",
+      "value": "Underweight",
+      "bucket": "Sell",
+      "issued_at": "2026-12-09",
+      "public_at": "2026-12-09T13:28:54Z",
+      "source": "https://finance.yahoo.com/quote/SO/analysis/"
+    },
+    {
+      "analyst": "Keybanc Research",
+      "firm": "Keybanc",
+      "field": "target",
+      "value": 80,
+      "issued_at": "2026-12-09",
+      "public_at": "2026-12-09T13:28:54Z",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/quote/SO/analysis/",
+      "source_prior": 74
+    },
+    {
+      "analyst": "Citigroup Research",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-08",
+      "public_at": "2026-12-08T19:23:04Z",
+      "source": "https://finance.yahoo.com/quote/SO/analysis/"
+    },
+    {
+      "analyst": "Citigroup Research",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 111,
+      "issued_at": "2026-12-08",
+      "public_at": "2026-12-08T19:23:04Z",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/quote/SO/analysis/",
+      "source_prior": 104
+    }
+  ],
+  "valuation": {
+    "method": "Forward adjusted EPS x P/E. Each case uses FY2027 adjusted EPS (the year an investor at the 2027-11-18 target date is pricing). Anchors: Q3 2026 adjusted EPS $1.94, nine-month adjusted EPS $4.40, 2026 adjusted EPS outlook raised to $4.70 (from $4.50-4.60), management guiding 8-9% adjusted EPS growth through 2028 and expecting to raise the upper end of 2027-2028 ranges; about 1,157 million average shares in Q3 2026. The exact 2027 guidance range was not retrieved, so FY2027 EPS values are our assumptions off the $4.70 base. Multiples are judgement against regulated-utility forward ranges, not broker targets. Listing is a US common share in USD, so no ADR or FX conversion applies. Review 2026-12-04: the Nov 17 8-K is an other-events filing with no guidance change. Targets kept.",
+    "bear": 82.45,
+    "base": 95.95,
+    "bull": 105.6,
+    "cases": {
+      "bear": {
+        "driver": "Data-center load ramp slips, rate-case outcomes and rising financing costs trim growth, and utility multiples compress",
+        "assumption": "FY2027 adjusted EPS $4.85 (+3% on 2026) at 17x",
+        "target": 82.45
+      },
+      "base": {
+        "driver": "Delivery of 2026 guidance and about 7.5% growth into 2027 on rate base growth and data-center demand, within the 8-9% company path",
+        "assumption": "FY2027 adjusted EPS $5.05 at 19x",
+        "target": 95.95
+      },
+      "bull": {
+        "driver": "8-9% growth path met with upper-end guidance raises and data-center capital upside, supporting a premium multiple",
+        "assumption": "FY2027 adjusted EPS $5.15 at 20.5x",
+        "target": 105.6
+      }
+    },
+    "implied_by_close": "At base FY2027 adjusted EPS of $5.05 the $95.82 close implies 19.0x, against 19x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-03-06) is $112.00, which needs 22.2x on the same EPS and sits +16.8 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $5.05 (5.3 pp of the $95.82 close); a 5% change in base FY2027 adjusted EPS moves it by $4.80 (5.0 pp).",
+    "watch_metric": "Adjusted EPS growth versus the 8-9% path, with weather-normalized sales growth (3.5% in Q3 2026) and data-center usage (up 59% in Q3) as leading indicators.",
+    "next_disclosure": "Q4 and full-year 2026 results, expected around February 2027 (date not yet announced), where 2027 guidance will be updated."
   },
-  {
-   "analyst": "James Thalacker",
-   "firm": "BMO Capital",
-   "field": "rating",
-   "value": "Outperform",
-   "bucket": "Buy",
-   "issued_at": "2026-11-09",
-   "public_at": "2026-11-09T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/so/forecast/"
-  }
- ],
- "valuation": {
-  "method": "Forward adjusted EPS x P/E. Each case uses FY2027 adjusted EPS (the year an investor at the 2027-11-18 target date is pricing). Anchors: Q3 2026 adjusted EPS $1.94, nine-month adjusted EPS $4.40, 2026 adjusted EPS outlook raised to $4.70 (from $4.50-4.60), management guiding 8-9% adjusted EPS growth through 2028 and expecting to raise the upper end of 2027-2028 ranges; about 1,157 million average shares in Q3 2026. The exact 2027 guidance range was not retrieved, so FY2027 EPS values are our assumptions off the $4.70 base. Multiples are judgement against regulated-utility forward ranges, not broker targets. Listing is a US common share in USD, so no ADR or FX conversion applies. Review 2026-12-04: the Nov 17 8-K is an other-events filing with no guidance change. Targets kept.",
-  "bear": 82.45,
-  "base": 95.95,
-  "bull": 105.6,
-  "cases": {
-   "bear": {
-    "driver": "Data-center load ramp slips, rate-case outcomes and rising financing costs trim growth, and utility multiples compress",
-    "assumption": "FY2027 adjusted EPS $4.85 (+3% on 2026) at 17x",
-    "target": 82.45
-   },
-   "base": {
-    "driver": "Delivery of 2026 guidance and about 7.5% growth into 2027 on rate base growth and data-center demand, within the 8-9% company path",
-    "assumption": "FY2027 adjusted EPS $5.05 at 19x",
-    "target": 95.95
-   },
-   "bull": {
-    "driver": "8-9% growth path met with upper-end guidance raises and data-center capital upside, supporting a premium multiple",
-    "assumption": "FY2027 adjusted EPS $5.15 at 20.5x",
-    "target": 105.6
-   }
-  },
-  "implied_by_close": "At base FY2027 adjusted EPS of $5.05 the $95.82 close implies 19.0x, against 19x in the base case. The median of 1 named targets on file (latest per analyst, newest 2026-03-06) is $112.00, which needs 22.2x on the same EPS and sits +16.8 pp from the base-case return.",
-  "sensitivity": "One turn of the multiple moves the base target by $5.05 (5.3 pp of the $95.82 close); a 5% change in base FY2027 adjusted EPS moves it by $4.80 (5.0 pp).",
-  "watch_metric": "Adjusted EPS growth versus the 8-9% path, with weather-normalized sales growth (3.5% in Q3 2026) and data-center usage (up 59% in Q3) as leading indicators.",
-  "next_disclosure": "Q4 and full-year 2026 results, expected around February 2027 (date not yet announced), where 2027 guidance will be updated."
- },
- "dividend_per_share": null,
- "analyst_notes": "Two named analyst calls in the last 12 months have verifiable dates: TD Cowen's Shelby Tucker raised to $112 from $108 (Buy) on 6 Mar 2026 (before Q3 earnings), and BMO Capital's James Thalacker reiterated Outperform and raised to $99 from $98 on 9 Nov 2026. Other November 2026 updates (Truist $98, Morgan Stanley $90, Jefferies $102, Raymond James $104, Scotiabank $93) lacked exact single-day dates in retrieved sources and are excluded.",
- "sources": [
-  {
-   "label": "Southern Company Q3 2026 earnings release",
-   "url": "https://finviz.com/news/416808/southern-company-reports-third-quarter-2026-earnings",
-   "supports": "Q3 and 9M adjusted EPS, share count, release date"
-  },
-  {
-   "label": "Q3 2026 earnings call highlights",
-   "url": "https://www.gurufocus.com/news/9177976",
-   "supports": "2026 outlook raise, growth guidance, data-center demand"
-  },
-  {
-   "label": "Southern raises 2026 adjusted EPS outlook to $4.70",
-   "url": "https://www.securities.io/southern-company-lifts-2026-adjusted-eps-outlook-to-4-70/",
-   "supports": "2026 adjusted EPS $4.70"
-  },
-  {
-   "label": "TD Cowen price target raise",
-   "url": "https://finance.yahoo.com/news/southern-company-price-target-raised-173612455.html",
-   "supports": "TD Cowen target and rating"
-  },
-  {
-   "label": "StockAnalysis SO analyst forecast",
-   "url": "https://stockanalysis.com/stocks/so/forecast/",
-   "supports": "BMO Capital target and rating"
-  }
- ]
+  "dividend_per_share": null,
+  "analyst_notes": "Two named analyst calls in the last 12 months have verifiable dates: TD Cowen's Shelby Tucker raised to $112 from $108 (Buy) on 6 Mar 2026 (before Q3 earnings), and BMO Capital's James Thalacker reiterated Outperform and raised to $99 from $98 on 9 Nov 2026. Other November 2026 updates (Truist $98, Morgan Stanley $90, Jefferies $102, Raymond James $104, Scotiabank $93) lacked exact single-day dates in retrieved sources and are excluded.",
+  "sources": [
+    {
+      "label": "Southern Company Q3 2026 earnings release",
+      "url": "https://finviz.com/news/416808/southern-company-reports-third-quarter-2026-earnings",
+      "supports": "Q3 and 9M adjusted EPS, share count, release date"
+    },
+    {
+      "label": "Q3 2026 earnings call highlights",
+      "url": "https://www.gurufocus.com/news/9177976",
+      "supports": "2026 outlook raise, growth guidance, data-center demand"
+    },
+    {
+      "label": "Southern raises 2026 adjusted EPS outlook to $4.70",
+      "url": "https://www.securities.io/southern-company-lifts-2026-adjusted-eps-outlook-to-4-70/",
+      "supports": "2026 adjusted EPS $4.70"
+    },
+    {
+      "label": "TD Cowen price target raise",
+      "url": "https://finance.yahoo.com/news/southern-company-price-target-raised-173612455.html",
+      "supports": "TD Cowen target and rating"
+    },
+    {
+      "label": "StockAnalysis SO analyst forecast",
+      "url": "https://stockanalysis.com/stocks/so/forecast/",
+      "supports": "BMO Capital target and rating"
+    }
+  ]
 }

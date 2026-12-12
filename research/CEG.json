@@ -1,150 +1,192 @@
 {
- "issuer_id": "Constellation Energy Corporation",
- "symbol": "CEG",
- "researched_at": "2026-12-04",
- "research_close": {
-  "close": 248.05,
-  "close_date": "2026-12-04"
- },
- "currency": "USD",
- "earnings_at": null,
- "coverage": "partial",
- "events": [
-  {
-   "field": "rating",
-   "analyst": "David Arcaro",
-   "firm": "Morgan Stanley",
-   "bucket": "Buy",
-   "value": "Buy",
-   "issued_at": "2026-11-23",
-   "public_at": "2026-11-23T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  "issuer_id": "Constellation Energy Corporation",
+  "symbol": "CEG",
+  "researched_at": "2026-12-04",
+  "research_close": {
+    "close": 248.05,
+    "close_date": "2026-12-04"
   },
-  {
-   "field": "rating",
-   "analyst": "Carly Davenport",
-   "firm": "Goldman Sachs",
-   "bucket": "Hold",
-   "value": "Hold",
-   "issued_at": "2026-11-20",
-   "public_at": "2026-11-20T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+  "currency": "USD",
+  "earnings_at": null,
+  "coverage": "partial",
+  "events": [
+    {
+      "field": "rating",
+      "analyst": "David Arcaro",
+      "firm": "Morgan Stanley",
+      "bucket": "Buy",
+      "value": "Buy",
+      "issued_at": "2026-11-23",
+      "public_at": "2026-11-23T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+    },
+    {
+      "field": "rating",
+      "analyst": "Carly Davenport",
+      "firm": "Goldman Sachs",
+      "bucket": "Hold",
+      "value": "Hold",
+      "issued_at": "2026-11-20",
+      "public_at": "2026-11-20T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+    },
+    {
+      "field": "rating",
+      "analyst": "Nicholas Campanella",
+      "firm": "Barclays",
+      "bucket": "Buy",
+      "value": "Buy",
+      "issued_at": "2026-11-19",
+      "public_at": "2026-11-19T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+    },
+    {
+      "field": "rating",
+      "analyst": "Sunaina Ocalan",
+      "firm": "Bernstein",
+      "bucket": "Buy",
+      "value": "Buy",
+      "issued_at": "2026-11-17",
+      "public_at": "2026-11-17T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+    },
+    {
+      "field": "rating",
+      "analyst": "Rinny Singh",
+      "firm": "Bank of America Securities",
+      "bucket": "Buy",
+      "value": "Buy",
+      "issued_at": "2026-11-17",
+      "public_at": "2026-11-17T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+    },
+    {
+      "field": "rating",
+      "analyst": "James Thalacker",
+      "firm": "BMO Capital",
+      "bucket": "Buy",
+      "value": "Buy",
+      "issued_at": "2026-11-16",
+      "public_at": "2026-11-16T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+    },
+    {
+      "field": "rating",
+      "analyst": "Mark Jarvi",
+      "firm": "CIBC",
+      "bucket": "Buy",
+      "value": "Buy",
+      "issued_at": "2026-11-10",
+      "public_at": "2026-11-10T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+    },
+    {
+      "field": "rating",
+      "analyst": "Nicholas Amicucci",
+      "firm": "Evercore ISI",
+      "bucket": "Buy",
+      "value": "Buy",
+      "issued_at": "2026-11-10",
+      "public_at": "2026-11-10T23:59:59-05:00",
+      "source": "https://stockanalysis.com/stocks/ceg/ratings/"
+    },
+    {
+      "analyst": "Citigroup Research",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-12-10",
+      "public_at": "2026-12-10T18:44:10Z",
+      "source": "https://finance.yahoo.com/quote/CEG/analysis/"
+    },
+    {
+      "analyst": "Citigroup Research",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 292,
+      "issued_at": "2026-12-10",
+      "public_at": "2026-12-10T18:44:10Z",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/quote/CEG/analysis/",
+      "source_prior": 297
+    },
+    {
+      "analyst": "Keybanc Research",
+      "firm": "Keybanc",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-12-09",
+      "public_at": "2026-12-09T13:19:42Z",
+      "source": "https://finance.yahoo.com/quote/CEG/analysis/"
+    },
+    {
+      "analyst": "Keybanc Research",
+      "firm": "Keybanc",
+      "field": "target",
+      "value": 308,
+      "issued_at": "2026-12-09",
+      "public_at": "2026-12-09T13:19:42Z",
+      "horizon_months": null,
+      "source": "https://finance.yahoo.com/quote/CEG/analysis/",
+      "source_prior": 321
+    }
+  ],
+  "valuation": {
+    "method": "Forward adjusted operating EPS x P/E. Each case uses FY2027 adjusted operating EPS (the year priced at the 2027-11-18 target date). Anchors: Q3 2026 adjusted operating EPS $5.06; 2026 guidance narrowed to $12.50-12.80 (midpoint $12.65); company will refresh 2027-2028 guidance with year-end results. FY2027 EPS values are our assumptions off the 2026 midpoint; multiples are judgement against merchant-nuclear/IPP ranges, not broker targets. US common share in USD, so no ADR or FX conversion applies. Review 2026-12-04: no guidance change found after the Nov 9 Q3 report (FY2026 adjusted operating EPS $12.50-12.80). On Nov 25 Constellation completed the required sale of about 4.4 GW of PJM gas assets to LS Power. Operating assumptions and multiples kept; the share price fell from $280.20 to $248.05.",
+    "bear": 204.8,
+    "base": 290.0,
+    "bull": 379.5,
+    "cases": {
+      "bear": {
+        "driver": "Lower power prices and contract repricing flatten earnings; multiple compresses as AI-load enthusiasm fades",
+        "assumption": "FY2027 adjusted EPS $12.80 (+1%) at 16x",
+        "target": 204.8
+      },
+      "base": {
+        "driver": "Nuclear uprates, Calpine integration and data-center contracts lift earnings",
+        "assumption": "FY2027 adjusted EPS $14.50 (+14.6%) at 20x",
+        "target": 290.0
+      },
+      "bull": {
+        "driver": "Additional hyperscaler contracts at premium prices and 2027-28 guidance above expectations",
+        "assumption": "FY2027 adjusted EPS $16.50 (+30%) at 23x",
+        "target": 379.5
+      }
+    },
+    "implied_by_close": "At base FY2027 adjusted EPS of $14.50 the $248.05 close implies 17.1x, against 20x in the base case. No named analyst target from the last 12 months is on file.",
+    "sensitivity": "One turn of the multiple moves the base target by $14.50 (5.8 pp of the $248.05 close); a 5% change in base FY2027 adjusted EPS moves it by $14.50 (5.8 pp).",
+    "watch_metric": "2027 adjusted operating EPS guidance versus the $14.50 base and the 2026 result against the $12.50-12.80 range.",
+    "next_disclosure": "Q4 and full-year 2026 results with refreshed 2027-2028 guidance, expected around February 2027 (date not announced)."
   },
-  {
-   "field": "rating",
-   "analyst": "Nicholas Campanella",
-   "firm": "Barclays",
-   "bucket": "Buy",
-   "value": "Buy",
-   "issued_at": "2026-11-19",
-   "public_at": "2026-11-19T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
-  },
-  {
-   "field": "rating",
-   "analyst": "Sunaina Ocalan",
-   "firm": "Bernstein",
-   "bucket": "Buy",
-   "value": "Buy",
-   "issued_at": "2026-11-17",
-   "public_at": "2026-11-17T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
-  },
-  {
-   "field": "rating",
-   "analyst": "Rinny Singh",
-   "firm": "Bank of America Securities",
-   "bucket": "Buy",
-   "value": "Buy",
-   "issued_at": "2026-11-17",
-   "public_at": "2026-11-17T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
-  },
-  {
-   "field": "rating",
-   "analyst": "James Thalacker",
-   "firm": "BMO Capital",
-   "bucket": "Buy",
-   "value": "Buy",
-   "issued_at": "2026-11-16",
-   "public_at": "2026-11-16T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
-  },
-  {
-   "field": "rating",
-   "analyst": "Mark Jarvi",
-   "firm": "CIBC",
-   "bucket": "Buy",
-   "value": "Buy",
-   "issued_at": "2026-11-10",
-   "public_at": "2026-11-10T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
-  },
-  {
-   "field": "rating",
-   "analyst": "Nicholas Amicucci",
-   "firm": "Evercore ISI",
-   "bucket": "Buy",
-   "value": "Buy",
-   "issued_at": "2026-11-10",
-   "public_at": "2026-11-10T23:59:59-05:00",
-   "source": "https://stockanalysis.com/stocks/ceg/ratings/"
-  }
- ],
- "valuation": {
-  "method": "Forward adjusted operating EPS x P/E. Each case uses FY2027 adjusted operating EPS (the year priced at the 2027-11-18 target date). Anchors: Q3 2026 adjusted operating EPS $5.06; 2026 guidance narrowed to $12.50-12.80 (midpoint $12.65); company will refresh 2027-2028 guidance with year-end results. FY2027 EPS values are our assumptions off the 2026 midpoint; multiples are judgement against merchant-nuclear/IPP ranges, not broker targets. US common share in USD, so no ADR or FX conversion applies. Review 2026-12-04: no guidance change found after the Nov 9 Q3 report (FY2026 adjusted operating EPS $12.50-12.80). On Nov 25 Constellation completed the required sale of about 4.4 GW of PJM gas assets to LS Power. Operating assumptions and multiples kept; the share price fell from $280.20 to $248.05.",
-  "bear": 204.8,
-  "base": 290.0,
-  "bull": 379.5,
-  "cases": {
-   "bear": {
-    "driver": "Lower power prices and contract repricing flatten earnings; multiple compresses as AI-load enthusiasm fades",
-    "assumption": "FY2027 adjusted EPS $12.80 (+1%) at 16x",
-    "target": 204.8
-   },
-   "base": {
-    "driver": "Nuclear uprates, Calpine integration and data-center contracts lift earnings",
-    "assumption": "FY2027 adjusted EPS $14.50 (+14.6%) at 20x",
-    "target": 290.0
-   },
-   "bull": {
-    "driver": "Additional hyperscaler contracts at premium prices and 2027-28 guidance above expectations",
-    "assumption": "FY2027 adjusted EPS $16.50 (+30%) at 23x",
-    "target": 379.5
-   }
-  },
-  "implied_by_close": "At base FY2027 adjusted EPS of $14.50 the $248.05 close implies 17.1x, against 20x in the base case. No named analyst target from the last 12 months is on file.",
-  "sensitivity": "One turn of the multiple moves the base target by $14.50 (5.8 pp of the $248.05 close); a 5% change in base FY2027 adjusted EPS moves it by $14.50 (5.8 pp).",
-  "watch_metric": "2027 adjusted operating EPS guidance versus the $14.50 base and the 2026 result against the $12.50-12.80 range.",
-  "next_disclosure": "Q4 and full-year 2026 results with refreshed 2027-2028 guidance, expected around February 2027 (date not announced)."
- },
- "dividend_per_share": null,
- "analyst_notes": "Eight named analysts issued ratings from November 10 to 23. Seven were Buy and one was Hold on the provider scale.",
- "sources": [
-  {
-   "label": "Constellation Q3 2026 results",
-   "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
-   "supports": "Q3 EPS, 2026 guidance"
-  },
-  {
-   "label": "Constellation Q3 2026 results (Finviz)",
-   "url": "https://finviz.com/news/418842/constellation-reports-third-quarter-2026-results",
-   "supports": "Q3 EPS, guidance"
-  },
-  {
-   "label": "Raises 2026 earnings outlook after Q3 beat",
-   "url": "https://stocktwits.com/news-articles/markets/equity/constellation-energy-raises-2026-earnings-outlook-after-q3-beat-ceo-highlights-growing-demand-for-reliable-power/cNGrQIqR9ew",
-   "supports": "guidance raise"
-  },
-  {
-   "label": "CEG dated analyst ratings",
-   "url": "https://stockanalysis.com/stocks/ceg/ratings/",
-   "supports": "Named analysts, firms, issue dates and provider rating labels."
-  },
-  {
-   "label": "Constellation completes PJM divestiture (Nov 2026)",
-   "url": "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
-   "supports": "Nov 25 sale of about 4.4 GW"
-  }
- ]
+  "dividend_per_share": null,
+  "analyst_notes": "Eight named analysts issued ratings from November 10 to 23. Seven were Buy and one was Hold on the provider scale.",
+  "sources": [
+    {
+      "label": "Constellation Q3 2026 results",
+      "url": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+      "supports": "Q3 EPS, 2026 guidance"
+    },
+    {
+      "label": "Constellation Q3 2026 results (Finviz)",
+      "url": "https://finviz.com/news/418842/constellation-reports-third-quarter-2026-results",
+      "supports": "Q3 EPS, guidance"
+    },
+    {
+      "label": "Raises 2026 earnings outlook after Q3 beat",
+      "url": "https://stocktwits.com/news-articles/markets/equity/constellation-energy-raises-2026-earnings-outlook-after-q3-beat-ceo-highlights-growing-demand-for-reliable-power/cNGrQIqR9ew",
+      "supports": "guidance raise"
+    },
+    {
+      "label": "CEG dated analyst ratings",
+      "url": "https://stockanalysis.com/stocks/ceg/ratings/",
+      "supports": "Named analysts, firms, issue dates and provider rating labels."
+    },
+    {
+      "label": "Constellation completes PJM divestiture (Nov 2026)",
+      "url": "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
+      "supports": "Nov 25 sale of about 4.4 GW"
+    }
+  ]
 }

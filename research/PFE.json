@@ -1,10 +1,10 @@
 {
   "issuer_id": "Pfizer Inc.",
   "symbol": "PFE",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 28.86,
-    "close_date": "2026-12-04"
+    "close": 25.79,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-11-03T05:45:00-05:00",
@@ -259,35 +259,40 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E. Each case uses FY2027 adjusted diluted EPS, the year an investor at the November 2027 target date would be pricing, times a P/E. Anchor: FY2026 adjusted EPS guidance $2.95-$3.05 (midpoint $3.00, raised from $2.80-$3.00 on 2026-11-03), which absorbs about $0.10 per share from the $650M Innovent acquired IPR&D charge; underlying FY2026 is about $3.10. Scenario EPS is that base less stated loss-of-exclusivity erosion, offset by the $2.5B of net productivity savings Pfizer plans for 2027-2029. Per-share figures are on the USD listing of the ordinary share (no ADR conversion). Targets are price-only; dividend shown separately. Review 2026-12-04: SEC filing index and dated headlines through Dec 4 show no new results or guidance since the last review. Targets kept.",
-    "bear": 27.0,
-    "base": 33.0,
-    "bull": 39.0,
+    "method": "Forward Adjusted Diluted EPS x P/E on FY2027 adjusted diluted EPS viewed at the Dec 2027 target date. Anchored on Pfizer's Dec 15, 2026 Form 8-K (Exhibit 99.1) releasing official FY2027 guidance: revenue $58.0-$61.0B (~20% operational growth in launched/acquired products offset by ~$5.0B LOE headwind), adjusted SI&A $12.0-$13.0B, adjusted R&D $11.0-$12.0B, ~15% adjusted tax rate, ~5.79B weighted-average shares (no buybacks assumed), and adjusted diluted EPS $2.70-$2.90 (midpoint $2.80). FY2026 guidance was reaffirmed ($62.0-$64.0B revenue, $2.95-$3.05 adjusted EPS including ~$0.05 Starna Therapeutics IPR&D charge). Review 2026-12-18: base FY2027 EPS lowered from $3.00 to $2.80 (guidance midpoint) and multiples trimmed slightly; targets moved down.",
+    "bear": 23.4,
+    "base": 29.4,
+    "bull": 34.5,
     "cases": {
       "bear": {
-        "driver": "Loss-of-exclusivity erosion outruns cost savings and the multiple stays near today's level",
-        "assumption": "FY2027 adjusted EPS $2.70 (about 13% below underlying FY2026 near $3.10) at 10x",
-        "target": 27.0
+        "driver": "LOE erosion exceeds the ~$5.0B guide or COVID-19/pricing headwinds deepen, pushing EPS below the $2.70 guidance floor",
+        "assumption": "FY2027 adjusted EPS $2.60 at 9.0x",
+        "target": 23.4
       },
       "base": {
-        "driver": "Erosion is roughly offset by productivity savings and growth from launched products; revenue growth ex-Comirnaty and Paxlovid continues (Q3 up 7% operationally)",
-        "assumption": "FY2027 adjusted EPS $3.00 (flat to the guided FY2026 midpoint, which carries the one-time $0.10 charge) at 11x, a re-rating of about 1.4 turns from the 9.6x the close implies on the guided midpoint",
-        "target": 33.0
+        "driver": "Launched and acquired products grow ~20% operationally, offsetting most of the ~$5.0B LOE cliff alongside Cost Realignment savings to hit the FY2027 guidance midpoint",
+        "assumption": "FY2027 adjusted EPS $2.80 (midpoint of $2.70-$2.90 guide) at 10.5x",
+        "target": 29.4
       },
       "bull": {
-        "driver": "Pipeline and acquired products (including the Innovent deal) lift growth and the market pays for visible earnings durability",
-        "assumption": "FY2027 adjusted EPS $3.25 (underlying FY2026 plus about 5%) at 12x",
-        "target": 39.0
+        "driver": "New product launches and pipeline execution beat expectations while cost realignment drives operating leverage above the $2.90 high end",
+        "assumption": "FY2027 adjusted EPS $3.00 at 11.5x",
+        "target": 34.5
       }
     },
-    "implied_by_close": "At base FY2027 adjusted EPS of $3.00 the $28.86 close implies 9.6x, against 11x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-11-06) is $33.00, which needs 11.0x on the same EPS and sits +0.0 pp from the base-case return.",
-    "sensitivity": "One turn of the multiple moves the base target by $3.00 (10.4 pp of the $28.86 close); a 5% change in base FY2027 adjusted EPS moves it by $1.65 (5.7 pp).",
-    "watch_metric": "FY2027 adjusted EPS guidance (expected to be issued with the Q4 and FY2026 results, timing not stated in sources reviewed) versus the $3.00 base, together with revenue growth excluding Comirnaty and Paxlovid (7% operational in Q3 2026) and delivery of the $2.5B 2027-2029 productivity savings.",
-    "next_disclosure": "Q4 and full-year 2026 earnings release (date not in the sources reviewed). Pfizer said on 2026-11-04 it expects nearly all of the $7.2B net savings by end-2026; the FY2027 outlook has not been published as of 2026-11-13."
+    "implied_by_close": "At base FY2027 adjusted EPS of $2.80 the $25.79 close implies 9.2x, against 10.5x in the base case (+14.0% upside). The median of 9 latest targets on file is $33.00 (mean $30.89), which implies 11.8x on base EPS and sits +14.0 pp above the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $2.80 (10.9 pp of the $25.79 close); a 5% change in base FY2027 adjusted EPS ($0.14) moves it by $1.47 at 10.5x (5.7 pp).",
+    "watch_metric": "FY2027 revenue ($58.0-$61.0B guide) and adjusted EPS ($2.70-$2.90) execution, specifically ~20% operational growth in launched/acquired products against the ~$5.0B LOE headwind.",
+    "next_disclosure": "Q4 and full-year 2026 earnings release, expected late January or early February 2027."
   },
   "dividend_per_share": 1.72,
-  "analyst_notes": "Since the 2026-11-03 Q3 release, the named calls moved mostly up: Divan (Guggenheim) raised 31 to 33 with Buy, Zubkov (Freedom) raised 33 to 34 with Buy, Haider (Goldman) raised 26 to 28 but kept Hold, and Seigerman (BMO) set 35 Buy with no prior shown. Gould (Cantor) is Hold at 28 with no prior shown. Kraus (DZ Bank) cut to Hold, and Gerberry (BofA) reiterated Hold. Sources date the DZ Bank downgrade 2026-11-05 (StockAnalysis) and 2026-11-06 (MarketBeat); the event uses 11-05 and the discrepancy is unresolved. Named targets cluster at $28-$35 and sit about 4% below the $33 base, roughly 0.5 turn of P/E on $3.00 EPS, so the gap is a multiple call, not an EPS disagreement. The named sample is small (five targets, no horizon disclosures) and does not support an analyst-weighted target. Unnamed firm actions reported in aggregator snippets (Argus, Scotiabank, UBS, RBC, Citi) are excluded because the analyst could not be confirmed on a dated source.",
+  "analyst_notes": "Around Pfizer's Dec 15 FY2027 guidance release ($2.70-$2.90 adjusted EPS), Dec 10-17 updates were mixed: HSBC raised $30 to $35 (Buy), while BofA cut $28 to $27 (Neutral), Morgan Stanley cut $26 to $24 (Equal-Weight), and Argus cut $40 to $34 (Buy). Across 9 latest targets ($24 to $35, median $33.00; 6 Buy, 7 Hold, 1 Sell), the median sits 12% above our revised $29.40 base case (11.8x vs 10.5x). No call documents a 12-month horizon, so none enter a weighted target.",
   "sources": [
+    {
+      "label": "Pfizer Form 8-K Exhibit 99.1: FY2027 Financial Guidance (Dec 15, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000078003/000007800326000139/pfe-12152026xexh99.htm",
+      "supports": "FY2027 revenue ($58.0-$61.0B) and adjusted diluted EPS ($2.70-$2.90) guidance, ~$5.0B LOE headwind, 5.79B shares, FY2026 reaffirmation"
+    },
     {
       "label": "Pfizer Q3 2026 results article (release date 2026-11-03; FY2026 guidance; $7.3B dividends in 9M)",
       "url": "https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum",

@@ -1,10 +1,10 @@
 {
   "issuer_id": "Sandisk Corporation",
   "symbol": "SNDK",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 102.46,
-    "close_date": "2026-12-04"
+    "close": 92.32,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-10-29T16:05:00-04:00",
@@ -366,34 +366,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E on next-twelve-month non-GAAP EPS viewed at the 12-month target date (Dec 2027), post-split basis (8-for-1 split effective after close 2026-11-19; split-adjusted trading began 2026-11-20). Run-rate anchor: FQ2 FY27 guide of .88-.13 post-split non-GAAP EPS (- pre-split) on ~1,208M diluted shares (~.00 annualized). Cyclical memory multiple applied to near-peak earnings, incorporating Dec 2 UBS Global Tech & AI Conference commentary (~50% of FY27 output and ~2/3 of FY28 bit supply under LTAs with ~80% gross margin floors).",
+    "method": "Forward EPS x P/E on next-twelve-month non-GAAP EPS viewed at the 12-month target date (Dec 2027), post-split basis (8-for-1 split effective after close 2026-11-19; split-adjusted trading began 2026-11-20). Run-rate anchor: FQ2 FY27 guide of $6.88-$7.13 post-split non-GAAP EPS ($55-$57 pre-split) on ~1,208M diluted shares (~$28.00 annualized). Cyclical memory multiple applied to near-peak earnings, incorporating Dec 2 UBS Global Tech & AI Conference commentary (~50% of FY27 output and ~2/3 of FY28 bit supply under LTAs with ~80% gross margin floors). Review 2026-12-18: no new SEC filings or guidance changes; management presented at Dec 9-10 conferences and shares fell 9.9% late in the period after Micron flagged near-term NAND headwinds. Targets kept.",
     "bear": 68.75,
     "base": 142.5,
     "bull": 240.0,
     "cases": {
       "bear": {
         "driver": "NAND pricing rolls over in 2027 as Kioxia flagged slowing price gains; non-contract bits reprice down and gross margin falls toward the ~80% floor management cites only for contracted volume, then below",
-        "assumption": "Post-split NTM EPS .75 at 5.0x",
+        "assumption": "Post-split NTM EPS $13.75 at 5.0x",
         "target": 68.75
       },
       "base": {
         "driver": "Spot NAND softness remains disconnected from enterprise LTAs; ~2/3 of FY28 bits committed under long-term agreements keep earnings near but below the FQ2 run-rate; market keeps a peak-cycle multiple",
-        "assumption": "Post-split NTM EPS .75 at 6.0x",
+        "assumption": "Post-split NTM EPS $23.75 at 6.0x",
         "target": 142.5
       },
       "bull": {
         "driver": "AI datacenter SSD demand keeps supply tight through FY28 as datacenter share rises from ~50% toward 60%; datacenter revenue keeps compounding and margins hold ~85%",
-        "assumption": "Post-split NTM EPS .00 at 8.0x",
+        "assumption": "Post-split NTM EPS $30.00 at 8.0x",
         "target": 240.0
       }
     },
-    "implied_by_close": "At the Dec 4 post-split close of .46, the stock trades at ~3.7x the ~.00 annualized FQ2 guide and 4.3x base NTM EPS (.75); the split-adjusted Street sample mean (~) implies ~9.1x the annualized run-rate or ~.67 EPS at the base 6.0x.",
-    "sensitivity": "One turn of P/E moves the base target by .75 (about 23.2 pp of return); .00 of NTM EPS moves it by .00 (about 5.9 pp).",
+    "implied_by_close": "At the Dec 18 post-split close of $92.32, the stock trades at ~3.3x the ~$28.00 annualized FQ2 guide and 3.9x base NTM EPS ($23.75). The median of 11 active targets on file is $250.00 (mean $243.84), which implies 10.5x base NTM EPS ($23.75) or $41.67 EPS at 6.0x.",
+    "sensitivity": "One turn of P/E moves the base target by $23.75 (about 25.7 pp of the $92.32 close); $1.00 of NTM EPS moves it by $6.00 (about 6.5 pp).",
     "watch_metric": "Blended NAND average selling price and non-GAAP gross margin versus the 84.5-85.5% FQ2 guide, plus datacenter revenue growth and LTA coverage.",
-    "next_disclosure": "Nasdaq London Investor Conference (2026-12-09) and Barclays Global Tech Conference (2026-12-10), followed by fiscal Q2 2027 results expected late January 2027."
+    "next_disclosure": "Fiscal Q2 2027 results expected late January 2027."
   },
   "dividend_per_share": null,
-  "analyst_notes": "All pre-split target events (issued before 2026-11-20) have been divided by 8.0 to match the post-split share basis following the 8-for-1 split. Split-adjusted named targets in the sample cluster around .50-.50 (mean ~, ranging from Wells Fargo .50 to Bernstein .00), well above our .50 base case: the gap is mostly the multiple, since the Street is paying ~9.1x annualized run-rate EPS versus our 6.0x peak-cycle multiple. At the Dec 2 UBS Global Tech & AI Conference, CEO David Goeckeler and CFO Luis Visoso reiterated that spot NAND prices are disconnected from hyperscaler LTAs (~50% of FY27 and ~2/3 of FY28 bits contracted with ~80% GM floors). No broker horizon disclosure was verified, so these calls stay out of the weighted target.",
+  "analyst_notes": "Pre-split target events (issued before 2026-11-20) are on a post-split (1/8) basis. Between Dec 8 and Dec 17, four firms cut targets: JPMorgan to $281 (Overweight), Susquehanna to $275 from $340 (Positive), Cantor Fitzgerald to $170 from $200 (Overweight), and Wells Fargo to $100 from $163 (Equal-Weight). Active targets in the sample span $100 to $375 (median $250.00, 10 Buy and 3 Hold), well above our $142.50 base case because the Street applies ~10.5x versus our 6.0x peak-cycle multiple. No broker horizon disclosure was verified, so calls stay out of the weighted target.",
   "sources": [
     {
       "label": "Sandisk FQ1 FY2027 results release (Business Wire via Finviz)",

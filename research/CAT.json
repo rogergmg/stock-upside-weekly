@@ -1,10 +1,10 @@
 {
   "issuer_id": "Caterpillar Inc.",
   "symbol": "CAT",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 586.44,
-    "close_date": "2026-12-04"
+    "close": 571.11,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-10-29T06:00:00-04:00",
@@ -269,7 +269,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x justified P/E. FY2027 diluted EPS is the forward period an investor at the 12-month target date (Dec 2027) is pricing; the target is EPS x P/E. Q3 2026 reported diluted EPS was $7.13 (adjusted $7.20) per the release of Oct 29, 2026; no full-year EPS guidance was given, only sales growth in the mid-to-high teens, an adjusted operating margin near the bottom of the annual range (excluding IEEPA tariff recoveries), and ~$600M Q4 tariff headwinds. Consensus FY2027 EPS is about $32.25 to $32.26. Listing is NYSE common stock in USD, so no FX or ADR conversion applies. Dividend uses the $1.63 quarterly rate ($6.52 annualized).",
+    "method": "Forward EPS x justified P/E. FY2027 diluted EPS is the forward period an investor at the 12-month target date (Dec 2027) is pricing; the target is EPS x P/E. Q3 2026 reported diluted EPS was $7.13 (adjusted $7.20) per the release of Oct 29, 2026; full-year 2026 outlook implies mid-to-high teens sales growth, adjusted operating margin near the bottom of the annual range, and ~$600M Q4 tariff headwinds. Listing is NYSE common stock in USD, no FX or ADR conversion. Dividend uses the $1.63 quarterly rate ($6.52 annualized), maintained Dec 15, 2026. Review 2026-12-18: no new SEC filings or guidance changes since Dec 4; targets kept.",
     "bear": 442.0,
     "base": 620.0,
     "bull": 770.5,
@@ -290,13 +290,13 @@
         "target": 770.5
       }
     },
-    "implied_by_close": "At base EPS of $31.00 the Dec 4, 2026 close of $586.44 implies 18.9x. The median of active named/firm-level targets (~$833 to $885) implies 26.9x-28.5x at base EPS, or EPS of about $42-$44 at 20x. The gap is mainly multiple and optimism around AI data-center power demand.",
-    "sensitivity": "One turn of P/E moves the base target by $31.00 (about 5.3 pp of the $586.44 close). A $1.00 change in FY2027 EPS moves it by $20.00 (about 3.4 pp). Two turns below the base multiple gives $558, about -4.8%.",
+    "implied_by_close": "At base EPS of $31.00 the Dec 18, 2026 close of $571.11 implies 18.4x, against 20x in the base case (+8.6% upside). The median of 8 latest targets on file is $836.50 (mean $820.50), implying 27.0x at base EPS or EPS of $41.83 at 20x (+37.9 pp above base).",
+    "sensitivity": "One turn of P/E moves the base target by $31.00 (5.4 pp of the $571.11 close). A $1.00 change in FY2027 EPS moves it by $20.00 (3.5 pp).",
     "watch_metric": "Adjusted operating margin for Power & Energy and total company against the bottom-of-range annual margin guidance, together with the order-backlog trend ($78.1B) and tariff cost absorption (~$600M in Q4). Sustained margin above the range plus backlog growth would support the bull case; margin below the range with backlog decline would support the bear case.",
     "next_disclosure": "Q4 and full-year 2026 earnings release, with 2027 outlook, expected around late January to February 2027 (exact date not verified in this research)."
   },
   "dividend_per_share": 6.52,
-  "analyst_notes": "Following post-Q3 cuts in late Oct and early Nov (Truist 1,100 to 1,027, Wells Fargo 1,155 to 840, Evercore 1,045 to 833 on Nov 10), late-Nov/early-Dec updates showed JPMorgan reaffirming Overweight and $1,000 on Dec 1, Barclays maintaining Hold at $900 on Dec 1, and Bernstein maintaining Hold at $664 on Nov 30. Consensus targets (~$807-$850) sit roughly 30%-37% above our $620 base case (+5.7% vs the $586.44 close); at base EPS of $31.00, consensus implies ~26-27x FY2027 EPS versus 20x in our base, so the gap is mainly a multiple view. Bank of America's 930 (Apr 2026) in the event panel predates Q3, and the sample is partial with undocumented horizons, so the weighted target remains unavailable.",
+  "analyst_notes": "Between Dec 11 and Dec 16, three firms updated CAT: JPMorgan cut its target from $1,000 to $880 (Overweight), Truist cut from $1,027 to $781 (Buy), and Barclays upgraded to Overweight while lowering its target from $900 to $625. Active ratings in the sample are 9 Buy and 4 Hold, and the 8 latest targets span $625 to $930 (median $836.50), implying ~27.0x base FY2027 EPS versus our 20x base case. Horizons are undocumented, so no calls enter a weighted target.",
   "sources": [
     {
       "label": "Caterpillar Reports Third-Quarter 2026 Results (press release, Oct 29, 2026)",

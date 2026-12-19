@@ -1,10 +1,10 @@
 {
   "issuer_id": "Intel Corporation",
   "symbol": "INTC",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 58.51,
-    "close_date": "2026-12-04"
+    "close": 58.8,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-10-29T16:30:00-04:00",
@@ -251,7 +251,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2028 non-GAAP EPS viewed at the 12-month target date (Nov 2027), times a justified P/E. USD listing, no ADR conversion. Anchors: Q3 2026 non-GAAP EPS $0.52 on revenue $16.5B (non-GAAP GM 44.1%, tax 11.0%), Q2 non-GAAP EPS $0.42, Q4 guide revenue $15.0-16.0B and non-GAAP EPS $0.25 (GM 38.0%), diluted shares 5,307M after a $23B equity raise. FY2028 EPS and multiples are my own assumptions; Intel gives no guidance beyond Q4. Review 2026-12-04: no new results or guidance. Headlines on 18A yields, possible Tesla foundry work and an OpenAI-led chip sell-off are unconfirmed or sentiment driven. Targets kept.",
+    "method": "Forward EPS x P/E: FY2028 non-GAAP EPS viewed at the 12-month target date (Dec 2027), times a justified P/E. USD listing, no ADR conversion. Anchors: Q3 2026 non-GAAP EPS $0.52 on revenue $16.5B (non-GAAP GM 44.1%, tax 11.0%), Q2 non-GAAP EPS $0.42, Q4 guide revenue $15.0-16.0B and non-GAAP EPS $0.25 (GM 38.0%), diluted shares 5,307M after a $23B equity raise. FY2028 EPS and multiples are model assumptions; Intel gives no guidance beyond Q4. Review 2026-12-18: no new SEC filings, results, or guidance changes; foundry updates noted 18A-P risk production and Intel 14A 0.9 PDK delivery. Targets kept.",
     "bear": 30.8,
     "base": 67.2,
     "bull": 105.0,
@@ -272,13 +272,13 @@
         "target": 105.0
       }
     },
-    "implied_by_close": "At base FY2028 non-GAAP EPS of $2.40 the $58.51 close implies 24.4x, against 28x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-11-12) is $80.00, which needs 33.3x on the same EPS and sits +21.9 pp from the base-case return.",
-    "sensitivity": "One turn of the multiple moves the base target by $2.40 (4.1 pp of the $58.51 close); a 5% change in base FY2028 non-GAAP EPS moves it by $3.36 (5.7 pp).",
+    "implied_by_close": "At base FY2028 non-GAAP EPS of $2.40 the $58.80 close implies 24.5x, against 28x in the base case (+14.3% upside). The median of 11 latest targets on file is $80.00 (mean $77.55), which needs 33.3x on the same EPS and sits +21.8 pp above the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $2.40 (4.1 pp of the $58.80 close); a 5% change in base FY2028 non-GAAP EPS moves it by $3.36 (5.7 pp).",
     "watch_metric": "Data Center and AI revenue growth and non-GAAP gross margin recovery from the 38% Q4 guide",
     "next_disclosure": "Q4 2026 earnings release, expected late January 2027"
   },
   "dividend_per_share": null,
-  "analyst_notes": "The November 27 review added 1 dated rating. Earlier research notes (2026-11-18). All eight named views were issued after the Oct 29 earnings release and most cut targets (BofA 100 to 80, Citi 130 to 100, Northland 120 to 93, JPMorgan 85 to 80, Freedom 100 to 90 with a downgrade to Hold). Six of eight are Hold and the targets cluster at $75-100, above the $59.66 close; versus my $67 base they imply roughly 30x or more on $2.40 EPS or about $3.00 EPS at 28x. Target horizons are not documented in the sources, so none enter the weighted target; Argus (Hold, Nov 3) has no named analyst or target and is excluded.",
+  "analyst_notes": "Between Dec 10 and Dec 17, four firms cut targets: Citi lowered $100 to $90 (Buy), BofA cut $80 to $60 (Neutral), Cantor Fitzgerald cut $90 to $60 (Neutral), and Wells Fargo cut $80 to $50 (Equal-Weight). Active ratings are predominantly Hold (3 Buy, 9 Hold), and the 11 latest targets span $50 to $100 with a median of $80.00, above our $67.20 base case (implying 33.3x base FY2028 EPS vs 28x). Target horizons are not documented, so none enter the weighted target.",
   "sources": [
     {
       "label": "Intel Q3 2026 earnings release (8-K)",

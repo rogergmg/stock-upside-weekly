@@ -1,13 +1,13 @@
 {
   "issuer_id": "Synopsys, Inc.",
   "symbol": "SNPS",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 406.45,
-    "close_date": "2026-12-04"
+    "close": 480.88,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
-  "earnings_at": "2026-08-26T16:05:00-04:00",
+  "earnings_at": "2026-12-08T16:19:16-05:00",
   "coverage": "partial",
   "events": [
     {
@@ -315,7 +315,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward Non-GAAP EPS x P/E (FY2027E non-GAAP EPS viewed at the 12-month target date) Review 2026-12-04: fiscal Q4 results and the FY2027 outlook are due Dec 8, after the cutoff. Targets kept pending that release.",
+    "method": "Forward Non-GAAP EPS x P/E (FY2027E non-GAAP EPS viewed at the 12-month target date). Per share of US common stock (NASDAQ: SNPS), USD. Review 2026-12-18: Q4 FY2026 results (Dec 8, Form 8-K; FY2026 10-K filed Dec 17) beat with $2.612B Q4 revenue ($9.774B FY26), $4.42 non-GAAP EPS, and ~$14B backlog; FY2027 guidance of $11.1-11.2B revenue, ~44% non-GAAP operating margin, ~$3.1B FCF, and $19.04-$19.12 non-GAAP EPS aligns exactly with our $19.08 base EPS assumption. Targets kept.",
     "bear": 402.5,
     "base": 515.16,
     "bull": 615.0,
@@ -336,14 +336,24 @@
         "target": 615.0
       }
     },
-    "implied_by_close": "At base FY2027 non-GAAP EPS of $19.08 the $406.45 close implies 21.3x, against 27x in the base case. The median of 9 named targets on file (latest per analyst, newest 2026-11-06) is $605.00, which needs 31.7x on the same EPS and sits +22.1 pp from the base-case return.",
-    "sensitivity": "One turn of the multiple moves the base target by $19.08 (4.7 pp of the $406.45 close); a 5% change in base FY2027 non-GAAP EPS moves it by $25.76 (6.3 pp).",
-    "watch_metric": "FY2027 non-GAAP EPS guidance and Design Automation / Ansys revenue growth",
-    "next_disclosure": "Q4 FY2026 results on December 8, 2026"
+    "implied_by_close": "At base FY2027 non-GAAP EPS of $19.08 (management guidance midpoint) the $480.88 close implies 25.2x, against 27.0x in the base case.",
+    "sensitivity": "One turn of the multiple moves the base target by $19.08 (4.0 pp of the $480.88 close); a 5% change in base FY2027 non-GAAP EPS moves it by $25.76 (5.4 pp).",
+    "watch_metric": "FY2027 non-GAAP EPS execution ($19.04-$19.12 guide), Design Automation / Ansys revenue growth, and $400M cost-synergy realization",
+    "next_disclosure": "Q1 FY2027 results, expected March 2027 (guided at revenue $2.825-$2.875B, non-GAAP EPS $5.24-$5.30)"
   },
   "dividend_per_share": null,
-  "analyst_notes": "The November 27 review added 3 dated ratings. Earlier research notes (2026-11-23). All 9 named analysts updated or initiated coverage after the August 26, 2026 Q3 earnings release, with 8 of 9 raising targets or initiating at Buy/Overweight (HSBC lifted to $700, Barclays initiated at $640, Needham and Rosenblatt at $620) and only Mizuho trimming to $550. The Street's ~$590-$600 average target sits ~17-19 pp above the $515.16 base case, reflecting higher assumed multiples (~31x vs. 27x) or longer-dated FY2030 FCF discounting. Explicit 12-month horizon documentation was not verified in the public summary sources, so horizon_months is set to null.",
+  "analyst_notes": "Synopsys reported Q4 FY2026 results on December 8 (revenue $2.612B, non-GAAP EPS $4.42, record ~$14B backlog) and issued FY2027 non-GAAP EPS guidance of $19.04-$19.12, matching our $19.08 base assumption. Shares rallied 18.3% from $406.45 to $480.88, narrowing upside to our unchanged $515.16 base target (+7.1% at 27.0x). Named analyst ratings on file remain 12 Buy, 0 Hold, 0 Sell with undocumented target horizons.",
   "sources": [
+    {
+      "label": "Synopsys Q4 & FY2026 Form 8-K (Dec 8, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275d8k.htm",
+      "supports": "Q4 FY26 revenue $2.612B, FY26 revenue $9.774B, Q4 non-GAAP EPS $4.42, ~$14B backlog, FY27 guidance ($11.1-11.2B revenue, $19.04-19.12 non-GAAP EPS)"
+    },
+    {
+      "label": "Synopsys FY2026 Form 10-K (Dec 17, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+      "supports": "Full-year FY2026 audited financials and Ansys integration disclosures"
+    },
     {
       "label": "Synopsys Q3 FY2026 Earnings Release",
       "url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Reports-Third-Quarter-Fiscal-Year-2026-Financial-Results/default.aspx",

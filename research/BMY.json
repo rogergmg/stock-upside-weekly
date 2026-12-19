@@ -1,10 +1,10 @@
 {
   "issuer_id": "Bristol-Myers Squibb Company",
   "symbol": "BMY",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 64.88,
-    "close_date": "2026-12-04"
+    "close": 54.98,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-10-29T06:30:00-04:00",
@@ -240,10 +240,10 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2027 non-GAAP EPS viewed at the 12-month target date (Dec 2027). USD primary listing, no ADR or FX conversion. FY2026 guidance $6.35-6.55 (midpoint $6.45) includes $0.60 of acquired IPRD charges; FY2027 consensus about $6.70 used as base.",
+    "method": "Forward EPS x P/E: FY2027 non-GAAP EPS viewed at the 12-month target date (Dec 2027). USD primary listing, no ADR or FX conversion. FY2026 guidance $6.35-6.55 (midpoint $6.45) includes $0.60 of acquired IPRD charges; FY2027 consensus about $6.70 used as base. Review 2026-12-18: on Dec 14, BMY and JNJ reported Phase 3 LIBREXIA Stroke (milvexian) missed its primary efficacy endpoint (no increase in major bleeding; LIBREXIA AF readout still expected Q1 2027), driving the -15.3% price drop since Dec 4. BMY also raised its quarterly dividend to $0.635 ($2.54/yr) and agreed to acquire Halia Therapeutics. Bear/base targets kept (FY2027 EPS unaffected by milvexian); bull target cut from $85.00 (11.5x) to $77.70 (10.5x) to reflect reduced pipeline upside after the stroke miss.",
     "bear": 45.0,
     "base": 63.7,
-    "bull": 85.0,
+    "bull": 77.7,
     "cases": {
       "bear": {
         "driver": "Faster Eliquis/Opdivo loss of exclusivity erosion and pipeline setbacks (admilparant liver-safety questions, Sotyktu SLE-2 miss)",
@@ -256,18 +256,18 @@
         "target": 63.7
       },
       "bull": {
-        "driver": "Pipeline wins (Cobenfy, milvexian, admilparant, Zenbexus ramp) and cost cuts lift EPS and the multiple",
-        "assumption": "EPS $7.40 at 11.5x",
-        "target": 85.0
+        "driver": "Pipeline wins (Cobenfy, LIBREXIA AF, admilparant, Zenbexus ramp) and cost cuts lift EPS and the multiple, tempered by the LIBREXIA Stroke miss",
+        "assumption": "EPS $7.40 at 10.5x",
+        "target": 77.7
       }
     },
-    "implied_by_close": "At base EPS $6.70 the $64.88 close implies 9.7x; the analyst-weighted target is not computable because no 12-month-horizon targets were documented.",
-    "sensitivity": "One turn of P/E moves the base target by $6.70 (about 10.3 pp)",
+    "implied_by_close": "At base EPS $6.70 the $54.98 close implies 8.2x, against 9.5x in the base case. The median of 7 named targets on file (latest per analyst, newest 2026-12-15) is $65.00, which needs 9.7x on the same EPS and sits +2.4 pp from the base-case return.",
+    "sensitivity": "One turn of P/E moves the base target by $6.70 (12.2 pp of the $54.98 close).",
     "watch_metric": "Eliquis and Opdivo revenue erosion versus Cobenfy, Reblozyl, and Zenbexus growth, Sotyktu SLE regulatory path, plus FY2027 EPS guidance",
-    "next_disclosure": "Q4/FY2026 earnings, expected early February 2027"
+    "next_disclosure": "Q4/FY2026 earnings release on February 2, 2027, and Phase 3 LIBREXIA AF topline results expected in Q1 2027"
   },
-  "dividend_per_share": 2.52,
-  "analyst_notes": "Only a small subset of named post-Q3 calls was found. Targets span $40 (Morgan Stanley, Underweight) to $67 (BofA), with Wells Fargo cutting to $60 on loss-of-exclusivity concerns and Truist/Barclays maintaining Buy ratings in November. Mixed Phase 3 Sotyktu SLE readouts (POETYK SLE-1 met, SLE-2 missed) keep the base case at $63.70, near the Hold cluster; the bear view implies EPS near $6.00 or a multiple below 8x. All horizons are undocumented so none enter the weighted target.",
+  "dividend_per_share": 2.54,
+  "analyst_notes": "Following the Dec 14 LIBREXIA Stroke miss, Guggenheim ($75 to $69, Buy), Truist ($70 to $66, Buy), Citigroup ($70 to $65, Neutral), and Leerink Partners ($59 to $55, Market Perform) trimmed targets while Wells Fargo (Mohit Bansal, Equal-Weight) raised to $65 from $60. Across 7 named targets ($40-$69, median $65.00), consensus sits right near our $63.70 base case (+2.4 pp) on similar ~9.5x-9.7x FY2027 EPS multiples. Horizons are undocumented so none enter the weighted target.",
   "sources": [
     {
       "label": "8-K Q3 2026 earnings release",
@@ -296,8 +296,18 @@
     },
     {
       "label": "BMY POETYK SLE Phase 3 update",
-      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKGsSo7L2Go8knVbXv15KNFoLboHQChcwoGmMPgNsiKpDGC-RcmfMk9d5yFJ-W4B1526uffi7sSHIxXA7BGGNAcIhiwlHOb_KtHrPM9y65BYAktaGQD7Sfq-vfGCBPtcMdBdLvRHvLD8JA05Rll4-cK3-mumEXq8MfsYZE_YwpvP5H4R42_uAXR2k_DIUBdeRDfN4-9uQzqgWLSfKCpza8n_hG3Q-xAEHiQ8kp2sY505HBu33YZWTayfHLVMB2FMVCvIIakMtrOrwOsv3cNm4rapMA7x_Rdnlz4fcQV9DQqkE-Fy9LYqfHTX6ZXe6S9ICjLvCG38pGP-CNFoBz7F_hSXxPSRQ0hkHikUyddA2P9r5QSKrQEPkGX0Qz_lcW0hlCS1WaUkEm5UMw",
+      "url": "https://investors.bms.com/iframes/press-releases/press-release-details/2026/Bristol-Myers-Squibb-Announces-Results-from-Phase-3-POETYK-SLE-1-and-POETYK-SLE-2-Trials-Evaluating-Sotyktu-deucravacitinib-in-Systemic-Lupus-Erythematosus/default.aspx",
       "supports": "Sotyktu POETYK SLE-1 met / SLE-2 missed"
+    },
+    {
+      "label": "BMY Dividend Increase (Dec 2026)",
+      "url": "https://investors.bms.com/iframes/press-releases/press-release-details/2026/Bristol-Myers-Squibb-Announces-Dividend-Increase/default.aspx",
+      "supports": "Quarterly dividend raised to $0.635 ($2.54/yr), payable Feb 1, 2027"
+    },
+    {
+      "label": "BMS Investor Relations",
+      "url": "https://www.bms.com/investors.html",
+      "supports": "Q4/FY2026 earnings call date Feb 2, 2027 and ADEPT-1 interim analysis update"
     }
   ]
 }

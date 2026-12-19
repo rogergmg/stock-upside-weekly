@@ -1,10 +1,10 @@
 {
   "issuer_id": "AppLovin Corporation",
   "symbol": "APP",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 387.49,
-    "close_date": "2026-12-04"
+    "close": 491.71,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-11-04T16:05:00-05:00",
@@ -379,7 +379,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E: FY2027 diluted EPS viewed at the 12-month target date. Q3 2026 GAAP diluted EPS $4.30 (about 335M diluted shares implied); Q4 guide revenue $2.365-2.395B, adj. EBITDA $1.995-2.025B (84-85% margin). FY2027 EPS is my extrapolation from the Q4 run rate, not company guidance. Review 2026-12-04: Reuters reported on Nov 17 that AppLovin is among firms discussing a Criteo acquisition; nothing is agreed. No guidance change. Targets kept.",
+    "method": "Forward EPS x P/E: FY2027 diluted EPS viewed at the 12-month target date. Q3 2026 GAAP diluted EPS $4.30 (about 335M diluted shares implied); Q4 guide revenue $2.365-2.395B, adj. EBITDA $1.995-2.025B (84-85% margin). FY2027 EPS is my extrapolation from the Q4 run rate, not company guidance. Review 2026-12-18: On Dec 16, AppLovin announced a binding $27.50/share cash put option to acquire Criteo (~$1.5B equity value, ~$1.2B net of cash, targeted to close mid-2027 pending French works council consultation, Criteo Delaware redomiciliation, and regulatory approvals). On Dec 18, AppLovin completed its reincorporation from Delaware to Nevada (1:1 share conversion). No Q4 or FY2027 guidance change; the +26.9% price move since Dec 4 reflects M&A and analyst target raises. Targets kept.",
     "bear": 238.0,
     "base": 418.0,
     "bull": 648.0,
@@ -400,13 +400,13 @@
         "target": 648.0
       }
     },
-    "implied_by_close": "At base FY2027 EPS of $22.00 the $387.49 close implies 17.6x, against 19x in the base case. The median of 12 named targets on file (latest per analyst, newest 2026-12-01) is $475.00, which needs 21.6x on the same EPS and sits +14.7 pp from the base-case return.",
-    "sensitivity": "One turn of the multiple moves the base target by $22.00 (5.7 pp of the $387.49 close); a 5% change in base FY2027 EPS moves it by $20.90 (5.4 pp).",
+    "implied_by_close": "At base FY2027 EPS of $22.00 the $491.71 close implies 22.4x, against 19x in the base case. The median of 18 named targets on file (latest per analyst, newest 2026-12-18) is $522.50, which needs 23.8x on the same EPS and sits +21.3 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $22.00 (4.5 pp of the $491.71 close); a 5% change in base FY2027 EPS moves it by $20.90 (4.3 pp).",
     "watch_metric": "Net revenue per installation growth and adjusted EBITDA margin vs the 84-85% Q4 guide",
     "next_disclosure": "Q4 2026 results, expected February 2027"
   },
   "dividend_per_share": null,
-  "analyst_notes": "After the Nov 4 print most named brokers raised targets (Wedbush $600, Goldman $445, RBC $520, Jefferies $500) while Scotiabank cut to $450. Targets sit mostly above the $418 base, which implies either higher EPS (about $24-25) or a higher multiple. Targets were slashed from $600-800 in August, so many are recently reset; horizons are not documented so none enter the weighted target.",
+  "analyst_notes": "Between Dec 8 and Dec 18, multiple brokers raised targets into the $525-$600 range (JP Morgan $400 to $525 Overweight, Jefferies $500 to $600 Buy, BTIG $450 to $550 Buy, Needham $475 to $550 Buy, Evercore ISI $540 to $600 Outperform, Stifel $550 Buy, Mizuho $550 Outperform, Wedbush $600 Outperform). The $522.50 median across 18 named analysts sits well above the $418.00 base case, implying either ~23.8x on base FY2027 EPS of $22.00 or higher earnings and Criteo synergy assumptions. Target horizons are undocumented so none enter the weighted target.",
   "sources": [
     {
       "label": "APP analyst actions",
@@ -422,6 +422,16 @@
       "label": "AppLovin Q3 2026 release",
       "url": "https://finviz.com/news/415920/applovin-announces-third-quarter-2026-financial-results",
       "supports": "Company results and guidance"
+    },
+    {
+      "label": "AppLovin Form 8-K (Criteo put option, 2026-12-16)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026d8k.htm",
+      "supports": "Criteo $27.50/sh cash put option terms, timeline, and termination fees"
+    },
+    {
+      "label": "AppLovin Form 8-K (Nevada reincorporation, 2026-12-18)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1751008/000175100826000082/app-20261218.htm",
+      "supports": "Delaware-to-Nevada conversion effective Dec 18, 2026, 1:1 share conversion"
     }
   ]
 }

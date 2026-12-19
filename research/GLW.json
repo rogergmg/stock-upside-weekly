@@ -1,121 +1,121 @@
 {
- "issuer_id": "Corning Incorporated",
- "symbol": "GLW",
- "researched_at": "2026-12-04",
- "research_close": {
-  "close": 112.93,
-  "close_date": "2026-12-04"
- },
- "currency": "USD",
- "earnings_at": "2026-10-28T07:00:00-04:00",
- "coverage": "partial",
- "events": [
-  {
-   "analyst": "Asiya Merchant",
-   "firm": "Citigroup",
-   "field": "target",
-   "value": 220,
-   "source_prior": 240,
-   "issued_at": "2026-07-29",
-   "public_at": "2026-07-29T23:59:59-04:00",
-   "horizon_months": null,
-   "source": "https://www.marketbeat.com/instant-alerts/citigroup-lowers-corning-nyseglw-price-target-to-22000-2026-07-29/"
+  "issuer_id": "Corning Incorporated",
+  "symbol": "GLW",
+  "researched_at": "2026-12-18",
+  "research_close": {
+    "close": 111.62,
+    "close_date": "2026-12-18"
   },
-  {
-   "analyst": "Dushyant Ailani",
-   "firm": "Jefferies",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-11-11",
-   "public_at": "2026-11-11T23:59:59-05:00",
-   "source": "https://www.benzinga.com/quote/GLW/analyst-ratings"
+  "currency": "USD",
+  "earnings_at": "2026-10-28T07:00:00-04:00",
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Asiya Merchant",
+      "firm": "Citigroup",
+      "field": "target",
+      "value": 220,
+      "source_prior": 240,
+      "issued_at": "2026-07-29",
+      "public_at": "2026-07-29T23:59:59-04:00",
+      "horizon_months": null,
+      "source": "https://www.marketbeat.com/instant-alerts/citigroup-lowers-corning-nyseglw-price-target-to-22000-2026-07-29/"
+    },
+    {
+      "analyst": "Dushyant Ailani",
+      "firm": "Jefferies",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-11-11",
+      "public_at": "2026-11-11T23:59:59-05:00",
+      "source": "https://www.benzinga.com/quote/GLW/analyst-ratings"
+    },
+    {
+      "analyst": "Daniel Zhu",
+      "firm": "Sanford C. Bernstein",
+      "field": "rating",
+      "value": "Market Perform",
+      "bucket": "Hold",
+      "issued_at": "2026-11-09",
+      "public_at": "2026-11-09T23:59:59-05:00",
+      "source": "https://www.benzinga.com/quote/GLW/analyst-ratings"
+    },
+    {
+      "analyst": "Meta Marshall",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Equal-Weight",
+      "bucket": "Hold",
+      "issued_at": "2026-10-28",
+      "public_at": "2026-10-28T23:59:59-04:00",
+      "source": "https://www.benzinga.com/quote/GLW/analyst-ratings"
+    },
+    {
+      "analyst": "Joseph Cardoso",
+      "firm": "J.P. Morgan",
+      "field": "rating",
+      "value": "Neutral",
+      "bucket": "Hold",
+      "issued_at": "2026-10-21",
+      "public_at": "2026-10-21T23:59:59-04:00",
+      "source": "https://www.benzinga.com/quote/GLW/analyst-ratings"
+    },
+    {
+      "analyst": "Asiya Merchant",
+      "firm": "Citigroup",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-07-29",
+      "public_at": "2026-07-29T23:59:59-04:00",
+      "source": "https://www.marketbeat.com/instant-alerts/citigroup-lowers-corning-nyseglw-price-target-to-22000-2026-07-29/"
+    }
+  ],
+  "valuation": {
+    "method": "Forward EPS x P/E: FY2027 core EPS viewed at the 12-month target date. USD listing, no ADR conversion. FY2026 core EPS run-rate assumed about $3.5 from Q3 core EPS $0.91 and Q4 revenue guide near $5.25B; FY2027 EPS is my assumption, not a sourced filing figure. Review 2026-12-18: no new earnings or guidance change since Dec 4 (routine Dec 2 8-K and Dec 15 Form 144; $0.28 quarterly dividend paid Dec 11). Targets kept.",
+    "bear": 81.4,
+    "base": 120.4,
+    "bull": 160.0,
+    "cases": {
+      "bear": {
+        "driver": "AI optical demand digestion, margin flat",
+        "assumption": "EPS $3.70 at 22x",
+        "target": 81.4
+      },
+      "base": {
+        "driver": "Optical Communications keeps growing 25-40% with modest margin gains",
+        "assumption": "EPS $4.30 at 28x",
+        "target": 120.4
+      },
+      "bull": {
+        "driver": "Optical build-out accelerates toward the 2030 sales ambition",
+        "assumption": "EPS $5.00 at 32x",
+        "target": 160.0
+      }
+    },
+    "implied_by_close": "At base EPS $4.30 the close of $111.62 implies 26.0x; the single named target on file ($220.00 from 2026-07-29) implies 51.2x or EPS about $7.86 at 28x, sitting +89.2 pp above the base-case return.",
+    "sensitivity": "One turn of P/E moves the base target by $4.30 (3.6% of base, 3.9 pp of the $111.62 close).",
+    "watch_metric": "Optical Communications sales growth and core operating margin",
+    "next_disclosure": "Q4 2026 earnings, late January 2027 (date not confirmed)"
   },
-  {
-   "analyst": "Daniel Zhu",
-   "firm": "Sanford C. Bernstein",
-   "field": "rating",
-   "value": "Market Perform",
-   "bucket": "Hold",
-   "issued_at": "2026-11-09",
-   "public_at": "2026-11-09T23:59:59-05:00",
-   "source": "https://www.benzinga.com/quote/GLW/analyst-ratings"
-  },
-  {
-   "analyst": "Meta Marshall",
-   "firm": "Morgan Stanley",
-   "field": "rating",
-   "value": "Equal-Weight",
-   "bucket": "Hold",
-   "issued_at": "2026-10-28",
-   "public_at": "2026-10-28T23:59:59-04:00",
-   "source": "https://www.benzinga.com/quote/GLW/analyst-ratings"
-  },
-  {
-   "analyst": "Joseph Cardoso",
-   "firm": "J.P. Morgan",
-   "field": "rating",
-   "value": "Neutral",
-   "bucket": "Hold",
-   "issued_at": "2026-10-21",
-   "public_at": "2026-10-21T23:59:59-04:00",
-   "source": "https://www.benzinga.com/quote/GLW/analyst-ratings"
-  },
-  {
-   "analyst": "Asiya Merchant",
-   "firm": "Citigroup",
-   "field": "rating",
-   "value": "Buy",
-   "bucket": "Buy",
-   "issued_at": "2026-07-29",
-   "public_at": "2026-07-29T23:59:59-04:00",
-   "source": "https://www.marketbeat.com/instant-alerts/citigroup-lowers-corning-nyseglw-price-target-to-22000-2026-07-29/"
-  }
- ],
- "valuation": {
-  "method": "Forward EPS x P/E: FY2027 core EPS viewed at the 12-month target date. USD listing, no ADR conversion. FY2026 core EPS run-rate assumed about $3.5 from Q3 core EPS $0.91 and Q4 revenue guide near $5.25B; FY2027 EPS is my assumption, not a sourced filing figure.",
-  "bear": 81.4,
-  "base": 120.4,
-  "bull": 160.0,
-  "cases": {
-   "bear": {
-    "driver": "AI optical demand digestion, margin flat",
-    "assumption": "EPS $3.70 at 22x",
-    "target": 81.4
-   },
-   "base": {
-    "driver": "Optical Communications keeps growing 25-40% with modest margin gains",
-    "assumption": "EPS $4.30 at 28x",
-    "target": 120.4
-   },
-   "bull": {
-    "driver": "Optical build-out accelerates toward the 2030 sales ambition",
-    "assumption": "EPS $5.00 at 32x",
-    "target": 160.0
-   }
-  },
-  "implied_by_close": "At base EPS $4.30 the close of $112.93 implies 26.3x; the roughly $171-$177 consensus target implies about 40-41x or EPS about $6.1-$6.3 at 28x",
-  "sensitivity": "One turn of P/E moves the base target by $4.30 (3.6% of base, 3.8% of close)",
-  "watch_metric": "Optical Communications sales growth and core operating margin",
-  "next_disclosure": "Q4 2026 earnings, late January 2027 (date not confirmed)"
- },
- "dividend_per_share": 1.12,
- "analyst_notes": "Preserved named, dated Oct-Nov 2026 calls: Jefferies (Dushyant Ailani, Buy $134), Bernstein (Daniel Zhu, Market Perform $120), Morgan Stanley (Meta Marshall, Equal-Weight $155), and J.P. Morgan (Joseph Cardoso, Neutral $165), alongside Citigroup (Asiya Merchant, Buy $220). No new earnings or guidance changes since Q3; a Dec 2 Form 8-K added Daniel L. Eggers to the Board, and the $0.28/share quarterly dividend ($1.12 annualized) is payable Dec 11, 2026.",
- "sources": [
-  {
-   "label": "MarketBeat Q3 2026 earnings",
-   "url": "https://www.marketbeat.com/instant-alerts/earnings-corning-nyse-glw-announces-earnings-results-2026-10-27/",
-   "supports": "Q3 EPS, revenue, guidance, dividend, targets"
-  },
-  {
-   "label": "MarketBeat Citi target cut",
-   "url": "https://www.marketbeat.com/instant-alerts/citigroup-lowers-corning-nyseglw-price-target-to-22000-2026-07-29/",
-   "supports": "Citigroup target and rating"
-  },
-  {
-   "label": "Zacks Q3 review",
-   "url": "https://www.zacks.com/stock/news/3018357/buy-corning-on-solid-q3-earnings,-guidance-and-ai-photonics-space-rally",
-   "supports": "Q3 results, target range"
-  }
- ]
+  "dividend_per_share": 1.12,
+  "analyst_notes": "Preserved named, dated Oct-Nov 2026 calls: Jefferies (Dushyant Ailani, Buy $134), Bernstein (Daniel Zhu, Market Perform $120), Morgan Stanley (Meta Marshall, Equal-Weight $155), and J.P. Morgan (Joseph Cardoso, Neutral $165), alongside Citigroup (Asiya Merchant, Buy $220). No new earnings or guidance changes since Q3; a Dec 2 Form 8-K added Daniel L. Eggers to the Board, and the $0.28/share quarterly dividend ($1.12 annualized) is payable Dec 11, 2026.",
+  "sources": [
+    {
+      "label": "MarketBeat Q3 2026 earnings",
+      "url": "https://www.marketbeat.com/instant-alerts/earnings-corning-nyse-glw-announces-earnings-results-2026-10-27/",
+      "supports": "Q3 EPS, revenue, guidance, dividend, targets"
+    },
+    {
+      "label": "MarketBeat Citi target cut",
+      "url": "https://www.marketbeat.com/instant-alerts/citigroup-lowers-corning-nyseglw-price-target-to-22000-2026-07-29/",
+      "supports": "Citigroup target and rating"
+    },
+    {
+      "label": "Zacks Q3 review",
+      "url": "https://www.zacks.com/stock/news/3018357/buy-corning-on-solid-q3-earnings,-guidance-and-ai-photonics-space-rally",
+      "supports": "Q3 results, target range"
+    }
+  ]
 }

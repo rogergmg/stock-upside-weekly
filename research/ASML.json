@@ -1,10 +1,10 @@
 {
   "issuer_id": "ASML Holding N.V.",
   "symbol": "ASML",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 1323.35,
-    "close_date": "2026-12-04"
+    "close": 1434.4301,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-10-14T07:00:00+02:00",
@@ -188,34 +188,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E per ADR. Reported in EUR; 1 ADR = 1 ordinary share (ratio 1:1). EUR EPS converted at USD 1.1052 per EUR (ECB euro reference rate for 2026-11-13 as published by Banca d'Italia). Model: FY2027 net sales x gross margin less R&D+SG&A (opex) = operating income; x 0.85 (net income/operating income; Q3 2026 was about 0.86 excluding the EUR 510m equity-investment gain) = net income; / diluted shares (about 383m implied by Q3 net income EUR 4,960m / EUR 12.95 EPS, reduced for the EUR 2026-2028 buyback of about EUR 4.1bn per quarter) = EUR EPS per share = per ADR; x 1.1052 = USD EPS per ADR; x P/E applied to FY2027 EPS at the Nov-2027 target date. Base: sales EUR 56bn (+26% on the FY2026 guide of EUR 44-45bn), gross margin 57.5%, opex EUR 7.0bn, 374m shares = EUR 57.3 = USD 63.3. Dividends excluded (price-only; interim 2026 dividend EUR 1.88 per share). Review 2026-12-04: no new results or company outlook found; the first 2027 outlook is due with Q4 results in late January. The fall from $1,495 to $1,323 came with a sector-wide AI sell-off. EUR operating assumptions and multiples kept; USD targets restated at the ECB Dec 4 rate of 1.0801 (1.1052 before).",
-    "bear": 853.28,
-    "base": 1732.91,
-    "bull": 2474.73,
+    "method": "Forward EPS x P/E per ADR. Reported in EUR; 1 ADR = 1 ordinary share (ratio 1:1). EUR EPS converted at USD 1.1052 per EUR (ECB euro reference rate for 2026-11-13 as published by Banca d'Italia). Model: FY2027 net sales x gross margin less R&D+SG&A (opex) = operating income; x 0.85 (net income/operating income; Q3 2026 was about 0.86 excluding the EUR 510m equity-investment gain) = net income; / diluted shares (about 383m implied by Q3 net income EUR 4,960m / EUR 12.95 EPS, reduced for the EUR 2026-2028 buyback of about EUR 4.1bn per quarter) = EUR EPS per share = per ADR; x 1.1052 = USD EPS per ADR; x P/E applied to FY2027 EPS at the Nov-2027 target date. Base: sales EUR 56bn (+26% on the FY2026 guide of EUR 44-45bn), gross margin 57.5%, opex EUR 7.0bn, 374m shares = EUR 57.3 = USD 63.3. Dividends excluded (price-only; interim 2026 dividend EUR 1.88 per share). Review 2026-12-18: no new results or company guidance; US Congress advanced the MATCH Act (DUV China restrictions) while Dutch officials sought exemptions. EUR operating assumptions and multiples kept; USD targets restated at the ECB Dec 18 rate of 1.0704 USD/EUR (1.0801 on Dec 4).",
+    "bear": 845.62,
+    "base": 1717.35,
+    "bull": 2452.5,
     "cases": {
       "bear": {
         "driver": "AI/memory capex digestion: FY2027 sales EUR 46bn (+3% on FY2026), gross margin 53%, opex EUR 6.9bn, 376m shares",
-        "assumption": "FY2027 EPS per ADR EUR 39.50 at 20x = EUR 790.00, x 1.0801 USD/EUR",
-        "target": 853.28
+        "assumption": "FY2027 EPS per ADR EUR 39.50 at 20x = EUR 790.00, x 1.0704 USD/EUR",
+        "target": 845.62
       },
       "base": {
         "driver": "Q4 2026 guide (EUR 14.2-15.2bn, GM ~57%) carries over; planned +30% 2027 capacity partly shipped: FY2027 sales EUR 56bn, GM 57.5%",
-        "assumption": "FY2027 EPS per ADR EUR 57.30 at 28x = EUR 1,604.40, x 1.0801 USD/EUR",
-        "target": 1732.91
+        "assumption": "FY2027 EPS per ADR EUR 57.30 at 28x = EUR 1,604.40, x 1.0704 USD/EUR",
+        "target": 1717.35
       },
       "bull": {
         "driver": "Supply-constrained demand through 2027-28 (company says supply will not fully meet demand): FY2027 sales EUR 65bn, GM 59%, opex EUR 7.4bn, 372m shares",
-        "assumption": "FY2027 EPS per ADR EUR 71.60 at 32x = EUR 2,291.20, x 1.0801 USD/EUR",
-        "target": 2474.73
+        "assumption": "FY2027 EPS per ADR EUR 71.60 at 32x = EUR 2,291.20, x 1.0704 USD/EUR",
+        "target": 2452.5
       }
     },
-    "implied_by_close": "At base FY2027 EPS per ADR of EUR 57.30 the $1,323.35 close implies 21.4x, against 28x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-10-06) is $2,400.00, which needs 38.8x on the same EPS and sits +50.4 pp from the base-case return.",
-    "sensitivity": "One turn of the multiple moves the base target by $61.89 (4.7 pp of the $1,323.35 close); a 5% change in base FY2027 EPS per ADR moves it by $86.65 (6.5 pp).",
+    "implied_by_close": "At base FY2027 EPS per ADR of EUR 57.30 ($61.33 at 1.0704 USD/EUR) the $1,434.43 close implies 23.4x, against 28x in the base case. The median of 5 named targets on file (latest per analyst, newest 2026-12-17) is $2,400.00, which needs 39.1x on the same EPS and sits +47.6 pp from the base-case return.",
+    "sensitivity": "One turn of the multiple moves the base target by $61.33 (4.3 pp of the $1,434.43 close); a 5% change in base FY2027 EPS per ADR moves it by $85.87 (6.0 pp).",
     "watch_metric": "Net system bookings and FY2027 sales/gross-margin outlook: base case needs FY2027 sales near EUR 56bn at about 57.5% gross margin",
     "next_disclosure": "Q4 and FY2026 results, expected late January 2027 (date to be confirmed by ASML), with the first 2027 outlook"
   },
   "dividend_per_share": null,
-  "analyst_notes": "Base target moved from $1,772.00 to $1,732.91 at the 2026-12-04 review. Earlier commentary, written against the old base: Eleven dated rows from five named analysts covering Bernstein, BofA, Wells Fargo, JPMorgan and Morgan Stanley; all rate Buy-equivalent and every target except BofA's October 6 raise predates the October 14 Q3 release, so most are 4-5 months old and no 12-month horizon is documented. Targets of USD 2,000-2,900 against the USD 1,495 close imply 24x-39x on the base EPS; BofA's CY2028 EPS of EUR 85.2 and Bernstein's 2028 EPS of EUR 67 plus a 40x multiple show the gap is mostly a much higher earnings path and multiple than the base case (EUR 57 FY2027 at 28x). Citigroup (USD 2,300), HSBC (USD 2,261), Jefferies (USD 1,590) and a JPMorgan trim to USD 2,350 appear in a 2026-11-16 article but their dates could not be verified before the close, so they are excluded. Morgan Stanley's EUR 1,830 (prior EUR 1,660) is converted at 1.1052 for comparability; BofA's USD 2,915 is the ADR equivalent of EUR 2,557 stated by the source.",
+  "analyst_notes": "Base target moved from $1,732.91 to $1,717.35 at the 2026-12-18 review on the EUR/USD rate move (1.0704 vs 1.0801). On Dec 17, 2026, Wells Fargo (Joseph Quatrochi) maintained Overweight and cut its target from $2,400 to $2,200. All 7 active ratings remain Buy-equivalent, with named targets ($2,022.60-$2,915.00, median $2,400.00) still well above our $1,717.35 base case because Street models use higher 2028 earnings or ~39x multiples. No 12-month horizon is documented so none enter the weighted target.",
   "sources": [
     {
       "label": "ASML Q3 2026 results (Form 6-K, 2026-10-14)",
@@ -256,6 +256,11 @@
       "label": "ECB euro reference rates",
       "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
       "supports": "USD per EUR on 2026-12-04"
+    },
+    {
+      "label": "ECB euro reference rate 2026-12-18",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-18&endPeriod=2026-12-18",
+      "supports": "USD 1.0704 per EUR on 2026-12-18"
     }
   ]
 }

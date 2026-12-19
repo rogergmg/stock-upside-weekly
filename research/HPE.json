@@ -1,10 +1,10 @@
 {
   "issuer_id": "Hewlett Packard Enterprise Company",
   "symbol": "HPE",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 46.22,
-    "close_date": "2026-12-04"
+    "close": 48.32,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-11-23T16:05:00-05:00",
@@ -282,13 +282,13 @@
         "target": 79.75
       }
     },
-    "implied_by_close": "At base FY2027 non-GAAP EPS of $5.20 the $46.22 close implies 8.9x, against 12.5x in the base case. The median of 8 named targets on file (latest per analyst, newest 2026-10-14) is $75.00, which needs 14.4x on the same EPS and sits +21.6 pp from the base-case return.",
-    "sensitivity": "One turn of the multiple moves the base target by $5.20 (11.3 pp of the $46.22 close); a 5% change in base FY2027 non-GAAP EPS moves it by $3.25 (7.0 pp).",
+    "implied_by_close": "At base FY2027 non-GAAP EPS of $5.20 the $48.32 close implies 9.3x, against 12.5x in the base case. The median of 8 named targets on file ($75.00, newest 2026-12-07) needs 14.4x on the same EPS (+20.7 pp vs base).",
+    "sensitivity": "One turn of the multiple moves the base target by $5.20 (10.8 pp of the $48.32 close); a 5% change in base FY2027 non-GAAP EPS moves it by $3.25 (6.7 pp).",
     "watch_metric": "Q1 non-GAAP EPS against $1.30-1.40",
     "next_disclosure": "Fiscal Q1 2027 results, expected early March 2027"
   },
   "dividend_per_share": 0.57,
-  "analyst_notes": "Base target moved from $56.25 to $65.00 at the 2026-12-04 review. Earlier commentary, written against the old base: Updated through 2026-11-27: ahead of and following Q4 FY2026 earnings (Nov 23), Citigroup cut its target to  (Nov 16), Morgan Stanley cut to  (Nov 16), UBS cut to  (Nov 20), Wells Fargo cut to  (Nov 24), and Evercore ISI cut to  (Nov 24), while BofA Securities reaffirmed Buy with an  target (Nov 24).",
+  "analyst_notes": "On Dec 7, 2026, Morgan Stanley (Erik Woodring) lowered its HPE target to $56 from $64 while keeping Overweight, following post-Q4 target cuts from Citigroup, UBS, Wells Fargo, and Evercore ISI. Across 8 named analysts on file, the $75.00 median target (+55.2% vs. the $48.32 close) sits 20.7 pp above our $65.00 base case (+34.5%), implying 14.4x base FY2027 EPS versus 12.5x. HPE filed its FY2026 Form 10-K on Dec 14, confirming $46.74B revenue, $3.97 non-GAAP EPS, and $4.50B free cash flow.",
   "sources": [
     {
       "label": "HPE Q3 FY2026 Earnings Release (Sep 2, 2026)",
@@ -309,6 +309,11 @@
       "label": "HPE fiscal 2026 Q4 release",
       "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000097/ex-991x11232026x8k.htm",
       "supports": "FY2027 guidance"
+    },
+    {
+      "label": "Form 10-K FY2026 (Dec 14, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+      "supports": "FY2026 audited revenue $46.74B, GAAP EPS $3.07, non-GAAP EPS $3.97, FCF $4.50B"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "issuer_id": "Dell Technologies Inc.",
   "symbol": "DELL",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 355.17,
-    "close_date": "2026-12-04"
+    "close": 354.25,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-11-24T16:00:00-05:00",
@@ -164,13 +164,13 @@
         "target": 722.0
       }
     },
-    "implied_by_close": "At the $29.68 FY27 non-GAAP EPS guide, the Dec 4 close of $355.17 equals 12.0x. At the base FY28 EPS of $34.00 the close equals 10.4x. The aggregate Yahoo Finance mean target of $476.16 (25 analysts; median $500.00) equals 14.0x base FY28 EPS, or $30.72 EPS at 15.5x (about 10% below our base EPS).",
-    "sensitivity": "One turn of P/E moves the base target by $34.00 (about 9.6 pp of the $355.17 close). A $1.00 change in FY28 EPS moves the base target by $15.50 (about 4.4 pp).",
+    "implied_by_close": "At the $29.68 FY27 non-GAAP EPS guide, the $354.25 close equals 11.9x; at the base FY28 EPS of $34.00 it equals 10.4x. The sole named target on file ($435, Morgan Stanley on Dec 7) implies 12.8x base EPS (-26.0 pp vs base), while the 25-analyst Yahoo Finance mean of $476.16 implies 14.0x.",
+    "sensitivity": "One turn of P/E moves the base target by $34.00 (about 9.6 pp of the $354.25 close). A $1.00 change in FY28 EPS moves the base target by $15.50 (about 4.4 pp).",
     "watch_metric": "AI-Optimized Servers revenue ($78.0B FY27 guide), ISG non-GAAP operating margin, conversion of the $132.3B AI backlog, and pace of the $25B buyback.",
     "next_disclosure": "Q4 and full-year FY27 results, expected late February 2027 (Q4 guide: revenue ~$56.3B, non-GAAP EPS ~$8.40), plus the initial FY28 outlook."
   },
   "dividend_per_share": 2.52,
-  "analyst_notes": "Following the Nov 24 Q3 FY27 beat ($54.9B revenue, $9.45 non-GAAP EPS, $132.3B AI backlog, raised $29.68 FY27 EPS guide), RBC, Susquehanna, Mizuho, Raymond James, and DBS reiterated Buy (Nov 25-26) while TD Cowen, Deutsche Bank, and UBS held Hold (Nov 25-27). Our $527.00 base target sits ~11% above the 25-analyst aggregate mean of $476.16 (median $500.00) and ~48% above the $355.17 close, reflecting the raised FY27 EPS base and $25B buyback authorization at 15.5x FY28 EPS.",
+  "analyst_notes": "On Dec 7, 2026, Morgan Stanley (Erik Woodring) raised its target to $435 from $408 while maintaining Equal-Weight; no other named targets are on file with a verified horizon. The $435 target (+22.8% vs. the $354.25 close) sits 26.0 pp below our $527.00 base case (+48.8%), reflecting a 12.8x multiple on base FY28 EPS versus our 15.5x assumption. Dell filed its Q3 FY27 Form 10-Q on Dec 8 and declared a $0.63 quarterly dividend ($2.52/yr) on Dec 7, leaving operating assumptions unchanged.",
   "sources": [
     {
       "label": "Dell Q3 FY27 earnings release (Nov 24, 2026)",
@@ -201,6 +201,16 @@
       "label": "Reference listing data (Yahoo Finance via yfinance, 2026-11-13 close)",
       "url": "https://finance.yahoo.com/quote/DELL",
       "supports": "Close $344.53, 635.8M shares used, aggregate analyst mean $585.68 from 25 analysts"
+    },
+    {
+      "label": "Form 10-Q Q3 FY2027 (Dec 8, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
+      "supports": "Q3 FY27 revenue $54.937B, GAAP EPS $8.82, non-GAAP EPS $9.45, 623.5M common shares as of Dec 1, 2026"
+    },
+    {
+      "label": "Dell quarterly dividend release (Dec 7, 2026)",
+      "url": "https://investors.delltechnologies.com/news-events/press-releases/detail/1666/dell-technologies-declares-quarterly-cash-dividend",
+      "supports": "$0.63 quarterly cash dividend ($2.52 annualized)"
     }
   ]
 }

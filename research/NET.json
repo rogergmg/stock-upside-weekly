@@ -1,10 +1,10 @@
 {
   "issuer_id": "Cloudflare, Inc.",
   "symbol": "NET",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 384.01,
-    "close_date": "2026-12-04"
+    "close": 374.83,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-11-05T15:15:00-05:00",
@@ -570,34 +570,34 @@
     }
   ],
   "valuation": {
-    "method": "Forward non-GAAP EPS x P/E at the 12-month target date (Dec 2027), when the forward twelve months are mostly FY2028 (year ending December 2028). FY2026 non-GAAP EPS guidance is $1.35 (Q4 $0.43) on about 376 million weighted shares and $2.963-2.964B revenue (+37% y/y), from the Q3 release of 5 November 2026; Q3 revenue was $782.5 million, up 39%. FY2028 EPS values are model assumptions, not guidance: bear $2.00, base $2.45, bull $2.80, modestly raised from our Nov 18 model ($1.95 / $2.30 / $2.60) to reflect accelerating enterprise AI inference adoption and the early-December NSA post-quantum cryptography (PQC) upgrade-cycle catalyst. Non-GAAP EPS excludes stock-based compensation; Q3 GAAP net loss was $34.1 million. USD NYSE listing, no FX conversion.",
-    "bear": 180.0,
-    "base": 306.25,
-    "bull": 406.0,
+    "method": "Forward non-GAAP EPS x P/E at the 12-month target date (Dec 2027), when the forward twelve months are mostly FY2028 (year ending December 2028). Updated for the Dec 14, 2026 Form 8-K: Cloudflare signed a 7-year, $8.6B+ AI agreement ($7.9B single-tenant CPU compute + >$750M pool-of-funds cloud services; >$1.2B/yr ACV, ~45% capacity delivered end of Q2 2027 and full deployment by year-end 2027; ~$2.3B incremental capex funded from $5.1B Q3 cash/securities) and raised FY2026 guidance to $2,993-$2,994M revenue and $1.41 non-GAAP EPS (Q4 $875-$876M revenue, $0.49 non-GAAP EPS on ~379M shares). FY2028 EPS assumptions raised to $2.15 / $2.85 / $3.35 (from $2.00 / $2.45 / $2.80) for the higher FY2026 base and accretive 2H27-2028 AI compute ramp, while target multiples are trimmed slightly to 85x / 120x / 140x for capex intensity and single-customer concentration. USD NYSE listing, no FX conversion.",
+    "bear": 182.75,
+    "base": 342.0,
+    "bull": 469.0,
     "cases": {
       "bear": {
-        "driver": "Growth slows toward the mid-20s percent as AI inference/PQC spend lags and the premium multiple compresses",
-        "assumption": "FY2028 EPS $2.00 at 90x",
-        "target": 180.0
+        "driver": "Hardware/data-center delivery delays trigger fee discounts, AI compute capex depreciation weighs on margins, and the premium multiple compresses",
+        "assumption": "FY2028 EPS $2.15 at 85x",
+        "target": 182.75
       },
       "base": {
-        "driver": "Revenue growth holds in the low-to-mid 30s percent aided by AI edge inference and PQC demand, with non-GAAP operating margin expanding from 18% toward ~21-22%",
-        "assumption": "FY2028 EPS $2.45 at 125x",
-        "target": 306.25
+        "driver": "Core business compounds from the raised $1.41 FY2026 EPS base while on-time 2027 tranche delivery of the $8.6B+ AI compute deal lifts FY2028 EPS, with multiple trimmed to 120x for capex intensity",
+        "assumption": "FY2028 EPS $2.85 at 120x",
+        "target": 342.0
       },
       "bull": {
-        "driver": "AI-driven edge demand and enterprise PQC upgrades keep growth near 40% and margins expand faster",
-        "assumption": "FY2028 EPS $2.80 at 145x",
-        "target": 406.0
+        "driver": "Smooth 2027 CPU compute deployment, accretive unit economics, and additional enterprise AI inference/PQC wins drive stronger operating leverage",
+        "assumption": "FY2028 EPS $3.35 at 140x",
+        "target": 469.0
       }
     },
-    "implied_by_close": "At base EPS $2.45 the Dec 4 close of $384.01 (+25.6% since Nov 13) implies 156.7x; on FY2026 guidance of $1.35 it implies 284x. The named-analyst average target in the sample (about $341) implies 139x base EPS, or $2.73 EPS at 125x (about 11% above base EPS).",
-    "sensitivity": "One turn of P/E moves the base target by $2.45 (0.6 pp of the close). A $0.10 change in FY2028 EPS moves it by $12.50 (3.3 pp of the close).",
-    "watch_metric": "Revenue growth staying near 39% and non-GAAP operating margin rising from 18%, alongside enterprise AI inference and post-quantum cryptography adoption",
+    "implied_by_close": "At base EPS $2.85 the Dec 18 close of $374.83 implies 131.5x (vs 120x in the base case); on raised FY2026 guidance of $1.41 it implies 265.8x.",
+    "sensitivity": "One turn of P/E moves the base target by $2.85 (0.8 pp at the $374.83 close). A $0.10 change in FY2028 EPS moves it by $12.00 (3.2 pp).",
+    "watch_metric": "On-time delivery of ~45% initial CPU compute capacity by end of Q2 2027, $2.3B incremental capex cadence, and non-GAAP operating margin vs Q4 2026's ~21.3% guide.",
     "next_disclosure": "Q4 and FY2026 results, expected February 2027 (date not confirmed by the company)"
   },
   "dividend_per_share": null,
-  "analyst_notes": "Eight named target views dated 6 to 10 November 2026 (plus TD Cowen Buy on Nov 23) sit in the sample, with targets running $300 to $380 (average ~$341). Shares rallied 25.6% from $305.81 to $384.01 through Dec 4 on enterprise AI inference momentum and the early-December NSA post-quantum cryptography (PQC) push backed by a Cloudflare-joined tech coalition, pushing the stock ~25% above our refreshed $306.25 base case and near our $406.00 bull case. Target horizons in the sample are undocumented so none enter the weighted target.",
+  "analyst_notes": "Following the December 14, 2026 $8.6B+ AI compute agreement and raised FY2026 guidance ($1.41 non-GAAP EPS), Stifel raised its target to $410 from $370 (Buy) on December 16, Susquehanna raised to $350 from $300 (Neutral) on December 17, and KeyBanc reiterated $375 (Overweight) on December 17. Our refreshed $342.00 base case (-8.8% from the $374.83 close) sits below the $350-$410 post-announcement broker range because it trims the forward multiple to 120x for capex intensity and single-customer concentration. Target horizons in the sample are undocumented so none enter the weighted target.",
   "sources": [
     {
       "label": "Q3 2026 results release",
@@ -618,6 +618,16 @@
       "label": "Cloudflare Q3 2026 press release and FY2026 guidance",
       "url": "https://www.cloudflare.com/press-releases/2026/cloudflare-announces-third-quarter-2026-financial-results/",
       "supports": "Q3 revenue $782.5M (+39% y/y) and FY2026 guidance"
+    },
+    {
+      "label": "Cloudflare Form 8-K (Dec 14, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
+      "supports": "$7.9B CPU compute agreement, $2.3B incremental capex, customer concentration risk factor"
+    },
+    {
+      "label": "Cloudflare Form 8-K Ex. 99.1 (Dec 14, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/net8k12142026exhibit991.htm",
+      "supports": "$8.6B+ total contract, raised Q4 2026 ($875-$876M rev, $0.49 EPS) and FY2026 ($2,993-$2,994M rev, $1.41 EPS) guidance"
     }
   ]
 }

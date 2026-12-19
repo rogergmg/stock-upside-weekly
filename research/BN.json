@@ -1,0 +1,123 @@
+{
+  "issuer_id": "Brookfield Corporation Ltd.",
+  "symbol": "BN",
+  "researched_at": "2026-12-18",
+  "research_close": {
+    "close": 41.35,
+    "close_date": "2026-12-18"
+  },
+  "currency": "USD",
+  "earnings_at": "2026-11-12T07:00:00-05:00",
+  "coverage": "partial",
+  "events": [
+    {
+      "analyst": "Michael Cyprys",
+      "firm": "Morgan Stanley",
+      "field": "target",
+      "value": 52,
+      "source_prior": 54,
+      "issued_at": "2026-11-18",
+      "public_at": "2026-11-18T15:00:03-05:00",
+      "horizon_months": null,
+      "source": "https://www.tradingview.com/news/tradingview:b38d620b839fe:0-morgan-stanley-maintains-brookfield-at-overweight-lowers-price-target-to-52-from-54/"
+    },
+    {
+      "analyst": "Michael Cyprys",
+      "firm": "Morgan Stanley",
+      "field": "rating",
+      "value": "Overweight",
+      "bucket": "Buy",
+      "issued_at": "2026-11-18",
+      "public_at": "2026-11-18T15:00:03-05:00",
+      "source": "https://www.tradingview.com/news/tradingview:b38d620b839fe:0-morgan-stanley-maintains-brookfield-at-overweight-lowers-price-target-to-52-from-54/"
+    },
+    {
+      "analyst": "Bart Dziarski",
+      "firm": "RBC Capital",
+      "field": "target",
+      "value": 59,
+      "source_prior": 61,
+      "issued_at": "2026-11-13",
+      "public_at": "2026-11-13T15:16:51-05:00",
+      "horizon_months": null,
+      "source": "https://www.investing.com/news/analyst-ratings/rbc-cuts-brookfield-stock-price-target-on-valuation-adjustments-93CH-5025844"
+    },
+    {
+      "analyst": "Bart Dziarski",
+      "firm": "RBC Capital",
+      "field": "rating",
+      "value": "Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-11-13",
+      "public_at": "2026-11-13T15:16:51-05:00",
+      "source": "https://www.investing.com/news/analyst-ratings/rbc-cuts-brookfield-stock-price-target-on-valuation-adjustments-93CH-5025844"
+    },
+    {
+      "analyst": "Mario Saric",
+      "firm": "Scotiabank",
+      "field": "target",
+      "value": 54,
+      "source_prior": 53,
+      "issued_at": "2026-08-14",
+      "public_at": "2026-08-14T15:18:14-04:00",
+      "horizon_months": null,
+      "source": "https://stocknews.ai/signal/bn-brookfield-corp-price-target-raised-to-54-from-53-at-scotiaba-l-6a7f49904d6ff7d0697ef65b"
+    },
+    {
+      "analyst": "Mario Saric",
+      "firm": "Scotiabank",
+      "field": "rating",
+      "value": "Sector Outperform",
+      "bucket": "Buy",
+      "issued_at": "2026-08-14",
+      "public_at": "2026-08-14T15:18:14-04:00",
+      "source": "https://stocknews.ai/signal/bn-brookfield-corp-price-target-raised-to-54-from-53-at-scotiaba-l-6a7f49904d6ff7d0697ef65b"
+    }
+  ],
+  "valuation": {
+    "method": "Forward Distributable Earnings (DE) per share x justified P/DE at the 12-month target date (Dec 2027), viewing FY2027E total DE per diluted share (including realizations). Anchors from Q3 2026 interim report (released 2026-11-12): Q3 DE before realizations $0.64/sh (+14% y/y), total DE $0.73/sh (+16% y/y); LTM total DE $2.72/sh ($6,403M) and LTM DE before realizations $2.47/sh ($5,815M). Share count: 2,225,849,143 Class A shares and 85,120 Class B shares as of 2026-11-12 (post 3-for-2 split on 2025-10-10). USD NYSE listing and USD reporting currency, so no FX conversion applies.",
+    "bear": 35.75,
+    "base": 50.4,
+    "bull": 63.0,
+    "cases": {
+      "bear": {
+        "driver": "Carried interest realizations stall, real estate valuation discounts persist, and Wealth Solutions spread income moderates",
+        "assumption": "FY2027E total DE $2.75/sh at 13.0x",
+        "target": 35.75
+      },
+      "base": {
+        "driver": "Fee-related earnings (+15% y/y in Q3) and Wealth Solutions (+22% y/y) compound alongside steady carried interest realizations and ~$900M YTD share buybacks",
+        "assumption": "FY2027E total DE $3.15/sh at 16.0x",
+        "target": 50.4
+      },
+      "bull": {
+        "driver": "Accelerated asset monetizations and carried interest realizations lift DE above trend while real-asset sentiment and multiple expand",
+        "assumption": "FY2027E total DE $3.50/sh at 18.0x",
+        "target": 63.0
+      }
+    },
+    "implied_by_close": "At base FY2027E total DE of $3.15/sh, the $41.35 close implies 13.1x; a $55.00 analyst target implies 17.5x on $3.15 DE or $3.44 DE at 16.0x.",
+    "sensitivity": "One turn of P/DE moves the base target by $3.15 (7.6 pp at the $41.35 close)",
+    "watch_metric": "Distributable Earnings (DE) per share before realizations, carried interest realizations, and Wealth Solutions earnings growth",
+    "next_disclosure": "Q4 and FY2026 earnings release (expected February 2027; date not yet announced)"
+  },
+  "dividend_per_share": 0.28,
+  "analyst_notes": "All three named analysts in the sample carry Buy-equivalent ratings, with RBC Capital ($59) and Morgan Stanley ($52) trimming targets in mid-November 2026 after Q3 results while Scotiabank sits at $54 from August. None of the three sourced calls carry an explicit 12-month horizon flag, leaving the weighted 12-month target excluded from the horizon-filtered average. Our $50.40 base case (+21.9% upside) sits slightly below the $52-$59 broker range, reflecting a conservative 16.0x multiple on FY2027E total DE.",
+  "sources": [
+    {
+      "label": "Q3 2026 Form 6-K Interim Report",
+      "url": "https://www.sec.gov/Archives/edgar/data/1001085/000100108526000030/a2026-q3bninterimreport.htm",
+      "supports": "Q3 and LTM distributable earnings, share count (2.226B Class A as of Nov 12, 2026), buybacks"
+    },
+    {
+      "label": "Brookfield Q3 2026 Earnings Release",
+      "url": "https://bn.brookfield.com/sites/brookfield-bn-v2/files/Brookfield-BN-IR-V2/2026/Q3/2026-q3-bn-press-release.pdf",
+      "supports": "Q3 2026 results summary, Wealth Solutions and Asset Management performance"
+    },
+    {
+      "label": "Brookfield Distributions Schedule",
+      "url": "https://bn.brookfield.com/share-information/bn/distributions",
+      "supports": "2026 quarterly dividend of $0.07/sh ($0.28/sh annualized USD)"
+    }
+  ]
+}

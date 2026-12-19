@@ -1,13 +1,13 @@
 {
   "issuer_id": "Constellation Energy Corporation",
   "symbol": "CEG",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 248.05,
-    "close_date": "2026-12-04"
+    "close": 273.67,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
-  "earnings_at": null,
+  "earnings_at": "2026-11-09T06:53:11-05:00",
   "coverage": "partial",
   "events": [
     {
@@ -176,13 +176,13 @@
         "target": 379.5
       }
     },
-    "implied_by_close": "At base FY2027 adjusted EPS of $14.50 the $248.05 close implies 17.1x, against 20x in the base case. No named analyst target from the last 12 months is on file.",
-    "sensitivity": "One turn of the multiple moves the base target by $14.50 (5.8 pp of the $248.05 close); a 5% change in base FY2027 adjusted EPS moves it by $14.50 (5.8 pp).",
+    "implied_by_close": "At base FY2027 adjusted EPS of $14.50 the $273.67 close implies 18.9x, against 20x in the base case. Named December broker targets ($292-$400) imply 20.1x-27.6x on the same EPS.",
+    "sensitivity": "One turn of the multiple moves the base target by $14.50 (5.3 pp at the $273.67 close); a 5% change in base FY2027 adjusted EPS moves it by $14.50 (5.3 pp).",
     "watch_metric": "2027 adjusted operating EPS guidance versus the $14.50 base and the 2026 result against the $12.50-12.80 range.",
     "next_disclosure": "Q4 and full-year 2026 results with refreshed 2027-2028 guidance, expected around February 2027 (date not announced)."
   },
   "dividend_per_share": null,
-  "analyst_notes": "Eight named analysts issued ratings from November 10 to 23. Seven were Buy and one was Hold on the provider scale.",
+  "analyst_notes": "Mid-December target updates include Morgan Stanley raising to $400 from $393 (Overweight) on December 15, Citigroup cutting to $292 from $297 (Neutral) on December 10, and KeyBanc cutting to $308 from $321 (Overweight) on December 9, alongside November Buy-equivalent ratings. Our $290.00 base case (+6.0% from the $273.67 close) sits below the $292-$400 December broker targets, applying 20x to $14.50 FY2027 adjusted EPS.",
   "sources": [
     {
       "label": "Constellation Q3 2026 results",
@@ -208,6 +208,16 @@
       "label": "Constellation completes PJM divestiture (Nov 2026)",
       "url": "https://www.constellationenergy.com/news/2026/11/constellation-completes-divestiture-of-legacy-calpine-pjm-generation-assets-to-ls-power.html",
       "supports": "Nov 25 sale of about 4.4 GW"
+    },
+    {
+      "label": "Constellation Q3 2026 Form 8-K Ex. 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109991.htm",
+      "supports": "Q3 2026 GAAP EPS $5.19, Adjusted Operating EPS $5.06, FY2026 guidance $12.50-$12.80, Nov 9 release timestamp"
+    },
+    {
+      "label": "Constellation Form 8-K (Dec 9, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
+      "supports": "Appointment of Daniel L. Eggers as President and COO effective Jan 1, 2027"
     }
   ]
 }

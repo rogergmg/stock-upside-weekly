@@ -1,10 +1,10 @@
 {
   "issuer_id": "Advanced Micro Devices, Inc.",
   "symbol": "AMD",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 451.14,
-    "close_date": "2026-12-04"
+    "close": 512.84,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
   "earnings_at": "2026-11-03T16:16:27-05:00",
@@ -403,13 +403,13 @@
         "target": 702.0
       }
     },
-    "implied_by_close": "At base FY2028 non-GAAP EPS of $20.00 the $451.14 close implies 22.6x, against 24x in the base case. The median of 10 named targets on file (latest per analyst, newest 2026-11-25) is $622.50, which needs 31.1x on the same EPS and sits +31.6 pp from the base-case return.",
-    "sensitivity": "One turn of the multiple moves the base target by $20.00 (4.4 pp of the $451.14 close); a 5% change in base FY2028 non-GAAP EPS moves it by $24.00 (5.3 pp).",
+    "implied_by_close": "At base FY2028 non-GAAP EPS of $20.00 the $512.84 close implies 25.6x, against 24x in the base case. Named targets on file ($550-$725) imply 27.5x-36.3x on the same EPS.",
+    "sensitivity": "One turn of the multiple moves the base target by $20.00 (3.9 pp at the $512.84 close); a 5% change in base FY2028 non-GAAP EPS moves it by $24.00 (4.7 pp).",
     "watch_metric": "Q4 2026 Data Center revenue ramp (guided ~50% QoQ with AI surpassing server CPU), non-GAAP gross margin vs the ~55% guide, and 2027 customer warrant vesting/share-count guidance.",
-    "next_disclosure": "Q4 2026 earnings release (expected early February 2027, date unconfirmed); management also presents at the UBS Technology and AI Conference on December 1, 2026 and Barclays Global Technology Conference on December 9, 2026."
+    "next_disclosure": "Q4 2026 earnings release (expected early February 2027, date unconfirmed)."
   },
   "dividend_per_share": null,
-  "analyst_notes": "Fifteen named post-earnings ratings (Nov 4 to Nov 27, 2026) are recorded with the source's own wording, a partial subset of the 49-analyst Yahoo Finance panel ($649.89 mean, +53.1%). Late-November actions diverged during the 37% selloff from October highs: BofA raised its target from $650 to $700 on Nov 25 (reversing its Nov 4 cut from $720), UBS cut from $700 to $625 on Nov 25 while keeping Buy, and Erste Group downgraded to Hold on Nov 27 without a target; ratings stand at 12 Buy-bucket and 3 Hold-bucket analysts (Erste Hold, RBC Sector Perform, JPMorgan Neutral). Only BofA ($700) and UBS ($625) have verified 12-month broker disclosures here, producing a concentrated two-analyst weighted target of $662.50 (+56.1%, 50% weight each), while all 10 named targets average $628.50 ($540-$725, +48.0%). The +43.0 pp weighted gap (+35.0 pp across all 10 named targets) over our $480 base (+13.1%) reflects higher implied FY2028 EPS (~$26.2-$27.6 at 24x, near the $25.54 Street consensus) versus our warrant-diluted $20.00 forecast, though individual broker models are not public.",
+  "analyst_notes": "Mid-December revisions trimmed targets while keeping Buy ratings: Citigroup cut to $720 from $800 on December 10, BofA Securities cut to $550 from $700 on December 14, and Rosenblatt reiterated $700 on December 14. The panel remains skewed toward Buy-equivalent ratings (12 Buy, 3 Hold). Our $480.00 base case (-6.4% from the $512.84 close) sits below Street targets because it applies 24x to $20.00 warrant-diluted FY2028 non-GAAP EPS rather than the ~25.5x-$36x implied by the close and broker targets.",
   "sources": [
     {
       "label": "AMD Q3 2026 Form 10-Q (SEC EDGAR)",
@@ -505,6 +505,11 @@
       "label": "Finbold: 6 Wall Street analysts set AMD price target after Q3 (Nov 4, 2026)",
       "url": "https://finbold.com/6-wall-street-analysts-set-amd-stock-price-target-after-q3-earnings/",
       "supports": "Firm-level Nov 4 wording: Baird Outperform, Truist Buy, Stifel Buy, Jefferies Buy, KeyBanc Overweight, Bernstein Outperform; no analyst names, so not entered as events"
+    },
+    {
+      "label": "AMD Form 8-K (Dec 8, 2026)",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+      "supports": "Mark Papermaster appointed President effective Dec 8, 2026; Forrest Norrod retirement notice for Sep 2027"
     }
   ]
 }

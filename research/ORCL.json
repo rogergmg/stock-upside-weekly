@@ -1,13 +1,13 @@
 {
   "issuer_id": "Oracle Corporation",
   "symbol": "ORCL",
-  "researched_at": "2026-12-04",
+  "researched_at": "2026-12-18",
   "research_close": {
-    "close": 97.52,
-    "close_date": "2026-12-04"
+    "close": 120.46,
+    "close_date": "2026-12-18"
   },
   "currency": "USD",
-  "earnings_at": "2026-09-10T16:05:00-04:00",
+  "earnings_at": "2026-12-14T16:05:00-05:00",
   "coverage": "partial",
   "events": [
     {
@@ -600,7 +600,7 @@
     }
   ],
   "valuation": {
-    "method": "Forward EPS x P/E. At the 12-month target date (Dec 2027) an investor prices next-twelve-month non-GAAP EPS, about half FY2028 (May-2028 year end) plus half FY2029. Inputs: Q1 FY2027 non-GAAP EPS $1.92, Q2 FY2027 guidance $1.85-$1.93 (consensus $1.89-$1.93 on $21.3-$21.75B revenue), FY2027 guidance $8.10 (consensus about $8.15), FY2028 consensus about $11.05; FY2029 and the NTM blend are model assumptions, haircut for dilution (diluted shares 3.0B in Q1, up 3% y/y, plus a $20B equity/notes program) and higher interest cost on >$115-$125B of long-term debt (S&P BBB-, CDS spreads at record highs in early Dec 2026). USD NYSE listing, no ADR conversion. Quarterly dividend $0.50 ($2.00 a year) is shown separately and is not in the targets.",
+    "method": "Forward EPS x P/E. At the 12-month target date (Dec 2027) an investor prices next-twelve-month non-GAAP EPS, about half FY2028 (May-2028 year end) plus half FY2029. Inputs updated for Q2 FY2027 (reported 2026-12-14): Q2 revenue $22.1B (+38% y/y), Cloud IaaS $10.0B (+146% y/y), non-GAAP EPS $2.04, RPO $638B, Q2 FCF -$24.4B on $30.8B accelerated capex (Abilene GW campus completed); FY2027 guidance reaffirmed at >$90B revenue, >=$8.10 non-GAAP EPS, $90-95B capex (~$70B net cash outlay), and ~-$5B 2H FY27 FCF; Q3 FY27 revenue growth guided +36-40%. FY2028 consensus ~$11.05; FY2029 and the NTM blend are model assumptions, haircut for dilution and higher interest cost on debt. USD NYSE listing, no ADR conversion. Quarterly dividend $0.50 ($2.00 a year) is shown separately and is not in the targets.",
     "bear": 81.0,
     "base": 138.0,
     "bull": 216.0,
@@ -621,13 +621,13 @@
         "target": 216.0
       }
     },
-    "implied_by_close": "At base NTM EPS $11.50 the $97.52 close implies 8.5x (vs 12.0x at FY2027 guided $8.10 EPS); the mean of the nine earlier named targets ($233) implies 20.3x on base NTM EPS, or EPS of about $19.4 at 12x.",
-    "sensitivity": "One turn of P/E moves the base target by $11.50 (11.8 pp of the $97.52 close); $1 of NTM EPS moves it by $12 (12.3 pp).",
-    "watch_metric": "Free cash flow and capex against the $90-95B FY2027 capex guide (no more than $70B net cash), RPO conversion, OpenAI counterparty health, and credit/CDS spreads.",
-    "next_disclosure": "Fiscal Q2 2027 earnings on Monday, December 14, 2026 (after market close)."
+    "implied_by_close": "At base NTM EPS $11.50 the $120.46 close implies 10.5x (vs 12.0x in the base case); post-Q2 named targets on file ($160-$207) imply 13.9x-18.0x on $11.50 NTM EPS.",
+    "sensitivity": "One turn of P/E moves the base target by $11.50 (9.5 pp at the $120.46 close); $1 of NTM EPS moves it by $12.00 (10.0 pp).",
+    "watch_metric": "Free cash flow and capex against the $90-95B FY2027 capex guide (~$70B net cash outlay, ~-$5B 2H FY27 FCF), RPO conversion, OpenAI counterparty health, and credit/CDS spreads.",
+    "next_disclosure": "Fiscal Q3 2027 earnings release (expected March 2027; date not yet announced)."
   },
   "dividend_per_share": 2.0,
-  "analyst_notes": "Updated Dec 4, 2026: ORCL fell to $97.52 amid WSJ reports that OpenAI's November annualized revenue run rate (~$50B) trailed its Q4 target by ~20% and record-high CDS spreads on Oracle's BBB- debt load. Earlier named post-Q1 targets average ~$233 (range $165-$325), while Goldman Sachs (Sell, $206) and Morgan Stanley (Underweight/Equal-weight, ~$207-$213) flagged GPUaaS funding and FCF risks. The ~$233 average sits well above our $138 base case, which applies a 12x multiple and $11.50 NTM EPS haircut for financing costs and counterparty concentration. No named target has a documented 12-month horizon, so no weighted target is computed.",
+  "analyst_notes": "Following Q2 FY2027 results on December 14, 2026 ($22.1B revenue, $2.04 non-GAAP EPS, $638B RPO, -$24.4B FCF on $30.8B capex), KeyBanc cut its target to $165 from $300 (Overweight) on December 16, Piper Sandler cut to $175 from $225 (Overweight) on December 15, and Stifel cut to $160 from $200 (Buy) on December 15, while Cantor Fitzgerald reiterated $207 (Overweight). Our $138.00 base case (+14.6% from the $120.46 close) sits below the $160-$207 post-Q2 broker range because it applies a 12x multiple and $11.50 NTM EPS haircut for debt-servicing costs and dilution. No named target has a documented 12-month horizon, so no weighted target is computed.",
   "sources": [
     {
       "label": "Oracle Q1 FY2027 press release",
@@ -673,6 +673,16 @@
       "label": "TIKR on Oppenheimer Outperform rating",
       "url": "https://www.tikr.com/blog/oracle-has-lost-half-its-value-oppenheimer-still-sees-275",
       "supports": "Oppenheimer Schwartz Outperform rating reiterated Oct 29"
+    },
+    {
+      "label": "Oracle Q2 FY2027 Form 8-K Ex. 99.1 (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+      "supports": "Q2 FY2027 revenue $22.1B, Cloud IaaS $10.0B, non-GAAP EPS $2.04, RPO $638B, FCF -$24.4B, FY2027 capex guide"
+    },
+    {
+      "label": "Oracle Q2 FY2027 Form 10-Q (SEC EDGAR)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+      "supports": "Q2 FY2027 balance sheet cash ($33.9B) and debt as of Nov 30, 2026"
     }
   ]
 }

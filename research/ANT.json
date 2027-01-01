@@ -620,6 +620,27 @@
       "public_at": "2026-12-16T11:49:43Z",
       "horizon_months": null,
       "source": "https://finance.yahoo.com/quote/ANT/analysis/"
+    },
+    {
+      "analyst": "Scott Devitt",
+      "firm": "Rosenblatt",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-30",
+      "public_at": "2026-12-30T23:59:59-05:00",
+      "source": "https://www.tipranks.com/news/the-fly/anthropic-price-target-raised-to-165-from-145-at-rosenblatt-thefly-news"
+    },
+    {
+      "analyst": "Scott Devitt",
+      "firm": "Rosenblatt",
+      "field": "target",
+      "value": 165,
+      "source_prior": 145,
+      "issued_at": "2026-12-30",
+      "public_at": "2026-12-30T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://www.tipranks.com/news/the-fly/anthropic-price-target-raised-to-165-from-145-at-rosenblatt-thefly-news"
     }
   ],
   "valuation": {
@@ -726,6 +747,11 @@
       "label": "Anthropic 8-K, Nov 25, 2026",
       "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
       "supports": "IPO agreements"
+    },
+    {
+      "label": "TipRanks / The Fly: Rosenblatt raises Anthropic PT to $165 (2026-12-30)",
+      "url": "https://www.tipranks.com/news/the-fly/anthropic-price-target-raised-to-165-from-145-at-rosenblatt-thefly-news",
+      "supports": "Scott Devitt (Rosenblatt) Buy rating and $165 target (prior $145) on 2026-12-30"
     }
   ]
 }

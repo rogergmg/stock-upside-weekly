@@ -305,6 +305,27 @@
       "issued_at": "2026-11-30",
       "public_at": "2026-11-30T16:00:00-05:00",
       "source": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHq5Dn5WQw4IIMt7fkjfwoCes5YXCB_XZn7XVRtsbgG5nD9cWwulIguZ0ZW24AXneuYHVWdFpB2PXLF5CHSjT8vTAKskXt0bQ-EAjL40lPdNNjg5YZtJLzv5u3Vx8L20ByHKH_MWm-_j0Ht_qMmt1gm7QAo1X6KHvn97dOZAzPqdAs6Q4xNn7eNv7j1Bkmaw=="
+    },
+    {
+      "analyst": "Steve Scala",
+      "firm": "TD Cowen",
+      "field": "rating",
+      "value": "Hold",
+      "bucket": "Hold",
+      "issued_at": "2026-12-29",
+      "public_at": "2026-12-29T16:45:55Z",
+      "source": "https://www.investing.com/news/analyst-ratings/td-cowen-raises-sanofi-stock-price-target-to-62-on-improved-outlook-93CH-5106232"
+    },
+    {
+      "analyst": "Steve Scala",
+      "firm": "TD Cowen",
+      "field": "target",
+      "value": 62,
+      "source_prior": 57,
+      "issued_at": "2026-12-29",
+      "public_at": "2026-12-29T16:45:55Z",
+      "horizon_months": 12,
+      "source": "https://www.investing.com/news/analyst-ratings/td-cowen-raises-sanofi-stock-price-target-to-62-on-improved-outlook-93CH-5106232"
     }
   ],
   "valuation": {
@@ -366,6 +387,16 @@
       "label": "ECB euro reference rates",
       "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04",
       "supports": "USD per EUR on 2026-12-04"
+    },
+    {
+      "label": "Investing.com: TD Cowen raises Sanofi PT to $62, maintains Hold (2026-12-29)",
+      "url": "https://www.investing.com/news/analyst-ratings/td-cowen-raises-sanofi-stock-price-target-to-62-on-improved-outlook-93CH-5106232",
+      "supports": "Steve Scala (TD Cowen) Hold rating and $62 USD ADR target (prior $57) on 2026-12-29"
+    },
+    {
+      "label": "TD Cowen Equity Research Disclosures (Monthly Performance Tracker PDF)",
+      "url": "https://cdn-ceo-ca.s3.amazonaws.com/1jpnvar-Monthly_Performance_Tracker_-_Cowen_and_Company.pdf",
+      "supports": "TD Cowen 12-month target horizon"
     }
   ]
 }

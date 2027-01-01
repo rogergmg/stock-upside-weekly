@@ -170,7 +170,7 @@
       "source": "https://www.marketbeat.com/instant-alerts/analyst-exxonmobil-nyse-xom-stock-price-expected-to-rise-barclays-analyst-says-2026-11-13/"
     },
     {
-      "analyst": "TD Cowen (analyst not named)",
+      "analyst": "Jason Gabelman",
       "firm": "TD Cowen",
       "field": "target",
       "value": 193,
@@ -181,7 +181,7 @@
       "source": "https://www.marketbeat.com/instant-alerts/analyst-exxonmobil-nyse-xom-price-target-raised-to-19300-2026-11-04/"
     },
     {
-      "analyst": "TD Cowen (analyst not named)",
+      "analyst": "Jason Gabelman",
       "firm": "TD Cowen",
       "field": "rating",
       "value": "Buy",
@@ -345,6 +345,27 @@
       "horizon_months": null,
       "source": "https://finance.yahoo.com/quote/XOM/analysis/",
       "source_prior": 187
+    },
+    {
+      "analyst": "Jason Gabelman",
+      "firm": "TD Cowen",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-29",
+      "public_at": "2026-12-29T13:44:36Z",
+      "source": "https://www.investing.com/news/analyst-ratings/exxonmobil-stock-price-target-cut-to-189-by-td-cowen-on-crack-spreads-93CH-5105830"
+    },
+    {
+      "analyst": "Jason Gabelman",
+      "firm": "TD Cowen",
+      "field": "target",
+      "value": 189,
+      "source_prior": 193,
+      "issued_at": "2026-12-29",
+      "public_at": "2026-12-29T13:44:36Z",
+      "horizon_months": 12,
+      "source": "https://www.investing.com/news/analyst-ratings/exxonmobil-stock-price-target-cut-to-189-by-td-cowen-on-crack-spreads-93CH-5105830"
     }
   ],
   "valuation": {
@@ -451,6 +472,16 @@
       "label": "ExxonMobil 2027 guidance (Dec 1, 2026)",
       "url": "https://corporate.exxonmobil.com/news/news-releases/2026/1201-exxonmobil-provides-2027-guidance-and-reaffirms-2030-plans",
       "supports": "2027 production, capex, buybacks"
+    },
+    {
+      "label": "Investing.com: TD Cowen cuts ExxonMobil PT to $189, maintains Buy (2026-12-29)",
+      "url": "https://www.investing.com/news/analyst-ratings/exxonmobil-stock-price-target-cut-to-189-by-td-cowen-on-crack-spreads-93CH-5105830",
+      "supports": "Jason Gabelman (TD Cowen) Buy rating and $189 target (prior $193) on 2026-12-29"
+    },
+    {
+      "label": "TD Cowen Equity Research Disclosures (Monthly Performance Tracker PDF)",
+      "url": "https://cdn-ceo-ca.s3.amazonaws.com/1jpnvar-Monthly_Performance_Tracker_-_Cowen_and_Company.pdf",
+      "supports": "TD Cowen 12-month target horizon"
     }
   ]
 }

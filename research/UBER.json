@@ -351,6 +351,27 @@
       "horizon_months": null,
       "source": "https://finance.yahoo.com/quote/UBER/analysis/",
       "source_prior": 112
+    },
+    {
+      "analyst": "Scott Devitt",
+      "firm": "Rosenblatt",
+      "field": "rating",
+      "value": "Buy",
+      "bucket": "Buy",
+      "issued_at": "2026-12-30",
+      "public_at": "2026-12-30T23:59:59-05:00",
+      "source": "https://www.tipranks.com/news/the-fly/uber-price-target-lowered-to-90-from-95-at-rosenblatt-thefly-news"
+    },
+    {
+      "analyst": "Scott Devitt",
+      "firm": "Rosenblatt",
+      "field": "target",
+      "value": 90,
+      "source_prior": 95,
+      "issued_at": "2026-12-30",
+      "public_at": "2026-12-30T23:59:59-05:00",
+      "horizon_months": null,
+      "source": "https://www.tipranks.com/news/the-fly/uber-price-target-lowered-to-90-from-95-at-rosenblatt-thefly-news"
     }
   ],
   "valuation": {
@@ -407,6 +428,11 @@
       "label": "Benzinga analyst roundup",
       "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/62937768/uber-q3-mobility-miss-on-high-fuel-prices-delivery-av-momentum-intact",
       "supports": "analyst targets"
+    },
+    {
+      "label": "TipRanks / The Fly: Rosenblatt lowers Uber PT to $90 (2026-12-30)",
+      "url": "https://www.tipranks.com/news/the-fly/uber-price-target-lowered-to-90-from-95-at-rosenblatt-thefly-news",
+      "supports": "Scott Devitt (Rosenblatt) Buy rating and $90 target (prior $95) on 2026-12-30"
     }
   ]
 }
